@@ -156,6 +156,8 @@ describe('Research agent (server)', () => {
   it('prices only searches beyond the free monthly searches', () => {
     expect(agentCostUsd({ inputTokens: 1_000_000, outputTokens: 0, searches: 10 }, 0)).toBeCloseTo(0.75, 5);
     expect(agentCostUsd({ inputTokens: 0, outputTokens: 0, searches: 10 }, 10)).toBeCloseTo(0.14, 5);
+    // Build 4: the writer's tokens (Gemini 4 Hydrogen) are billed at its own price.
+    expect(agentCostUsd({ inputTokens: 1_000_000, outputTokens: 1_000_000, writerInputTokens: 1_000_000, writerOutputTokens: 1_000_000, searches: 0 }, 0)).toBeCloseTo(9, 5);
   });
 });
 

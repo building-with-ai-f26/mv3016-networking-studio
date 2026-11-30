@@ -3,11 +3,18 @@
 > **One-line pitch:** for students who are recruiting. It reads your calendar, prepares you for every networking event with a researched brief, and helps you follow up with the people you meet.
 
 - **Builder:** `mv3016` · NYU Stern "Building with AI" (Fall 2026) · **Lane:** Beginner
-- **Live app (Build 3):** https://networking-studio.onrender.com. Google sign-in is in testing mode, so only invited test users can log in. "Explore the demo" works for anyone.
-- **Product Page & Living PRD:** https://building-with-ai-f26.github.io/mv3016-networking-studio/ (PRD v3 and the Build 3 log)
+- **Live app (Build 4):** https://networking-studio.onrender.com. Google sign-in is in testing mode, so only invited test users can log in. "Explore the demo" works for anyone.
+- **Product Page & Living PRD:** https://building-with-ai-f26.github.io/mv3016-networking-studio/ (PRD v4 with the Track A evals, and the build log)
 - **Security audit:** [`SECURITY.md`](./SECURITY.md)
 
-## Current status: Build 3 (due Nov 23)
+## Current status: Build 4 (due Nov 30): Track A evals
+
+Every AI output was measured with a rubric on 40 fixed test inputs (20 calendar events, 20 briefs; normal, messy and adversarial), before and after, with a blind AI judge for briefs. Results and method: PRD v4 on the Product Page and [`app/evals/`](./app/evals/).
+- **Finding networking events:** 7.5 → **9.9/10** with the same cheap model (safe filters first, then the AI reads every other event).
+- **Briefs:** 12.8 → **17.1/20** and 20 → **0** invented facts, by writing with Gemini 4 Hydrogen (research stays on Gemini 3.8 Flash + Google Search).
+- Also new: a shorter brief (3 key ideas first, details behind a click) and real Industry News, updated daily.
+
+### Build 3 (Nov 23)
 
 The core workflow works end to end on a live app with real inputs:
 
@@ -22,7 +29,7 @@ Stack:
 - **Supabase** Postgres, server-only, with Row Level Security.
 - Gemini, and PostHog with masked session replay.
 
-There are 159 automated tests.
+There are 179 automated tests.
 
 ## Repository map
 
@@ -31,7 +38,8 @@ There are 159 automated tests.
 | [`docs/index.html`](./docs/index.html) | Public Product Page: pitch, living PRD (v3), weekly build log, screenshots (demo data only). |
 | [`app/`](./app/) | The app: React frontend (`src/`) and Node server (`server/`). See [`app/README.md`](./app/README.md). |
 | [`AGENTS.md`](./AGENTS.md) | Project structure, setup, commands, **Shipping (deploy to Render)**, "Ask me first" and rules from real mistakes. |
-| [`SECURITY.md`](./SECURITY.md) | Build 3 security audit: access control, secrets, storage, backups, spending caps and rate limits, npm audit, attack review. |
+| [`app/evals/`](./app/evals/) | Build 4 Track A evals: test cases, rubrics, scripts and every result. |
+| [`SECURITY.md`](./SECURITY.md) | Security audit (Build 3, reviewed in Build 4): access control, secrets, storage, backups, spending caps and rate limits, npm audit, attack review. |
 | [`supabase/migrations/`](./supabase/migrations/) | Database schema (RLS on every table). |
 | [`Intent.md`](./Intent.md), [`Plan.md`](./Plan.md), [`journal/`](./journal/) | Drafting aids. |
 | [`SPONSOR_MEMO.md`](./SPONSOR_MEMO.md) | Sponsor memo (due Dec 14). |
@@ -43,7 +51,7 @@ git clone https://github.com/building-with-ai-f26/mv3016-networking-studio.git
 cd mv3016-networking-studio/app
 npm install
 npm run dev        # app at http://localhost:5173 + server on :8787
-npm test           # 159 tests, no API cost
+npm test           # 179 tests, no API cost
 ```
 
 Keys go only in `app/.env` (git-ignored). The template is in `.env.example`. Full setup and deploy steps are in [`AGENTS.md`](./AGENTS.md).

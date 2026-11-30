@@ -322,7 +322,8 @@ async function handleNews(req, res) {
   }
   const entry = { articles, updatedAt: new Date().toISOString(), ai };
   if (newsCache.size > 300) newsCache.clear();
-  newsCache.set(k, entry);
+  // Only keep a good answer for the day: if the AI failed (no credit, error), the next visit tries again.
+  if (ai) newsCache.set(k, entry);
   return send(res, 200, entry);
 }
 

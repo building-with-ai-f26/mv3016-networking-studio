@@ -13,13 +13,19 @@
 import { SEARCH_PRICE_USD, sanitizeSuggestions } from './research.mjs';
 
 export const RESEARCH_MODEL = process.env.GEMINI_RESEARCH_MODEL || 'gemini-3.8-flash';
-export const WRITER_MODEL = process.env.GEMINI_WRITER_MODEL || 'gemini-3.8-flash';
+// Build 4 Track A eval: Gemini 4 Hydrogen writes the best briefs (17.1/20, 0 invented facts in 20 events vs 12.3 with 3.8 Flash).
+export const WRITER_MODEL = process.env.GEMINI_WRITER_MODEL || 'gemini-4-hydrogen';
 /** Small, fast model for the lens (no web search). */
 export const LENS_MODEL = process.env.GEMINI_LENS_MODEL || 'gemini-3.5-flash-lite';
-/** Paid-tier prices per 1M tokens for the agent models (gemini-3.8-flash until Dec 31, 2026). */
+/** Paid-tier prices per 1M tokens for the research models (gemini-3.8-flash until Dec 31, 2026). */
 export const AGENT_PRICES = {
   inputPerMillion: Number(process.env.AGENT_PRICE_INPUT_PER_M || 0.75),
   outputPerMillion: Number(process.env.AGENT_PRICE_OUTPUT_PER_M || 3.75),
+};
+/** Paid-tier prices per 1M tokens for the writer (gemini-4-hydrogen; thinking tokens bill as output). */
+export const WRITER_PRICES = {
+  inputPerMillion: Number(process.env.WRITER_PRICE_INPUT_PER_M || 1.5),
+  outputPerMillion: Number(process.env.WRITER_PRICE_OUTPUT_PER_M || 7.5),
 };
 
 const clean = (v, max = 200) =>
@@ -607,7 +613,12 @@ export function dedupeBrief(b) {
 }
 
 export function agentCostUsd(usage, paidSearches = usage.searches ?? 0) {
-  return (usage.inputTokens * AGENT_PRICES.inputPerMillion + usage.outputTokens * AGENT_PRICES.outputPerMillion) / 1_000_000 + Math.max(0, paidSearches) * SEARCH_PRICE_USD;
+  // usage.inputTokens / outputTokens are the totals; the writer's share is billed at the writer's price.
+  const wIn = usage.writerInputTokens ?? 0;
+  const wOut = usage.writerOutputTokens ?? 0;
+  const research = (usage.inputTokens - wIn) * AGENT_PRICES.inputPerMillion + (usage.outputTokens - wOut) * AGENT_PRICES.outputPerMillion;
+  const writer = wIn * WRITER_PRICES.inputPerMillion + wOut * WRITER_PRICES.outputPerMillion;
+  return (research + writer) / 1_000_000 + Math.max(0, paidSearches) * SEARCH_PRICE_USD;
 }
 
 // ---------------------------------------------------------------- run
@@ -717,6 +728,8 @@ export async function runAgent(event, { student, language = 'en', call, attachme
   }
   const { brief, usage: wu } = parseWriter(w.data, registry.sources.length);
   add(wu);
+  usage.writerInputTokens = wu.inputTokens;
+  usage.writerOutputTokens = wu.outputTokens;
   if (p.shape === 'topic') {
     // No company: no company news or financial results (market data belongs in bigPicture / industryNews).
     brief.financials = { company: '', period: '', takeaway: '', metrics: [], highlights: [] };

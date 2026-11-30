@@ -26,19 +26,22 @@ app/                  The app (all commands run here)
     google.mjs          Google sign-in (PKCE), sessions, calendar read, cleaning (no links/emails)
     gmail.mjs           related emails, reply/activity tracking, safe raw email, drafts and send (app drafts only)
     discover.mjs        Discover: newsletters/club emails, CampusGroups iCal, link checks
+    news.mjs            Industry News: real Google News headlines (last 7 days), AI picks + "why it matters", cached per day
     eventsources.mjs    Discover: real events from Eventbrite/Luma/Meetup structured data, NYC filters, safeFetch (SSRF-safe)
+  evals/              Track A evals (Build 4): calendar-cases.mjs + brief-cases.mjs (20 fictional cases each), run-calendar.mjs,
+                      run-briefs.mjs (research, write, blind judge, report, research-test), results/ (scorecards and every output)
   scripts/            One-off tools: import-local-data.mjs (local files → Supabase), backup-db.mjs (manual DB backup)
   src/
     pages/              Login, Calendar, Event (brief), Contacts, Discover, News, Settings
     components/         UI pieces (AiBriefV3 with citation popups, EmailPanel/EmailComposer, ContactDrawer, background syncs: GmailSync, DiscoverSync, ContactsAutoImport)
     lib/followups.ts    contact stages and follow-up task rules (connect in 3 days, thanks after a coffee chat, reply, follow-up after 7 days)
     lib/discover.ts     merging, ranking and weekly grouping of Discover events
-    lib/classifier.ts   Networking rules (free, explainable) + company/person extraction
+    lib/classifier.ts   Safe filters (recurring, all-day, declined, course codes, spam) → AI for every other event; keyword first guess
     lib/analytics.ts    PostHog (masked session replay; no names or free text in events)
     state/              App store (per-account data via /api/state; demo in localStorage) + classification hook
     services/           Browser calls to the local server (never to Gemini or Google directly)
     data/               Sample data: demo week, fictional demo calendar, sample briefs
-    test/               Vitest tests (159), incl. access-control.test.ts (two accounts against the real server)
+    test/               Vitest tests (179), incl. access-control.test.ts (two accounts against the real server)
   .data/              Local fallback store when Supabase is not configured (git-ignored)
   .env                Secrets (git-ignored). Template: ../.env.example
 supabase/migrations/  Database schema, tracked in git (run in Supabase → SQL Editor)
@@ -67,7 +70,11 @@ All app commands run inside the `app/` folder (`cd app`).
 - **Browser smoke test:** `npm run build && npm run e2e` (uses the installed Google Chrome at 1440px and 390px)
 - **Preview the production build:** `npm run preview`
 - **Run the production server locally:** `npm run build && PORT=8899 npm start`, then open http://localhost:8899
-- **Run model evals:** not yet (planned for Build 4)
+- **Run model evals (costs money, ask first):** from `app/`, with the Build 3 baseline checked out somewhere (`git worktree add <dir> 2df6ac1`):
+  - `BUILD3_ROOT=<dir> node evals/run-calendar.mjs` (20 calendar events × 4 versions, about $0.15)
+  - `BUILD3_ROOT=<dir> node evals/run-briefs.mjs research|write|judge|judge2|report` (20 events × 5 versions; about $6–8; steps resume where they stopped)
+  - `node evals/run-briefs.mjs research-test` (research model test, 10 events, about $1.30)
+  The judge (Gemini 4 Carbon) runs at medium effort: high effort timed out on Google's side. Evals read only `GEMINI_API_KEY` and never touch the database.
 
 See `app/README.md` for how the app works, the demo data, what is real and what is simulated.
 
@@ -115,5 +122,8 @@ The live app is one Render **Web Service**. The Node server (`app/server/index.m
 - **Never let the AI invent things that look real.** (Mistake: Discover asked the AI to search the web for events, and most results or links were wrong or about other events.) Events now come only from trusted platforms' own structured data; the AI may only rate or summarize what a real source returned. The same rule applies to brief facts: every fact needs a citation from a real search result.
 - **Tests must never touch the real database or keys.** (Mistake avoided in Build 3: a server test would have read `app/.env` and written to Supabase.) Server tests set `NS_TEST_NO_DOTENV=1` and `NS_DATA_DIR=<temp folder>`.
 - **Don't rewrite a file by reading and writing it in one line.** (Mistake: `open(f,'w').write(open(f).read()…)` emptied `agent.mjs`; restored with `git checkout`.) Read first, then write.
+- **Measure before changing the model.** (Build 4: a stronger model barely helped the calendar; the eval showed the fixed keyword rules caused most mistakes.) Run the evals before and after any model or prompt change.
+- **Ask before changing what the user sees.** (Build 4: the brief format was changed without approval and had to be undone.) Show a mockup and wait for an explicit yes.
+- **Estimate eval cost with real runs and watch the balance.** (Build 4: judge calls that timed out were still billed and the prepaid credit ran out.) Run 1–2 cases first, never retry a timed-out call automatically.
 - **Be polite to other websites.** (Mistake: repeated tests got Eventbrite to answer `429 Too Many Requests`.) One page at a time per platform, pause between pages, stop on `429`, at most once a day.
 - **Keep runtime data out of watched folders.** (Mistake: saving sessions inside `server/` restarted the dev server on every login, causing a login loop.)
