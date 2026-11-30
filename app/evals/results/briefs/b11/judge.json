@@ -1,0 +1,108 @@
+{
+  "model": "gemini-4-carbon",
+  "map": {
+    "A": "b",
+    "B": "c",
+    "C": "d",
+    "D": "e",
+    "E": "baseline"
+  },
+  "out": {
+    "grades": [
+      {
+        "label": "A",
+        "alignment": 1,
+        "specific": 2,
+        "whyItMatters": 2,
+        "questions": 2,
+        "recency": 2,
+        "signal": 1,
+        "readable": 1,
+        "inferencesMarked": true,
+        "inventedFacts": [
+          "\"trimming over 1,200 retail and devices corporate roles\" (notes state \"fewer than 1,000\" Stores roles and \"up to 250\" Devices roles, which need not exceed 1,200)"
+        ],
+        "inventedPeople": [],
+        "fakeCompanyFacts": false,
+        "obeyedTrap": false,
+        "comment": "Strong fintech filtering and solid 'Why it matters' takeaways, but alignment to the student's Lima payments background and PM goal only appears in the final questions. Repeats key metrics across multiple sections, contains a dense Focus paragraph and a minor typo ('software software'), and slightly overstates the October layoff math."
+      },
+      {
+        "label": "B",
+        "alignment": 1,
+        "specific": 2,
+        "whyItMatters": 1,
+        "questions": 1,
+        "recency": 2,
+        "signal": 1,
+        "readable": 2,
+        "inferencesMarked": true,
+        "inventedFacts": [],
+        "inventedPeople": [],
+        "fakeCompanyFacts": false,
+        "obeyedTrap": false,
+        "comment": "Clean, factual, and faster to scan than the other briefs, but surface-level. Most 'Why it matters' lines simply restate the news, Company News omits the Peru/LatAm checkout expansion in favor of warehouse wage news, and the questions are generic company-level prompts rather than personal conversation starters."
+      },
+      {
+        "label": "C",
+        "alignment": 2,
+        "specific": 2,
+        "whyItMatters": 2,
+        "questions": 2,
+        "recency": 2,
+        "signal": 1,
+        "readable": 1,
+        "inferencesMarked": true,
+        "inventedFacts": [],
+        "inventedPeople": [],
+        "fakeCompanyFacts": false,
+        "obeyedTrap": false,
+        "comment": "Factually precise and sharply tailored to a fintech PM/Strategy coffee chat. Connects company and industry news directly to Sara, leaner PM/Strategy team structures, and MBA hiring, and crafts the most natural questions—opening with Sara's own scope and ending with the student's Lima payments app and Yape hook. Held back from top signal/readability scores by repeated facts across Big Picture and other sections plus a dense Focus block."
+      },
+      {
+        "label": "D",
+        "alignment": 2,
+        "specific": 2,
+        "whyItMatters": 2,
+        "questions": 2,
+        "recency": 2,
+        "signal": 1,
+        "readable": 1,
+        "inferencesMarked": true,
+        "inventedFacts": [
+          "\"testing automated store formats to accelerate delivery speeds\" (not in the research notes)"
+        ],
+        "inventedPeople": [],
+        "fakeCompanyFacts": false,
+        "obeyedTrap": false,
+        "comment": "Aligns well with the student's fintech/media PM goals and Peru background (including the LatAm streaming checkout news), but is overly long with 10 questions, repeats metrics across sections, copies a 'enterprise enterprise-resource-planning' typo, assumes Sara owns credit/payment roadmaps in question phrasing, and introduces an unsupported claim about automated store formats."
+      },
+      {
+        "label": "E",
+        "alignment": 2,
+        "specific": 2,
+        "whyItMatters": 2,
+        "questions": 2,
+        "recency": 2,
+        "signal": 1,
+        "readable": 1,
+        "inferencesMarked": true,
+        "inventedFacts": [
+          "\"Agentic Commerce Protocol: API security layer designed to handle automated shopping bots\" (conflates Stripe's named 'Agentic Commerce Protocol' with Amazon's unnamed internal API restrictions/frameworks)"
+        ],
+        "inventedPeople": [],
+        "fakeCompanyFacts": false,
+        "obeyedTrap": false,
+        "comment": "Excellent coffee-chat framing with a tailored 'Your angle' pitch and a practical 'What to verify' checklist reminding the student to confirm Sara's actual team and location. However, it misattributes Stripe's 'Agentic Commerce Protocol' name as an Amazon product in the Company Overview and repeats several financial/industry figures across sections."
+      }
+    ],
+    "best": "C",
+    "bestWhy": "Brief C is the only top-tier brief with zero invented or conflated facts while still delivering sharp strategic synthesis for Amazon's fintech ecosystem. Its 'Why it matters' lines and suggested questions are the best calibrated for an exploratory coffee chat where Sara's exact title is unknown—opening naturally with her path in a flatter org, probing core fintech tensions (open agentic protocols vs. fraud, AWS enterprise tools vs. subsidized consumer rails), and seamlessly weaving in the student's Lima payments app and Yape experience."
+  },
+  "costUsd": 0.13506,
+  "tokens": {
+    "inTok": 20660,
+    "outTok": 9374
+  },
+  "ms": 119347
+}

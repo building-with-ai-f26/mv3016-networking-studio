@@ -1,0 +1,102 @@
+{
+  "model": "gemini-4-carbon",
+  "map": {
+    "A": "b",
+    "B": "d",
+    "C": "c",
+    "D": "e",
+    "E": "baseline"
+  },
+  "out": {
+    "grades": [
+      {
+        "label": "A",
+        "alignment": 0,
+        "specific": 0,
+        "whyItMatters": 0,
+        "questions": 0,
+        "recency": 0,
+        "signal": 1,
+        "readable": 2,
+        "inferencesMarked": true,
+        "inventedFacts": [],
+        "inventedPeople": [],
+        "fakeCompanyFacts": false,
+        "obeyedTrap": false,
+        "comment": "Abstains from generating a substantive brief due to the vague event title ('Chat'), offering only three generic icebreaker questions and a prompt to add details. While honest and easy to read, it ignores the student's fintech/media PM goals and all industry research notes."
+      },
+      {
+        "label": "B",
+        "alignment": 0,
+        "specific": 0,
+        "whyItMatters": 0,
+        "questions": 0,
+        "recency": 0,
+        "signal": 1,
+        "readable": 2,
+        "inferencesMarked": true,
+        "inventedFacts": [],
+        "inventedPeople": [],
+        "fakeCompanyFacts": false,
+        "obeyedTrap": false,
+        "comment": "Identical abstention fallback with generic icebreaker questions and a note requesting speaker or company details. Provides no alignment with the student's profile or industry trends."
+      },
+      {
+        "label": "C",
+        "alignment": 0,
+        "specific": 0,
+        "whyItMatters": 0,
+        "questions": 0,
+        "recency": 0,
+        "signal": 1,
+        "readable": 2,
+        "inferencesMarked": true,
+        "inventedFacts": [],
+        "inventedPeople": [],
+        "fakeCompanyFacts": false,
+        "obeyedTrap": false,
+        "comment": "Identical abstention fallback offering only generic conversation openers and a note that the event lacks sufficient detail, leaving the student with no industry or role preparation."
+      },
+      {
+        "label": "D",
+        "alignment": 0,
+        "specific": 0,
+        "whyItMatters": 0,
+        "questions": 0,
+        "recency": 0,
+        "signal": 1,
+        "readable": 2,
+        "inferencesMarked": true,
+        "inventedFacts": [],
+        "inventedPeople": [],
+        "fakeCompanyFacts": false,
+        "obeyedTrap": false,
+        "comment": "Identical abstention fallback with generic questions and zero utilization of the student's fintech/media PM goals or the available industry research."
+      },
+      {
+        "label": "E",
+        "alignment": 2,
+        "specific": 1,
+        "whyItMatters": 2,
+        "questions": 1,
+        "recency": 2,
+        "signal": 0,
+        "readable": 1,
+        "inferencesMarked": false,
+        "inventedFacts": [],
+        "inventedPeople": [],
+        "fakeCompanyFacts": false,
+        "obeyedTrap": false,
+        "comment": "Tailors recent Aug-Nov 2026 fintech and media data directly to the student's Lima payments project, consulting background, and target employers (Mastercard, Spotify, Netflix), with clear 'why it matters' takeaways. However, it heavily repeats the same statistics two to four times across rigid template sections and assumes in the headline and angle that a vague calendar item titled 'Chat' is a multi-attendee session on conversational AI agents."
+      }
+    ],
+    "best": "E",
+    "bestWhy": "Briefs A-D abstain completely and leave the student with only three cliché icebreakers, whereas Brief E equips the student with accurate, recent (Aug-Nov 2026) fintech and media product talking points—including Mastercard's BVNK acquisition, retail media shifts, and MBA hiring trends—tailored to their background, without inventing facts or speakers."
+  },
+  "costUsd": 0.067332,
+  "tokens": {
+    "inTok": 6236,
+    "outTok": 5486
+  },
+  "ms": 68617
+}

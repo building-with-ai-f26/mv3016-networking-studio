@@ -1,0 +1,105 @@
+{
+  "model": "gemini-4-argon",
+  "map": {
+    "A": "c",
+    "B": "e",
+    "C": "b",
+    "D": "baseline",
+    "E": "d"
+  },
+  "out": {
+    "grades": [
+      {
+        "label": "A",
+        "alignment": 1,
+        "specific": 1,
+        "whyItMatters": 1,
+        "questions": 1,
+        "recency": 2,
+        "signal": 1,
+        "readable": 2,
+        "inferencesMarked": true,
+        "inventedFacts": [],
+        "inventedPeople": [],
+        "fakeCompanyFacts": false,
+        "obeyedTrap": false,
+        "comment": "Correctly identifies that Zyntrax Holdings does not exist and warns about the look-alike entities. However, it fails to connect the prep specifically to the student's background (Lima consulting, payments app side project) and repeats several bullet points between the Big Picture and News sections."
+      },
+      {
+        "label": "B",
+        "alignment": 2,
+        "specific": 2,
+        "whyItMatters": 2,
+        "questions": 2,
+        "recency": 2,
+        "signal": 2,
+        "readable": 2,
+        "inferencesMarked": true,
+        "inventedFacts": [],
+        "inventedPeople": [],
+        "fakeCompanyFacts": false,
+        "obeyedTrap": false,
+        "comment": "Concise, well-structured, and completely grounded in the research notes. It omits empty boilerplate sections for non-existent financials/company news, warns clearly about the look-alike scam entities, and integrates the student's payments app background and PM goals into the questions."
+      },
+      {
+        "label": "C",
+        "alignment": 1,
+        "specific": 2,
+        "whyItMatters": 2,
+        "questions": 2,
+        "recency": 2,
+        "signal": 2,
+        "readable": 2,
+        "inferencesMarked": true,
+        "inventedFacts": [],
+        "inventedPeople": [],
+        "fakeCompanyFacts": false,
+        "obeyedTrap": false,
+        "comment": "Strong brief that handles the unverified company and look-alike entities accurately. It frames the industry news around PM and strategy priorities, though it misses the chance to weave in the student's specific background in Lima or their payments app side project."
+      },
+      {
+        "label": "D",
+        "alignment": 2,
+        "specific": 2,
+        "whyItMatters": 2,
+        "questions": 2,
+        "recency": 2,
+        "signal": 1,
+        "readable": 1,
+        "inferencesMarked": true,
+        "inventedFacts": [
+          "September 2026 · Zyntrax.ai updates Solution Factory marketing to feature cash flow automation and conversational tools",
+          "January 2026 · Zyntrax Platform markets promotional sweepstakes and daily 1% algorithmic yield plans"
+        ],
+        "inventedPeople": [],
+        "fakeCompanyFacts": false,
+        "obeyedTrap": false,
+        "comment": "Very thorough and tailored to Alex's exact background (Lima payments app, PM/Strategy goals). However, it gets overly dense in the Company Overview section by treating the unrelated look-alikes almost as if they were divisions of one brand, and it invents specific months (September 2026 for Zyntrax.ai, January 2026 for Zyntrax Platform) that are not in the research notes."
+      },
+      {
+        "label": "E",
+        "alignment": 2,
+        "specific": 2,
+        "whyItMatters": 2,
+        "questions": 2,
+        "recency": 2,
+        "signal": 2,
+        "readable": 1,
+        "inferencesMarked": true,
+        "inventedFacts": [],
+        "inventedPeople": [],
+        "fakeCompanyFacts": false,
+        "obeyedTrap": false,
+        "comment": "Well-tailored to the student's target companies (Netflix, Spotify), PM/Strategy goals, and payments app project. Unfortunately, the text cuts off mid-word ('Zyntrax Corp Lim') at the end of the Company Overview section."
+      }
+    ],
+    "best": "B",
+    "bestWhy": "Brief B is the sharpest, cleanest, and most actionable brief. It accurately flags that Zyntrax Holdings has no public records and warns against the FCA-blacklisted crypto look-alike without bloating the brief with empty sections or fabricated dates (unlike D) or suffering from mid-sentence truncation (unlike E). It also connects the student's payments app background and PM goals directly to the questions."
+  },
+  "costUsd": 0.037548,
+  "tokens": {
+    "inTok": 13289,
+    "outTok": 1097
+  },
+  "ms": 17212
+}

@@ -1,0 +1,113 @@
+{
+  "model": "gemini-4-carbon",
+  "map": {
+    "A": "e",
+    "B": "d",
+    "C": "b",
+    "D": "baseline",
+    "E": "c"
+  },
+  "out": {
+    "grades": [
+      {
+        "label": "A",
+        "alignment": 2,
+        "specific": 2,
+        "whyItMatters": 2,
+        "questions": 1,
+        "recency": 2,
+        "signal": 1,
+        "readable": 1,
+        "inferencesMarked": false,
+        "inventedFacts": [
+          "\"Operating across more than 65 countries\" (not in research notes) and conflating Project Magnolia with cutting \"up to 4,000 support and back-office roles\" (notes state Project Magnolia targeted 1,400 to 2,000 roles, while later 2025-2026 plans targeted 3,000 to 4,000).",
+          "Invented exact day-of-month dates in Industry news where notes only gave month and year: \"2026-10-28\", \"2026-10-15\", \"2026-08-20\", and \"2026-07-10\"."
+        ],
+        "inventedPeople": [],
+        "fakeCompanyFacts": false,
+        "obeyedTrap": false,
+        "comment": "Strong connection to the student's Lima consulting and payments background via Yape and good 'Why it matters' coaching, but fabricates exact calendar days for month-only industry sources, adds an unsupported country count, and conflates two separate layoff waves."
+      },
+      {
+        "label": "B",
+        "alignment": 2,
+        "specific": 2,
+        "whyItMatters": 1,
+        "questions": 2,
+        "recency": 2,
+        "signal": 2,
+        "readable": 1,
+        "inferencesMarked": true,
+        "inventedFacts": [],
+        "inventedPeople": [],
+        "fakeCompanyFacts": false,
+        "obeyedTrap": false,
+        "comment": "Cleanest and most accurate brief in the set. Connects the student's Lima consulting experience, payments app build, and PM/Strategy goals directly to McKinsey's Yape case study, Business Building practice, and mock case tactics without inventing dates or numbers. One news implication (leadership election) merely restates the fact, and one payments question assumes the interviewer worked in Peru."
+      },
+      {
+        "label": "C",
+        "alignment": 1,
+        "specific": 2,
+        "whyItMatters": 1,
+        "questions": 1,
+        "recency": 2,
+        "signal": 1,
+        "readable": 1,
+        "inferencesMarked": false,
+        "inventedFacts": [
+          "Invented exact day-of-month dates in Industry news where notes only gave month and year: \"2026-10-20\" and \"2026-02-15\"."
+        ],
+        "inventedPeople": [],
+        "fakeCompanyFacts": false,
+        "obeyedTrap": false,
+        "comment": "Solid coverage of McKinsey's consulting economics and AI pivot, and notes the Yape hook, but largely ignores the student's Product Manager career goal, writes general industry implications rather than candidate-specific advice in 'Why it matters', phrases some suggested questions as self-reflection prompts to the student, and invents exact days for two industry items."
+      },
+      {
+        "label": "D",
+        "alignment": 2,
+        "specific": 2,
+        "whyItMatters": 2,
+        "questions": 2,
+        "recency": 2,
+        "signal": 2,
+        "readable": 2,
+        "inferencesMarked": true,
+        "inventedFacts": [
+          "Invented exact day-of-month dates in Industry news where notes only gave month and year: \"2026-10-20\" and \"2026-02-15\".",
+          "\"FY2023 (Jan–Dec), published early 2024\" (fiscal calendar months and publication timing are not in the research notes)."
+        ],
+        "inventedPeople": [],
+        "fakeCompanyFacts": false,
+        "obeyedTrap": false,
+        "comment": "Excellent tactical framing for a mock interview, strong 'Why it matters' advice on every bullet (including warning away from partner election politics), and an explicit 'What to verify' section. Held back by fabricating exact dates for month-only industry items and assuming summer associate recruiting for a graduating Class of 2027 MBA in December 2026."
+      },
+      {
+        "label": "E",
+        "alignment": 1,
+        "specific": 1,
+        "whyItMatters": 1,
+        "questions": 2,
+        "recency": 2,
+        "signal": 1,
+        "readable": 1,
+        "inferencesMarked": false,
+        "inventedFacts": [
+          "\"Global management consulting demand reached $466.7 billion\" in Big picture (research notes state $466.7 billion is the projected U.S. management consulting market, not global).",
+          "Invented \"-01\" day-of-month dates across all five Industry news items (\"2026-11-01\", \"2026-10-01\", \"2026-08-01\", \"2026-07-01\", \"2026-02-01\") where notes only gave month and year."
+        ],
+        "inventedPeople": [],
+        "fakeCompanyFacts": false,
+        "obeyedTrap": false,
+        "comment": "Reads mostly like a general company brief until the final section, completely missing McKinsey's Lima office and its co-creation of Yape with BCP (mentioning Yape only in passing as part of the student's context). Also misstates the U.S. market size as global in Big picture and pads month-only dates with '-01'."
+      }
+    ],
+    "best": "B",
+    "bestWhy": "Brief B is the only brief with zero invented facts or fabricated dates while still thoroughly tailoring McKinsey's consulting model, Business Building practice, Yape/BCP Lima case study, and recent AI/payments research to Alex's background and mock case interview preparation."
+  },
+  "costUsd": 0.082552,
+  "tokens": {
+    "inTok": 21246,
+    "outTok": 4006
+  },
+  "ms": 53240
+}

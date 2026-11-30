@@ -1,0 +1,284 @@
+{
+  "brief": {
+    "version": 3,
+    "headline": "This coffee chat is a chance to explore digital banking product roles and how an incumbent like BBVA competes with fast-growing fintechs.",
+    "event": {
+      "title": "Café con Ana (BBVA) jueves",
+      "when": "Thursday, December 3, 2026, 6:00 PM",
+      "where": "Not specified",
+      "format": "Coffee chat",
+      "topic": "Digital banking and fintech product careers"
+    },
+    "angle": "Connect your five years of consulting in Lima and your payments app side project to BBVA's digital push, and ask how MBAs break into technical product roles.",
+    "angleBullets": [
+      "Lead with your payments app side project to show hands-on product thinking beyond consulting.",
+      "Use your Lima background to ask about Latin America digital banking trends, where BBVA and Nubank compete.",
+      "Aim to learn which MBA skills BBVA values most for product management and how to stay in touch."
+    ],
+    "keyIdeas": [
+      "Fintech capital is concentrating in scaled leaders, with $103.1 billion invested in H1 2026 [1].",
+      "Payments revenue growth is slowing to 4% annually through 2030, pushing banks toward invisible backend infrastructure [2].",
+      "MBAs in digital banking are shifting from pure financial modeling to hybrid roles blending strategy, data, and AI [11][12]."
+    ],
+    "bigPicture": {
+      "company": [],
+      "industry": [
+        "Global fintech funding rebounded to $103.1 billion in H1 2026, driven by large acquisitions rather than early-stage deals [1].",
+        "Payments margin compression is forcing banks to invest in backend routing and machine identity rather than checkout screens [2].",
+        "Banks are moving from exploratory chatbots to autonomous AI agents integrated with core systems [5]."
+      ],
+      "competition": [
+        "Incumbents like BBVA face pressure from pure-play neobanks such as Nubank in Latin America and Revolut globally [15][17].",
+        "Fintechs win on speed and user experience, while incumbents leverage massive customer bases and balance sheets [13][15]."
+      ],
+      "challenges": [
+        "52% of financial institutions cite compensation budget mismatches as their top hiring obstacle in 2026 [9].",
+        "Heightened regulatory scrutiny over AI underwriting and fraud has made compliance a critical bottleneck [10]."
+      ]
+    },
+    "people": [],
+    "peopleNote": "This brief focuses on the digital banking and fintech topic rather than an individual profile, as no full speaker profile is available.",
+    "companies": [
+      {
+        "name": "BBVA",
+        "summary": "BBVA is a global incumbent bank serving over 84 million customers across more than 25 countries, including Spain, Mexico, Italy, and Germany [13][14].",
+        "businessLines": [
+          {
+            "name": "Digital Retail Banking",
+            "what": "100% digital banking franchises in European expansion markets.",
+            "keyFact": "Surpassed 1 million digital customers in Italy on October 23, 2026 [19]."
+          },
+          {
+            "name": "BBVA Spark",
+            "what": "Specialized banking and venture debt unit for high-growth tech companies.",
+            "keyFact": "Reached nearly €1 billion in financing commitments across Europe and Latin America by January 2026 [20]."
+          }
+        ],
+        "focus": null,
+        "modelInsight": "BBVA is defending its incumbent position by committing $5.19 billion to Mexico through 2030 and partnering with OpenAI for retail banking [14][20].",
+        "watchOut": ""
+      },
+      {
+        "name": "Nubank (Nu Holdings)",
+        "summary": "Nubank is a fast-growing digital challenger bank operating across Brazil, Mexico, Colombia, and the United States [15][16].",
+        "businessLines": [
+          {
+            "name": "LatAm Digital Banking",
+            "what": "Mobile-first retail banking, credit cards, and digital financial services.",
+            "keyFact": "Reached 142.6 million customers and $6.26 billion in quarterly revenue in Q3 2026 (Jul–Sep) [15][16]."
+          }
+        ],
+        "focus": null,
+        "modelInsight": "Nubank scales rapidly with low-cost digital acquisition, directly challenging BBVA's core Latin American profit pools [14][15].",
+        "watchOut": ""
+      },
+      {
+        "name": "Revolut",
+        "summary": "Revolut is a global digital challenger bank offering multi-currency retail and business accounts [17][18].",
+        "businessLines": [
+          {
+            "name": "Global Retail & Business Banking",
+            "what": "App-based multi-currency accounts, payments, and personal loans.",
+            "keyFact": "Surpassed 70 million customers by January 2026 and reported $6.0 billion in FY2025 revenue [17][18]."
+          }
+        ],
+        "focus": null,
+        "modelInsight": "Revolut reached a $75 billion private valuation in November 2025 and is investing £10 billion in international expansion [21].",
+        "watchOut": ""
+      }
+    ],
+    "financials": {
+      "company": "",
+      "period": "",
+      "takeaway": "",
+      "metrics": [],
+      "highlights": []
+    },
+    "companyNews": {
+      "lead": "",
+      "items": []
+    },
+    "industryNews": {
+      "lead": "Fintech is consolidating around scaled leaders while AI and backend payment rails reshape where banks invest.",
+      "items": [
+        {
+          "date": "September 2026",
+          "headline": "Payments revenue growth is projected to slow from 9% to 4% annually through 2030 (McKinsey) [2].",
+          "whyItMatters": "Ask how BBVA's digital product teams protect margins as front-end payments commoditize."
+        },
+        {
+          "date": "September 2026",
+          "headline": "Autonomous AI agents became the top architecture across 258 banking deployments (Gartner) [5].",
+          "whyItMatters": "Shows that product managers now need to understand AI workflows, not just user interfaces."
+        },
+        {
+          "date": "August 2026",
+          "headline": "Global fintech investment hit $103.1 billion in H1 2026, led by $67.9 billion in M&A (KPMG) [1].",
+          "whyItMatters": "Demonstrates that capital favors scaled players, making incumbent digital arms attractive places to build products."
+        },
+        {
+          "date": "June 2026",
+          "headline": "54% of financial firms plan to hire in 2026, prioritizing commercial product and technical roles (3Search) [9].",
+          "whyItMatters": "Confirms demand for your target Product Manager role, though compensation budgets remain tight."
+        },
+        {
+          "date": "April–November 2026",
+          "headline": "Compliance and AML/KYC (anti-money laundering and know-your-customer) postings surged 98% year-over-year (Ravio) [10].",
+          "whyItMatters": "Highlights that product managers in fintech must work closely with risk and compliance teams."
+        }
+      ]
+    },
+    "questionThemes": [
+      {
+        "theme": "Career path and MBA transition",
+        "context": "You are transitioning from five years of consulting in Lima into fintech product management. Banking MBA hiring now favors hybrid profiles that blend strategy with technical fluency [11][12].",
+        "questions": [
+          "What does your day-to-day look like in BBVA's digital area, and how did you land in this role?",
+          "Coming from consulting, what technical or product skills do you see MBAs needing most to succeed on a digital banking team?"
+        ]
+      },
+      {
+        "theme": "Competing with neobanks",
+        "context": "BBVA serves over 84 million customers globally, while challengers like Nubank (142.6 million customers) and Revolut (70 million) grow fast with mobile-first models [13][15][17].",
+        "questions": [
+          "Having watched neobanks like Nubank grow in Latin America, where do you think an incumbent like BBVA has the biggest product advantage?",
+          "How does your team balance launching new features quickly against the compliance and risk requirements of a large bank?"
+        ]
+      },
+      {
+        "theme": "Payments and AI shifts",
+        "context": "Payments growth is slowing to 4% annually, pushing banks toward backend infrastructure and autonomous AI agents [2][5]. You also built a payments app side project.",
+        "questions": [
+          "As front-end payments commoditize, where is BBVA's digital team focusing its product investments right now?",
+          "How is your team actually using AI tools day to day, and is it changing how you build products for retail customers?"
+        ]
+      },
+      {
+        "theme": "Hiring and next steps",
+        "context": "Over half of financial firms are hiring in 2026, but they are selective about commercial and technical talent [9].",
+        "questions": [
+          "What does BBVA look for when it hires MBAs into digital product or strategy roles?",
+          "Given my background in consulting and my payments side project, who else in your network or at BBVA would you recommend I speak with?"
+        ]
+      }
+    ],
+    "verify": [
+      "Confirm the exact meeting location or video link for Thursday, December 3 at 6:00 PM.",
+      "Ask Ana for her exact title and which specific digital team she sits on at BBVA."
+    ],
+    "web": {
+      "sources": [
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHS0RFNGdz0nfawkYUKlUH541L8b3vxABIU43kKn93GQyB1GEiqGrRm7d72RrTbE5K0FEp6QeJC8dGZLCft4j9tKOXpDk9IxAehvnyAyhibPO8SVZ-OceVeqtm_7J4aChMA88YwNkXT6rS3LtdhugTGxElekprTzFUPmO-EYQskPixxjV0FKZcFn2V7",
+          "title": "kpmg.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH2_VeYo7PrYHEHczsY0goxQtebBT_wLb_W5Fa0_mpC9HWxd7F6v0-IsPQu4gAxUm2X_eowvlI-JUsXrTXcJXGfCmT1EEHZYHzf1dTYD4dXr65RpvZbjs-44jmzkwGCQTvlZiRuIN611OFW2K2XELKu7GGO4HiS0HgKoHy0aA9YXB1p_8k4hrTDifWgh3_M5f4=",
+          "title": "mckinsey.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFIUv2TCzP-jwtcZv64be-838SbPtvyJ6bRgWNgzs-S5vL-QP7UFoQJIeH25Tc3ot9a5i9cS056jy-EF_Kye2vSzsxajywWOGLjtmnWI-lsdEzLvNjFoDReK-W7DCsEiolLBg3I5v4jUsRu0GcCXGgErfUXGrUwCacR8xvok6n-62b8GCnGodHIgvmSzHnROcLQUSqHfRtC20UUQjnDtJBb3vdh3nVG12p8Ie1sK9LAVWFvK_0ZEnNDaDgjjRA=",
+          "title": "mckinsey.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGmDUt5eqViOK_74eSdNhI1CYHZZi6EWYZAqg9-Jfvy74d_jJehk03ZCz4BVUJqwLksI9UWe0qsf4lWg-MpvFjE9_7AErU3B9HGNQ1sl4L23cClc70RtJPK4o_QUEQDYG_pFGdSj1yv57SF1jVzwXe5NN_nkC8kSoMAa1NBIf2CIKx4hlE5esT8wehokvbBOuCnWVvGzlVCX4tTD3ded2XL8hHVbg9KcG_Dz6QpDnQ=",
+          "title": "crowdfundinsider.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFrKm7ZR1d6k6UuPKKwHSC34W5F-pbsDvMpDjpMLoPDXrRikKd9E_HTESrqLcdry4ixXvN2ywlxq8JOIPWdkAsUW313Vc7qFSdAg-Ktuv6JtMEtRC25QjKAYdVcqqeCw8tH4A==",
+          "title": "gartner.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHgZyiN3ZYbtuKrUqVo3TG-I_5SvGnbrWo95h06UqV7Tb4xwxyY8ey0KiC6f_woVrY2sIqb3_MUybcH1OEUBQZ3wu2VmYjf7ejNHHXICs1UrdDVL23o3ExUiHX5jlF_vb_TcQ==",
+          "title": "gartner.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG3s8OVGNFu2MQ0dBJhYblkfoq0eXrkB5qQbiaD3A2dTl4AAvyY-eMBHmwgm-Xeq39teeKKkRJWValk0NFUAXlKa53uZENISZHcbfkCV27g7qMVpjYWG9S2I-ofnYhZbX0FJ4FCQK6c2Ut3pWGNIufJHP4JWn0Xy8SS5BPp1e7hOvTGmUby",
+          "title": "digitalrealty.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHp6hA06p5kD3beZxlmUIDHTzecg8o9FLsERn135JtJcbqGgufRpVfJqvBDn-DURmutMQXFyQPs2WQnuCVM9hTJqS3EoGB4No8PkijMEKgypu2OypIA6asTh_fmvqn-SINW0TezfEZ-TCYFsyPxR3I55rxHGOgb",
+          "title": "gartner.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHbm71m9KcWGwwfiSIBibpgua5h9rZ_464d9bsQ7w3C_MPSkLv4yN3qT6cIzUBUccVmOeU5sDq9OCnL2CJcsZH5dwLVwhO4TsLCl_qvrYyLHBFZVlx0eh7nqx9vzDRM8WFLoLyMj9hKriNGUObpF0bPtGjBoBbGk-UUuTiwSwNlcGWXGtCLXKtw0T8R4hgrbfc=",
+          "title": "3searchgroup.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGwkFcJsCIv9-Prg0-KDvbKvGMxehNSe72aaSBX2X3htW9-Vw4s_lrt79ZR4IldsIHW73Cj_pWThmKVdRiGPtSmQvPtOSmnwTmGycCNy80LcoTAp-U0Ld5yLgPSBqkDsy4JGGve0aLSxSY=",
+          "title": "pin.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGsBDP5RB1WZeFdfdSp1SoeKDh4WkfJ3IMi96s3DII7IvUoSCGsb7tYwl6JJ6BIWQEoe-tptT00dFq5202i8AWQA2JQRhIl1a0pu2Lq5izGuxhHkNmyqahtcoPmmc5ITHvc10pk5jxPYq3vcYvFQCPWDSBpeSkqdKcDPRsDRdTr4p2rCpRQ4K4fPgIJl_q0",
+          "title": "ucsd.edu"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGV_s2xY5AxMgjGJC3fS0_dDn5JwmhdPWM1r7xf0te6SCX7ktAAFzBFbh3MbJEaYWw4k_ZRmukoe7WVFS8OMGbYTsMwbifUGJKSltaT5Vhuaa3utYGd8sRHhWx4bu-8LazSqFjt1-Z-mjQQzOCbHoF1w8wOu8GLIodDL-AJMwD6aVG85-27BLEgKzg-Qt1R83CH4LZE_QSx9NAydJaFSLU4eIc4SNXOh2IUSEiaXqGdIjXp",
+          "title": "vault.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE7ar2Yz4f8fMqUJ3RPsdf51YYdqBsgM7mw0f251Ps7WYjn_DGKegVsTKQxzmXEI3VyVPQmP-oyRanYYoj8CrD2jODZ2J0Z2tG3P6WsDpX5gMhhrICHQlH6",
+          "title": "bbva.de"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFnPW47NvEJ2EKzUoTBZPFSS2w5SRQQqpGcCNUW1I6mJPw2Xq20wvWpwoZMItBMcZpRku5ooB2ClOm1NU1gXnWNdYPHciZrFSWD8D0f6SA_lbQAAI2nC9AigOoTr5ohZriT9wSp0FOyOTXOJDvj_r8nB4O8c7v174KLlnqQT__FiT4MAw==",
+          "title": "fstech.co.uk"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF9F1TnySmEsU1dJxH9EwTlb_Hr0un7NU_mr8oV6q2oTlX_2uuMm-KeDu_xKo8p5r76wOcPMI1p15NmGQKakkDiiIkWCD67llofBWedDqbHQ35cYYzBN2UjQ5XuvGnwVTCjuSZQDF_Jl8sYJexM95ScZ-lNm80YPkoI6MdUSOkAaQWiBDRfwj3ZKed3u-UFXdFtnvhomEraiCLn",
+          "title": "seekingalpha.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFfLDNiFrbtOOQ6TUiu4a14Z17SjRfh7H6VaHvHq48ba1AUsC5PtZD78JzEXkpfA-Yli73taVx3hzg1jVXLW1Pffo4kxHzDl68xZIYy-mwlQk99JLDHi0pID9YWMb0eqk8UUYA8GI9RIZFZ7o7op1FqBNdm09HXjHQgTIkd9sfl0XbvZrYsUJA3y5G5LWj1t4FOIkbYpHQZm_cKkUm2QP4gnnZYZsualrDGTQ==",
+          "title": "mziq.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHOVyN1rjpD33RnlXwDq3Rz5SGjo_MOORjN6jJtf_1PofjyxBdiRwVNNFY4j9E8fHth5lV31CMbq7FMcg_ZRhJoFFhOVQQbSr6I6LEJ2o5nddeTCBsakoqhPG-ogILaJBg3uLXfYsJpa4q9_HYKo2-O-dtNevvMY_VKc69JSNdVZ5wt5duYlMG_Ijo3H4_aV8yll2PMReRIWJn2OXVFvxTon8I=",
+          "title": "revolut.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGJgj08NXxIs9o2pPi-wgB-kP0nQV3JzxcknALEcGgopMS2y7CRgaQB9Anrxb3jJEOWkOVnNlHmjZbuIo_TKTPJTxtx9gzmYDRzfhGaNXwEy4tcvFTOxk01-kyTaoDYI2kgwh52x4-pmzO6BhgVmW07wXi98A==",
+          "title": "revolut.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGtI5gG2WNFBk8qChOSBrc00RSP18V-r8n6bZomdPPFIZFrisU4n3WzfiPrpHGdyGCUoMDGBwE9wCxFckW1_QG_8uXDOCBdXdRNi7DDi5s5nVLw7TmgO8MNBWFmIEpMQ1In--uA63SrIaqpgbaDH1c27xE-ARauIxcPUem67e8xwctnKfgGFfFI8kV_UW8YPcGo2P8oC6KxV3qsORiG0e-Qpw==",
+          "title": "democrata.es"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH7e9191g3nwe8p3X4Jz6UWRg8xQCI4xMunjJ5QMJYmD-Npvq4QYR6K2_jlzNm6GoSMu3VBXY2tP2-OdCj2yuJ2fKWQZusbfH551UwCT6zewpcQwJKkDUUe7HkL5oMkRxoX4K8kZ0OFLg==",
+          "title": "bbva.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHxQ4Flt7xB3mEosntmocdyt7jvqSUCQAT8z1-Qid4Z22aDab2MHPJ7mUlq_53VY9GeNh0PWvweEK0VBZI8ylaLs_8k7t_Kl4reCOOlvO2zjMdeTPLu1BZ8F6hhlzhT8ONmin7Ixdp1TelArMtZh-O2j9NLMD8-ah9Fjfg6RNTOLTe0B3cv9CxcPNXvs0nz1A==",
+          "title": "fintechfutures.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGbqGAIjbqGMEb7dkcT_-xjaEcgy-1mzudxmOq6ptMC_G0feZ9lFf6wrGTAf_eCZJR_coXVcd7o3aF6YK2p8Uku2La1nmC74l2sXKvJ86d2TJC8ji_FxKhG3QR_83Vyhg==",
+          "title": "exactimo.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFkxzefCD2bwBudZtGuuBOzqPst9gDEiqJJUQOWtjmCNtsqadr5DZ0w0BbB5YrOpiQMqQDSBMYYqmVE9tJJX6Cb5J4OjM2g24YcJfwnj_VeTRC202AfC0Tp4wBPxQnToxdmjVEziePZFLQob9ylK67n_4_cthQvEnbXSc-1IkRO4YRRtG3FVMVXgsuOIoHDjHw2XrCr-tGY8mOXyhVQC1lp",
+          "title": "myworkdayjobs.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFaCV-C92g-Fws1LzFh5Cglbvs2rNlu5u762ZfPaBD32dbsv9uojE6t12wxHuEZ-9L7b9IEXg2lJxuJtbT2qR0uqjQlZz80X9QdUm5WYYjoQ1lDUFtVq3DmojbSoCfc8uA_AHPu2SbHHXDq_bhC0zWwzQpkTTwLUtzfLl98NKQibgqKXNFGA9ytEfWf0V3iUg==",
+          "title": "tealhq.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEImj6Q6SUOP8Vh7CYzmEuBU_EhBalcknhino7dfEb-0ElBCFe8m8qH8KclGQY1BJhUSvsS7iRRbaLQVlEd_KKorvetWsZbbtk5ZKGTft60R-nlZmJr6CUSxqq7rTBRotP7Qg==",
+          "title": "bbva.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGcaQWd0foXSVT84zpApm1tedALpLqgIs_b91FAlaeNRB2pEEEfpSZFyt8a6faP4RyXSYpPNLbZEPckKFKrh5sciSDUuKNy7gCAgOg43yIaG-nf6RqDLa4Ogfv_RX4p14ecUu_nxOl3Hz0U",
+          "title": "bbva.com"
+        }
+      ]
+    }
+  },
+  "costUsd": 0.0327795,
+  "tokens": {
+    "inTok": 6728,
+    "outTok": 3025
+  },
+  "ms": 14978
+}

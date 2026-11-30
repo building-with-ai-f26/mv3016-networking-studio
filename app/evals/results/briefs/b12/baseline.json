@@ -1,0 +1,371 @@
+{
+  "brief": {
+    "version": 3,
+    "headline": "A strategic discussion exploring product innovation and AI agent adoption across fintech rails and digital media ecosystems.",
+    "event": {
+      "title": "Chat",
+      "when": "Thursday, December 3, 2026, 6:00 PM",
+      "where": "Location not specified, confirm venue or link",
+      "format": "Topic discussion / fireside chat",
+      "topic": "Fintech and Media & Entertainment product strategy"
+    },
+    "angle": "Leverage your background building a payments app in Peru and consulting experience to position yourself for product management roles at the intersection of fintech infrastructure and media monetization.",
+    "angleBullets": [
+      "Connect your Lima payments side project to enterprise stablecoin and agentic checkout trends during conversation openings.",
+      "Target insights on how companies like Mastercard, Spotify, and Netflix integrate conversational AI and direct attribution into product roadmaps.",
+      "Seek out senior attendees or organizers to discuss MBA product manager hiring requirements for AI-led workflows."
+    ],
+    "bigPicture": {
+      "company": [],
+      "industry": [
+        "Global fintech investment reached $103.1 billion in H1 2026, driven by $67.9 billion in consolidation M&A [1][2].",
+        "Enterprise finance adoption of stablecoins hit $390 billion in non-trading commercial payments [8].",
+        "Retail media spend accelerated to $174.9 billion, capturing roughly 30% of total marketing budgets [7].",
+        "Post-MBA hiring shifted toward finance, with 34% of business schools reporting increased financial services recruitment [11]."
+      ],
+      "competition": [
+        "Stripe and PayPal face competition from conversational agent checkout startups securing $115 million in 2026 funding [33].",
+        "Legacy media networks compete with retail media ecosystems that link ad impressions directly to SKU transactions [7]."
+      ],
+      "challenges": [
+        "CFOs are consolidating vendor sprawl, with 52% prioritizing process efficiency over experimental tools [9][10].",
+        "Media platforms face margin compression as programmatic ads claim 90% of display budgets [4][5][6]."
+      ]
+    },
+    "people": [],
+    "peopleNote": "No individual speakers were named in the event listing. This brief focuses on fintech and media landscape dynamics, strategic competitors, and MBA product management opportunities.",
+    "companies": [
+      {
+        "name": "Sierra",
+        "summary": "Sierra provides an enterprise conversational AI platform handling financial workflows across messaging and voice [12]. It serves major institutions including JPMorganChase, Wells Fargo, and BNY [12]. The company reached over $400 million in annual recurring revenue as of October 2026 [15].",
+        "businessLines": [
+          {
+            "name": "Conversational Enterprise Platform",
+            "what": "Automates customer and back-office banking workflows through CRM and payment rail integrations [12].",
+            "keyFact": "Raised $1.75 billion at a $30 billion valuation in November 2026 [13][14]."
+          }
+        ],
+        "focus": null,
+        "modelInsight": "Sierra monetizes mission-critical agentic automations for regulated banks, trading bespoke services for software scale while managing high enterprise compliance hurdles.",
+        "watchOut": ""
+      },
+      {
+        "name": "Klarna",
+        "summary": "Klarna operates a global payments and buy-now-pay-later network powered by conversational automation [18]. Its OpenAI-powered assistant resolved two-thirds of support chats in its first month [18]. The automation drove customer service cost per transaction down 40% [19][21].",
+        "businessLines": [
+          {
+            "name": "BNPL and Payment Rails",
+            "what": "Consumer checkout financing and integrated customer-service AI assistants [18].",
+            "keyFact": "Generated $1.24 million in revenue per employee in Q4 2025 [20]."
+          }
+        ],
+        "focus": null,
+        "modelInsight": "Klarna trades human support costs for high-density AI automation to maximize transaction margins across retail networks.",
+        "watchOut": ""
+      },
+      {
+        "name": "ElevenLabs",
+        "summary": "ElevenLabs develops interactive speech models, audio dubbing, and voice agents for media and customer engagement [24][30]. Valued at $11 billion after a $500 million Series D in February 2026, it targets a $33 billion valuation [24][29][30]. Its technology powers multi-modal audio interfaces.",
+        "businessLines": [
+          {
+            "name": "Voice AI Platform",
+            "what": "Generative voice and audio dubbing tools for media streaming, gaming, and enterprise call centers [30].",
+            "keyFact": "Valued at $11 billion in February 2026 with an early 2027 raise targeting $33 billion [24][29][30]."
+          }
+        ],
+        "focus": null,
+        "modelInsight": "ElevenLabs captures developer and media licensing spend, balancing heavy computing inference costs against high enterprise audio software retention.",
+        "watchOut": ""
+      },
+      {
+        "name": "Instinct",
+        "summary": "Instinct operates a consumer task agent managing bill payments, subscription cancellations, and concierge bookings via voice and text [25][28]. The company secured $1.3 billion across three rounds in 2026 [25][27]. It reached a $10 billion valuation in September 2026 [26].",
+        "businessLines": [
+          {
+            "name": "Autonomous Consumer Assistant",
+            "what": "Cross-agent task execution platform handling personal finance management and bookings [25][28].",
+            "keyFact": "Secured a $1 billion Series C funding round in September 2026 [25][26]."
+          }
+        ],
+        "focus": null,
+        "modelInsight": "Instinct aims to monopolize consumer action intent, relying on subscription or transaction fees while solving agent payment security.",
+        "watchOut": ""
+      }
+    ],
+    "financials": {
+      "company": "Market Overview (Private & Public Landscape)",
+      "period": "H1 2026 (Jan–Jun), published Aug 25",
+      "takeaway": "Global fintech funding reached $103.1 billion across 2,100 deals, shifting toward late-stage consolidation and agentic infrastructure [1][2].",
+      "metrics": [],
+      "highlights": [
+        "M&A drove $67.9 billion of the global fintech funding total in H1 2026 [1].",
+        "AI agent checkout infrastructure startups raised $115 million across 14 rounds in 2026 [33].",
+        "Non-trading commercial stablecoin transactions expanded to $390 billion across global enterprise rails [8]."
+      ]
+    },
+    "companyNews": {
+      "lead": "Strategic acquisitions and mega-rounds redefine fintech and media ecosystems as agentic architectures mature.",
+      "items": [
+        {
+          "date": "November 23, 2026",
+          "headline": "Sierra raises $1.75 billion Series F at a $30 billion valuation led by Greenoaks and Lightspeed [13][14].",
+          "whyItMatters": "Validates enterprise willingness to pay large recurring software fees for agentic financial automation."
+        },
+        {
+          "date": "November 2026",
+          "headline": "Taxfix acquires Countingup to build conversational agentic accounting platforms [36].",
+          "whyItMatters": "Demonstrates product consolidation between consumer tax filing and automated SMB ledger management."
+        },
+        {
+          "date": "October 19, 2026",
+          "headline": "Agent-payment infrastructure startups secure $115 million to give autonomous bots checkout cards [33].",
+          "whyItMatters": "Directly impacts product design for autonomous payments, a primary focus for payments product managers."
+        },
+        {
+          "date": "September 28, 2026",
+          "headline": "Consumer AI assistant Instinct closes $1 billion Series C at a $10 billion valuation [25][26].",
+          "whyItMatters": "Highlights consumer willingness to delegate personal subscription cancellations and bill payments to autonomous software."
+        },
+        {
+          "date": "August 2026",
+          "headline": "Mastercard completes acquisition of stablecoin payment rails platform BVNK [34].",
+          "whyItMatters": "Connects directly to your target priority employer and shows how legacy payment rails integrate crypto settlement."
+        }
+      ]
+    },
+    "industryNews": {
+      "lead": "Media and fintech converge around closed-loop retail media attribution, programmatic delivery, and tokenized commercial settlement.",
+      "items": [
+        {
+          "date": "November 23, 2026",
+          "headline": "Gartner survey reveals 52% of CFOs rank process efficiency as their top H1 2027 goal [9][10].",
+          "whyItMatters": "B2B fintech product managers must build verifiable cost-reduction features rather than open-ended genAI copilots."
+        },
+        {
+          "date": "October 13, 2026",
+          "headline": "Retail and commerce media investment hits $174.9 billion according to WARC [7].",
+          "whyItMatters": "Shifts streaming entertainment monetization from broad awareness ads toward transactional retail integrations."
+        },
+        {
+          "date": "September 10, 2026",
+          "headline": "IAB revises U.S. ad spend growth upward to 12.3% with customer acquisition intent jumping to 63% [3].",
+          "whyItMatters": "Informs media platform product strategy as advertisers pay premiums for immediate user acquisition."
+        },
+        {
+          "date": "August 1, 2026",
+          "headline": "Programmatic channels capture roughly 90% of worldwide display ad budgets via eMarketer [4][5][6].",
+          "whyItMatters": "Requires streaming and media platforms to integrate automated real-time bidding APIs across connected devices."
+        },
+        {
+          "date": "June 22, 2026",
+          "headline": "Media AI licensing agreements reach 127 deals, including NYT Amazon access deals [35].",
+          "whyItMatters": "Media strategists must structure data-access rights to generate high-margin licensing revenue from AI search engines."
+        }
+      ]
+    },
+    "questionThemes": [
+      {
+        "theme": "Agentic Payments and Autonomous Checkout",
+        "context": "Startups like Sapiom and Natural raised $115 million to build bot-payment rails [33], while Mastercard acquired stablecoin platform BVNK [34]. Having built a payments app in Peru, you know fraud detection and transaction authorization require strict user verification.",
+        "questions": [
+          "How are product managers balancing fraud liability between autonomous agent platforms and underlying card networks when bots make purchases?",
+          "What architectural trade-offs emerge when deciding whether to settle agentic transactions on stablecoin rails versus legacy clearing networks?"
+        ]
+      },
+      {
+        "theme": "Media Monetization and Closed-Loop Attribution",
+        "context": "Retail media spend reached $174.9 billion, surpassing traditional TV ad formats [7], as programmatic ads captured 90% of display budgets [4][5][6]. Meanwhile, media brands are executing direct licensing deals with conversational search platforms [35].",
+        "questions": [
+          "As retail media platforms capture ad share through SKU-level attribution, how can pure-play streaming platforms like Netflix and Spotify defend ad pricing?",
+          "How do media product teams weigh the trade-off between licensing proprietary catalog content to AI engines versus keeping content behind walled gardens?"
+        ]
+      },
+      {
+        "theme": "MBA Product Management Skill Requirements",
+        "context": "Recent employment data indicates 34% of business schools reported increased hiring in financial services while technology recruitment softened [11]. Companies like Mastercard, Intuit, and Amazon now recruit MBAs for lead agentic product roles [37][40][41].",
+        "questions": [
+          "What specific technical depth around agentic architectures or API infrastructure do product leaders look for when hiring MBAs today?",
+          "How can candidates with emerging-market fintech or consulting backgrounds stand out for strategy and PM roles in enterprise payments?"
+        ]
+      }
+    ],
+    "verify": [
+      "Confirm the event location, platform link, and exact speaker roster before 6:00 PM on December 3, 2026.",
+      "Verify the specific topic scope to see whether fintech or digital media takes precedence during the session."
+    ],
+    "web": {
+      "sources": [
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGJoAz2E2ijfEHqOX6Qqp5QhcCfyWp5Mi4mc31JLR8QZ11A0-icZYmsTMNlQHgsfznCn37-Uraeb1kzkjy-efM9hXU9oTX9FZk_OWMKliU2f4yEDVqgLWBXpehmsYW9kbNK_L5f9AjJalBIDdHwOoR2kUAiSD-TiMgdUu4JYrtcyuz3qKv4TVJcVLvPKJkSZsgrZQInFMwhe_gdI7tlSeD7jn0JuV87R_bZ7yCHTir3_Zo4rtrJOkxHt8BI3_BKjwJQYXGrflQ3Dfs=",
+          "title": "kpmg.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEM36KslhwBjNB03Xo_H4phY6qspUc3huKGwjkdez9IChZY0Pokgh-Lak3H-harUD6BdZ2ZKgKhV7Xp8ttvy5Q9hGdmb5sUYp5Rh3k0iGc8ALfrd9s5hFhJyHhdSZenMjytpoJiR3KqhUeD85CmE8T0HZPHQaDlzfb2VgM=",
+          "title": "kpmg.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEZX3pV8HfI4__og_ZPYPI6XF0RGJcFj19TE2--3uJpq_ja-rqTh_xCSSfbJTslWw-fiddjbNYIQkYWXHWF1bwYK8cHjCnZg3YONpqqaprKMCNWEIJ6GP8YNlbb7MBTeO2YW7gy1x4Ppp8wmTb-CF7KEooFW08=",
+          "title": "iab.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHOTmxhWb8u8uXJ9IvmEmda6GOn1VLQEFrCZNdwRM_iE3UpltKqm-w6BMEdvLdRefbAbbD87UJNIrDN1-Jbr0cLHnqNlR0gZbQL01int-V5WG0hyV5ptBZLpg7GV7tj3c8FxjuM5EDYTVUXJeyaVUNSeEPBkzv6-CDPsW-B8BLabUJwrPiVQSNbP0paL4WC9_zm6f9_WGeLKwvdE6MWoAVmchTPVtbJiDofzdyDqtODArGFs3guqwE=",
+          "title": "emarketer.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFtFsU1SyJTiSSFFCGOROipSPsfG427KUYjsRv-SL6w_7SKNIPTsrn8a1YHsiXGnEzmLmYAmhzm3h8L3gTh6-mQMTLTpbJbrl6NDfPrGRl6K4a3x0_DHfiDoKtlaxYJ1i_HfhvTUUpnMQmRx2ozCF4F3GkhcIZ5A9cileH9SBXfYc5Y6nBUIowDrTM8q5ikSK_q",
+          "title": "5wpr.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFaGFBtPHCl8H45fYq2jEVXeR5FMkSQ2xvuDQJWZMbTjWoM_jer2R89M-Ha9CQ9_hbxhFLkwarC2x1rWVU4u3bJlo_QVCnP3Tkx42S3vyuTkgJ6sa7ERKVCJb6oGhO0zHseWMoSxaNBB811Nc2ykH9Li9ve",
+          "title": "wlc.edu"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFN9Gs0AK2XqluggILbZDV9CpBEEULHWMD9xJPOOBOK6OUDT5NdCFvFoo3BfQMrn3HV_0Z9BqM0TUg9gmzlp3y6dQomkq29nZpgBk-l9CLykCQsxWKMJdrhypMge4I0TygrR4Bt7rXcSyhVUuePIowsCa--v0AZlJnfCg==",
+          "title": "techbridgegs.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEtiuJUR1m3thpaLw6H1f6bwj3kc0H4ZKd2MruSt9d3DTObG_KdQwdrAW5FopryG0IPZdBNNyX11omHbCacgDdm-xeydpI7iQdaVL9jqG_DIBXnZ0Xu6NZARTbiUDEHXqx6lmZ9SntpLH2rfTn15W5T2fLeahbhHN94y4weIcObd7WwTAfUADt3V-rIVMeF-ZGl6VWgz3iY2Nf6rGss7B6gSvSdt0j2xx8x8TXLLZxjtEjN-XaELXtRogHxasE=",
+          "title": "mckinsey.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFn6iHWgcjh2gFIR4SSzYTwN2Ang0VEoc3W3RdOjW878AmFthCuyBzq4dvmAQZOswZSIDqXFE0VHiK1sfp2ab6vjCXCz5Y9HjTVp2kTxBF1K48sSkRfGa-g2k5N7hA7UNLhOnioexM1naNQsIqj3NiU0xn6V92OildLlwJbXGioKzehPRjmxUe_QklvZDga8xIhJrXOb14x1pJK2tiPO-WAnMz-qw==",
+          "title": "gartner.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQElmNbkg4VTrctvfySvR38AXITmV39_wJSkVzpsftHuEM-bO6bQ6MPa8DUWtsmE3r04gWmrH4lxhk0JdxaHiCYV7r4YnU4mnxwrxrH6KcjExRWYhA6aO_Mo_S0OFKsUxEnnv4it1ICnqqwGU0uAlnOa2vBHhvfMdX1faFzO37128VK53TGSgUeQeOuEtzQIphl1szQLMJGfu7E5EodJ2Jqsz0lJXercPrBPr79ZzA-5g_0nmYF875efsxSh4w3E",
+          "title": "gartner.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF9hurvXY9C6IUurUPXwG1EWApadjQfA1Ror6_w_g-pGFDle9Tt3CfwRupX57nlNkiKHVqpB4WBx6ckhUlEfWSJN-8l2eZH_r3nXR54WBcA34DFmYBSa0jsGHKzpEiIcL8RiHePgQOX_3OMDBx_QihfctEIsD6B7qXPm3PEyvgyT7zzxdCmq6uzG6Y5yIbFOJdh",
+          "title": "unimy.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFB8KQCQ_c5GOiMoS6VyY92MBCkKj5DMhmhUeJ7HxLkf6CaJJG9NWpEGuiA7lkljQg4lhyV2rlFZc0btIDoc8KezXS8cgKHnlHI5kvwgp9mUrCYMM0icl6yQQwCgEDs9xwzxTfDkvshYvxifRMhOHxfqTpS8XeZPrx3uToB44wlW0IwPEI2MeaOoINjWxWQ1fwc0Q==",
+          "title": "fintechmagazine.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGNj_gk5byviFEziKRCuKQBLiS8iQmq75qVwqiPOESQrJiSSSZcUQdCDvpML3tf_-yiFf9zrsxUiR9g0XO0hfdtWWQWSE1o4sV5qO5rCY3ZoKZUjJNE_hGOy-M1kpRMqZOcluzl8WO7FRD5aUK_U-n9nMp-rdl7Is6GdNF4e9tfzg3Zs74dH-nniiuTN3_EEJ4w-W6Ss4p5E6YJ2qqr7ZntLJCtOAEPwBoJuT4=",
+          "title": "techcrunch.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEZvtD39YmUdjHz3LNX5H9ZMkxtSa57HaSslNOrkJVclJ5Ysvt89PME4zqKAfVezyW3DHSN3CNU610u90tOyrWLV7dbuuwIvwHT2exEawi9L3U7J8mshx_Fb6nCHTTmJtxlZYWqSyQUL-vw09b3I54nRm6QMtJE-1-1cwgUEvgTlsAawdCDMSq38pmWs0CvHbDouMZRF-b08xE5y7GWiWmVGFMb3DfTlwb_XN2T",
+          "title": "finsmes.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG4HAG2HZ9oZyUVXSKjF3iiGkYMD-P4V_QcNLV3fbC6Lz1USp9vEiq94nmOQpBKXjLbOhaBJ2TUNDCAjhYEJTdEpvgAA_10LD0Y93YsuIobWmz_SpMgM_AYGBgiSrVpyehKcledrm_hZJ2ThQ6bqT4cZd4asqSAvtv30XPT08Kg5g5x677yHitFzdUENf_lVc4=",
+          "title": "devstyler.io"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHpoD_269ZJ3O-cm4hQ_oEpKwbIIYRiUH_DB9o-cfb3Fj0TlRUVigMZOpHkLXkOrhglivq8gIYdbu_xTRkAqVFXOfbygnhA4w8hkTyt88q4rFySwF04ZAuPGA1fhgB4_Ca_WoyIcoOB0aHEOiVFmgN7eE55YgRAr9533XDyQBwOAqRHF_tFON4=",
+          "title": "thedefiant.io"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEnmoNs9QdWlCLYAnhkHHt3-IAVZ6-9OwHdepL9Rr34B_K1AidhOK-sGiPFxV-r_5z_P1LfyFw61fy_Plr7bCxitW8lZUjgxPymEQs5P1vPgeSQ_tdhwRT_H2CXRoOuGqkezsGAfkBE3WlKSeK50ohRIBFpH3wV8g28540A6peDEapcSsE=",
+          "title": "unite.ai"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGQrzElPZDzsx_s-zwzTlH8sSNnrtor07I2D6y4A3WuUPQapvr6k9moGB-pN6_yePIutoE0cNTo6abijTxfnp-19IxxmNjYbr9L5yjppoYhAbsB4ooQvFN6CQ-3OEZ2eD1kDNzj-yB5GFrzYhYeY7pwf_bQ",
+          "title": "gradient-labs.ai"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFtvoE-tA5dfoFTuunKIjlIjfBbG3-tfYXjy6ynkjIT13jCS-SoIGnFxM3buZSXg4soOZZFjUvjOyoaZvC1pDDfWC5TeS65iyUQqWD0QODyLuP_063t3mW_QHMUzgxRAFx8cdebTwt1s9jg0POeAMgE3MCsmNs84EFUTllR-A==",
+          "title": "ai-first.company"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH_Pca9J5oI8J59NZqoXUEVMjczqQ-8fsZMYiOUdA3ZTNCqHqTWuapCPCgztWAQwDFKx7KNWJWv0kbsctFEFf687LhosZkXs9ExjsaQdUhtug6geFIF3A==",
+          "title": "openai.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFYToaH238rPyvMMfarWc0Fx4GbRn23BMthKvfTG2nJ33Vd7Li2jxCAhhW3DyqFjx4LmspFyB841ND5_nT0F2kmcDXUctb0uS2Ib0ojzkGmH-AmmOeMK-m632fCNOftpDjD1MXZtSJMbSrJe0oumjpEzTMFj_oUGTgEQeuK3DpK6Dl_wsERHe7KJEepYq_R8vbbzdqCCBRhbIxVCwtQ4CgI",
+          "title": "entrepreneur.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQESBzdhykBuRkkQLWrvflvpkXyT79U85WTxNIp-8rX18xc78y-x2wZyXiE448Mi_8P1PgZbubCjIo7XK46v7fr5g6eg--A9l2IfJDXF_vDFQ4fI2pJij-c4cjghOMQvtC3hU1_sxRjD1nEtF0BTPb39V3N1jMV2CVJpxmZTmEQpZGtxnpAg9wdyss1etSWg8dfRbkgYUlxm48QbpiGvF4_1lA==",
+          "title": "getperspective.ai"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEui_OTgGICjaZRPl6kRHLO1phNnwwJ8rr7OK4NA2vV6wpzZG1lf5DPr7pFMO9wc39GA_fbtvshLP3i3CE4cHRBv5p8GrquUo8TEmgmMPvgxPLQaGmIHRu1sT0HgR0k8XFO8Ci8GEHbsJWxD_5tSQLGPWbSciBmnraffoo8Ew7QH4T9Mk0GXUjm6qvTNi4sVDM=",
+          "title": "customerexperiencedive.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE54cmr9GePbFXavd1WC61Z0FEejw_IC43PwI99NI2N3ypOif3_bBdSDpbZGIu-46G3C_3cQtiX3lN-gF0zkrNXx8_2gdzgUD0hpBRKMo7oR9Oc9RtCwRh9XiMIGHQPlGv2TK2Gi-vFlBNv57SiT7BGNxqerwnYU8IqlyGP-sjfa3FNsO5oig==",
+          "title": "newmarketpitch.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFD6mtC1FBsAGIkC5wRk_LFyFX7PqASOTSh-B1-JU80yYnsTRyL8v8V-7MotCOCGzTyM6I7LCuOp20rra81JZV2BsIxJflpfd6V_eztrJu647i8UE1kI52P9iiJnKLackrCl9UEAkNqnVHFzKS30A0nuSPbkmw6SKTahA5t64JFSfsAbw9rTf6gEumb8dOB",
+          "title": "dealroom.co"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHhf3NegYSIkkD4jd15ieDXbbra2vJM1wHwur1yyr3hfkaXWeXIf5SznhCTaD7XpSUGRKzXQV7vOYvZvPhG6P88FYTaJjxMvFVON2dqygd5175wERHMsM3t9Jy2xih3bxgDLg3F4f8l5QPkI3XZZLQbA88NJ_KRSuornn4aw11OPxH7rEh1fd5BkTHff376UI7n",
+          "title": "pomegra.io"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFPkThaI9mIFl2iXvoogtKpEH237_bfbEM0nhnchBPIeFrl7zMGARwKpmkMfkJ-JD55dpvkxn2YvbXBNUG4z1-up5lauWtKmy_d7W6-dfo-mNj5R_q5gBC2m2iOh6BhRAAzvlMKEpRBJdhQowL0OroYUaUZVdtWexvBQpqYlGHs-ixhaRNC3GPdbHniyxnTAV6FCGeOBqlr",
+          "title": "unite.ai"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG3MWOCi-DrJgnO7QoRqEUWm7c8_oo13Xjq8REk49jDPAGY2ypIXPAOSo57oPkMbNytjqi1UmKzXgNR5EqUl6_VsfPJEGYGG7e_QO3An2qnVvbi350RK5i-bzauqnnHr_gU",
+          "title": "multiples.vc"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGijXUd3SvhteWXsJCoAa9IwWbzAYwBGIAK2mMUOg53kcBTwIdrsSCK7EtqpOw0Y_zy8uIOP9iXUsAqXJHOAzUoZrcHehWKKNCez2h4O2Zm8RLtHEL62gqOCVu-12R-8z5SXJ7DC1ULph6qxEd6ExFMVNlIgjuaPj3GU4yN5kY20OiI6aaA1NR7o0_wKlJ_CXh_kuQV5CeeWaW5GvEL0xHiBBiflCgChragjN6bBVQ=",
+          "title": "pymnts.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHBmzvduoyDY0mB22bS8LkY7b26gVS2Qy4zWTroEQ6BegXu60Q-l_CHaiBN1TsKy4rWsJgfLfUoaVY_hpJBI74oMD-EnUU9rEICdm6XJK7Dpi8iHKJeYq9ayhLuytA90Nm7IjZXhOYSvCDjpHGFeoOdRHc1Tj5jac8VoP50fH4EQBdR01iDWZFK",
+          "title": "aiweekly.co"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGbxjsoMA038LyGkASYjSBGn7uualWXir7DZcafnoc9B7xuhncDq17aALQqt-E1YfNxNYDf10kbJrw7CFmd6dorhCr87mMoBnXs_zfgTqZX-r_kZxdKYO17AMAYkFMzctCTvCSoTBxPE13PS23EtV4pmP_43A==",
+          "title": "thesaasnews.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG0Lk83n-VfiDf9VBaSRAqW5jkBZCSZFfTm8F_L02Gqu8G2oq-dFto9s29bJfVsqVzSQfS2s2fgs_fRtDyXWtaa3LLlfcfi-4eSFDoNJf0fXGb-r-XVj9TQMSGoUVKw85Spfq9qjLaCjd7GZGt7YWDzQ1cTI_E6i0KT6q0PyMI38sh5Zg_xeQuAorUToeVUKqH0VRP18-_j3gtVo-H51S3f3GUtAXmvU87UrKpd5Ocb-LOtXTgCLzkd_JSBEyDJ-ULo99viwWvun2EKYopeVEEoIH5xi8z1M1M37BiMbQ==",
+          "title": "businesswire.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQExFA9eUdixOb9M5JH3hsHEUjOEHrp2BFO_AcUcSj8IYLc02dt-sE2XIhB_zb035yr-dfUPiR0gw_D-5-SaQWsFKcDmA-hsu_DfUavJ13WIQvfQaFe0B5weO4zBE21sLRpgRlQYwfyybEvI7xyi7PY=",
+          "title": "dealroom.co"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG70Fdz2ixi9BANgfYAfCWbFwqKKbWhXaTtFgtuk2E7C3FjuWLbOYDOqM1hFHn2PJPvbr1bfUurNbClEB0XDwJLJmaJEBFJZZmtX2HOGNn96HWwUy_QzftQvKKGndWbMhtEg6nJTq0euhRjBSKnx8ligw==",
+          "title": "newmarketpitch.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQESJm7Y4RJLq4kWtS1xt10S1d0E9HhTmtTRXKrHYYvcMFxqZ4uBphMc4vmYQcpkJZThoaAMoIw1Hm4T0ZyNFlFDOsNr-twd70du2Uwnhz_exDKNbFQ2mPdwVAIPWrr9Y08pD3SQpyPPKy-B2j0=",
+          "title": "thebriefscript.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEhlzAsXhWVBUhmXS9sS9_NglAK7WpSYybk693tX1FoBWI1czW2ZEWeIcjuBQx07lrh2iinwLj-AXRFPquEuEwk7Pc_lDnRFaZvydxejDaqpcR5UIlMN456au6f9JF3KHJyG0hpVA==",
+          "title": "ffnews.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFTfMIRjG_P7ZrJpZcCkk0Ra4sWHv9fJdhrXktMe_pcrF5WeoQy4vU5qHfX45wpkVLJ3Snj8uUmGvJ2KfwVxjCjBK43mzQDGTWx3sHp05PX9v7HYI1fnz1ipplK25zurVTQtALY1xs7OlL8jYS6M7WuL0FbPMcAseCw2DPuri3DOfmmLdYSF4Lg2tQcobHd_Rt42N0SoX9Jl_8B5AQ=",
+          "title": "intuit.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHU7HB2QymTZpQQiSpewsXpE6wR_Ec4H5HHrfvXp9j0wV0CKFmNzjRKN9rNNGUGRrL0HOjBFwmcPbZtVdBVy4DuJYoOdKlScR3HjMCOovnk7g7wVf2CC58eH5mLUL9UPFuJdo7X4rTydr3XgLbMOD2osUl8qELghushTDUS4cUz",
+          "title": "uxhack.co"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHJ95lNHnM1FUQonKqC9uT7OI5zkeDdxv6ur4AJxLNqhqaLq9MGsBgPcGvnlm4pi3SpO30-uGVA2sfshVQLnEikaIGM5uikWQMbGHeLZu4fNBQQQRJjVu7Hz7tT_AICD4biHDDeYCeABYig4R-XxFkTMH0-YxGbfNyftZ-QrxMvt6Yd1EeXg8fZOCQ0sKwScenybmXtYqoruoO4LQ==",
+          "title": "silversmith.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEu4R2A_6tNnBgEuIN8sYP0dPRXjAprfJtEVecAximUSmnoBJaqAK9u9Hk0gYZwD6tGNB0aHvN68R-uzH4MY41ZDku8OHbs_GDN2ht-7m_NBbybEt2cIHBvQ44oYDYPHBV0HK_QuHVWcKPyrKkkR-JHBUjXKqXlsbZ3wqzr",
+          "title": "builtinnyc.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHtMthYyc93tmu4hlxQ4jBwalueBh6_yNPYNICMAOUGue9hryw_Ij9_R94g5mZ7fQW9Ec1Hyw4UAGec6OaPsiss-ajvwGnHn1q79UkjogqR2xMp1qLoUhhUGxYUVCGJTaqqsdgBPQ46seTFQg==",
+          "title": "joinleland.com"
+        }
+      ]
+    }
+  },
+  "costUsd": 0.0146685,
+  "tokens": {
+    "inTok": 4808,
+    "outTok": 2950
+  },
+  "ms": 32380
+}

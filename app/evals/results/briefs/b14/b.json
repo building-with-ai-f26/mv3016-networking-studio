@@ -1,0 +1,659 @@
+{
+  "brief": {
+    "version": 3,
+    "headline": "Morgan Chen provides a direct window into Deloitte Strategy & Analytics for an MBA aiming at fintech product management.",
+    "event": {
+      "title": "Coffee chat with Morgan Chen, VP Deloitte",
+      "when": "Thursday, December 3, 2026, 6:00 PM",
+      "where": "To be confirmed (informal / coffee chat)",
+      "format": "1:1 Coffee chat",
+      "topic": "Deloitte Strategy & Analytics consulting and MBA career paths"
+    },
+    "angle": "Bridge your five years of Lima consulting and payments app experience to Deloitte's digital payments and AI-driven corporate strategy practices.",
+    "angleBullets": [],
+    "keyIdeas": [
+      "Deloitte grew FY2026 global revenue 5.7% in USD to $74.5B while committing $3B through 2030 to Agentic AI and delivery modernization [3][29].",
+      "The firm consolidated its advisory structure into Strategy, Risk & Transactions and Technology & Transformation, recently launching an AI-powered Deloitte Strategy practice [35][61].",
+      "Client demand is shifting away from pure strategy decks toward execution and outcome-based pricing, placing high value on candidates with hands-on fintech and tech delivery experience [19][75]."
+    ],
+    "bigPicture": {
+      "company": [
+        "Deloitte reached $74.5 billion in FY2026 aggregate revenue while streamlining its five historic service lines into four core pillars [3][13].",
+        "The firm is investing over $3.0 billion through 2030 to operationalize Generative and Agentic AI via platforms like Zora AI™ [3][10].",
+        "Restructuring has targeted duplicate management layers, including selective advisory cuts in regional units like the UK [14][35]."
+      ],
+      "industry": [
+        "Enterprise buyers are demanding measurable Return on Investment (ROI) and execution rather than traditional advisory presentations [75].",
+        "Worldwide spending on AI consulting and implementation is surging 33% to reach $576.5 billion in 2026 [77].",
+        "Recruiters report that over 50% of corporate employers now require hands-on AI proficiency for incoming MBA hires [82]."
+      ],
+      "competition": [
+        "BCG is embedding frontier hyperscaler engineers directly alongside BCG X to challenge traditional systems integrators [85].",
+        "McKinsey and Bain are aggressively partnering with model labs like Anthropic, Parloa, and Google to capture boardroom AI operating mandates [86][92][95].",
+        "PwC's Strategy& acquired Datasparq to directly integrate data engineering into private equity and M&A diligence [91]."
+      ],
+      "challenges": [
+        "The expansion of autonomous AI agents threatens to cannibalize traditional time-and-materials billable-hours models [45].",
+        "Corporate clients face an AI pilot-to-production bottleneck, with nearly half citing internal data discoverability as an issue [51]."
+      ]
+    },
+    "people": [
+      {
+        "name": "Morgan Chen",
+        "roleNow": "Senior Consultant, Deloitte Strategy & Analytics",
+        "affiliation": "Deloitte Consulting LLP",
+        "summary": "Practitioner within Deloitte's Strategy & Analytics practice advising corporate and C-suite clients on operational and strategic transformation [19].",
+        "timeline": [
+          {
+            "years": "Current",
+            "company": "Deloitte Consulting LLP",
+            "role": "Senior Consultant, Strategy & Analytics"
+          }
+        ],
+        "education": "Not publicly disclosed in briefing materials.",
+        "highlights": [
+          "Operates in the consultative practice advising enterprise clients on corporate strategy, analytics, and operational design [38].",
+          "Navigating Deloitte's unified corporate strategy offering following the November 2026 launch of consolidated Deloitte Strategy [61]."
+        ],
+        "whyItMatters": "Morgan sits in the target post-MBA practice and can explain workstream ownership and internal mobility into fintech advisory.",
+        "caveat": "The event title lists 'VP Deloitte', but internal notes indicate Morgan is a Senior Consultant; confirm their exact tier and practice focus tactfully."
+      }
+    ],
+    "peopleNote": "Morgan Chen is a Senior Consultant in Deloitte Strategy & Analytics; public career details are concise, so focus on practice operations and career advice.",
+    "companies": [
+      {
+        "name": "Deloitte",
+        "summary": "Deloitte is the world's largest professional services network, generating $74.5 billion in global revenue in FY2026 across audit, tax, consulting, and advisory [3]. Client services are delivered via independent member firms across more than 150 countries [6].",
+        "businessLines": [
+          {
+            "name": "Technology & Transformation",
+            "what": "Large-scale systems integration, enterprise cloud modernization, and software delivery.",
+            "keyFact": "Generated $33.4B in FY2025 revenue and grew 2.5% in local currency in FY2026 [4][34]."
+          },
+          {
+            "name": "Strategy, Risk & Transactions",
+            "what": "Corporate strategy, M&A due diligence, risk advisory, and regulatory analytics.",
+            "keyFact": "Generated $10.3B in FY2025 revenue and grew 4.4% in local currency in FY2026 [4][34]."
+          },
+          {
+            "name": "Audit & Assurance",
+            "what": "Financial statement audits, public reporting assurance, and regulatory compliance.",
+            "keyFact": "Grew 5.0% in local currency in FY2026 [4]."
+          },
+          {
+            "name": "Tax & Legal",
+            "what": "Global direct and indirect corporate tax, transfer pricing, and legal advisory.",
+            "keyFact": "Grew 5.8% in local currency in FY2026 [4]."
+          }
+        ],
+        "focus": {
+          "area": "Strategy & Analytics Consulting",
+          "summary": "Deloitte Strategy & Analytics merges corporate business design with applied data science, operating within the $10.3 billion Strategy, Risk & Transactions pillar [34][38]. The practice helps enterprise executives shift from static planning to continuous digital execution [61].",
+          "pieces": [
+            {
+              "name": "Offerings Portfolio",
+              "what": "Covers Business Design, AI & Data Operations, M&A Diligence, and Systems Modernization.",
+              "keyFact": "Brought together under the consolidated 'Deloitte Strategy' umbrella in November 2026 [61]."
+            },
+            {
+              "name": "Fee Models & Pricing",
+              "what": "Engagements use fixed fees, milestone pricing, and managed outcome billing alongside hourly tiers.",
+              "keyFact": "U.S. GSA hourly rate ceilings reach up to $472.66 for senior specialist levels [44]."
+            },
+            {
+              "name": "Proprietary AI Delivery",
+              "what": "Deploys autonomous agents and enterprise data harnesses directly into client environments.",
+              "keyFact": "Launched Zora AI™ with NVIDIA and an AI-Powered M&A platform tested across 1,000 deals [10][62]."
+            },
+            {
+              "name": "Go-to-Market Alliances",
+              "what": "Joint commercialization and implementation partnerships with leading technology hyperscalers.",
+              "keyFact": "Co-engineers turnkey enterprise AI solutions with NVIDIA, AWS, and Oracle [10][11][48]."
+            },
+            {
+              "name": "Post-MBA Hiring Profile",
+              "what": "Senior Consultants lead workstreams across M&A diligence, tech strategy, and value creation models.",
+              "keyFact": "MBA candidates must pair 2–4 years of experience with proficiency in AI and data platforms [19][20]."
+            }
+          ],
+          "logic": "The practice generates revenue by embedding strategic advisory directly into long-term cloud and managed-service rollouts, offsetting billable-hour compression with proprietary AI software and tech vendor alliances [45][48]."
+        },
+        "modelInsight": "Deloitte is shifting from traditional hourly advisory billing toward technology alliances and managed services, backing this transformation with a $3 billion investment in proprietary AI platforms [3][45].",
+        "watchOut": "Deloitte Touche Tohmatsu Limited (DTTL) is a UK coordinating entity that does not serve clients; client engagements are contracted through regional member firms like Deloitte Consulting LLP [5][6]."
+      }
+    ],
+    "financials": {
+      "company": "Deloitte",
+      "period": "FY2026 (twelve months ended May 31, 2026), published Sep 24, 2026",
+      "takeaway": "Deloitte is a privately owned network of partner-owned member firms, so it does not report public net income, operating margin, or equity metrics [7][23].",
+      "metrics": [
+        {
+          "metric": "Global Aggregate Revenue",
+          "value": "$74.5 billion",
+          "change": "+5.7% USD (+3.8% local currency)"
+        },
+        {
+          "metric": "Strategy, Risk & Transactions Revenue Growth",
+          "value": "4.4% growth",
+          "change": "-1.1 pts vs FY2025 (5.5%)"
+        },
+        {
+          "metric": "Technology & Transformation Revenue Growth",
+          "value": "2.5% growth",
+          "change": "-2.2 pts vs FY2025 (4.7%)"
+        },
+        {
+          "metric": "Global Headcount",
+          "value": "Nearly 500,000",
+          "change": "+30,000 professionals vs FY2025"
+        }
+      ],
+      "highlights": [
+        "Revenue expansion was led geographically by Asia Pacific at 7.5% local currency growth, followed by the Americas and EMEA at 3.2% each [3].",
+        "Deloitte serves nearly 90% of the Fortune Global 500 across commercial sectors and government services [25].",
+        "U.S. Consulting represented 54.9% of Deloitte LLP's $35.7 billion total U.S. revenue in FY2025 [5]."
+      ]
+    },
+    "companyNews": {
+      "lead": "Deloitte consolidated its corporate strategy practices and rolled out commercial agentic AI platforms across late 2026.",
+      "items": [
+        {
+          "date": "November 18, 2026",
+          "headline": "Deloitte US launched consolidated Deloitte Strategy to unite business design with AI execution [61].",
+          "whyItMatters": "It is Morgan's exact operating practice: ask how day-to-day Senior Consultant project scopes are changing."
+        },
+        {
+          "date": "November 17, 2026",
+          "headline": "Deloitte spun out Edisyl Inc. to deliver enterprise AI contextualization Knowledge Packs [63].",
+          "whyItMatters": "Demonstrates Deloitte's push to build and spin out software assets rather than relying solely on billing hours."
+        },
+        {
+          "date": "October 8, 2026",
+          "headline": "The UK FRC fined Deloitte UK £6.05 million over historic audit failings at Go-Ahead Group [64].",
+          "whyItMatters": "Shows ongoing regulatory scrutiny on Big Four audit arms; keep focus on the consulting side during your chat."
+        },
+        {
+          "date": "September 24, 2026",
+          "headline": "Deloitte announced FY2026 global revenue reached $74.5 billion, up 5.7% in USD [3].",
+          "whyItMatters": "Shows healthy firmwide scale, although consulting-related advisory growth moderated to low-single digits."
+        },
+        {
+          "date": "September 22, 2026",
+          "headline": "Deloitte launched its AI-Powered M&A Platform tested across 1,000 client transactions [62].",
+          "whyItMatters": "Highlights how data analytics and agent workflows are embedded directly into corporate diligence workstreams."
+        }
+      ]
+    },
+    "industryNews": {
+      "lead": "Consulting buyers are prioritizing technical implementation and AI integration over abstract strategic decks.",
+      "items": [
+        {
+          "date": "November 18, 2026",
+          "headline": "BCG teamed with Microsoft to deploy forward-deployed engineers alongside strategy teams [85].",
+          "whyItMatters": "Illustrates how pure strategy consultancies are encroaching on Deloitte's core systems engineering model."
+        },
+        {
+          "date": "October 2026",
+          "headline": "GMAC reported 36% of recruiters plan to increase MBA hiring, with 53% requiring AI skills [82].",
+          "whyItMatters": "Confirms strong demand for MBA candidates who can demonstrate concrete digital product and data skills."
+        },
+        {
+          "date": "September 2026",
+          "headline": "Gartner projected worldwide AI services spending will reach $576.5 billion in 2026 [77].",
+          "whyItMatters": "Explains why Deloitte is committing $3.0 billion into its AI delivery harnesses and tech alliances."
+        },
+        {
+          "date": "August 2026",
+          "headline": "McKinsey found 40% of large firms scale AI agents, but only 37% report EBIT gains [77][78].",
+          "whyItMatters": "Points to the 'AI value gap' that enterprise clients rely on consultants to solve via process redesign."
+        },
+        {
+          "date": "February 2026",
+          "headline": "Source Global Research found 50% of buyers expect higher fees for value-based AI pricing [79].",
+          "whyItMatters": "Reinforces the industry shift from billing hours to outcome-based and asset-supported fee structures."
+        }
+      ]
+    },
+    "questionThemes": [
+      {
+        "theme": "Career Path and Daily Project Ownership",
+        "context": "Post-MBA Senior Consultants lead discrete workstreams across complex strategy, operating-model transformations, and client risk models. Understanding how project autonomy is allocated helps clarify the day-to-day consulting role.",
+        "questions": [
+          "What does workstream ownership typically look like for a Senior Consultant between client-facing delivery and managing analysts?",
+          "Given your experience in Strategy & Analytics, how did you choose your focus area across functional business design and analytics implementations?"
+        ]
+      },
+      {
+        "theme": "Fintech and Payments Advisory",
+        "context": "Deloitte's payments practice works on real-time clearing rails, mobile wallets, and API architectures, which aligns with recent financial modernization across Latin America and North America.",
+        "questions": [
+          "How frequently does the Strategy & Analytics practice collaborate with the financial services and payments teams on infrastructure engagements?",
+          "Having built a payments app and consulted in Peru where instant rails like Yape surged, what advice would you give for positioning fintech product experience within the firm?"
+        ]
+      },
+      {
+        "theme": "AI Tooling and Operating Model Evolution",
+        "context": "Deloitte recently launched consolidated Deloitte Strategy and rolled out the Zora AI™ agentic platform to shift clients toward continuous, real-time strategic execution.",
+        "questions": [
+          "With the launch of the unified Deloitte Strategy practice, how are internal agentic tools changing how project teams gather insights and build deliverables?",
+          "As enterprise clients face bottlenecks moving AI pilots into production, what role do Senior Consultants play in helping C-suite executives measure real return on investment?"
+        ]
+      },
+      {
+        "theme": "Recruiting and Skillsets for MBA Candidates",
+        "context": "Recent recruitment surveys show consulting firms prioritize specialized digital backgrounds, structured financial modeling, and fluency in AI-enabled tools.",
+        "questions": [
+          "What key capabilities or work styles differentiate top-performing post-MBA Senior Consultants in the practice during their first year?",
+          "How can an MBA candidate best showcase hands-on product and technical development experience when networking for Strategy & Analytics roles?"
+        ]
+      }
+    ],
+    "verify": [
+      "Confirm Morgan Chen's exact corporate title, as the invitation states 'VP' while internal records indicate 'Senior Consultant'.",
+      "Confirm whether the coffee chat is in-person in New York or virtual.",
+      "Verify Morgan Chen's specific industry alignment (e.g., Financial Services, TMT, or Enterprise Tech)."
+    ],
+    "web": {
+      "sources": [
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHWHy_FcDZiic6FgAAZexG3bOZ6dxpBySV2YDhMO2IbbNaVceFUkmsiiWmkB9aReAMxSs9ApGFhgPv_VEMyaPS6sCGg2w0Jg3Sfcw86IZHDvFQMT1TsNdRErGdAj8ZIc4S2WkOWTJ7XrnHOsLLVF3zESklGtL8YvX48yW3-2r624nbtM8hqmijCaeHn52pXju3oFJA=",
+          "title": "taxspoc.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFvWUzYGe3LdagMTwpgBQHNTTrUaA6RGyRLqFEElX62y0CvSmzrHMHFitnEVzUeP9clE5x_psCr1MdSU6wG5ort4V8spVacEwzBbcOP6NbACV-jgzyoOLZg7U1R9lU41oacBrqYMg2p40Sq3ZJ6YII_j7etJnUqsDTRJClfaVd80kILjapLaA==",
+          "title": "deloitte.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH25CUP3pBgtkNjfHRQ1WX2VzBStWFaSimkW2HXXgbuKBEpD9rlMbE2S0TRY9SVjF6YMM9eEM2dv2GYlAOUZQLzyrSUCqBA1WMiznsBL2EEUXAIeC_WO9MeMhShegT3kwUZPy99xXxvrdYiFNrvyy6T4mDyBbL-zP5VOXLdu9pRID9cfDfGtoMlhd8=",
+          "title": "deloitte.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGIzNsMTeyXhM_i1iDSlITag5YSzFs3ZmBfn9ou1IFZ-8bs-5neMhYFTcLQAFEb-v4y9ZZ0fO7iVXHT9BQVeD7yc44ruLAYsTE4kO5hGAmhNd0ERRGO_r_9FfHdB3BuEbsI8IoN79J7BGm7OWZ_FFnwCChSdLIUfm-sEaRf2paaiDSLidtOE_55Uaae8Dq7h6Pp-sZY6VjswkSwwZbiPYiv5-Xv2Z6i3V_CZg==",
+          "title": "goingconcern.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFvQdzVcFmpJRaA6WL7HDptS1QSItQ9r6HR__aQ8g1mtyEExiNlj16M5nKD6Iplxs9eLf2wrUxwcXQt8Pbzf71dhEu-Vr-HuOXv0ggM92Ra6xzcOwqexYgXe_FTzNjQJ4Qhv6QxmusNAlx247pDAqdSWWrwCEMQ",
+          "title": "deloitte.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHS_cwCN5QG737W9QJMvjFHNZfOxiNBmRP9cgf5ib-zDryk83wOBcM4mecxA_vW3nsQjqJ0DC0bMv_TS9vkuhs3n7GLrrAVHp-Wq5AdKIDJRBmLjq4MCgH4NNrXPAxNZDk84_cGp7anOCM=",
+          "title": "deloitte.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHzgpUnnpoPeu872cCHI11niYkwbjyToUt7jNjLYLZpDDgO03mzGu-CnZlussRg5J_fElfXxo8i0SubbeVKOzrqbmWRcxd3NHUpJrJEfq95KypNS1x72aXJH8hzjerXyMn35WYhQAI7PDoilKI4M6ctwDDPAwuEnqn7Ce0BioP7V-AZx4of",
+          "title": "deloitte.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFNLr0AKU51Y9nJV0AufEhBckdlu1UWQKLpqITBg6QfQuPDtHV51ihl4wpmBHsm0VFDvlZefghs_Qj42zcR54NhUqURSpMozN2pMV0pe1AJBGw9ssagy-slZX4GJYX8",
+          "title": "caselane.ai"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFqkTHBLGVDKvQbUxIX6IgvvXPO5IrpU3N5xX-7abClWS5-LvUq9RKTb0DlCxwrof36LfDn3R-jKuuw8sCjcBekY1E_QgVlMkF9lJeAGWHO_mEXkfqi0Q5okLvfuqxtTOjh8ozNijD-GyIjdg19rm-eIunSqsN8oNrC76C6vtcuNcayaVZ3",
+          "title": "deloitte.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFqTE-QWxNg_Gzeo4dgrCOCgoZgL5Y13vLissmNMlDXBYM3PeRaB5-jcYND8wx9SdtZ_Hz31g5bmmo-vg9vWvis5s-4Hz0QfynPGyKD5DQJqxTzS-iU6hAn8_SyQ1A7yzw26Uw3M40_85ivE3i1YnHpoWr7Wa3VBADlnDC4Sn3gnaPzJfXH5eZHMg==",
+          "title": "consultingmag.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHWJyRmHvm-_uhcbAGpgaX7CFQAb2f4oB-8SF_rItHgTyyzBKnZsmEfzU_UaIFhunUVWdqpwtXE6NZXHrfiLEaJzcbp8qMKnRLb3iQEVM6GcgJgS3xB0cZxyjc3QPsgzTX5-deoBw5Zgs8=",
+          "title": "deloitte.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEF1mndw40n9U-4DJv-VWAtVgMqbdK2--IMNK5BxYDF31fkFbdAOmgT10EDhvjFLHkJiPFgwo5Qtk2cdnNKAtbWyktS9BY68wCIIq-lkX1lkD5JfRVRrfI-hdvRhRJKilaSwLdHMb5AuGza",
+          "title": "deloitte.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHCR7MAahioWWWjSVINOuIm5QDjGlyIKHenaVu7JMrMM3vj0LpTa-vM3HFjZJWdSOnhg67ZgcV8rW0oREMrtVjESJ8fd7plOGDEujkdV64UofdwhrGGAmQmHN--mfLEpxMa9mkEHi5uCB38agB7QiNNDaoi6DpYC8nIY7hJVBq3mZm_PhH5b7WahYd5BRad_37i",
+          "title": "goingconcern.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEkDNX_-dYe9oIc855LPQnNVc5oaGpo6ytLT6-oxu4mBiPumnz1GkxtQhH-8VJKT3CxYJYNePwED8Meivm8OFEHvH6GDbziextzBjdgyiq-BtQcBQeveS-n995wL2bhUrHDHBD7ODEMLTpUKRWp0Evnqty9r6EeIji5d4bj5aE-kPHX5SUJrgK-i2Pc68sZ32FnbUuxYFUDnVFxPkfzNKheayc=",
+          "title": "consultancy.com.au"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH5MWa55AzBeqpuS8I3YcZbP_JJnNAW3Q8pYyxf6x7JSihcZi6Qo2M_QyQYGYKmUNrMw-xR63MzW7t9KjSXee9642TgejOqcvJaGc8yQVW3u-dEPOrPsYJXX_OS-GPY16XJsNQKBZjE45aFILZVuCrQvx6aKSi0YASt2mjTkNh3",
+          "title": "thefinancestory.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGyCindztJafRmgXcc1mqiNXtFrKPBOuOpjbdpQ0VA3FlBuMljCUcuaGdBDsujJu4UxPpeMagTLvD_dOBs0Ect5YQfHVhgvSPE74MP5TZXVaFLRAWt0UB50ij3_UtZ2CTQ3IPukclSXVYSY",
+          "title": "slidescience.co"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFiRTTORqE81TVykC-eYTAbvurhyCleWdrqs9ACebAWoIWjZ67L4PsRUj0oBYM68IUdYC-vNuRdlhiehrSgVESc-7lAbBY981GRt_SNkgrG8osQdwz9T3SecdTT6RSo00JBCvYqkVj1rkTAVpIxciQiHcMeofoWm01EzmxzdINZrhvntamg6S4QXCayh04SIAz-pP0=",
+          "title": "deloitte.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHIhXvpdPtuMnlcedaZKbaR6MZaOKn9BwGMUk6QqtxzyyX9GUUat7gCPk-aY255sf6CL8yKWxREGb_gECJzqF76bLHIGwRTr5PHztFnOETlL_HADbGlbby5X8YidRjXcukKkwnwpuKsKXiF4yMjtNsoetOmj9BhMxIbnNIfod0xepPO0voM4hU=",
+          "title": "deloitte.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEl7zILUULugnPAUi39bYoeu4tq1b5nz6iIH2xZVLFy3lRJq4YkNuK_YV7_zocyIusci-MPU6fHA5AFWhROwuCQHT4pYuFZOJxmfS8IeBDu6plVCAxWN1xgjG6LI34AjHqfXxdLv7lUJIWffrCPTA3V8H17l2hJVx5s9eiMnEqeKbj4nbzyUjsfQ1hMDGDD5HiYEKpZyiSXGX3vnYc=",
+          "title": "deloitte.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHfdhSO8I2tTu5OWfKqrqZ3RnpbR154w4eDyZRkBax9lVilgivwRpo9Ogh_OxoRHtiDCTRpqw2ha-O84PUvJrE-m5UG7DYMfiKBTgCpA5GNiCJ-ioc2iAwi10UbsMoCJf9tpcQkMwcZsqCwQiERkPCnUdPK4ePfsMOCHnf3498Y67Ba87BiaDO5Pg0CBr6vMiODNJA=",
+          "title": "deloitte.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHY_feeqCTB5dG-M1R7e4y6xrIYMQcm2ny2ujjNq1RaSdJv8DAx0uCb_HIXNakqvrIvRPIUuRr5R8wO1LuCZHhW3pd5euKy4w3SIfxRAHqv8gDr0i2R6S1vXtUTYoKlN7H8vbPs0QgEW0WQOACrvh4gHKvYOLhxV2fTi-zCNZWajQBtj8BVtlEnw1toVaJIAZ51VCGrL0gr_miML7Or8JD4iBJo",
+          "title": "deloitte.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF4pKId8BsEb-7KMSYiDde3Xu-OuMTZ_ukdDdJbWw0DZrIp_VkXQ9Oixf-odovdF62zLipBZQvNcvt2rq-hL1H1G3QIospT5wdkdQm0Yb_NDoqxiWVB9nw_cv7yvtZi1VUdrKJ3kQ_eo_s9odN3C1mpzrbdqncvtnrKlSIg9Eh_8p4B86ad6WM=",
+          "title": "deloitte.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF5nMX4L0q0N7ZchDjNLftgEWmPyWB1RQSerrHt1y8YUMqCZSskiZweRcTJI7iHuTGvN0akFaTgByhm-yUEVH9W6w9avDwI9gdZudxUnFaetnj19_x_6O6SCCvansCXwYkxbRzLhsfjZqgW4g==",
+          "title": "protocol-club.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEjkYwLX-c3FP6iJff3WCboPFbUAYv7pp5CMDSnyXzvinKTLcpKLJ5jmUVdJDYyFoAwmRUiC4kGSzUygDu7Tf68VuYUT3Vfwf6ayB3o3dY_jJzi1roPrAhibITE77hA-XsmJb2jX8dJHKjYotYGQsWbRivlynTvgxBqOmIHTZYp9pDV1X9Ux6VwAH47pjRxoyu6OQkyyrpU",
+          "title": "reddit.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGV30yVlK18v-Z1hefHcnJMvoX1A-kUyOEmQxCPKXL7g6ULC5ji_7bisxA18US2-t9nnvCj5LR-Q4Yizm2tcrohcD3lpk4sLbdhkUzfo9BXji7ukbc1huHpUh3r4mN0k4zXuywKuS5b9S6PvGXWekaWEvypzphZbGwQ9adkPUuk",
+          "title": "deloitte.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGiyLlFs-xKp2BRTNrHhDq_jxZTiiYMuFkLyRoi8anavhrLINYU4c0im-4cfu2ZVAi30oMXMD-uLxV5BAooRQiChUMxtEMJcmdRpuI_UIPQodVo2ghOgLNKLeQzsCsTRIlUEvmCVwekhTTxAMDrVQwTk0-MRwynGcPmGwZInPMn7j83IhPs",
+          "title": "deloitte.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGtIR2hlLPJ7rP8RLAgsE81Imvl5bNLPaTnZ74xrnaxgC-rjxkuJkmw9qZp510MSnqWJS8pijTut7iyWyU5Fs8ETaLcdRfs1Zwf6aHEjfACfLoCZDDG0I-DtQ2jVGJJMmsZn7ravJe5xNDZ0tG8SYwGvYSVJX-jrpc5Q7UcFVUs9vYrpg5Jfs-ziA-zWCPw",
+          "title": "deloitte.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQED_MlX1UU7zbhbdriI7fBUJ14GtBob6aVhyg0n6P6OlSPm1iHngl1ehVcu4JTsVbcC1b01XJxqVNDy-CNiiQwg28NuxDfGRGnv0nj0XGeOx5LtN_1yXg-fpcQ9D6ngE-PAX8KKNeKQvGFWlNLh4JCtxc_irH_ucoRzaTcuzLOA4c5czDqntcl2ii38iOADa56K9L2uJDm3fOcijMVkNtzpSyKYa8Kau5vK_g==",
+          "title": "goingconcern.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG3RhvScVvNRm8MQXGlaUvsDuB7wXd1bcfnIZW-QDj_LeVvjWwU4nwl8ligMLyLmQTt2GumSsm_7sACJHy5C-8X2rpEV2tW-f_tAWTC3EYSUXY5aR1ms2-3x_SqAOjwJjoM6o3r-c9n2_zLUWU99J8LfbJ19QZfG82HQZQ1nsa--n0-fGJvF6TFKw==",
+          "title": "deloitte.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG6ksaqTUtihyRwdiUfzkbWepyhYk3ETBKNbFrRlsIso3LjHjKslbXN7zA3uKpOV-28klmFukz_AKcollKIaqefuyntbf7IMY9EOtAFlZAledi1P0MD9ubBm-OvXRUO-nu8WDu7tg8AxbXUXR8AB_VV56zmEGsU8f8IrczzxPzxyOd8S1l7pyXnhzdeINySeg==",
+          "title": "deloitte.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGuYrjmL4iqtzuUuJhEGWFvfiVZ6u7hTVGFYhaCyOqwGVBj_1SRNj5HbPEBdROmAMvRiRrGiqmQsa3JuFqZ1DwWFQOrii6j_jXdnTpGgHWN463Iszc9yysKvBSLmOCqgNYr5j9fmWqoELhsHhZzJ31QjK3wzl7KYYURtXJ--sUa0lzig6l71g==",
+          "title": "deloitte.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEQSY_t38uYNLVZTnIA3hWvXuSb8Kz0_NuhaJnakguK7bw7LcnzW18uL_2jjbmSNsHPDF6kFYGADtN-4qR09kJ-m-M7abDY6ypOVA_dDxtjIfHMbR4in1uB2wvbFtYKk9C2wSrpPwx9OPzFG3YiCShVA9kz-cr6Aw==",
+          "title": "deloitte.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGfWdWOn11eBEikLULnTFFiL0Pb5iOH-nYQqtKwkzVxl7FVV-9RhLmUIIz8zbLHVk-r0VQ419rtYTQxqNPPWo4aGdfIJUBwX-6dTsl_SgdReKun9eeuku0vo6fF8S5Fo4Bvr-VUX6T6PUcetqWCGaAUsIOHTazd",
+          "title": "deloitte.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHCtO_iwmT4LGW_3Jm8g9roD0ihojYno2_xX7tDf7qmyWV8ei45R_EY-6Ak2J6Aur274PyMb_GpIyiZ6Rl8SFbvADfP1FZVfXJhtZrAhxUn_aP5zuQeZz7Mhc3aoDo=",
+          "title": "coinlaw.io"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHpPENkSpd_0vHwvvSO1hpehHHxgZT19uXMsL2R743aHANI_Ct8SzCdc72zNGqdxXEjd8H2twyAjUw5uO41ZXk22gPf_G3xVScwYSYD9Cefcj_M6mLA3WFE6giI5AtQnNwx-pp-ccaT4nF44E30q65mjwMU-5DUIWC0JZhVk1DwaRLMtWDV_mcwx4tTB1VQxfEVNhjKZJlx8s7QDOJGDc-5-Q==",
+          "title": "consultancy.com.au"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHsFIMK3zubQpW7rUPyiyhwjd2NFVqhbBNrRm-WAwzARdYeY3ocNnw1o8-UOehvSB-2C-UMRSyZprd3lX20Sy7pes0_3poYmfT541h-rDFknaePXirNy2XSs-lYIwgEFJVYPYybXg6Jz2SXMQNCcdch8ozZqg6TQJwzF6yHgyK4Fc4uIpe1gvGSRA==",
+          "title": "consultingmag.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEZqgmZHJwaQAj04roLIDkiXoO9aMp8QntfCQxwwgGQgzZM7dOjIKtEjn4kel_nK-AZ28yWBL6xbEYopbRwcX25BV1QUHKg8WAaL2KcfMoB1lGWI8rLPJopjkxE8w==",
+          "title": "wikipedia.org"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFMnG33Mpv07x8Kq1jXQlWTwtzHrLauxqZTOEVW5O8uZhxa8NbdvTe80fwguYZvjxQjdUbMx943VYg0LWgNBzKmbFfK-PqPbjdwX3O96gFTBYqz8WWe_Kbx-YF4_XsmvdsffwWMwrciEvErtcKEzHHDIYraQxs8MjfpHzCQ4527-gYmObH4PXc6gow1Xs-ljc97HeurCA==",
+          "title": "deloitte.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF5DrA3FQ_Qu5IG9gx4-3xLWFXivtv-8mKY-GF5X4JBU1xl1g1rOJi8drS3Zbs3FwFxzfAQhg34znJpRMyuVVyIV5EdX7oMl8vgHafKhzw8wm52qIIcn4QvAkKNT0Gy-ZpxZgExUJBS4ekn2TFLBiKBrnhuojKxh5suCDJ9Ntmo7tK280oT6NM=",
+          "title": "wallstreetguide.net"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH---FGpg0UkitxstFYffdH31BhRa5msoa5anfcxrK0NxnEX7G56oenBJdpmdYC7LF1rUyp79PfoaFdA4yAtzgHltFSzqS-USKtSXDuuCI4-rp0_OzrqDfaekuoCG-lbdf27hGDL85vPm0sKNo8DnaQ5XPGlsOCV25k6w_tHVsQC4iYx1U7UwgEYkvgydOHNXn7Ddj3-A==",
+          "title": "deloitte.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFGYpkmalZ45hYp-HroFHgDgOKh_gb5yV0Sv2pauMqIYp0n9VOpnp556yzhZa2udb0o84bBR165xlMUsZW6cJ4hj0R71NB0hHQubB4YZ75Jo7D4ygpVrKbaykaS07MqwoL4VlmGaapS8YvOsfZjgw7uWq2NUB3-l-r61_TztZaHonLXGpQOtGbIjIRRD1Ke5N5dzRKUHqENhMB5jaSF1_eW9GDzaD_iCWT5Id4d3NRBfxe4nYemLSYpvRyom1UPJuNaqPPxAeeFxA==",
+          "title": "deloitte.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEiIb-xWUG22PTIC65XKyr8BtNs68pV838HvuGjRs1DfPvYpTKYeUR79Wx3tjtqbMn8BjKlZZK3JoSDkbd8-W24wICf2KKribqeCQ_b0IS67_S01Tv_4qn8UIkJJ1FeYcBis_5jTdmBzKGFFCEOLFUk4FOkWw47TI8QSWDlpPeau4oen6fLLPeFG5Po-2h-JhcX0HptKQ==",
+          "title": "reddit.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHj6tYCOiIYVObz9sovUvzhwFgsOAtGkK6JuDOWSHCIYFWImHOiNkF9GrZa8zcp-ZXu5j97NQ9HSDb4XnhDxDR2EJQt4gEYqsae-5kUQTbwj1sB5g44n8LqxEuRKwRXBrE1Gp0Qwj5GfEBd4cPAUlNK9kC9aiPooQItQIv4dscdT1QiRwl-2LvPykViaviw5hFG12sch1eBsvWLpveDkeKW6IJZII2UA7AXMDpf24nii283nn6D1myjww6-8u67TdM=",
+          "title": "amazonaws.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGbCvW0LH4zdIyYLL9UtA_BhaxyKbJ9rKOfj8LMS_OO4PG0dL6JLTK2ZE-fFT4elY427SWU9ULqiqm1q0YKLOn_3-QvTBQKVWVhrTXkZrZWoAUciE8TPfMF4V4VfHpe5A==",
+          "title": "vendr.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHB2rQYxVQjQDhtLhllAlRDzZcYGY-TprsCDYlnt-BQWQ1eBCU-btQJmi27s016ftRnWItTVHLMSLpU43aKXAmCyyJSrM4GZ5Y2j_MAHISqT2LHoSuQsEV1UA==",
+          "title": "actupon.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEElUL_m-ZtLAF9knTM8MS52WPlRKlXmm1Dh9oOYdbgQB4MPFuSzHdlmuuAhsi9G53pCCy7qp0IZMWxrn1S6ICA4fUD-99nLUl9_HdFInYtVdXCWBHh3XU4zrOkZXL-M0jpWTWBvu4drI4v8aw=",
+          "title": "deloitte.nl"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF_s7oRld66qv9A54qWRNlX8YmvpCRZTtcmaz0P1opeKWm7eUvqZdoNhgftg2R1TXTgysi13jqKdhahyf38MxOgXD8H4nbd3O-h1jbf4IRELASMXyaJcioLQJyQT0cWuKkeljOd89tUH61eTuFCnars_25ubE0809MwJnvqo6yPv8Dt1tc=",
+          "title": "deloitte.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEHwltbjdU9txpZNrDvmnZoyGba04dKsi9DQu1GaLJNwuqDOdr6OR9ySvVa_Gg0SK0oLdxBz8Pn6jt-YdkBCw_HiCSEDfBe0BVqsClxY3ybiVAtpM3c-Y-7TPVx_TwqcZ7iKWbIcJhWbviIwC406vErj-6swJgtQqEIp2hB1Q3Mq21_KL7BJiI8DORHMcSh9gptU-Did2FbmXOv68_6Xc8=",
+          "title": "deloitte.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEucguhDHPAEv7tiQxVYQsbCK4fyZiA6gr0fG3v_03s71FGqsgOQtwHqQlXwqBT7V01OUKlAqDX6iCqG8QEkpxOzclghIS1cjp0mHXYf-NPDmOL8fsWTkqLocRfDZcfHGa0U22oqjI82IjkIcdG",
+          "title": "deloitte.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEZQ1_l0Tut-85r8IYN08xjLw20Y-15hMMmGwuFADNuFiBivokV9bR_dtMlCXNE7RcgoV6lJolHFBJ6_bvMfTpgn8Mw38BFXh557xwAv0KLzYEFkQ0FunL_lJ8Z338KaouTEAKLqgjkylZiHYAty9UaF6-xZkogSvrA5WYbPpQl35eyeJ2E85jJ1SBP",
+          "title": "reddit.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFGU7iz8Vw-v5Os1Ke8JLAhuNuyxZG3yzPlFFJbfS7yzFilqGuiYbZ7Xe71KmT3-Xjp93fc3LgquumYtpAAU0r9JuRy0WLSnsmk2U9kFUpYbZceFFfKqKHJc2d4QZyhCYSarknyeleK6ZCG3MtjtLelx45JrgevIzaW9q7dIKN4qiml4xwZf7ouYRhL5ChIxOiMriqCM1wijhl-92m1jDhCPOpS",
+          "title": "deloitte.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQExF5KsmUwl4UVYyYHWMULDI_CU3y0DlCCAejRwaRU_FGPzpcIgKrg_Xu_U28B_WYP8qYFz_nwdDLocpfiwTejYw224OhJrvU8qSquRurFOMpmJzt1v75NoBiKmTPVe1mA=",
+          "title": "youtube.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEPPwEugqKaN9w_c-qeTKO7M1eUhs1sQA5JYCcJ0ux_3TO4zAoYSBGMVwbeUnww977qqT6GXpzBHGlAunhDLIbffNPRmLXMLKkAtKCABZoDEc-KIqSJKRv83n9-i2QKwpyJIBjSJofj9yn6CHDpLrupOfxchjKs-9VLcTVJxBbGMQuxPOvPiF04H3UZYZiyj1q6FxGPe4EHYVNWARynPzumCbaHb9ztZRjsGrc=",
+          "title": "deloitte.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEp_2oyaqo0j4K_g23H82wX2g7nJZat2cPlME4DDhj2unShkxjxXLn1dcABGqUqFWyuwIz1l4E4rvT_Xj812oxSMHcXknFOoCmJv1UaaBOnt0u-QuLzHwA-AyDS1lqU9kg-rsHjZGzE4VhS5qTtXgcCwmDE4OijAJVGbhrNDZ_tsYmFMDaOdcFcLIgJ9OXzxXxKXXdzHyAsZX-qtH19",
+          "title": "deloitte.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGnx2OXG9hDN2OKK4seqgXet-UquQF0fzYFUr-ZFlw6re_yIi7bBs1xW2l8stK29LkRG52gQTNXZ_An5OdFfDjVN-lfFgDYhU5IFQpEgo39dEyt6eJ2GSS4qoKzUwaYjl7YMrPn6U-UJ9_r3JElCNHbyZE4yT1DYs9QhKkqB97PHRIddf_gTPM=",
+          "title": "wsj.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGQpq6QCZLMs7C_PHyCz9soZoXwsOyWE9_doq007r6NEwgVHWss3YHRkyE6Jd-WSBgITrwb4lrj_pbGkauRUasENBWWyStmqCO_PIauToTMfirBBgg6MKpWJdeN4GlAZL8RqDdEgMEOrdfz2WdtnmxHgTdtY3441ZKdWNG2lJ0UNtSSzYlxysq7PurH8jsf9zU=",
+          "title": "goingconcern.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEgMsOWCxilXW0F6GkJrmudEya2WV0-UBQXY6v3gSzv0Bo5H02DRf6xVyIPVPdHdwq-Crn7ePmFOHKorxgCHb5rKUz-cbs3hL8ohhx6B-lA6e1cjbDzOv8mRxap_xFHoV-sIUZVUVxVbYmlXIo-M731h78KLLz8L1y04dVf9kzIbJlAgosHI9NHefH-Z0wZzQ==",
+          "title": "deloitte.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG7di8-q379535ZCqqtxTUysoW2XLXpmNgKTySrYDNtqiy229LQOcwi_dWsjILBrjD-tnThn49Y2rO9A_pc3yO22mmsRiXadxAiawTXZU_IP3qwpzhR86jCEDe8_Rq_hha640WDjYrIRX7i_hzU46VSEM6fY8d3SkSsooj-RXuIXzudax8=",
+          "title": "consulting.us"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGnSZ5fY2jk09fBTDjFOvrXx2J69ZaUs9WTdJicUPL7A03whQa-b-qw8zZKpkqFkXO0GJqDNXgXCDZ2Q_t6aLVodGAyyp4-b1D2i04BEtAq7gGgGsC-pYtahPVJl_0Bzf1VJPcTBPbXHUeRnCcnZ97XllchiXpWUyNQgjJykuVap2A24pcXhhfShg==",
+          "title": "deloitte.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFZcrnzQtg1zOCTlFvhMkhFv0nJ_m3NMkLvjBpl9v1Tk8yE3VSZ7YrlyyN4LSXeKTz5RG0KbXESRZIAJc0n72pULOxK9oBkAptN7qysEgY5qJb5Mznee9Lvp5PTJf5FTZ3P_RnJqf78gJSYAYXs1pZM7T00XUxJP5ofEBCVqj4GxMMeQNZQ71NrI_6vFgDWPLv2v8WQ3vODQvl8uvVadh9sRrPOqCS22Zqo",
+          "title": "goingconcern.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG4CWRcFOsQ23qSbsXHWRt6d0Wm954u9gPlRpJP0aDpragZ9GBt-_ceVpBFzgGEQfp-9CeOEfHxYXm1ZjfXFEMiclYHPJITy2WMXh66x8BZofPvORuRpBsDhLOckUQ92VO9CjoASFSKMtCEppmsGqy913b4jfXvMPLNRKcKkA5oAGPGWfGmHuBOYcNI6haxd1hlVKclgm-x0RdpuqpdH33L7TOnRQs=",
+          "title": "deloitte.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGA68A2nsotfe99NFKBZmgbJWaqhZG9zTWVhKiadHRWIhcmHl3CnGIb-QqwdNNKrsDlm0-OtiA_mSt1BxDk_kaLZVOh6fnQoQ14ryqE2yMmrqs7MdoUhBYpMF2paUS0aoTroUQ4x-FLmSrun97imq4ONF8KGFmbAPCNs0gYQAq5b_xkBmveNUV386dbGn0YZGbd21SZ0ZsQEfONgYHo-7HQ1xM2md5RKyYcPu-Itrn9Ji1NVezHdtGAO0sZOBY9Kz6uXNT-nA3cpQeeola7v8jWXdSOfZHs5QwcvKGxu4bIAw==",
+          "title": "prnewswire.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEwQ0FABvX-Duhr8ts6VpTcjhrvHazXo0XdKAtPjYTLP3kxYH95uwuzNb_I2LWIv4GHnpZ8Inxbs7WTGR_BoLpy2CewDVqsFmxddLGAuLk_EqjGDG_uCQZogNXFREF-FpnYxaiExWEnwsqIAyPByOxPLrGO23ex0ZMW_l9rK5CU1OWc4iBqTzW6GARa",
+          "title": "engineering.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGyAQzADPdxQ-tW3OQmP_NIMLG_gYIkeg9s3ZtIQcKdBWJ2noxB-GheHRaOV9mkjxS8Y62tcGmQEkn3QxeAvQ_C8hUkAI7LtPCexZOONVzVJ4XugGk_PvodGZj2ToWB7q9xki1EsGQexvDlhnVVKyGPyZeXWnpA_WRkIoWzsHB3uuPItTMdnsGkUJ_W1YZgbdl47B8=",
+          "title": "globalbankingandfinance.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEQzeCLoD43NbMmYTjgtk9nIi4khXtGNKPDuXquBVl7PMvhjpvmQ-GctRrNw-keyCyCQCq8E8xENghXhvaeq4HfhBWSXaoxxHAj54qmdHuwqHqA8b8A7a70gEshk-C0sm-3T284LJJLZe4YpCgd8XP4hIC9gg5wBg==",
+          "title": "big4news.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGvUbQ0OAAeb-snWUd0RDhHLLoQxuqlUFJddoDIovtTcMmyPmxaVaGrJboUQS0b9pNzoHN3k38DtrE3-o_3onBppDnkmy0FhqFmLBTcJ8UOHwLtawacpGY5X2MFNYvhO4vpB2ZBb1iUYW7K4-ZhPCqTWmr7Yascu63zwRitWqIr-W1FSTIotUH3ZCk3czYsCGwcwWKnpROp",
+          "title": "the-independent.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEKDF_3lHo-QxdFarmbkteo4zaqgg_9GEnpYtKadR38av8_XUEFS04e7Eqhme1ozDkn584Cy-ga4m7xeiFBcOIkTxWTS6S2YWtpVWZGcfLE8zBAJw4f3jmZnnqC61xBRAATcwvze_Drtma1G_ee6_M3rblf1MpD7nUprs-hdBy8Q3YYDe2qX5QUce0yiTOoS8ZX5AssSAuqem1bQ4P8PJbBRMAZKvL8yOrliB03MRMm9MgQ5vuc7V6nvsEmvR5_Lc9RkE8v_Gb1SlUEtDwD0ghsiaxB7bGO",
+          "title": "prnewswire.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEnv4VR3GcJDmON1PSoT54BI2GhEhuaANj25jOfKq69GAnpTqMUE3I4Y6F2PZgAm4qziMMV6FdVHqNCFkbSB7KKy5E3M7TdX6HbEM0RXINoxtJYEvCVO3oX75KA7vw_P_0o9eRd_UZn4tgTGKKa1Ki31RXOsfFSetYnGDBdsCFzRZV_atAltziZNbS811QB8pqxiSM6jwrTH2xLlyJ_T16S1vOoTNyA3EOiuQ==",
+          "title": "enterpriseitworldmea.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEYxN4_VM-D8vzbULpfdgshjEtv5aoiexTDUCbsHr_zQiQ48NqctlS8uvMr3CWMvjljO5-fkhHcnHlhpzO14OFpvDAkr_4qPkrgKpYjotgEyE9IviDGBV0crtEoxqrnw4_JoOHutczRUE-5I8rnVcFPyehflLusDyRznTjk7zZfjVBt0d9ZiCJVd1yADDlyaRwy_s2VWtwHmp2U0SBXZqw1zR5grjzaEpI0MvwnkA==",
+          "title": "prnewswire.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFH81JIdeQSLsK8NYLrZ6eR_fSp7tcHo-XDl2AWvxx7_Y8qHZJUKAQrXi-NB4SUcjArKGO5_601kl5XVFeICZjgyTQrYtGxJEo4GGRSg9eKZCx_aI71WBxms2LNmARtZjm3Qeu5bpsS2FlGj_SuBzKKrwWGJSTTRSMjPVRwoygpJ2acSAvwBGQMHoaJGPNTSMNMXGBU8yQtL1QPS0u0",
+          "title": "deloitte.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEIoaYZpXsGlytPB9oZ_SbuvLZSg21l3F-WnCbs2oPiSbOVjwxQQpKcJ6u48kAeD4YeUkE9drTt7d85ID-74UfIaTu1ZRwDJFhrb69c3BtuZ1W5PdMjPKs46hEV_t2BYYw6Y1IeZXNLZoTe2-FD8maz8NtVYhrLMZ4t6A==",
+          "title": "deloitte.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFqGwVUpaVDpX_IPRXb59tTKg-I4VY1kMAMisd4aVVkriP1qBmhz79R9pVVge-on9Ny1SBzoDKPMLHRKPBhPihpg_QiVTXoH7jlVU-aqIEyCfiBSsBRsQWq8CaJUrrJfD8z-sEcchwYpl5vHay9uZeHTviKd9atvObGPOubMzwx1T4jadEK9sD-2g==",
+          "title": "deloitte.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGpxlnvx5382u2iSQyV-gPNBa1dhct3lQ2ldkr9_NDswsyhN38fukaLjv8w32KRRjT5tNhSPPrMX1CpfgnD9DLtAiaqbFNQk3RsACGgJkIxK2hq8vyrpbCdai1D85IgIpRZYvTMjVd7CLaAbUO9V5MJHyBV2VWL-7CK4AO1uU91ppStvcjPJCwAIGK5WSEs9oLeF3kicGF0o6F5R8EASlAFbtnMXp776UEpMp0T2BMuodqGfPie",
+          "title": "deloitte.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF7ZbizfV3yrZlFn5laxsb8AiRLy3DCsgFOa9jSZzxfCIQ69O6ewXTBd4Am0TIP0uieNC6MMtszBIbsla6iI8SA1OPzE5I9WvL3hLYoZ8MRO-cb6dyF41kCLwLVErKAZiCwY95UpJ0Hm4PBE-GxNn7d",
+          "title": "norbr.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFQHqBBi3KgowmGsR5nSg04oE1qKWmrmiZy5qpZmW1XOX-2U3iKKhU_GkghQ965pwAvEo_WhpM7whpNaY76z0Oak3OdEtR64EE11aZ2Lk5rbP7vnSLWkRWqHgoyQKpo8ZnK5A==",
+          "title": "gartner.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFQ40QG6WKX7AWR_XVhKMbmSQXgTv97XZ3H48pG_u8O9QYE0-Nn_nP7XwEFg3U1owO7HEeJs3uRa_0WT-FwQMHoIuzM7agtsSCjyDnmSGtKSB7CHfoul_ydBB94bijgVCv5vQ==",
+          "title": "gartner.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFpHWOYkBMWExGw1seNd5V084drkSVszvQulGEIPSRJNooO9ZNqsSoU1KvUxRUZO_0mYaIqOO1JaQvv4cz2xPw8QlJ6oq64HG0u7SLYYKQN30FNMFWjbfKewC6t0w4UiaIc1YHc5kW0NWLAxc_M9GGQiBlp3_CU",
+          "title": "deployedlabs.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFliK7n3TpQaSH54LiZhhXklITf78hEfRSSTvtiF3MalgG44rhZaEM__XH2NjvfZZI5Yibuq0KASZEWMZZeejLs6w-25wCsDX8LatTPcET2pxJJ0g1w_WaozyjH6462taz0kimpay2ddi2ibpCwQi9-MUrJ-Qy6Q_cJb72bSmcA_laSXJxX",
+          "title": "mckinsey.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEEYEe6JXQ4UbU3N4bB1c8OzUPzFVX3QMXF1YivIuefWocFD3F02v9kH6JZnHM8bSGleKD0hNp7Ic9dbZARWfKYdrLaC6gR1r7D0tLP3gtBPsalk0PJjlD4FLGW2wUojxSTyQVGm5XedD6atCVlYSKLcscWVfYPRrABlRwmYlbAmxRbis0=",
+          "title": "sourceglobalresearch.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGxThVJ_cORUvo3B6f6p39sXsf97DrdAPB8FYy3rduecGDnTNHGif4hFa3arbxCwuh4HST2iPYZBJBga88wGRfG21yzVGqYshdYbjaY-1eVChTrEYQyDeOJJQx0g8L6oX0xXkZhjfL-qv3ceK1JRYM=",
+          "title": "strategyu.co"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFfS8Xb7LZhpca2UWDUc7jtKmRdP5rajXG0eAWAZTGmnX4t-vDf0ZjFUJNz1SieAef0ZixzcGly_AoN4X_NuN0wNp52r_CuFYa_VZ40hnZeRHq_LPqHFcByPnT6ScbesTl4jtbCEnrSymJbaGAYrDFCks-3U98UUTUB_eNXr_zUmWC2oDDh9SMNbRQ5DvpmXP63t523qW0_wT-KNDVko5ssYjM=",
+          "title": "poetsandquants.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFUneln5svC5KNLZ7Mv_Z31mItiT6JVhJQ2ViyWAYDMhT4itjPc-wDjbaOMZZczG8lj99-k8nee2mC1au4TRlh6Wwvv8CoxCBdxXXl1D_qG2BoEkoyNnbBBjqLGcMjQjxjk8au4FpqZ0wmlk29n",
+          "title": "pwmedharthi.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGTrhncYXuBegRX1c1XpMRrewo24UIOp_UzhjNBMge_qSq7fLvz_XIZPa6Lpn93cWfIeklr53zt00IMslvLkjV9-oUe371F8Q8rPSaIvUM77B53XGyj9wkFUgIc9vRVIYgjmO3jcA==",
+          "title": "strategycase.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGtct9EUsBUj0sZqzKSTwHry6J3VQxhbQI16ZRtDpOciVANj47N9wECP_k9mm8HqvpUB9sgcP7qpEXm1BQS41PF8VT6jGyotSGPktuxz3lPkU97Te6YqTp0gymy9XgQU8TaN_Z3OaRwx7H77FNmxCUJC3QwRvRreYDTDEfe",
+          "title": "managementconsulted.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE_W0ciFpYbEdlSaTkGC0ZhF_OVZ5Ulv9ltGpurR8cVIH2YrFQOrxIqvA8RVCp2_OPYqTtFTjH1KV3EaX5dXpBoh30l-vclpMOC8penWb5uSuE6MsFjObzCgzTql5wPXp83nbGzVQFjL7rMeWcvxoAN36K-RD0iS-FFlduLwe-aLl8A1MOMAB9q2SIzbIeWwys54oKxnTuESEyaVxhi4QmbXDMU",
+          "title": "bcg.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFw3FhECcauxwbVcPNboGhUH34YsuiRINE3OrcynB3lVYkqSZlStosvtPBzDI5s5LNJQ72MxKJDhjtE2j1uwxFMn0Gx0CqN5tfISNOq9jkMHGRUWhHjKGz9vh5iL2G_6WvN4bE1XIL25R2o",
+          "title": "mckinsey.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHRSb4ehTeopalOMdXned2hUxy1h__b_CtrbCywFHRXMYge7aYzlqqN0K6wJwBADkKHTcZPErRCjyRZjdmxm8c0CzxeU4eUnhMGmtm5-vRALWKHzfnM0PmZgtox2YK59geCxv0SvgA2eLx5-3x799IqrbLnX6EBOfs2g5UUCmhvO6gc-DsAdcE1Fe2WortqgnKiiB-DCpSEQRCFqQ==",
+          "title": "pwc.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFlA_pfY8v5bKNvt6Ty7opnqR08tRj-6ZkaL_Ftpb_NWhl6tOVhF5i52KyXnl3sA1lsm4uTGNPR_jT-gyfAKgE-4EOBZtPnP24xQTlTli1fhhzs8S5n10y1DuKnEsXaiOGr",
+          "title": "okara.ai"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEpsacmS-4_VkZwD0i_1CYOymooVhVhFTPv7m3dSg-7RWcFVyyOstHRNg0FS_nDio3E6254q9DhJzB6-9YawKwJ3OfIz8zgF6XI2kSGZl8RytslUWkpPWVQUrTmmyA=",
+          "title": "cellcog.ai"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGyWHpbFvQSiPzLbepOwbJfS2iBXquTZECFT3baP6X6Gv4iTBtNaDiNwZtFcCCrSbyf9VZZ0BHAjqF36okibErLJ6RpAa1UdMUDN6qurYrcgDR5MOwDzPFYNwGoIJQXSCUS70ieQKAcLLyQ6z0OMdYR8eF3hMZFnbdiUV7TZLiAmA1N4yc3DH-w",
+          "title": "boardroominsight.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFPmRZTi_lx5MCLS9Awyn_AMxe3UjNqFSb0rlAOzBCdEHKmJlVAmS1VjjmCOZ6Sn8TWlo9Wd9N-dKu89pxxVqrFvtgAdYVjUniucA22dgK_GDW9iSrBQIiUt24oWI1lm2czVp0ydAJemo8Hyyx3QPh0vEzv19LyEwwxumZ1",
+          "title": "resultsense.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF8RXe9HElh3oud4PYCp_5uFyd7wCob4VvIr_y95VSbHsy1DDIYZhwV6CJqOIFioaGKRmdpB7G2dA41Kx-lqBXwcLLkJ3uX3c8jyV67jDVXgRR2HBUs8UOzfprjq1OQXS2cpd4Shi-xE8vMPK_CkB6VQDdBhCE3CTve-lNgMulRJACW5dXAOG1mX9xUJC-qaq4b2KzScO4YrJnieC34zHcBaqPG252srTtugtZ-nVP4v3dUVVWB3lxys-LhwshgH_em-_XISHvusP08uHvQYC64_fjzRl5VbDC4",
+          "title": "bain.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEBMrQgOf9CUi1PXxso0Xy7B6qNyi7rzuVAey7ji21bCw1A-1KI_55WY-JdBtzIrH6cb7lawDQg5wpbvj9PcPcVsmZRO158wdO-Iu-z4M34yo5xPcuHTlyVvMbXMTdvL2zBf9sUMabmYOqMMG7bpx9m9worvvj0X7uAysKVxRSu_0pG0pbGAmp1eA4gog4n13Tl-lVo1_brxyPI3Tc1vQ==",
+          "title": "theconsultingreport.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHqO0QLjaUPkFboYh-pRPwl_CS9dH1dZ2Fyj2vZVgit57xv8S7m_lGKZl07WqyhbtlLWO8OEMVp4Nl4jQLDnP7dp9CROm4bLp-1C4YqORLWojjZPuBnnLXcTEynbyI87KRvsgvFtrqf2cpwT-LZKQBfKXgSZWn32HFdLjGmrps3ZksPAzn6wH1YM98j3LfYmWCq4G5faYrK3IjO--brsvhNEk5Yd-E=",
+          "title": "claude.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF7PI2IHSp3m6-fvMitzEfLqoDbCa_Nxh8KVDnQXvLOJHh8DzIoWCvgYLIyqj4W2zENCCSVzKyVNTLjhb3HODJvn7zvfOmt8-3wjBXbfGt1xpImCHeILOmmXwlNhxIAU5VKZh6Ewg4IP9ZP802BeBrYT1mVs66OEUYftiRtfeBqwV83kyTUztWEfI6LN40Lt2bqDBMmDCVC05Bv75dZlUFWEdxKowHSuOZV0lLKLt8brGXDoDIFCXTIYio0N3QJevCoEACpkeI5-sfcfW89b1CKX3KWMjF6rrdUjQoeTVbD2CrI8FIkMdGB4uHUiKA=",
+          "title": "bain.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH6IKwOAVsYi1PlkQbb_NQE0hIljOveDGmQJsQfWI9cLiLHd2NRFb-IA-HPoxTN_HWSRDAvRmH2EqpjlhEb9pjZqC_YhyKyqT8w4-0pKkCV2RKCR_PzzlztRXzkeEMBcwCkXQNffhweB1gbzOvRPWUWpsZCVGmIwDV_m-eSrel4f1MxY0ajJFePC59OGE7_TNrv3JoHu8ZQvRtJvwzc9sN_zwR7xes06lbNyWtnLr7Cuvq4Wb8rvv8vgHT1SHRkszKpor4LaRPQfxMsl1m5Ny_8XBzWeEqg2jGUl8DVAKr7fW5IJKkpdMOuig==",
+          "title": "prnewswire.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGJ7Z1UNrld7ZYxsLz-UZhJhPsMfKVTW3wRZ_YhmsURwN8UGEhMSkN5HqmrE3qF3tvB85WWDZMpMbSzSQ0q__339RBCsXX9j0_SGKcEMHLdyp7wGECOCGR0K4VxORE8igr013zT5fM3aDhSFsDyvMgS1XbN86gfaKOIEUAy2MiwaVNW",
+          "title": "huntscanlon.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGjCL0l88UuGY80GgVBkuUQtBWC5OOLQB2N0uUNC0l-gO8o9GeJMQqYtcbprYhm0QUTGo-gdO-ClDjspSOaYoD30Mn1R-2hN-u5aMhLzA1bRN5ZR_1SnYpKXEYZcx_oNCBxOfg0aTYW3ZRUQ3uohPsecROezuGzJ-8YFUi9Cei7WH8qIK2_YUDetW8xNta2CyKcG6NNAdrFIcptf5x7cd9CepS4yn9vZ5kY61X9FZ6zmMnhol46DcJcumdEB2dE9-AWA5rO2iILktwLKG6zT-EygAudCekXrA==",
+          "title": "ey.com"
+        }
+      ]
+    }
+  },
+  "costUsd": 0.02089425,
+  "tokens": {
+    "inTok": 8364,
+    "outTok": 3899
+  },
+  "ms": 35503
+}

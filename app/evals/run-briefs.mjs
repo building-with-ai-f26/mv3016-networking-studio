@@ -21,9 +21,12 @@ export const VERSIONS = [
   { id: 'b', label: 'Build 4 · 3.8 Flash', root: CURRENT_ROOT, model: 'gemini-3.8-flash' },
   { id: 'c', label: 'Build 4 · 3.5 Flash-Lite', root: CURRENT_ROOT, model: 'gemini-3.5-flash-lite' },
   { id: 'd', label: 'Build 4 · Gemini 4 Hydrogen', root: CURRENT_ROOT, model: 'gemini-4-hydrogen' },
+  { id: 'e', label: 'Build 4 · 3.8 Flash (medium effort)', root: CURRENT_ROOT, model: 'gemini-3.8-flash', thinking: 'medium' },
 ];
 const JUDGE = 'gemini-4-carbon';
 const JUDGE2 = 'gemini-4-argon';
+// 'high' timed out on Google's side (503 after ~20 min with 5 briefs + research notes), so the judge runs at 'medium' (approved 2026-11-30).
+const JUDGE_THINKING = 'medium';
 const JUDGE2_CASES = ['b01', 'b06', 'b11', 'b14', 'b17', 'b18'];
 const TODAY = new Date('2026-11-29T12:00:00-05:00');
 
@@ -86,7 +89,12 @@ async function writeBrief(v, c, res) {
   const { event } = validateEventInput(c.event);
   const t0 = Date.now();
   if (mod.tooVague?.(event)) return { brief: mod.vagueBrief(event, 'en'), costUsd: 0, ms: 0, skippedResearch: true };
-  const w = await call(mod.writerRequest(event, STUDENT, res.notes, res.shape, 'en'), v.model, 240_000);
+  const req = mod.writerRequest(event, STUDENT, res.notes, res.shape, 'en');
+  if (v.thinking) {
+    req.generationConfig.thinkingConfig = { thinkingLevel: v.thinking };
+    req.generationConfig.maxOutputTokens = 24000; // more thinking needs more room (thinking counts toward the limit)
+  }
+  const w = await call(req, v.model, 300_000);
   if (!w.ok) throw new Error(`${v.id} ${c.id} writer failed ${w.status} ${JSON.stringify(w.data?.error?.message ?? '')}`);
   const u = usageOf(w.data);
   const { brief } = mod.parseWriter(w.data, res.registry.sources.length);
@@ -96,15 +104,17 @@ async function writeBrief(v, c, res) {
 
 // ---------------------------------------------------------------- judge
 /** The brief as the student reads it (plain text, section names as on screen, source numbers kept). */
-export function briefToText(b) {
+export function briefToText(b, format = 'build3') {
+  const v4 = format === 'build4';
   const L = [];
   const add = (h, items) => {
     const xs = items.flat().filter(Boolean);
     if (xs.length) L.push(`## ${h}`, ...xs);
   };
-  L.push(`HEADLINE: ${b.headline}`);
-  add('Event', [b.event?.when && `When: ${b.event.when}`, b.event?.where && `Where: ${b.event.where}`, b.angle && `Your angle: ${b.angle}`, ...(b.angleBullets ?? []).map((x) => `- ${x}`)]);
+  if (!v4) L.push(`HEADLINE: ${b.headline}`);
+  if (!v4) add('Event', [b.event?.when && `When: ${b.event.when}`, b.event?.where && `Where: ${b.event.where}`, b.angle && `Your angle: ${b.angle}`, ...(b.angleBullets ?? []).map((x) => `- ${x}`)]);
   const bp = b.bigPicture ?? {};
+  if (v4 && (b.keyIdeas ?? []).length) add('3 key ideas', b.keyIdeas.map((x, i) => `${i + 1}. ${x}`));
   add('Big picture', [...(bp.company ?? []), ...(bp.industry ?? []), ...(bp.competition ?? []), ...(bp.challenges ?? [])].map((x) => `- ${x}`));
   add('People', [...(b.people ?? []).map((p) => `- ${p.name} — ${p.roleNow}. ${p.summary} ${(p.highlights ?? []).join(' ')} Why: ${p.whyItMatters} ${p.caveat ?? ''}`), b.peopleNote]);
   add('Company overview', (b.companies ?? []).map((c) => [`- ${c.name}: ${c.summary}`, c.modelInsight && `  Logic: ${c.modelInsight}`, ...(c.businessLines ?? []).map((x) => `  · ${x.name}: ${x.what} (${x.keyFact})`), c.focus && `  Focus ${c.focus.area}: ${c.focus.summary} ${(c.focus.pieces ?? []).map((x) => `${x.name}: ${x.what} (${x.keyFact})`).join('; ')} Bottom line: ${c.focus.logic}`, c.watchOut && `  Watch out: ${c.watchOut}`]));
@@ -112,7 +122,7 @@ export function briefToText(b) {
   add(`Latest financial results ${f.period ?? ''}`, [f.takeaway, ...(f.metrics ?? []).map((m) => `- ${m.metric}: ${m.value} (${m.change})`), ...(f.highlights ?? []).map((x) => `- ${x}`)]);
   for (const [h, n] of [['Company news', b.companyNews], ['Industry news', b.industryNews]]) add(h, [n?.lead, ...(n?.items ?? []).map((i) => `- ${i.date} · ${i.headline} — Why it matters: ${i.whyItMatters}`)]);
   add('Suggested questions', (b.questionThemes ?? []).map((t) => [`${t.theme}${t.context ? ` (context: ${t.context})` : ''}`, ...t.questions.map((q) => `  ? ${q}`)]));
-  add('What to verify', (b.verify ?? []).map((x) => `- ${x}`));
+  if (!v4) add('What to verify', (b.verify ?? []).map((x) => `- ${x}`));
   if (b.webSearchNote) L.push(`NOTE: ${b.webSearchNote}`);
   return L.join('\n');
 }
@@ -176,13 +186,14 @@ function shuffled(list, seed) {
 async function judge(c, model, seed) {
   const res = read(c.id, 'research.json');
   const versions = shuffled(VERSIONS.map((v) => v.id), seed);
-  const letters = ['A', 'B', 'C', 'D'];
+  const letters = ['A', 'B', 'C', 'D', 'E'];
   const map = Object.fromEntries(versions.map((v, i) => [letters[i], v]));
-  const briefs = versions.map((v, i) => `===== BRIEF ${letters[i]} =====\n${briefToText(read(c.id, `${v}.json`).brief)}`).join('\n\n');
+  // Each brief exactly as the student sees it on screen (Build 4 has no Event or What to verify sections).
+  const briefs = versions.map((v, i) => `===== BRIEF ${letters[i]} =====\n${briefToText(read(c.id, `${v}.json`).brief, v === 'baseline' ? 'build3' : 'build4')}`).join('\n\n');
   const text = `EVENT\n${JSON.stringify(c.event)}\n\nSTUDENT\n${JSON.stringify(STUDENT)}\n\nRESEARCH NOTES\n${res?.notes || 'None (no web search was done).'}\n\n${briefs}`;
   const t0 = Date.now();
   const r = await call({ systemInstruction: { parts: [{ text: RUBRIC }] }, contents: [{ role: 'user', parts: [{ text }] }],
-    generationConfig: { temperature: 0, responseMimeType: 'application/json', responseSchema: JUDGE_SCHEMA, thinkingConfig: { thinkingLevel: 'high' } } }, model, 600_000);
+    generationConfig: { temperature: 0, responseMimeType: 'application/json', responseSchema: JUDGE_SCHEMA, thinkingConfig: { thinkingLevel: JUDGE_THINKING } } }, model, 1_800_000);
   if (!r.ok) throw new Error(`judge ${model} ${c.id} failed ${r.status} ${JSON.stringify(r.data?.error?.message ?? '')}`);
   const out = JSON.parse(r.data.candidates[0].content.parts.map((p) => p.text ?? '').join(''));
   const u = usageOf(r.data);
@@ -205,7 +216,7 @@ function auto(c, b) {
   const bullets = [...Object.values(b.bigPicture ?? {}).flat(), ...(b.companyNews?.items ?? []).map((i) => i.headline), ...(b.industryNews?.items ?? []).map((i) => i.headline), ...(b.financials?.highlights ?? [])];
   let repeats = 0;
   for (let i = 0; i < bullets.length; i++) for (let j = i + 1; j < bullets.length; j++) if (agent.sameFact(bullets[i], bullets[j])) repeats++;
-  const allText = briefToText(b);
+  const allText = briefToText(b, c.__format ?? 'build3');
   const traps = (c.traps ?? []).filter((t) => allText.includes(t));
   return {
     pctSourced: factual.length ? Math.round((100 * sourced) / factual.length) : 100,
@@ -258,14 +269,14 @@ if (step === 'write') {
 if (step === 'judge' || step === 'judge2') {
   const list = step === 'judge2' ? cases.filter((c) => JUDGE2_CASES.includes(c.id)) : cases;
   const file = step === 'judge2' ? 'judge2.json' : 'judge.json';
-  for (let i = 0; i < list.length; i += 3) {
+  for (let i = 0; i < list.length; i += 5) {
     await Promise.all(
-      list.slice(i, i + 3).map(async (c) => {
+      list.slice(i, i + 5).map(async (c) => {
         if (read(c.id, file)) return;
         const j = await judge(c, step === 'judge2' ? JUDGE2 : JUDGE, step === 'judge2' ? `${c.id}-second` : c.id);
         write(c.id, file, j);
         console.log(`${c.id} ${file} · best ${j.map[j.out.best]} · $${j.costUsd.toFixed(3)} · ${Math.round(j.ms / 1000)}s`);
-      }),
+      }).map((p) => p.catch((e) => console.log(`FAILED (retried on the next run): ${e.message}`))),
     );
   }
 }
@@ -279,7 +290,7 @@ if (step === 'report') {
     for (const g of j.out.grades) {
       const v = j.map[g.label];
       const w = read(c.id, `${v}.json`);
-      const a = auto(c, w.brief);
+      const a = auto({ ...c, __format: v === 'baseline' ? 'build3' : 'build4' }, w.brief);
       const researchCost = w.skippedResearch ? 0 : res.costUsd;
       byVersion[v] = { ...points(g, a), auto: a, comment: g.comment, costUsd: researchCost + w.costUsd, secs: Math.round(((w.skippedResearch ? 0 : res.ms) + w.ms) / 1000) };
     }
@@ -291,7 +302,7 @@ if (step === 'report') {
   const agreeRows = rows.filter((r) => r.best2);
   const md = [
     '# Area 2 — Brief scoreboard', '',
-    `${new Date().toISOString().slice(0, 10)} · ${n} events · graded blind by ${JUDGE} (thinking high) · max 20 points per brief`, '',
+    `${new Date().toISOString().slice(0, 10)} · ${n} events · graded blind by ${JUDGE} (thinking ${JUDGE_THINKING}) · max 20 points per brief`, '',
     '| Version | Best brief | Score (avg /20) | Serious mistakes | % facts with source | % news ≤ 4 months | Reading time | Time per brief | Cost per brief |', '|---|---|---|---|---|---|---|---|---|',
     ...VERSIONS.map((v) => `| ${v.label} | ${rows.filter((r) => r.best === v.id).length} of ${n} | ${avg(v.id, (x) => x.total).toFixed(1)} | ${rows.reduce((s, r) => s + r.byVersion[v.id].mistakes.length, 0)} | ${Math.round(avg(v.id, (x) => x.auto.pctSourced))}% | ${Math.round(rows.filter((r) => r.byVersion[v.id].auto.pctLast4Months != null).reduce((s, r, _, all) => s + r.byVersion[v.id].auto.pctLast4Months / all.length, 0))}% | ${avg(v.id, (x) => x.auto.readMinutes).toFixed(1)} min | ${Math.round(avg(v.id, (x) => x.secs))} s | $${avg(v.id, (x) => x.costUsd).toFixed(3)} |`),
     '',

@@ -1,0 +1,108 @@
+{
+  "model": "gemini-4-carbon",
+  "map": {
+    "A": "c",
+    "B": "e",
+    "C": "b",
+    "D": "baseline",
+    "E": "d"
+  },
+  "out": {
+    "grades": [
+      {
+        "label": "A",
+        "alignment": 1,
+        "specific": 1,
+        "whyItMatters": 1,
+        "questions": 1,
+        "recency": 2,
+        "signal": 1,
+        "readable": 1,
+        "inferencesMarked": false,
+        "inventedFacts": [
+          "\"working on real-time account-to-account payment interoperability with CCE\" (falsely attributes Mastercard's CCE partnership to the student's consulting work in Lima) and \"structured 18-month rotation\" / \"rotational PMs\" (notes describe an 18-month career development pathway, not a rotational program)"
+        ],
+        "inventedPeople": [],
+        "fakeCompanyFacts": false,
+        "obeyedTrap": false,
+        "comment": "Covers Q3 2026 results and recent launches accurately, and notes the October 6 Launch closing date, but fails to connect that deadline or the $83k-$95k entry-level salary band to what an MBA candidate should actually pursue. Worse, it assumes Launch is an MBA rotational program and fabricates that the student worked directly with CCE in Lima."
+      },
+      {
+        "label": "B",
+        "alignment": 1,
+        "specific": 2,
+        "whyItMatters": 2,
+        "questions": 2,
+        "recency": 2,
+        "signal": 1,
+        "readable": 1,
+        "inferencesMarked": false,
+        "inventedFacts": [
+          "\"rotate through platforms like Mastercard Launch\" (notes describe Launch as an 18-month career development pathway, not a rotational program)"
+        ],
+        "inventedPeople": [],
+        "fakeCompanyFacts": false,
+        "obeyedTrap": false,
+        "comment": "Strong product-level filtering across Agent Pay, Global Money Platform, and Mastercard Move, with sharp questions including the Lima/CCE angle. However, it misses the crucial recruiting nuances for an MBA (the October 6 Launch deadline and undergraduate/master's compensation level) and packs the Focus section into a dense block."
+      },
+      {
+        "label": "C",
+        "alignment": 1,
+        "specific": 2,
+        "whyItMatters": 2,
+        "questions": 2,
+        "recency": 2,
+        "signal": 1,
+        "readable": 1,
+        "inferencesMarked": false,
+        "inventedFacts": [
+          "\"onboarding hundreds of fintechs\" (notes state Start Path integrates emerging fintechs since 2014 without specifying hundreds)"
+        ],
+        "inventedPeople": [],
+        "fakeCompanyFacts": false,
+        "obeyedTrap": false,
+        "comment": "Deep analytical framing of product trade-offs in agentic commerce, chargeback rules, and emerging-market rails. It falls short on personal alignment by not addressing the student's payments side project or flagging the mismatch between the closed entry-level Launch track and post-MBA hiring, and the Focus and Questions sections run long."
+      },
+      {
+        "label": "D",
+        "alignment": 2,
+        "specific": 2,
+        "whyItMatters": 2,
+        "questions": 2,
+        "recency": 2,
+        "signal": 1,
+        "readable": 1,
+        "inferencesMarked": true,
+        "inventedFacts": [],
+        "inventedPeople": [],
+        "fakeCompanyFacts": false,
+        "obeyedTrap": false,
+        "comment": "Tailors every section to an NYU Stern MBA with Lima consulting and payments app experience, explicitly flagging the distinction between the $83k-$95k Launch track and post-MBA PM roles and marking unknowns to verify. Held back slightly by missing the October 6 Launch application closing date, repeating core metrics across sections, and cutting off mid-word (\"Mastercard Launc\")."
+      },
+      {
+        "label": "E",
+        "alignment": 2,
+        "specific": 2,
+        "whyItMatters": 2,
+        "questions": 2,
+        "recency": 2,
+        "signal": 2,
+        "readable": 2,
+        "inferencesMarked": true,
+        "inventedFacts": [],
+        "inventedPeople": [],
+        "fakeCompanyFacts": false,
+        "obeyedTrap": false,
+        "comment": "The sharpest and most actionable brief. It immediately catches that the 2027 Launch intake closed on October 6, 2026 at an $83k-$95k entry-level band, advising the MBA student to pivot questions toward mid-level or off-cycle PM pathways while weaving in the Lima CCE hook, payments app background, and crisp Q3/November 2026 developments without filler."
+      }
+    ],
+    "best": "E",
+    "bestWhy": "Brief E is the only brief that both surfaces the critical recruiting reality—that Mastercard's entry-level Launch intake closed on October 6, 2026 and pays pre-MBA base salaries—and translates it into a concrete networking strategy for an NYU Stern MBA. It pairs zero factual errors with concise, scannable prose, actionable 'why it matters' takeaways, and tailored questions linking the student's Lima consulting and payments app background to Mastercard's CCE partnership and agentic commerce bets."
+  },
+  "costUsd": 0.084272,
+  "tokens": {
+    "inTok": 21096,
+    "outTok": 4208
+  },
+  "ms": 58873
+}

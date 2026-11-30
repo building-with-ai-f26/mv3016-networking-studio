@@ -1,0 +1,636 @@
+{
+  "brief": {
+    "version": 3,
+    "headline": "This alumni breakfast gives you a direct line to Goldman Sachs leaders to discuss strategies in Global Banking & Markets and Asset & Wealth Management.",
+    "event": {
+      "title": "Alumni Breakfast with Goldman Sachs",
+      "when": "Thursday, December 3, 2026, 6:00 PM",
+      "where": "Not specified",
+      "format": "Networking event",
+      "topic": "Asset & Wealth Management, Global Banking & Markets"
+    },
+    "angle": "Leverage your background in consulting in Lima and fintech product development to position yourself for Strategy and Product Manager roles, focusing on Goldman Sachs' digital initiatives in transaction banking and payment infrastructure across Latin America.",
+    "angleBullets": [],
+    "keyIdeas": [
+      "Goldman Sachs reported Q3 2026 net revenues of $18.68 billion, up 23% year-over-year [49].",
+      "Global Banking & Markets generated $41.72 billion in the first nine months of 2026 [3].",
+      "Total assets under supervision reached a record $4.10 trillion in Q3 2026 [4]."
+    ],
+    "bigPicture": {
+      "company": [
+        "Goldman Sachs is successfully pivoting its capital allocation away from consumer lending and toward institutional wholesale and wealth management [3].",
+        "The firm completed the acquisition of Industry Ventures for up to $965 million to expand its alternative asset management platform [7][8].",
+        "Headcount discipline is being maintained to target a sub-65% efficiency ratio [11]."
+      ],
+      "industry": [
+        "Total applications to full-time U.S. MBA programs dropped 27% in the 2026 application cycle [89]."
+      ],
+      "competition": [
+        "Morgan Stanley reported record Q3 2026 Wealth Management net revenue of $9.07 billion and $10.5 trillion in total client assets [91].",
+        "JPMorgan Chase booked $3.0 billion in Q3 2026 investment banking fees and record equity trading revenue [94].",
+        "UBS reported Q3 2026 Global Wealth Management net new assets of $55.1 billion [100]."
+      ],
+      "challenges": [
+        "How will Goldman Sachs sustain its trading volatility and investment banking pipelines amid macroeconomic cyclicality [36]?",
+        "Can the firm defend its wealth management inflows against aggressive competition from Morgan Stanley and UBS [91][100]?"
+      ]
+    },
+    "people": [],
+    "peopleNote": "The event description does not name specific individuals; the brief focuses on Goldman Sachs, its business divisions, and recent performance.",
+    "companies": [
+      {
+        "name": "Goldman Sachs",
+        "summary": "The Goldman Sachs Group, Inc. is a global investment banking, securities, and investment management firm founded in 1869 and headquartered in New York City [1][2].",
+        "businessLines": [
+          {
+            "name": "Global Banking & Markets",
+            "what": "Generates revenue from financial advisory, underwriting, and market making across equities and FICC [3].",
+            "keyFact": "$41.72 billion in net revenues in the first nine months of 2026 [3]"
+          },
+          {
+            "name": "Asset & Wealth Management",
+            "what": "Generates management, incentive, and wealth advisory fees across public and alternative asset classes [3].",
+            "keyFact": "$13.73 billion in net revenues in the first nine months of 2026 [3]"
+          },
+          {
+            "name": "Platform Solutions",
+            "what": "Provides corporate cash management and legacy transaction banking and credit solutions [3].",
+            "keyFact": "$802 million in net revenues in the first nine months of 2026 [3]"
+          }
+        ],
+        "focus": {
+          "area": "Global Banking & Markets and Asset & Wealth Management",
+          "summary": "These divisions form the core revenue engines of Goldman Sachs, driving record investment banking advisory fees and managing over $4.10 trillion in assets under supervision [3][4].",
+          "pieces": [
+            {
+              "name": "Financial Advisory",
+              "what": "M&A advisory and restructurings executed by investment banking teams [3].",
+              "keyFact": "Record quarterly advisory fee revenue of $1.65 billion in Q3 2026 [24]"
+            },
+            {
+              "name": "Marquee",
+              "what": "Proprietary end-to-end workflow layer for institutional trading clients [31].",
+              "keyFact": "Named 'The World's Best Integrated Trading Platform for 2026' by Euromoney [33]"
+            },
+            {
+              "name": "Alternative Asset Management",
+              "what": "Private equity, credit, and real estate asset management [3].",
+              "keyFact": "Alternative fundraising reached an annual record $115 billion in 2025 [39]"
+            }
+          ],
+          "logic": "The divisions make money via transaction advisory percentages, underwriting fees, trading spreads, and ongoing management fees on assets under supervision, trading off macro-cyclicality for scale economies."
+        },
+        "modelInsight": "Goldman Sachs generates high-margin revenues through institutional advisory fees and trading while scaling recurring management fees in wealth and asset management, supported by strict headcount discipline and technology integration.",
+        "watchOut": "The parent entity is The Goldman Sachs Group, Inc. (NYSE: GS), distinct from Goldman Sachs Bank USA or standalone entities like Goldman Sachs BDC, Inc. [6]"
+      }
+    ],
+    "financials": {
+      "company": "Goldman Sachs",
+      "period": "Q3 2026 (Jul–Sep), published Oct 13, 2026",
+      "takeaway": "Goldman Sachs reported strong Q3 2026 financial results with a 23% increase in net revenue and a 39% surge in diluted EPS, driven by robust performance in Global Banking & Markets [49].",
+      "metrics": [
+        {
+          "metric": "Net Revenue",
+          "value": "$18.68 billion",
+          "change": "+23% YoY"
+        },
+        {
+          "metric": "Operating Expenses",
+          "value": "$11.31 billion",
+          "change": "+20% YoY"
+        },
+        {
+          "metric": "Net Income",
+          "value": "$5.29 billion",
+          "change": "+29% YoY"
+        },
+        {
+          "metric": "Diluted EPS",
+          "value": "$17.01",
+          "change": "+39% YoY"
+        }
+      ],
+      "highlights": [
+        "Global Banking & Markets net revenues reached $13.46 billion, up 32% year-over-year [49].",
+        "Asset & Wealth Management generated $5.05 billion in revenue, up 14% year-over-year [49].",
+        "Total assets under supervision reached a record $4.10 trillion [49]."
+      ]
+    },
+    "companyNews": {
+      "lead": "Goldman Sachs expanded its alternative asset management capabilities and reported strong Q3 earnings while navigating targeted efficiency programs.",
+      "items": [
+        {
+          "date": "November 5, 2026",
+          "headline": "Goldman Sachs announced its biennial Partner Class of 2026, promoting 109 professionals.",
+          "whyItMatters": "Global Banking & Markets secured 60 partner seats and Asset & Wealth Management secured 33 seats, reflecting strategic priorities."
+        },
+        {
+          "date": "November 3, 2026",
+          "headline": "Shareholders approved the transaction terms for GSAM to acquire NEOS Investments LLC.",
+          "whyItMatters": "It boosts GSAM into a top-8 active ETF provider with $80B in active ETFs."
+        },
+        {
+          "date": "October 22, 2026",
+          "headline": "Goldman Sachs launched the Small Business AI Institute in partnership with major tech firms.",
+          "whyItMatters": "It expands commercial reach and proprietary SME analytics."
+        },
+        {
+          "date": "October 13, 2026",
+          "headline": "Goldman Sachs reported Q3 2026 net revenues of $18.68B and diluted EPS of $17.01.",
+          "whyItMatters": "It demonstrates the strong rebound in Global Banking & Markets and Asset & Wealth Management."
+        },
+        {
+          "date": "August 18, 2026",
+          "headline": "Goldman Sachs announced an agreement to acquire LCN Capital Partners for up to $410M.",
+          "whyItMatters": "It expands the private real estate franchise by roughly $3B in assets under supervision."
+        }
+      ]
+    },
+    "industryNews": {
+      "lead": "The global investment banking and asset management industry is consolidating around top-tier advisors while rapidly adopting generative AI workflows and private credit strategies.",
+      "items": [
+        {
+          "date": "November 17, 2026",
+          "headline": "Financial institutions' M&A and corporate transactions rebounded sharply, climbing 43% to $660 billion (McKinsey & Company).",
+          "whyItMatters": "Incumbents are pivoting to precision with speed and rationalizing low-margin lines."
+        },
+        {
+          "date": "October 22, 2026",
+          "headline": "Global private credit assets under management reached $4.1 trillion at the end of 2025, expanding by 17% (Alternative Credit Council / AIMA).",
+          "whyItMatters": "Traditional investment bank loan desks must partner with alternative managers to compete on large buyouts."
+        },
+        {
+          "date": "August 12, 2026",
+          "headline": "Global M&A deal value surged 36% year-on-year to $3.19 trillion through the first seven months of 2026 (LSEG Deals Intelligence).",
+          "whyItMatters": "Advisory fees are concentrating heavily among top-tier global advisors like Goldman Sachs."
+        },
+        {
+          "date": "June 30, 2026",
+          "headline": "Adoption of generative AI and agentic workflow tooling reached critical operational stages across global banking, with IT spending forecast to reach $2.59 trillion globally (Gartner).",
+          "whyItMatters": "Investment banks are unbundling junior analyst workflows and changing staffing pyramids."
+        },
+        {
+          "date": "March 19, 2026",
+          "headline": "U.S. federal banking regulators officially re-proposed the Basel III Endgame rules, projecting net reductions in CET1 requirements (Federal Reserve / FDIC / OCC).",
+          "whyItMatters": "It frees balance sheet capacity for G-SIBs to compete directly against private credit."
+        }
+      ]
+    },
+    "questionThemes": [
+      {
+        "theme": "Business Strategy and Growth in AWM and GBM",
+        "context": "Goldman Sachs recently reported record assets under supervision of $4.10 trillion in Q3 2026 and robust net revenues in Global Banking & Markets, even as competition in private credit and wealth management intensifies [3][4][91].",
+        "questions": [
+          "With Global Banking & Markets generating $41.72 billion in the first nine months of 2026, how is the division balancing cyclical trading volatility with recurring financing revenues?",
+          "Given the rapid growth of private credit and alternatives, how does Asset & Wealth Management differentiate its fundraising strategy against specialized non-bank alternative managers?"
+        ]
+      },
+      {
+        "theme": "Technology and AI Integration",
+        "context": "Goldman Sachs relies heavily on proprietary platforms like Marquee and is actively scaling generative AI initiatives across institutional workflows and transaction banking [31][34].",
+        "questions": [
+          "How are platforms like Marquee integrating generative AI capabilities into institutional client workflows without compromising data security?",
+          "Given your experience with digital payments and fintech infrastructure in Latin America, how does Transaction Banking approach cross-border clearing automation to support regional growth?"
+        ]
+      },
+      {
+        "theme": "Talent and MBA Recruiting",
+        "context": "The primary post-graduate entry route into Goldman Sachs is the New Associate Program, where associates own financial modeling, valuation, and transaction structuring [13][16].",
+        "questions": [
+          "How has the integration of generative AI tooling and agentic workflows shifted the day-to-day responsibilities and expectations for incoming MBA associates?",
+          "What key competencies do senior leaders look for when evaluating MBA candidates for Associate roles across Global Banking & Markets and Asset & Wealth Management?"
+        ]
+      }
+    ],
+    "verify": [
+      "Confirm the exact list of Goldman Sachs alumni attending the breakfast.",
+      "Verify the specific divisions represented by the alumni at the event."
+    ],
+    "web": {
+      "sources": [
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGFV01x5A70mF12q-3E8F81HtJvbBJ3e5USjSW6ub5u21gAWA9H2the7CksD0URU4dO36-veyM27iN6oEn5zD8weN68vVvtB9e-pz2dCCJjW1uITja8J93nN97zT9E-4QS7bfyJtDGSGplcOHI5BFqCrSpl5RYlIA3hVQ6D9ypv5FKBmvElpww=",
+          "title": "goldmansachs.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGwuZ6AXVyGWVK351iR0pn1XVAHi5neZsnkmreuJsribI-slryinKZfW0jwCmFjxl_yc2nVqBJ6UA-7aUxPBVVe8aWwOeHuK4Qi_RRsKN5E8lk6K3zguKZx-B5QsZIv9I3ou37LpXIeUy6zM1iO8eC8z_A9hlp35kOQX4p5PfybObtqK4m37Oj-8fGYYx9gC_hFDBoy7h95-WBDP2H7uMB3UBClbrZJc5SCARs5oON2WxBPEOe_PmS6o6hKA2LwytbZ5N0uBWNeKA==",
+          "title": "wallstreetfriends.org"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQExVAeoM5p3DfzB_GkvYTfvG33II3u7XendkyF8YK_oEVpAjQKekarA_RubSsGuk8rwKi3m6nNC9n99J6byGDlJUReF-4k6Q5wlx0oFfVclBjW4v8QiK272n8pfBBOy0nYJRYA0a95RHlODzHcMmpcjQZ7IwZLx9i-zkk6mGbJM0iqj7ARwMEDQ0ekRCXFOS2gOZhKFPNPK6ZR_wYLdYv6t4Hk=",
+          "title": "goldmansachs.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHP52gjlKcPtOsz3u7mMFT7gQ22LjaLtec0RXgtXhiqn8OJXCqfVt8V6aiqPFoC0DbPu3sB-w5xWhzSpIdKcTZVdT9JQTqufHQJwTyOWa9NtXy5_YbCX8nVXGav8LDZDi248zRDq4YcAJUoTBU9fN_yxRiuq1UqubCABvjwBFAccRy-hlF-L-SNgAawSJHSijTP9fo=",
+          "title": "sec.gov"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHeyjlzIbpUTOd_CMdhZmKZQcmuWv2y0TM8cy6PHyIePQtN2s-JHLWrbTbPlWRhPpI7DwWhDWzvlKPVV5xs7ceBns4w0coeM-h0RrJmDAP0Iy9fW37ZsrO81TxrIM-0H_6X",
+          "title": "youtube.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGmh7dkkJHYVrLGV-eLIeGUr1SQIAb9SRy7SeRGL53XOoHYdBinXcaDQ8yrH6CaiRPIngEj-9oejW9NP8QYGuaFTaEjMDQw_I6wwlWjNgvVDo5OywtjZHpB41koCgedoC2InBVMfRM2Em-9FLln1cqLPdciEfHQd5czWJhU8WskFG3GXuPj_Zp04Jw9TMEi_6ZL",
+          "title": "sec.gov"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE5rOZuMoiiChSRW2uilp3_01twTc56v2RyxV-KEQlbhSI16pKytnHIX_M05ux7AWzqdil7mBbKiOhodksEYp9m-uz9KPpU81pnvo_DyKKDiRr9ApjH855exRTKBJw3kRAi9S1sGXtxnai21yJu_TZ-sHW_K0tMmaV0kWADWLftt_9NqK1Sgm1L3HGOwHTDL2Dhmb7z5IrZ6M21cm700SYeDUh0z5Arx2Q=",
+          "title": "goldmansachs.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEORErqXo_HShzH31xkAwXvhEBFBGD3xbjDj7ZikXKfPrigqKxK09oy46DEFIlF20VtcQlEmUrDiL0NLMO1DkY-eDen0kTQcNh39fw7488bI7OJeEnjXGsrPsOtWhqU93w5BeooVivTzkKZwZc6PBhIycRGzZczkCd-7bdSQTTSdcK_VXc-a3oCBR5wD3LURm_xZAH-",
+          "title": "dealroom.co"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEJYIi9pqxnsegVn1GBVdNY9Zh3JX_nD_P3sXkxxcoli6JtIFfovQan_mNVVPbxcCVwMq2Y6tyE97lB6_7gIqLGypBW8oW_BF6seR4aIs1RczqdjyrEvndDuTxLQ6bteeiJOY3CYC-NTqNfparXzc0a5vZZpH1HtwWB_JEfzIrf_-JG9a1b",
+          "title": "libertify.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFFfEHoYxp6qalA47kjjeGJ2bwDjBIKFAq9yhEmKvQLeN-pXT8_MRtMgl3hwnCitPR6eVzkVaUth-xPNDxPzS07DLzOGsHRcXSxXAGKkk-2yDJ1baA7SmMsbioXVnakJEOXUiML_x422io3KSNFkim7kG2ktBCwrnGc217PbR2-i72EHj1rRNajz-k5YEk8N1Qw02coLxTt9EHD0U65327p8No=",
+          "title": "goldmansachs.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG60Wm22TAM-AUSj2enkdDpHuBlU_vAENe4CeL4czEiBcoV1REVnPF2lweTQxglA3-POUIvCSedPB-nqACHMf97Bupgp_BJPKfkAYRts5XbOpgPVWj4MbIFGaf6JkXeprTFPAJj6OydVqab1oXCMj-HRrBwD9nFC2Axge2V1vWVjwRgSITpK4jPuqLfBq61cvo_MqeClxiFdIZVjaSqS6lU7svdUMO5GLlT2oKCwiCIb1UyRdJ1AWNdmbYFjyA=",
+          "title": "goldmansachs.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFPVQ9As-pbF7nJca7WSbPTqpjyTdatCus-SRIu6zHTGXRlXtJaguWuCquovdc86O1yvrool6PT53xWDnd5uGEnrvaHX4YH1_By7zV57gLGpBae2YwJqz_Qwgj5tja6iBGl3R7dsXSY0AqaUHcSo3tp82ir3YW12_PS8TfOyxL66VOqjqhWPLU=",
+          "title": "privatebankerinternational.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEF_Z-7Y0nzj6menNv6m2pCrop4-lvJ0EJKf5_lbLWJqGETALfFg_ocC1AkeaHmdTaK3smPdXTHt6qxhOreriz3xQx6hKK5ThtjJaKT2dyvn__4UA8odpAWYlgctaiz4g7VchjtrRV0p-bYORc63tXPymubhcnQB7_S-EiFYEhNIaM-azdyX5VTp5Tz4LWt034ZJFfq5onStSXQ",
+          "title": "goldmansachs.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFZpxd7eiz4xlYHgoIVW_DXCMFpiNS2NcuWyVs5Cvh0OTddoYnckO19p-H8l4oUiyCcD71MozIfMx8DzYHOtOeIfRz_kRC0q0sJLkTuKcL8ND_DMyE_w7VXlMKwy9TdMbzN2Bt6o6E=",
+          "title": "goldmansachs.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFao9CnfM_9GI5I9HaZlys9n6LvCfFuZ7Hqk5E5MUxvh1AwUwxReDMkJpUvfbF46Ww1IxumfAfEZhQwkPqlAaQofcgZJbDFpciF6s2YNcunJHHQjuVnKapxLL8XAzjjBaOWJ_Njsep3Tr0g86pkaunqpU7objI8rKHXlcBZGXA5qTKg-NNqrlggHarVSUihdpaYYwabzd2-RCKZTcI_",
+          "title": "goldmansachs.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFIf1Di1EbRsDDH4LiFNybHrfr9nizwh0mKCUCUKhKiU3TR5zVJJbqoMUTUoCMTrSstd_fJddheInI1dS1s1wpkfprHyRM2w6n1779jgIpIx-kcXu2mUUrjvcP8GUpNsoM-95yY7x3mVFoWn95L0lYBYgCFnlKe0d2IYHXNZsCYvARm6BAsaZE9RmAGGDFcjyiujvSf",
+          "title": "simplify.jobs"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFPbw96mdxOqUEeqeT-dO44rrQ7om29BF6BOxpEmuJ9B6XL-6YvwmF1-3BDRaUgUEw0_uPwf9Iqvb99zSMFOpnwxXSud3NI_ow8KUsFDXkoMCp6FOHYykM=",
+          "title": "gs.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQECqvVZWTuZcwLUyBwWOX2y8PdKnmsn7PVKw4rG1zclnwctqc1VQ1HcgIJH7_YVrAq3R76VjQas_nIiCmuvoJxPZxQ-T2J6Fz-eEz73WDLcbOy6A-w8v42sr0uBEtY9lgrD7N6ppu3qtnKfsIer9O4DQKbLdYvwFUIWk3rA8xcjmALcELtbO4ZhOb_5HhrK9DaTifqMXQWdm7PL",
+          "title": "tickeron.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGolg0YvXAxhxnG1UvDCsXFSfVhFCVbBSUh7CRr5S4xjDSwNYDG_K6mzMJ62fiL5cox2DvXY1ZP87v5DDcK-t_ql_6Tx6zY5Gs4JEE9HyihmqXB0P190mbkDr6EpY9a47I5UiXCeDfaBcSq2hQY8xFHK3bckuFdBgGhumJy7fM6IxfJWzX0levnU33SQr76BvwZwwEhXejr9ltmTw==",
+          "title": "borderless.world"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEd6poTGuwsKvz34VSal_TCEXiSOp_Majsck3GTBioDqumdDnaT4UbPyIDFkCeqrUI79j2Ks19S-79XH3bhpp2tpTmVU7gr6RXeCJp4Y-K2etXPn8jd-N8Ux7CF8HjJRlQfl2Wotb9IkRZnuhI58NnDii2vNU1kSXqZ1lXCw7TqytxaYsxQ0vTXaxUz2BBaSwwPV4KqQZvU0ifvgK26MuiHkVMBYySzB_-dMy341HYJfyQkh1HV1yOGo0k=",
+          "title": "tradingkey.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEsmBJ_LngACWSMno-EOPf44H4F9x9TH5dRxgpvGtLEIQUDsJkYoe9uPplmTzHPm9CizfU3UsGJfaUQsqivanL69utdBaNBs9BDu1pTjfmZ_M3oy7k5u5iZmO6dKGQXrVXpj1XPyMSuS3XQzJx1jpKacgB0M_uMWnpJn3XYdGNCeqV_wPltTCB49FmZZ1s9SDLzkvLVyBM=",
+          "title": "ig.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHoaYDPwsYqmC7loGE_5GVwP9YH1JaQXgYldzgmHbUe48ab0hLCd4z6qvpXJJKM-LTtnmLk4S_MGa9pCacBb40gKf2VhKiKkyatNsi70YI3iDP_bGRDHiYdzqExznnIPHeOF5cBzvgbxB_4KTSieVEpxCK7vkXrVbd-TF1YrW0aIVN1FwiCzejaHkfGg8BWp9UmliGI6_lQ-Glgqj8omYtZOyMFZ946cbOz5tdfpln-n7DeiuVlAZK-JsztbkAbz4I3YGk9uRJngVRj-ryHJHKQ0Q13TqAZR3PM8vqJd3UFCgJk0EKXq2wRFh6eOYfnj5to",
+          "title": "stocktwits.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEnAP8NOaV8gDliLGeBFqXHUwmTIgzqlVXy5utegp3JkkSCl04A0Z7jvBcMVOzlb3KZUuAWjwDu2l361O_tuvQgPeeK8Frovow3TYuBdI5Wgek9s61qgcxll11wyBPRfsjLZGMApwku4Q==",
+          "title": "note.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQExzok-huqZsI1sYV3uJag3q--J2TXrotv7H1rJvRQBmgMvNCqrEh0VdAXSZKfyzu5MY79baNC8ou4dkrmF-8722x0K5UrzNDu1BSDd4I84Ha4Pvc7SZsX0A97jaVgtQAtXvdq7Zs4o4EFKh9CkiEOU9C0PGWsc",
+          "title": "fortune.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH4m6we3_kEWvYtk3R-JJY3MMfATrXL1C8wIz--lltxlEsZLk5DJ56RWgCq2u87cKLm0o8UofvSUBwU2f_yhXZuDq2W0_4--pKetQMVA-N9wR1qrQS1O-Pn4UxLEw8_EOw5m5g7ky-fPjFfXgz33131VlQwcWHi7IUiicjxdgJDnzTUwJW0m09MB9ICZQ==",
+          "title": "goldmansachs.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHsJNRBS3lemQl21b3C0Fe_40gKEjpDBt-36gUVHg_SkJxwRHhgHEDxJ4Q-krTnNQv0p4aNxAfVqC0ugSO7zyLFvH9iYDnhIqoLLIFv7uAracVwqdaOkZr7CD-t8I1A7amfG6v__G5d72IEJstbNCyK0Pn9yNV42wxj-928_mbsmPM7Ip3hIyhykqDy_A==",
+          "title": "goldmansachs.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGNz4scWnXqaZvBhxp95bfS3ECiGT4ZQzrlcNnmj5UnwpMf2WY3ZQplRL04h597Wal-gE0OFpC85CKwLLDM3BfoB1IuKXWo9LbMUAFW8ho9DomnriVhVf6Y3o6dNT3RGkE_Oyq-z5zDKMeHy848xtjyQD9JT3wLlrrC6rmpSsSGYkqUKQffc6Cr_WRaqAQ_TEiL9Pml4dNjiAq2W06lWfMSVRjxyJNxFiQcm9Mb-OWU7dD-vdFptFJ3rhDHocI=",
+          "title": "goldmansachs.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGfjTPZmw0LNf0CGLYKvsETjobZwmJSJrYhXbk2ij2EkQKI24Fncz7r9XMsrHtza7TgH6eDB5kwdHioSUjhFKuZJdWD_8phJQwge4WE_36Ux6pTWj7L5FZAM-Bo2F6QzhrAcgwbY-MG4gaRca6il30JEXdfcC3JFlReijH8HCfaH5f895Dl_TrFqtkq0EQ_dCO9Pe9uxEkrJk2LKdzK6LpAMXU=",
+          "title": "goldmansachs.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG3XVLsrTUGajJC0eMwEvZUbGp3o0494FccbgRflx5_w0Swq08oM3yYK2meZDx4wE4djYmsfiJCiTV5XP90um1N5ZAhG7_xfn9Na6hHs-_wp3__oliv-KPdngQCl9r5WTkukOW_hSaPCcw3LaiRhalv1oQ5TJTVRC-3D0mbXeYwojlkAD2ip99T7aRt1JUFTv3lNe86CytPYtTJhGEv4UPeFNd7IRU9NXZIxlS6Pz9kDzDIq0mmhi5gc48Apgg=",
+          "title": "goldmansachs.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGQ9KCGHPpY3Jza45QiOPn-pAgZXid3be63Pzul7Ewv8722H_-Kdw910bjeivVz-pZeiiahRSTuVNO4qX-WsNj4Coq9nux4nXXEEQt506Aa-McMWsP0QyD0g-8MJfnNqKt3o6TuRJPH0Pc=",
+          "title": "scribd.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGCstSrPDLZb9UmCkvqYzKBDgF6gvOHcxGSigPngNNnSYZdpXHjDOoPBSlsgiaKP-Ci8-Qbc-mYM_OPWYafFq6JoN-_GjTfF4498QWY6h5LRL0ZkFRFRPIXEZqr_MyvjcAdb7Ynaw==",
+          "title": "gs.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGmb-dBCJTjFmtO2JXyKKTl8LQpmlDTFhVKcyaHjIHmu0N1wZIwSpGQya9wgHQw9WOXU5AlSye9yy9GRfIgfvYFkgIiT0cgaSwZVJaJs6-R-bhxr621FQn08gu-Q1p_QHlPt16OfrZU0kg7Dz598UV7MQ==",
+          "title": "scribd.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEI-hvdpIzE1cIpTGGMOMsQChWVmwC2rYA65rGal_bfos7hE9nUZOAJYQ4fDJODNLRYOXCDgWiVFk0NIrwz8LM6XtaQj-ovXAsUlhXXAyZuioNQjEHFxBWaoxlLQHqFOauKYMa5bRTjcFU1IAc5uWyQGs1ImUl0lwxXMaah6ra3EUcOt-xakXSl0CIwwGcEZ84v6R7v_sa-F4TNDeYbt21-dIKh-48014taKwZywciVlDr7okVk-zDef8KWB4iCD3vSWg==",
+          "title": "euromoney.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE0Beh432bP3nzvx5UcmfSZlJ75VWBIjzOMOwEA-Lbapy5PsToogyIBxgBwQIPY1w-Z9zEGnMiRhjuBZMljkn1MviXxI9y22AYDhVIr1DolmHjboa-i9ma3rM93ad_oyJjYleb6hTV-eV8_367udYCbKYQpbdC98dW9Tc2yiWcQeuqTGM3pomJoF-zkfZ8GiQsvmMtx6la5TzWIXw==",
+          "title": "goldmansachs.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFBAn0aYdVfp0UZ8s1HgZGlkvOW0AX7cm051XvWtzdNFef7aGUWjMpnJgk7mSE7gtQE1EL-QBm2Bkrjk2UCSJzgK-wLmZvxpqtcB5ao9zUIBmLDFuxcDxiYi_9ENKDyKtl1eDCOvE516FKvpKl3chKtsChacNjX10o1LWS2ZeovRRrQ0JetDZg6FjvA49GAU6njtjQU_CdFJ8Lbog==",
+          "title": "goldmansachs.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEwoSNxeJvHzl0l6_QI46erSoqFWWF_ADbsQrPpctqLhTWBiyfaJ29fLes8aTgJ9IH27PcHvIVLdFPwkr8QvGyr3QPTpNUGy5MogL-DRO6mNSxa9u-rChJ6_ZUrAKZjnOcUQWMdtjlsD5-Qm4OHFJYYhZD_Vrznog_IpcMAL5JjErhEmdv3PKRolwWdlmGtjMJSELb0d-DHzv68fBbNb_RIzykrS7qQ9cicnDH3TQF8EXJpUQc1woVZ9-eu88DfjCF3G9Wl0pD88g==",
+          "title": "morningstar.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFpIeb3O6hBYx3Ti-KAjL1H5oYBikFDmDgOGcZKPl8UVSXjoV3SKlE5uJygshCmqsFmEUY8BY1Rwmo_h0-bJS0I2geFy_POlfW25J305YJxAHXAL7o98cgKDrkHAJXCKATs5zaBLzvc5tZ_hhEkxJrejA3RV6J5W-Wevx9IAR5VVhKJeU65Ix1RA0i4-kjodl4bd4CuJOUvpkvdO1TzK_ZQLuzbQJAjgEJTauztEK1jC8wX",
+          "title": "tradingview.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHVJ7DU4ytPuhSQh-HTl07jwr4AoqTNvA8QM1ziKrU85DfvH7SOK3VhGJN42WFgbI_mSSJiQAbNUrIIOB5C2ypf_2g_WFHLdIm5N8bI6kZ8XE3_XyzP-isyzNAomsxmhK-IAMsLgdkYfuCO56NVjjMbhp0E9aEe4YgQn0ha8T7mXfYkRzyCpNHiOjcrws8nHXA-8Qmr3jegpPrcgPNRGLvfMxPMbExdik7oi4OYfctWq1Vv",
+          "title": "investing.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFH070IQrK2l9YM4J5UKMtIngHN5Vwdq61Crns-Hy-N8fIxgqNFq6CNxqQUee-YsNAsXJoz7jfW5kpR1Dovrgypx7Kjrg2BBpBDyfaPPJAZAqDD9c9LEwu1q6W7Wje2E_akAZjkSEOMzfTYurbBKJ8WRxOT6dmhW7LWFnFT0bMFwU5ra98yzlwtj4y6h54onlVbRYWsBf899oF2",
+          "title": "goldmansachs.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGCwGs3MhkF5TB3uz5ZzQ_AMn_SeTyZlMcB0JGOrMTN-rPMJ3YzA14enuh703Xje2ddcINsVZvWtiBsLCl2vB-BCLkFHyhUrSKftDto64-P75I5njfYsPXdphVrs_3dfGSNUQbFYzFxxRx2EyQFKgc8q1qvVQGEOaiHyHMjh6hvcca7--A0D8A=",
+          "title": "marketsmedia.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFMPZ-Zg7mw6t1bO-4Cpf3bClWWZMU26_NuLEa_Y3g3NoqjQ3RQscm8NBbC-1HmkC4-JxImqg1NTtCchD5wM8xXLxdU7Ftr60SUPJkXUbGiVru0VGEO_867G9RcpgjipN8=",
+          "title": "gs.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEFqhvFKKEvkLGCya_CYkHvvP5AFPdhdDm7nmz4yUi4kE0Dzmt1AknhC-AP3ONBT52h47-HqTrpHd9soinpWYFWUs1i_WvGdqgueRpGtAJ9VulGk-TOG_cKoOIPyWxhwbn6hpn5Hegw",
+          "title": "wikipedia.org"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGPDqBkxURzW-zrvQWWw-fW2ZxPR2NMqZ7Eul6I0IjDZGv-s7miKXyw-tIhU4HI498ctaNSIEwZmBqNJwhMYg__KPUZJLfU8CdixiNj2bz1_bNCcIqcYJqyJM_6ncqb68EybBxv9yRI0EF9X6ecv_2NZK8eMTORQ9hRyDxp6A==",
+          "title": "blackrock.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFA8V-dw73p-rPncW2JPTUdBtrL5bNcXnL1qqmCqE0Mnud3BWWfKIQUuD9pQ0Jcghyd0j03g0e1stJ3h3OF1qNaAKSx0mjCPbJOVtCC6_HIEy9OgNdWGTjux5LPIYopiwOOEl7j5sqH8fBtzU4M8CvBpTRqAuz_RQkwLXI4_7MVoQ==",
+          "title": "snowflake.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGu8UYTOyK0N8ntsf50dJE48iyp2-EBKknZOc4uBfmXaf1055EzKGOlaNOvQ1N3Pq8tFhJ_qCk0sn4B4o42l8XboKG_lDOeNZbv5GnFwyiRqG5tAIbA9a2VOjEH0MdzQTGNM4OUMsyNtszTLSwklW7ynL0Sdi9vUZG2Fs7v1OEpknuxu1GF5LFYuSPOwS-rm7EAmf0VjoxafcL9OVWx88M=",
+          "title": "bain.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEuYTktIc05DudFijogEgp-2v_nkRDhFtI4pU24TBl3vOlgf0dLbz3aVbslFMOD9eAOOAm8-KOh1YZTDMjZaVOh_hbe9plgWjUf8fdeQj5wWeCRXTtgKEwBQ5hv-yJr6ebO6IX95QyCo34BTF9uOuCMumbvAqpDmVN3Tro-XQqp_j8fPEnmQRpMjIQj9bUBzAtMAqHZl2p2J6XSwM-gMyUX3JNE64u0iHrXmtwmf64mEIe9F2KJNjYvJT5HeO7xAwJ8Ta4hGw==",
+          "title": "institutionalinvestor.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFThxSQu2oLbQP5rKx1qQcGHGC-FuhozgNtxkWtgaDe2uPKQGjy8ChQGJd-RZNIlf8aFiW72yYob7Bgi6vTkoumoDzFv2FN1E_XUCzAcBhnPMRnXR8RjA73YfSRvSVijF4-a_Lfgu_YK3EwDlk0YL6vJI0QqhtdDOHvErjyi7Gv76DxQ-i0A6kRztnbwIIvzSjRlda4oKAZbuqj9mK2ZLwHoE4P",
+          "title": "goldmansachs.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFG1pID2RE66BAYgFYHKYWFaw7i4ABo6XiBQKRlVWc50SVCiisYebL5Wb9nlgZTE-Rc4RtzwaWnF_KA-HmtBAC61LbFxjiwsQ8UEsrkDD9qDyTNj5I8awGv3OjrZW17UEG5uX2vgPC2x5l4nPlyHTQtIU4wxD6E7yRScCUTjLUrqU2swq1zm0ZlHWrtLsmI1Y_MSKtZkipWONSxSUl3jxqvxf03uA==",
+          "title": "businessinsider.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEB8R7PEuto5TENB8-B0QnbWlUE2UoHy3GXKGTjntCpQJxFYR8cNV4M7cGRDQMXCG0pl4dpKwFyDfiMhlzX4BtIXjeEDdeXOmCjdj7hGkmJYOqRjiMvqYTgHSamgWIzjKg=",
+          "title": "youtube.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFyaEtgsP_c5AkFRsSHIMHB90vgOatqkb9PK_M9Br5uK8A7Cctlj-4Pa4LEjmPzyWsDWtYzlR5PhtgOBa0vCKw_LtJ3FD58Uey3cg8XVJO5LKuAi5RtPrHYNZ3dIJcuPfkWksvcP_7FWGD1RHL2QCuQXkX0QvFipRFIzo_tnBSHMR-_NHKXGDMvuAku",
+          "title": "goldmansachs.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG-lJi7WmO2gYYsqT7H8MFzW8EsGiCqJlBfoiul5CINDTkTZOUtWvSkPApSp_6JXvk5u3fHYxdYjGXH9z7q5HkMZLf8JRtOdr955nYLQjB0rg167ZrKCf3y0XG_ouny52YA5sWiKJiDqmp8Evgc6byTIh3lAAgJezG2Dy8tsQG4LhFWt7SO1Iy3mZlj2N7W5jKQWAOYYDNyrfm71A==",
+          "title": "borderless.world"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEhkYtMWAC5G3qLlhgD9L1wgKjOfwvYWZk5X59H23W4g449-Nzgwm3lPS6vm72vtRq7e5Isdl2c3VWUs59wK8277RA-VjNWHql--7KLzhoDdSV2uhpb5OCEGu7gdLjxneskKxJQGz38BHyjgzQA7DDjXPBc26ZVl1OMQzd0D9alyqXp2PXDdMn0fT8ZF-YsijgQI1tME6y2TAA=",
+          "title": "tickeron.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFBNJG8adJphcoKl6FGEYu8r_6gm7372BjHSzFa0j6h3LUuJkOkk-V-Dy2gE2KvDolJXU6CnaQuoB489MM6yukeeC4fbjjXEWEDZCDhTaA4uBcqPzQ-TaBFB7WnUW6NAnwFmYMn3zGjHZ7wEI94ufxFektFSc5cWHTnG2rZfhzgDXyiw3a5kGkjissP-rx8osnSn4b8NrOh0qPaoXlUul5g0A==",
+          "title": "goldmansachs.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEKqj0uoABzTD0C3cEgttU1exIiW3vgda02o-mw8pxCWfhwcUICGhN-nSxdIoBwdoIUQ7JsR96FzEoPNLh42wEBTvYHl6Vg7PObW2GwIjuHD2yH6CE3RGgXe_kIxBW5eNp4063-OS9fzWT6obzKUPI_auqRC3mh9LX8GNb_vG0f_8Qj4j_tT5zy58TEIw3sz0OG3ty-4YLG8vXEJ7vTMH-YUg==",
+          "title": "pulse2.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH8CcjQB62eVNq__FLpZ2-4E94qQNtRnTVJNrB8v8voq9RV91y-LGIvzHa7j5avc48yMysM532g0mBGXrz9c8NiOcRACJDxYdT8r17EovnN216RUMYL4KRfNYcvQiVTIk-Jvo1-s5hxUeVYI62-_xsDLevD8SlFc35hgK2d6O2t8GtyVQROeg==",
+          "title": "goldmansachs.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHNaK0id6tB4ywKhNCugnl91_kYJx4O1m5AZuVI4BLlbF1KKbEBQqwuAwFq9TF73pvLE-qJLQRcdV43wLh_oeiMSmUfHefopSbVsPv4x4IXMPKB9BxYeW58_5fleKVaM8x6sqeNDw8Fc26xy8BuVnvnlroP-kf127Y=",
+          "title": "efinancialcareers.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEWKfSIgQ_uwui33Tew2WZcquRXyjMYhLS-XxQTPcljAh2i4ihCzif2KL_eQzGmXCIrGNJhpfcn-zDYXOM9myS2w37ULMvARVJxXCgr1HGg_7DqDrKzd-getnkKkgJcXRsgMl66mqLsjPIHt6lcKcoXqTa5aaFWylJDPrz8jUjDR2SRNW0X6speKX7CsyEI0GNLOa9eldt2nRdFEGok7X6LuQ==",
+          "title": "globalprivatebanker.net"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHe5eQN9J49qf1W58hauP5MTSl4PhBTJMl-jmKHgQ4RTkYIvb05BkknMW6koirxQzM74VMxhO_v5-hElCyQG9bUeIv4YijoIf-JXD8nHy1nEQk=",
+          "title": "neosfunds.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFx59ziFVaDnesQpfQKmCfKw0sfeCIG5p6Pi06g8QqQyOJve7BGw4cstpETO-Y6esAIJEpdzYOBtZGRjn_rqHU_Nc5B6Z8gc9zh2W0Xod7B6Gfz_y87zVRyMP7eH2ILlgUT",
+          "title": "youtube.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG8X-ADCXqn3_vmTVYe8MFmG5-sdQ7N8hPE0jJC-HLMCq3464ZK9SXgNztHRmSq6mm3xZuPYGtL-XsLCTUkKx2eak7VFZqfIqIwvzJ2f9Kj",
+          "title": "decrypt.co"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEIMpci7rLYK3C4-4Ocof4Iz6JsQ2OorhO7OTGSi7JoZB9fFQtt-oDjf0Nx8tpRWXzrWAMNsI8_W8KT9fVFeV8Mk1sFwWZ92TATm2v9g3V4QKLzhfk-xwkcHS7bWLnXtohKDR-ALjQVk3c_JVv22ghyWG9P1sPi60HxRU-vonBwE3MS8fepa0IWK1khiUIrZyjo2fIoA9ExoxwfqjVJb_jQJsgzBqC9nwUiL2W4tsA=",
+          "title": "goldmansachs.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHRJkCRu1xMzUqA4j8HfWBcvdVjfjusRRl6CedOT-LSoHSpaOwvDaayJQN2djVD2Tahxa8oxrI5FzCsON6W1ZWsTmgp5qDCr2x0uu_syAcOpPilUoCa5ZO-gP8nsRwAt2VO",
+          "title": "youtube.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF97Olsz5dUQQJFikURUNUeZWJhbxz_wr1QP65RxjaHvkXwC5-J4MB-DvyEZGoUAQtipGd9zDGi9LlxB4jpGSfv5mYHH9r9zJ6R1aKOQzeH59BtbNSbPhTwhdd8VfQEXoXWeEszrXZtGztGgHE4GHkcVB-ulLb_SnpsCyArKk3LqwOcctBWxd8B_sIxFq8Z07q8Yb2pgkpVu5sp6X0Q-OhaAPJ2G8xCQ8aQUQTrE8pZkJYwtML6p-bWHw==",
+          "title": "goldmansachs.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEL1HtDiR742cTemReq_SeyZvMLiIOX4YpxJPGKspnvprjGQ4cE5grKZsJdOAyVJ1byDsxYGlemZLviGChc542Vvpg4Vz8B37b2Wp5iM6ZPRtAfv9LQgtBNmm22BZpz8EaxBBAyTh2z1WSyz5CI2Rvsg962D5zutqW2w7Dwi-0pzmT3jy80dpq9w6BKyk_Xzw-OO-FpB7Dtivvg53-_yOQPdKR8Swgrv6QrD9xs0MVBZ94pjVjL5UZcuPO7QIL0UuKWzvE3OUXsYM3D",
+          "title": "sec.gov"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHVKALfPlIsB7PR1yP2L93SVVlj6XdrTMMF-3ghbQzUfeVa-kRl1QTLYvbFXWHTph0dwy9lt8UiDUOhY_YuCwhsdo9rw67Yl9InYCp9EaBXPiiwJ_YCwD5CAaag85NkfgpcA5g0E1Uzrl6ssn12ZY1kTUTEy3SbS9un8TxQwIyOQTDW0A0pdvsekYwH",
+          "title": "responsible-investor.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHrnADYK-Elg8bMa-Wdbi0i1VTnfKUQh70VWBIq643TuF2gL2qhNtNOlMUTzXC-l9hdaIHIpd6OiDPfYT_A8dJOei7cV9l8TVTj-HIAT-DlPnh-kx-tg8vZxA8cFHnZzPGVsG7ZuTT3xhATMWZYe0PkEDxpjunH25e92W91_VsZIeU4toQwybhPWVj1j1-B6evEMxLD-CV6x9VtSmDm_9UjwFsx",
+          "title": "goldmansachs.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHmPdSOgMZAy_2eolQZlsT70p_GFRv8N1KIsOvhpNatXDma5r-wujrQPxXNSFEPvz49WDn2y4cZgnyi2e8tNUPfVlx6Xb0JdanY01ywdaz4RZJXHvTTYzrTB6l3VK2nVU0-RMyk0rAXKglJD4KHml73hrjDqWJTgBks-fS2d_wbLgAzxozo9K4oAnqwfDQOJOBZrUB5TRg0hhBDLV2iaKHRVkgJu13wAb4N-jmKmZWJiQBO",
+          "title": "goldmansachs.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH44YKVwNUeaFEa3YpFpS91ieyKkh5EjYgLbvZi0Ih7gE0JnIZZ5CmudHGlyaNexQYbqB0U_frEqGnkTlPixd4bbqlZWm0jO2x0UfrjmDvrnGrXGm8DJsrwkzfmbiTRJ-FmjUjT7QCdB4_Drilm2re_B4o2kJfbDYVARmtxfSAYgcz9zOHg-vJzd2FA5I2KY-Wi5r-52c5JjTsWEgjtt1mjNbJnMMQISQ==",
+          "title": "goldmansachs.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH7DioIvn8z_64cNmKndpnPNtjXKU6PCXBI4SKX9E-Ey6EnV3GrBXcdlprjFrtbo2-pknAzAEshnMe2UKkkQ39wAew9ibaLDJQ9mL0AuL7WNaZSkdEyGq8n0p0lgII8biZo3XrMG4T7pTBdMSU8wkX9XukxPyAYRc6f23GxSpmZyo76qx9RVWUSsgvYMeEy4SNISRPzgJ4jTvK1Z_rJTl3ihaZgmtPhwbLBwGJv0ZBSGohc",
+          "title": "goldmansachs.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHAFboTa5WbnSB-qhz7_rP3KrvFoswiFTCMEgynr2yhuNuCGnz-3owVOoNCbSMldMEV-SeeJeQcJqz2lv_nwLVr0DmUqidnUmYLUPJwrNDyW8T7aqA1q6gTgkiAil-8td_XNh5KoHnmJnCC_rShko5dOYX4a1BS67BQ6PVGLiOxiLoY2Sp9PRj63ni4zgsfK5hL4RU7gYo4hP1vLg==",
+          "title": "bankingdive.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH9iCj0Syoq_whC4Ovbw--ztFVq-Ww44mDH4WN9CHKGyB7cA2PeQgcjj2PG0s_VFuRmB5Nt92-VJ1hJdR6Tv2ecaWYyO86urNrK2oxTCBnA9rv6whJITBLwY3vjFdV0yTiIHM7PbiAXJIvxIYfXERBPmNc1qbuPyyAn5M6A9SMhR5XNZyzAYInDFKZF6ZMhMA==",
+          "title": "thepaypers.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGjl2ARIxtLtIAwxq_YkkdycTWD6dP2nogQZpO_wcOJx4__esPNWo2QjOeS0JBAdTpu_fg4n_QKO_RvaWHvmiMrEYn2fr3pDcmsP3IRlrlDt0wkAxf-jqZ0isGN-sDxzzvMadCroBNzT7L2qg_QR1TWmUZfNIP0_yW4TbX76sooLXhWar86AdvjuBmNAXhe3SAqsqUhPq7lBToFvQXigDaE5PLc34ZpjQNIh-Tvlx-sXabyrcKH1gpphKibzqEAtW1R69X-RyFpgwhdlQ==",
+          "title": "fitchratings.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE0RDVlpbGsk4eDiaAICiI72BXNS8eHQQ0SV4GLB-or27o9YY9SFSJEPJtwOIJIk-gNiYIvI9WabKi8O-n-AXt9QPzLYeHpZinsW1llAccuWq79U2WGPrPEhnx8U-u6Q9MBGj8K0kyZXTQpU3KICm9P6Mfm-_RlnH5uRuZa9oAT8-q_6i9Ua7xv4Htb9p-FEtqancs1vNO1ELL4GgWpSpuXyQ==",
+          "title": "gspublishing.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG8vvFIbewgfB-1M86DWLFJB7h1kEnJQvKpG65sV_PcVMie7tfAtnbfpXD22zEoTWm29Ja46LL__C_JZhHVjP-NcP9Hz28YDFXwm7WTTJPp64sPMG0m0o4Ox2g9ONV-hRMtpwRl6_xY5csWgSHbbsPNohXInWI-XP4SgWXzEu_WLN7exyLxel9lkycaH16nUhP9MdsVg-sBhzM=",
+          "title": "goldmansachs.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGhd4ZPfmgYAzc5nOrj2NIOXXkMk03EudEykaEyuSkEsCVivRuDwlOyIHX-1nH5CkSiBYfF-zGRq912cuyC-Mi_7-WqCqbt8FOOBb8li_mH_VXGsq4CZvGiE_UAo3Z6u6k6naFHe3XF6vgAO_4D6hsCdc636IsckEUhO9HkrOM5sgWcimhqe6RpVvbhVaq6VeMN2yWcb3MYvUZ2",
+          "title": "goldmansachs.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGaAxcag54mSITDNwo2uyJvxy6gF71BUGvFig0wli_4SQUw3_UqG3fIjheyhpe0JtcmJZMyC4J9jNE6DSanK3sw9omZyEmBlljYXEG4e48EzgW7NocvaBIJjaM0ep26xQz1ZApXei3-JQ==",
+          "title": "dealogic.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE2F4zzfDjHNOSGg5s-7Te-QLpso6E1jcaZjLSrq2EgjErXzQlE3bhYUHCLOwz6NTfEqbAqgVBFlD79j5OGgW2nUodLK61sZHXUTePQJox8-mOP5FL8cmyve_md4oc_58zFjF6FwoLlnEUAMs1TFCxcyYMuj0SCxt4bDg8sXRYJpQE5wez1AkoSKYPPeo054IJ9DPkj20dcDlN21r72heNoSA4a8_A1ef-QmGnVoVvSXTrIXEpcdKwI5EHzFNrL",
+          "title": "lseg.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE5iOXqfwmAX-28hg9iQZjJ_R6CEa6Cc04GxRggJ3q48JJED8RTNnogGnpyYHvdVlkBAztHK0_PiGWORyk3WuJjr3bUWLRLWembtgT8IRMTN5y2eeM611CJ1geZwq0B7U4p6Zs2ZB7O6M0BbZPCZ0g37Z3gG272QP4F8LH2MxDa63OePbxQdEiT43L1laPAOnOCbnvlnzqP1oxc-JMxlBMEUWFXAD5iSErvHquV",
+          "title": "aima.org"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEIetxwXi-ZFkgdeKIAhCWItNwvKkrXvh3rvwkPXBhi7D1cyMRlQ95qSEj33lhxbigNaKbs-euYwJ5o0T5vBoZ7MvBa1FUURlcr1uWxiMJ91v9dpVaa0fqWjUPN1WL-Pk5AWRkYx1ue6diWfOA4MqTrvhHQ3YqsmNk_BtEX0OP6OnNDyH9PR6WmB9XvWwE=",
+          "title": "moodys.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFsi9B6FRbk5dH0htt7gD72UEprqg1IxJAkUxPnQeu-9Ak1DhsbAipQOCmDb62EaJunEBY_wagtbz7oEnhMTo6V9cpcUcEvtPFPDYefvgS0PakOM4eZfBFSAlPPG3_ycMUOcNBeBFkojH1xS2Mk87k26ZD8X7HH_7YrYs4iaEHn80njr7ATNFpAblzAJ1nONJA8LNe5hQCw1p5HGhq2PVfVP_podeGU0i5H",
+          "title": "federalreserve.gov"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFoNxENWT6SMR_0c4g9FCLow3oLI6Oknv0HuJQbq_JXgEAXOI6HSNu54iE5h7Ypf0g4n4IoTaq97hD8LZKkNYhDCGERBkKnFsJWV7xa3iab2sVlLH4dCoeAcjJX6oNeqprSe0-0nGbzTi6Q0dSSH7-O1YMOpfFpupCO9UIQrrximbStAsxInSkzrAAOOvAbbFpYaMTbFeQHeuSoV9RFES37Thjrxw==",
+          "title": "rehmann.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF0CSGNKzZK5_fGgso0a6Ut12-cd2UJ_YVWzfDnATQ-3-01ut4JAjkLCu-wKO-XZ0KFoO-9pV61s1codEJt7iYk1NgVIdpOO7SSTSuRNt0E2ZoRnBG9bv2AjtnW6NW54RZnJg5uQeZZ3KuhbaL_RO3qy2nC_cFu-4mJZO5rsG74W87tNlidVhwFCksqQpfy60yqc0WG2Zk=",
+          "title": "mckinsey.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHi6ia5yOfGtf3_qq6L0SmNPpqljR2N5OVFmNW_MmUPcR66AlYCCwpiSNDnkGGQhH-a-i61uL19wnUoW-dyL_ErBfQe_RMVLR2HFzAvXuZYvsKhpSY5vvW_YEsqv7v1ErlUUm_yS749iK0q_CPCWu6INjRA6Y9EGU0DZgKPk6lxJr8B43dE4F1q1CPs_85357UGASBrDS-d6CsGqwISAwdJOtIPnZs-n2A-FHZQhh1g55AwiztZUd7fHJHZXNW2N6LZYTmtHtwC3le5ewfk90QkBx2OoUE_l1_DvxMf2MQZGQYLq1SOOoI5YMn9slV3PvNB",
+          "title": "mckinsey.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGfeTqZApxIZQQo1Y7HfqfMNMxLh10_C3I-ms-zx-PYjMrWoSZt7YmtkEfApP46XnpI2WG5v87UyaHvyKobx_KQrifnCPdANkPGeHB-yXrWIc8ODb3Tp-jp0fqYFVafo2XxW3lhKzOub8DErB1w1UyOgPSOLWtz1USX38_GczN6ykcb7AQjc2RcMPwM7okyvONOHYgYS2-9cfdIxUjdNi2ilvyBKcosJNxmbMUY4UFn-yj5VBnpvQJpMYTuSgfQo5FADY5mx2YM0_NV2dSk8Vr-yNN64C7SaH0tweA4IaJlyJT2M_jg_LNEWp0gRbsiE9YMEL4=",
+          "title": "mckinsey.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE4kdtVnvIUqqfN93VVizE1VLSraxhlQXt1LaGiSt0j8h7XtGLWBx4h_VuNkeCWHU8bX5SD5ySQfDEX_rYRvGxVd2oKNVRBQxtWhpn6fvhM3nIU85e_gox7E_r1GSNZ06mHjl6TbmiQwlxEn7HyARScYlmX8bhbSg6riPje3UWpxYuomPSTgYCEFFoZ9N8Qf91IuButZDoP5K3K",
+          "title": "mckinsey.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHb_km0C53xEYAHfj_lTkoNfArPs6Ai_zu6RGRNi1HWTXzJHDtgLVY7CKi5C61TjZbjc-E0hshwTi2TA7VomduIdPNcYnznmTBwQYQuDl6hNqBe6fcjQUQd2ngXrclPyyWFYA==",
+          "title": "gartner.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGEOQrHeKs-upOxk94Sl6KlqELUvLxXwzlD2gy9wNnUdU4oacMtAUfwkx5FyZTq2Aw8QYG6S0fhdgEf_l21n5xv3uEF7DKBJINxaTyS3xxWf_ka09Icgj8nweOtrOJXAcxIVAzdEZYf_0TN1IKQRgeOOzSLkKXJEC5DIRssm0QLW1gdsvAmzJBHo-0w2iIKyrCDIQ==",
+          "title": "digitalapplied.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFbKligdsGFhIFvE-uM0-fT83XXvs9rGfLl8BLyzgoWxrgPvUS71-tj-Jqlsj5Pd-_qRxh6fyzMTYv8Uu9uM6cvIh_447Dsm825Ae0aKTEUbAcXI6iBi-hZxZhaW5KDlmEBUy9bx8MSjULHgTmw6nI-ciNYP-ZRCMzSUpKILmHle1UY3-g29w==",
+          "title": "creditbenchmark.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEZjxgkyvV731842putYLvqA7KmIqi6gk9zXYnOJt0QERW40KRNP2PFhnFqJUL0SkblaPkcPJsfd5rgwVmnqbtkN1K8gKrfkrWrzPdOEfH-RYURbDucjoPYNYYce_427XX3p4UXVQeigp3qiidzW_5eegfR_l1mKtws2desiQFnOYIHIoOYkIHeG9Gbg4vaE7RlRQ7kmrSJ5Xqap7_jeCPsnihuik5x",
+          "title": "inc.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHFUZxcKDonYVHrutktBGj2vO3gG5Zf8VQ_Xkt8OpEtdxu3zZlEgkR39uXR3CQwVz3P6nA3khITTdJZntPr9WIFnzgqw5ISmXouA_sW38d-ksc7XGV9bDOQjxonO37NGcznfFtF-1EPIGnKLvz0b95VogCPXrY1uJDLeKHO4-ULNWoHoYGxvIrN3PIdIOHk7K25hSX3KrP0urpN7PXAxOkNFfo=",
+          "title": "gmac.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGjrV-mYFWRmi-0jkpsTTEFI8UxraFwAZ_GtCPa0fssBMhJrXb55hHk1P-XKIEw0fDj8RyVNqgvRjJ1sQ8WCVsezzdnPV-Dsjz6KJUwMuaOPuY0Twu8C9iXibrbs-MlvCU3kWI9RJqOUKDKMfhQKY6TXsxaYd8=",
+          "title": "morganstanley.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFBYbjohcsrK-njgzW_aBl-yhNrCuw6sNG-q0FW0oZlkdYW49GjFhaiRi2Jo8GK6DUswBzoQ0QrU4ivYW9E8dDmKa4-Na_3Z25S2VmEFCF6V17pbugaFq1CRxMN7kcrils=",
+          "title": "youtube.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGj3s8KRPQ2k875a98KQJcVYT5HPyyG5f2xiXb47WUPFixS49-iYLfMYX-JX981-CIj4G22RQIrJ0ABk0Muf5VAIw6RjBIzngrP4btUqvjN-wAw4Or5HJ-FBZuJTnh_G_RFR-a0_fuupYGaHNF12-Z16tIQz8Y--dqK87T75gQV3aC_Pb51IOr1vBV8f85m4Ny-ZbM9KRHxaaq4bNucDW67I4JHDNr2XEbPW_USAA79MEp97zC9pQEiCCHt",
+          "title": "bankofamerica.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEIgijLPPlTmowLXH3DODifDE8YWajD0ltEnj8OFfmSXG6m8D6QeuHyehMeVOoJRjV7M78xvN9_G3vSl3FF6_JgxkLZ8IC9gRU1YdRgD4hGLL2uSh1Ya5Lci2fdaWZ0dvjVk8ZCNl-muVQfdbAs-vj8HuGg-C_NBuRLHyuFwdaiYLKFKwjc",
+          "title": "kadenwoodcapital.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF5PpD-dXce1q8ETNcYlcNg7-9W9XMHHFZ11oF8rtNAy9BsEw9_s-tRUf5Y9yEljy2QtERIk0OT8MwpSE60L6bwnQOvSiKnfNCJkkc1_UN0DnI-4ZFFnKU2Z_InypPkDbfXFX24ERV1h9fnCTslBuMfgkqzicXjb-c5t1PxH9SJMUcyd8ySkVFR_dwiiFdi",
+          "title": "briefs.co"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEHOBvy9iDMlkvOdyxQPzZy57TWZK-iJ4mbjeNf7aPKDwuBi8eLzrkvAcisZJOKXPrZDP64ZUUX71_zOg9Aut27_JRL7zRqA2CqM5dZaSicjgHP5jnF3WZhSrUvCAN9bIpsOAOR89PqzkuA58e8J7ZgDQYCM3BDvFsujYW2AurnjU6DhobuA0H3HnmsRXJuUJE9UYhWoG8=",
+          "title": "sec.gov"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEc1Vmgf5I5XEEG9WPnF5ehTentAdd-DkUk9GCxiRp3g_oMa-RvSwGuzOcqpF6ejhtqpJCV8eg4LH_DgsdJGzzGeqXEANxaI3ZEvrNfxa3QoYhmFEp-4c0m_zRPUfdzTCRCAY5EyIf9WqqHUAXm5BwPPd7STYt8NsJyk97Ou4-N2scms-sgdOMBXk-8fmezj-QSljdulVbH_g==",
+          "title": "gokhshtein.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG-zUUhbIkrRaifC8sx0ATvGLoK-b_o3x2e0s0MnF64FSlVyq8_X4ZS687vP3ST2WrDXjdkEw3wEE7qCvCb03O1pj9JRDp_di3FtJdyqSa_XycuRlrDyzIk2dZ0p-cjGNj_Xeishpknu2gr_Ws=",
+          "title": "efinancialcareers.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFgy4KVQL2HEKzSKE1mVi4VDDosm0InbzL4Rh8WIDO7_J3RTBYd1zzgn4gcWwllMFeVPSbATR8fv3yzVINr-vEc1D_AXuIxdqZUMOVzcninrGFY-eOBHQITtM6IWeWq_McYHP4wpoymvseP9g_22SlIZqKN038znuOoKGyGxuLXkQHhREYsxdTBpuGP4g==",
+          "title": "citigroup.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE9etiP3ljmMb_mV_i0Yp0EkMnIzW-5b2uWx5up_U8DzYyyBH_CvSWJgC17_weqj_Dufrh0PM1KhM_0Qn0QABkJ-09YuHHIG2qwZVeixUBuRQsKB4FeaxC2UnbpDNej4MC1M_ZeYx43xeXM9FHGT263AOC1d2-xTr7cJme-ymK9aWsENLRXzeVLRRfMc-BOAOUkfSShpXVYym8H8IWB5iUjGQE=",
+          "title": "ubs.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFVMZAfWBLFgBMxlwYrAwJO7EP00rYAbTfyAkkUMXazdSPr6vsn2glLxVc7ljcJoELGPx8d3ZWL9jLtyYrNff4mncQgq7gPRsuLY0HWa9cFTVENuu_ll220Qw2rbScvv3I_Qbk4YkCB2giwWsRYIZgoDV_aUnvjusJtDKCkwrA6F8HAtHb_CpVLlCwF",
+          "title": "insiderfinance.io"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGbV_lB5AGXFfEGq6XLqvQp-ji7056cyjr857mVbGrByIKgOffL3h6AdpKxkoK1DjULuFF_Es46JQGZ0jCc9KrKGe4swBn_Q7MwLD7DS0ciIRJz1tY4k9A6WPUwvtBqhmjdkA2FSP9n-415I4MMR106mt52Vu6qUPxL",
+          "title": "biggo.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH352B2WLq3c_dhUYDSiURG48Bu1CBoa9PNeYvRSH6KrOuNMbMBloiC-kXk4KXRMX7pu9FcUI37pa7NpFIfaoEHu0qjjZXBji0uH1XVAUnHgmgkFMiCdqykLjAm-rgOYBIN9rzX9uD-v4rjKmxk0mdYAojkRCLkqxnFNrtJnuYGF62LXBSfEYG80bu5h_YORb_keQurVzv5PfOSzvAGLYu9C4k=",
+          "title": "bankofamerica.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHLpGXtcgEBIFKua5yHPaP7pgM2htJkK-A1CeSsheGBTpk0MvwYa8B45xG12f75hR9dEc-wOJffcUeyC97j2AzHWTQUULIbvyJwKSwNHr-0EalNGChx2BRjVdKIaN9yzNQL5mBB0cQRPI7vBFk0BpPog2Qqeb4i6NBK-ZnXo-yxYFwE1DTUCfWfaLzhhENIoWUSkeISKGTLQHb2cMX9o5NBLF157C7cD2oqryMm2J2ZwK-ViTUfk40rExCGwESpYszxFVdLvsHl",
+          "title": "jpmorgan.com"
+        }
+      ]
+    }
+  },
+  "costUsd": 0.0108239,
+  "tokens": {
+    "inTok": 9613,
+    "outTok": 3176
+  },
+  "ms": 8193
+}

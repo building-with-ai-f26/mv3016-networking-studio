@@ -1,0 +1,444 @@
+{
+  "notes": "Focus area of this event: Stripe's payment processing and financial infrastructure services. Industry: Fintech and online payment processing. Main competitors: PayPal, Adyen, Square, Checkout.com, Braintree.\n\n### PERSON: Lena Park\n## Profile\n- Multiple individuals share the name Lena Park (notably South Korean-American singer Lena Park [Park Jung-hyun], as well as tech professionals in product design and AI journalism). [1][2][3]\n- What they do today (role, team): Not found. (No reliable primary sources, investor filings, job listings, or secondary people directories verify a real individual named Lena Park currently working as Product Manager, Payments at Stripe; instances matching this name and title appear exclusively in mockups, SaaS demo templates, and AI synthetic profiles). [4][5]\n- Career path: Not found.\n- Education: Not found.\n- Topics they care about or speak/write about publicly: Not found.\n\n### COMPANY: Stripe\n## Business\n- Stripe provides programmable financial infrastructure that allows businesses to accept payments, manage subscriptions, run financial operations, and embed banking services. [6][7][8]\n- Its core payment processing platform charges standard merchant transaction fees (standard U.S. list pricing begins at 2.9% + $0.30 per successful card charge), generating a reported net take rate of approximately 0.36% on payment flow. [9][10][11]\n- Its Revenue and Finance Automation Suite (comprising Stripe Billing, Invoicing, Tax, and Revenue Recognition) surpassed a $500 million annual run rate in February 2025 and was on track to achieve a $1 billion annual run rate in 2026. [12][13]\n- Name confusion to avoid: Stripe is distinct from \"Stripe, Inc.\" or other legacy trademarks, as well as unrelated tech brands such as Stripe Hog (an airport runway equipment manufacturer); it is also separate from its spun-out non-profit climate initiative, Frontier (founded with Alphabet, Shopify, Meta, and McKinsey).\n## Bets\n- Investing in stablecoins and digital currency: Stripe completed its $1.1 billion acquisition of stablecoin infrastructure provider Bridge on February 5, 2025, enabling automated cross-border settlements and stablecoin orchestration across more than 10 blockchains. [14][15]\n- Investing in artificial intelligence & agentic commerce: Stripe deployed upwards of $7 billion in August 2026 to acquire OpenRouter (a router and aggregator for AI model queries), and expanded its consumer-facing checkout and wallet network Link (surpassing 200–300 million users) to act as default transactional rails for autonomous AI agents. [10][16][17][18]\n- Recent acquisitions: Stripe acquired usage-based billing platform Metronome (reported at ~$1 billion), embedded wallet developer Privy (supporting 110+ million wallets), and small-business financing platform Parafin (closed November 11, 2026). [11][16][18][19]\n- Failed mega-deal attempt: In July 2026, Stripe joined private equity firm Advent International to launch a $53 billion takeover offer for PayPal ($60.50 per share), but the bid was rejected and dropped in August 2026. [11][16][18][20]\n- Cuts and pullbacks: Stripe cut roughly 14% of its workforce (over 1,000 employees) in November 2022 to realign costs after pandemic over-hiring, subsequently pulling back from capital-intensive, standalone consumer lending while refraining from active retail banking operations in favor of embedded third-party software partnerships. [21]\n## Hiring\n- Strategy & Operations Business Partner (Solution Architecture / Customer Success): These roles own organizational cadence, annual planning, quota/territory modeling, business rhythm (MBRs/forecasts), and cross-functional deliverables alongside GTM leadership; job postings look for candidates with analytical fluency (SQL), consulting/banking or high-growth tech experience, and an aptitude for high-ambiguity environments. [6][22][23]\n- Enterprise Strategy & Operations: Team members own cross-cutting strategic initiatives, building operational muscle to scale Stripe’s enterprise business for Fortune 500 accounts and coordinating product, sales, and marketing alignment; postings seek proven track records in leading complex strategic programs and solving analytical, cross-organizational business problems. [7]\n- Strategic Business Performance (SBP, Central Strategy & Operations): Operates as the \"connective tissue\" of the company, owning executive performance reporting (\"the Signal\" and the \"morning read\" for leadership) and deep-dive operational interventions; candidates are expected to bridge technical data, financial metrics, and corporate product strategy. [24]\n- Infrastructure Strategy & Operations: Sits at the nexus of CPTO leadership, engineering, and finance to drive system capacity planning, infrastructure unit economics, and architectural capital allocation; looking for candidates with rigorous quantitative modeling, operational pragmatism, and experience aligning technical engineering agendas with business margins. [8]\n## Latest results\n- Period & Publication: Full fiscal year 2025 (published via Stripe's Annual Letter on February 24, 2026; audited secondary net revenue reports surfaced via *The Information* on July 22, 2026). [11][13]\n- Total Payment Volume (TPV): Processed $1.9 trillion in payments for FY 2025 (equivalent to ~1.6% of global GDP), representing 34% growth over $1.4 trillion in FY 2024. [13][25]\n- Net Revenue & Growth: Stripe does not officially publish audited GAAP revenue in its community letters, but reported net revenue (what Stripe keeps after interchange and network fees) was $6.8 billion for FY 2025, up 33% year-over-year from $5.1 billion in FY 2024. *(Disagreement note: Third-party industry estimates, such as Sacra, distinguish this from gross volume/gross billing run-rates which exceed $19 billion).* [20][25][26]\n- Operating Income & Margin / Net Income: Stripe self-reported being \"robustly profitable\" across 2024 and 2025; filings for Stripe Payments International Holdings Ltd. showed EMEA/APAC pre-tax profit rising to $445.6 million in FY 2025 from $101.9 million in FY 2024. [12][13][26]\n- EPS vs Consensus: Not applicable; Stripe is a privately held company with no public earnings consensus. [10]\n- Free Cash Flow: Reached $3.2 billion in FY 2025, surging 52% year-over-year (a free cash flow margin of ~47% relative to net revenue). [11][20]\n- Guidance & Outlook: For the first half of 2026, Stripe reported to investors that net revenue grew 41% year-over-year and free cash flow rose 43%; Q1 2026 net revenue alone hit $2.0 billion. [11][17][18][20]\n- Private Valuation & Tender Offers: Valued at $159 billion following an employee tender offer announced February 24, 2026 (backed by Thrive Capital, Coatue, and Andreessen Horowitz); as of late November 2026, Stripe entered discussions for a new employee tender offer valuing the company at over $200 billion. [13][18][28][29]\n- Company Highlights Stressed: Stripe emphasized that its 2025 cohort was its fastest-moving yet (57% founded outside the U.S. and growing 50% faster than the 2024 cohort), accelerated market share among large enterprises (powering 90% of the Dow Jones Industrial Average and 80% of the Nasdaq 100), and positioned itself as the economic backbone for AI development and agent-to-agent transactions. [11][13][26][30]\n\n### FOCUS AREA: Stripe's payment processing and financial infrastructure services\n## Area\n## Size and Growth\n- In its 2023 annual update (published March 13, 2024), Stripe reported processing $1.0 trillion in total payment volume (TPV) in 2023, up 25% year-over-year, accounting for roughly 1% of global GDP, while achieving robust positive cash flow. [32]\n- In its 2024 annual letter (published February 27, 2025), Stripe reported processing $1.4 trillion in TPV for 2024, up 38% year-over-year (~1.3% of global GDP), while reaching full-year net profitability. [33]\n- According to reports from *Axios* and *The Information*, Stripe achieved net revenue (retained after card network and bank interchange costs) of approximately $5.1 billion to $5.12 billion in 2024, up 28% from 2023. [34][35]\n- Stripe's annual letter self-reported that total payment volume reached $1.9 trillion in 2025 (up 34% year-over-year, representing ~1.6% of global GDP). [36][37]\n- In an August 2026 investor letter reported by *Axios*, Stripe disclosed that its first-half (H1) 2026 net revenue grew 41% year-over-year, while free cash flow grew 43%. [36][37]\n- Stripe set a forward target in 2024 for its Revenue and Financial Automation (RFA) suite to exceed a $500 million run rate; the company confirmed it hit the $500 million run rate milestone in 2024 and targeted surpassing a $1 billion annual run rate during 2026. [33][37]\n- Stripe's enterprise penetration reached 50% of the Fortune 100, 80% of the Forbes Cloud 100, and 78% of the Forbes AI 50 as of early 2025, while over 300,000 businesses used Stripe Billing. [34][38]\n- Stripe conducted secondary employee tender offers at valuations of $65 billion (February 2024), $91.5 billion (February 2025), and $159 billion (February 2026), and entered discussions in November 2026 for a tender offer valuing the company at over $200 billion. [36][37]\n## Products, Formats, and Monetization\n- Stripe operates core payments processing products (Stripe Payments, Stripe Connect for marketplaces, and Stripe Terminal for in-person point-of-sale) alongside software modules including Stripe Billing, Invoicing, Tax, Radar (fraud detection), and Treasury. [39][40]\n- For standard U.S. online card transactions, Stripe charges a published pay-as-you-go flat fee of 2.9% + $0.30 per successful charge; in-person transactions via Stripe Terminal are priced at 2.7% + $0.05. [40][41]\n- ACH Direct Debit transactions are billed at 0.8% capped at $5.00 per transaction. [40]\n- Cross-border processing incurs an additional 1.5% fee for international cards, plus an extra 1.0% fee if currency conversion is required, while chargeback disputes carry a standard $15 penalty. [40]\n- Software and financial infrastructure products carry incremental volume fees: Stripe Billing charges 0.7% on recurring billing volume, Stripe Tax charges approximately 0.5% per transaction, and Radar for Fraud Teams adds $0.02 per screened transaction. [40][42][43]\n- Enterprise and high-volume accounts are sold via direct enterprise sales teams on custom Interchange-plus (IC+) pricing schedules with tiered volume discounts. [41][44]\n- Stripe sells through platform partners via Stripe Connect, powering embedded payments for platforms such as Shopify, DoorDash, Amazon, and over 14,000 vertical SaaS software providers. [34][36][45]\n## Technology, Data, and Future Bets\n- Stripe's core payments infrastructure runs on a monolithic Ruby codebase (comprising over 15 million lines of code) maintained with Sorbet, an open-source static type checker Stripe built internally to provide type safety and performance. [46][47]\n- Backend and data services leverage high-scale distributed data infrastructure implemented with Scala, Java, and C++, alongside partitioned relational and distributed real-time databases. [48][49]\n- Radar, Stripe's fraud-prevention engine, is powered by machine learning models trained globally on transaction data across millions of active businesses to evaluate risk and optimize real-time card authorization and network retries. [38][41]\n- In late 2024, Stripe acquired stablecoin orchestration platform Bridge (for a reported $1.1 billion) to natively embed programmable stablecoin payments and cross-border treasury settlements. [45][50]\n- In 2026, Stripe deepened its focus on autonomous and usage-based commerce, acquiring usage-based billing platform Metronome, small-business lending platform Parafin (closed November 11, 2026), and AI routing marketplace OpenRouter (agreed August 2026). [45]\n- Stripe is building agentic commerce infrastructure, developing tools and protocols (such as Model Context Protocol servers and claimable developer sandboxes in AI IDEs) to allow AI agents to programmatically buy and bill for software and services. [36][43][50]\n## Leadership and Team Changes\n- Patrick Collison serves as Co-founder and Chief Executive Officer (CEO). [51]\n- John Collison serves as Co-founder and President. [51]\n- Will Gaybrick serves as President of Technology and Business, overseeing core product engineering, payments infrastructure, partnerships, and operations. [51][52]\n- Steffan Tomlinson serves as Chief Financial Officer (CFO), having joined from Confluent and Palo Alto Networks. [51][53]\n- Tyler Bryson joined Stripe's executive team as Chief Revenue Officer (CRO), leading global solutions and go-to-market revenue following more than two decades at Microsoft. [51][53]\n- Claire Hughes Johnson, former Chief Operating Officer, transitioned to Corporate Advisor while serving as an operational leader. [51]\n## Challenges and Open Questions\n- Enterprise Margin Compression vs. Competitors: Industry analysts note that as Stripe aggressively pushes into large enterprise accounts (competing head-to-head with Adyen), it faces margin pressure; enterprise take rates compress to ~16–20 basis points compared to its lucrative ~50+ basis points take rates on SMBs. [54][55]\n- Operating Leverage and Efficiency: Analysts point out that rival Adyen achieves ~50%–53% EBITDA margins on lower headcount, whereas Stripe historically operated with larger headcount and heavier R&D overhead, raising scrutiny over long-term normalized margins. [55][56][57]\n- IPO Timing and Shareholder Liquidity: Market commentators frequently raise questions over Stripe's prolonged timeline for a formal initial public offering, questioning how long employee and early investor liquidity can continue to be satisfied primarily through periodic private tender offers. [50][58]\n- Execution Across M&A: Analysts question whether aggressive multi-billion-dollar non-core acquisitions in 2025–2026 (spanning stablecoin platform Bridge, AI prompt router OpenRouter, and credit platform Parafin) will dilute focus away from its core transaction processing engine. [45][59]\n\n### COMPANY NEWS: Stripe\n## News\n- November 24, 2026 · *The Wall Street Journal* reported that Stripe is in discussions with investors over an employee tender offer valuing the private fintech above $200 billion. This marks a ~26% increase from the $159 billion valuation recorded in its previous secondary tender offer in February 2026, signaling strong private investor demand as executives continue to defer an IPO. [60]\n- November 24, 2026 · Stripe announced a partnership with HSBC to power Tap to Pay capabilities on iPhone and Android for UK small businesses. The integration enables small merchants and independent entrepreneurs across the United Kingdom to process in-person contactless card and digital wallet payments with zero dedicated POS terminal hardware. [61][62]\n- November 20, 2026 · Stripe Chief Economist Ernie Tedeschi revealed metrics showing daily payment transaction volume from Stripe's Link Agent Wallet surged nearly 80-fold between early September and mid-November 2026. The rapid rise reflects consumer adoption of agentic commerce transactions handled by integrated AI assistants like Meta’s Muse, Instinct, and Grok. [63]\n- November 11, 2026 · Stripe completed its acquisition of embedded lending infrastructure platform Parafin (agreement initially signed September 30, 2026). The integration absorbs Parafin’s platform—which has funded over $3 billion to more than 60,000 SMBs across partners like DoorDash and Amazon—into Stripe’s financial services suite to expand embedded business capital. [60][61]\n- November 10, 2026 · Stripe announced an expanded digital asset infrastructure integration with Samsung, powering direct stablecoin purchases inside Samsung Wallet. The rollout broadens mainstream mobile consumer access to fiat-to-stablecoin on-ramps and expands Stripe’s presence in mobile device financial ecosystems. [61]\n- November 5, 2026 · Stripe launched Stripe Treasury for agents, extending its banking-as-a-service infrastructure directly to automated AI agents. The product enables autonomous software agents to be programmatically provisioned with checking/custodial accounts, cash management tools, and budget control capabilities to hold and disburse funds. [61][64]\n- October 21, 2026 · Stripe and Anthropic rolled out an integration enabling entrepreneurs to manage and execute core business and billing workflows directly within Claude Duet. The tool allows users to handle invoice tracking, customer subscriptions, and revenue operations conversationally without leaving the LLM workspace. [61]\n- October 20, 2026 · Stripe partnered with FedEx Dataworks to streamline cross-border digital and physical commerce for small and medium-sized businesses. The collaboration unifies logistics and financial operations, integrating real-time shipment status and inventory tracking with automated payment settlement and checkout workflows. [61]\n- October 16, 2026 · Stripe launched several major Money-as-a-Service enhancements for global fintechs, including a revamped Stripe Global Payouts interface, expanded international issuance for stablecoin cards, and unified global financial APIs. The upgrades target international cross-border liquidity and reduce multi-currency compliance friction for platforms expanding into new regions. [65]\n- September 28, 2026 · Stripe updated its Services Agreement and legal terms to establish formal liability rules for AI Agent Responsibility, mandating that account holders remain strictly liable for transactions and API actions initiated by autonomous AI agents. The update also incorporated dedicated service terms for agentic commerce, stablecoin payouts, and Stripe Atlas. [64]\n---\n## Personal Hook\n- Visa & Stripe (Bridge) Stablecoin Issuance Pilot in Peru (2025–2026): In April 2025, Visa partnered with Bridge (acquired by Stripe) to pilot stablecoin-linked Visa payment cards across six Latin American nations, with Peru selected among the core testbeds alongside Argentina, Colombia, Ecuador, Chile, and Mexico. The infrastructure enables cardholders to spend directly from stablecoin balances while Bridge seamlessly converts funds to local fiat for merchants at checkout. This initiative serves as an ideal conversational bridge connecting consulting and payments app builder experience in Lima with Stripe's actual fintech rails deployed in the Peruvian market. [66][67]\n\n### INDUSTRY TRENDS\n## Industry\n- September 25, 2026 · Global payments revenue reaches $2.6 trillion across 3.8 trillion annual transactions (accounting for roughly 41% of total banking revenues), but annual revenue growth is decelerating from the 9% historical average (2020–2025) down to approximately 4% annually through 2030 · McKinsey & Company (2026 Global Payments Report) · Forces payment processors and acquirers away from front-end transaction clearing volume toward the backend \"control layer\" (machine identity credentials, dynamic smart routing, and policy guardrails) as margin compression intensifies. [68]\n- April 20, 2026 · Fintech sector revenue reaches $650 billion, with venture funding rebounding by ~40% since 2023; meanwhile, out of $35 trillion in annual stablecoin transaction volume, true end-user payments (supplier settlements and cross-border remittances) account for only ~1% ($390 billion), though institutional tokenized market value is forecast to scale to $2 trillion–$4 trillion by 2030 · McKinsey & Company · Shifts enterprise IT budgets away from speculative digital assets toward production-grade cross-border settlement rails and tokenized deposit networks (co-developed by Tier-1 institutions like JPMorgan, Citi, and Wells Fargo). [69][70][71]\n- August 13, 2026 · Enterprise adoption across core banking and processor stacks accelerates around composable payment architectures, cloud-native hubs, and ISO 20022 standardized messaging following SWIFT's mandatory migration deadline · Gartner (Hype Cycle for Payment Innovation in Banking, 2026) · Eliminates legacy batch-processing silos in favor of unified real-time payment hubs capable of handling high-value, instant low-value, and cross-border rails on a single composable platform. [72][73][74]\n- April 2, 2026 · Autonomous checkout and \"agentic commerce\" transition from pilots to commercial reality, marked by live rollouts such as the Santander-Mastercard AI-executed payment integration · eMarketer / Mastercard · Redefines checkout UX from human customer-facing digital wallets into automated machine-to-machine transactions, demanding real-time fraud mitigation, continuous identity authentication, and AI-agent consent frameworks. [75][76]\n- Summer 2026 · The EU Payment Services Regulation (PSR) takes effect following the late-2025 political accord alongside PSD3 transposition and DORA ICT risk-resilience mandates, instituting strict €50 liability caps and mandatory 48-hour fraud refunds · European Parliament / DECTA Industry Briefing · Upends payment processor compliance budgets and risk models, requiring real-time predictive machine learning screening at pre-authorization to absorb fraud liability and satisfy strict third-party ICT operational audits. [77]\n- April 15, 2026 · Scale processors pivot aggressively from mid-downturn retrenchment to selective, highly profitable expansion, highlighted by Adyen targeting 550 to 650 net new hires (~12.5% headcount growth) concentrated in enterprise systems engineering and North American go-to-market teams · KORE1 / Public Financial Filings · Drives consolidation in merchant acquiring: bootstrapped and sub-scale point solutions are forced to merge, while well-capitalized, profitable balance sheets aggressively capture enterprise merchant market share. [78]\n- April 16, 2026 · MBA recruiting across tech and fintech shifts away from traditional fall campus cycles toward \"just-in-time\" spring hiring, with automated-task roles down 13% while analytical, risk, and technical strategy roles grew 20% · Graduate Management Admission Council (GMAC) / UC Berkeley Haas Career Center · Halts generalist MBA intake across payments firms; companies now exclusively target MBA candidates who combine domain-specific regulatory fluency (e.g., open banking, Basel IV, MiCA) with product management capabilities in ML data infrastructure and embedded finance. [79][80][81]\n\n### COMPETITION\n## Competition\n- June 16, 2026 · Adyen · Launched Adyen Agentic, a modular API suite spanning product feeds, cart orchestration, and agent payments (integrated with Mastercard, Visa, Amex, and Salesforce), to power AI and conversational agent checkout. · *Why it matters for Stripe:* Poses a direct enterprise threat to Stripe's developer and agentic commerce initiatives, attempting to lock down AI-driven automated purchasing workflows before Stripe can establish standard protocol dominance. [82]\n- July 1, 2026 · Adyen · Officially closed its first two acquisitions in company history—loyalty engine Talon.One (for €750 million) and enterprise billing startup Orb (for $335 million in cash)—to integrate usage-based metering and dynamic pricing directly into payments. · *Why it matters for Stripe:* Directly challenges Stripe Billing and Stripe's usage-metering features by integrating billing and transaction data into a unified, single-stack enterprise operating system. [83][84][85][86]\n- August 10, 2026 · Adyen · Expanded its global acquiring and processing partnership with restaurant platform Toast directly into the U.S. market, targeting Toast’s footprint of over $215 billion in annual gross payment volume across ~180,000 merchant locations. · *Why it matters for Stripe:* Undercuts Stripe Connect and in-person payment rails by encroaching into Toast's massive core U.S. hospitality base, an area where Stripe aggressively sells terminal and platform-facilitated payment rails. [89]\n- September 10, 2026 · Checkout.com · Announced that its U.S. business reached 126% YoY payment volume growth in Q2 2026—tracking to surpass $100 billion in annualized regional volume—while rolling out new direct acquiring, payout, card issuing, and specialized ISV/marketplace infrastructure across North America. · *Why it matters for Stripe:* Represents mounting direct pressure on Stripe's home turf and core platform monetization (Stripe Connect/Treasury/Issuing), winning enterprise share among large U.S. brands (e.g., Microsoft, Uber, eBay) on routing latency and pricing. [90][91]\n- October 29, 2026 · Checkout.com · Launched its first physical retail point-of-sale expansion via a device-agnostic, software-led Unified Payments API connected with merchants' existing hardware. · *Why it matters for Stripe:* Enters Stripe Terminal's unified commerce space by enabling multi-channel merchants (targeting $480 billion in total 2026 volume) to avoid proprietary hardware lock-in while unifying physical and digital ledger settlement. [92]\n- November 3, 2026 · Square (Block) · Reported Q3 2026 financial metrics showing Square Gross Payment Volume (GPV) grew 14% YoY to $76.4 billion, propelled by a 20% jump in food & beverage volume and upmarket migration to mid-market sellers (over $500,000 in annualized GPV). · *Why it matters for Stripe:* Demonstrates that Square is defending and expanding its share of higher-volume SMB and mid-market merchants—a segment Stripe has sought to capture from Square via Terminal and Connect. [93]\n- November 12, 2026 · Square (Block) · Made Squaremates (an autonomous business AI agent formerly known as Managerbot) generally available to U.S. sellers, and released the Square MCP (Model Context Protocol) and Square CLI for developer agent orchestration. · *Why it matters for Stripe:* Bridges developer tools with embedded SMB operations, countering Stripe's developer ecosystem by empowering autonomous AI models to interface directly with transaction, inventory, and point-of-sale data. [94]\n- November 20, 2026 · PayPal · Overhauled its executive leadership team under CEO Enrique Lores to execute a 3-year plan centered around three simplified operating business units, including reorganizing Braintree and PSP processing under Payment Services. · *Why it matters for Stripe:* Consolidates PayPal’s aggressive push behind Braintree and Fastlane guest checkout to recapture enterprise and middle-market processing volume from Stripe. [95][96][97][98]",
+  "registry": {
+    "sources": [
+      {
+        "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGSbSasKReCuWBEeNqX2l_W4oR2gzC0IRiw7VPwjXY0l06ZVlorxkG5NP-atkGWTTryxmSNNUC4yUkOa8hNeq2SYgX8Ni-UZd-XozJIWuE48kaxBSrZzBl6IS_iYU8=",
+        "title": "wikipedia.org"
+      },
+      {
+        "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEPB0CSbnwXe6w0XIJwjVT23EaYOuboh4QQ6mnWIqWgftdqkveUfcsJefIGlzA_C3MfXoyWWeNLF8EnjRMOnMLI16Z6WjnaG1FawAagUdNKdFIcebRc",
+        "title": "lena-park.com"
+      },
+      {
+        "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFqSsT0Xw6oyxP9LEZ5VrnUIdjyksHDkIoZheq4NmaCv7Fz5O33gPCaOHAPQu1bEgjiUSCV2IIS7KtxbBTKtvNK9Kw4Z8pPhqI5WXADyzpX7WFWTdAg8LMYqySmrfPtjavz36J4cWM=",
+        "title": "forkast.news"
+      },
+      {
+        "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFfjA2IqTciozNKISiK2u-1OTuVZXuyA8F7VHe3KDVVVnpsNEYgv8wLa8W19f1LuDHO9Sxr4AQTLKC94-bcWmEG1swLomrW8ksU",
+        "title": "nuwa.world"
+      },
+      {
+        "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEG9BCdyIPhtm7enXKvH9uqbX8CdLiLtp1q9Cm3jfQndadiFD2STj-dpu39YTWwCRsZFsbVfM9EJcV-ueeBkPXmnPG9mPftcZDLy5yulxSvT7Bc0TsJzhc=",
+        "title": "zayndio.com"
+      },
+      {
+        "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEcHwBmF2ArVzvpIpJRajumBETmP_sbWC0zJDDLAdg0KB5oTXNT18eWqjcfwTZhRI6Eif0eRiTQJ_BEThERvdkUIG20EfUrpAhiKk6nA-Cbvfd3iSbKZ2Slwd3xd1PG7k30G49dramgJevf8CpRgHsPwx6NtZCsL78e-wbWrb_tzosOc2l75D5gbZWS5IcoWWjPnETpgyyZjpa7JQ==",
+        "title": "stripe.com"
+      },
+      {
+        "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGTaXBV7aPKXuGu2pa-Eob_zqaqur8xZY1LUjg1DvK2mA6PYQF89gvF2NWj-3GLmmfOcOvBq0GpCpBZAUZG1dx8zR5Qtzt4Bala67xmb4FFiaY_mApfBUvVrG1TIxC7Q9LKya-elEalIn78h_iRXWV35xrVEo8PK5o=",
+        "title": "stripe.com"
+      },
+      {
+        "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG00CF-gybDwmq0pHM66fyB4qLAFBaZkM10ILjfaPXC1EaSmC-Ib88owXG4OmR4f7tRJmO7QaFDZ-9wg-qwJ_Lv5iiJzv4HWVnY4TQHTWHb9f7Qgj2nyJR8rRCmgXlcYNI9ktXs0lx1GFANVxrUWY0t0R9p3kyycJipj-dENAIbWJrbsQ==",
+        "title": "stripe.com"
+      },
+      {
+        "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF7iAXijzTHRHGQa1nZhmOGTCOOgiPCGmhxIE2y2F52i0kgt3rTbid0mInWWA7Qys4rAW2VNfzt6qjtwwLOCZlrWptkNSdJ-ZGBVRCkUCWciU0sg0LCMrq1_Qn68G_YXMMg-3ixa4M1mPw_Mfvy2E2xVgv1beyIwGXOtw==",
+        "title": "techcrunch.com"
+      },
+      {
+        "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE61mwf584lvfco5AIzrS6zIR8MTUrr2aMy9UBoVzhyjcEAIBp_reh-AAKu-WAuD5-kir7owB0ZjdTnKNCz2ArYqEtpo9C3n_6tcrTFJ3rVdopqJhJxQ6v3_hMZDvqf34JQMyZKUw==",
+        "title": "chargeflow.io"
+      },
+      {
+        "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFL11pD2CfmpnSOYdqETX0g2uxl4Dv-ujC0KrX1XJiDHqlOiTyCxNWH9wF7KzKxgWsvAKLrBsPo4c0SPdovqJBcf72PHf76EBU7a3UOFRpjIBU9BoIVj9yNtPenKBRfacD48nx7dWgG9-FhpsGvCIaah6dtAlFejAEvBRqnjPKx2IM9J7n4uWKGS4TYD47yt1x2WcClJM0Csr7X9VTyRBRL_BTvW1l1nHmEyjtGQk0qyiRo1g==",
+        "title": "saastr.ai"
+      },
+      {
+        "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGh-ahJxAQ7wffmt2JR0DfyWlnXVbXFZHOQaMsFrLAtPNG1h3QugrsGTX_IdRmo_o45bEoubi5xmdMa3t2Sc8gCxB-r9Jac0QA7fdcuObMw-U8l-JqmMjl80Y5aBqo0hB5SXJgO7XvGLx2Zg2bk8XXWHdYcla9Eru5f3pFCFr85E7W624ZfB5tvWeSLNA6YIBLikGCh78SWWeut3pYHf2kuP4IZceNLzfuYaRtRTiTNPYe_kQ2whVdCYQ==",
+        "title": "stripeassets.com"
+      },
+      {
+        "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQERgUnC2Ef_wmrVwrKEy0HODFF2Jh9SihYR9MugoLo4wjCLjjvtHRQ0oBPOff5wqgffefsDULfWHmiOqjApNDbUM0qZQO02inHPaYpGSU2mbqSWIQT5VXWCWmmcg9yqixOscG3YOh_KFg==",
+        "title": "stripe.com"
+      },
+      {
+        "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHSB2oKWr1rlgTyPcd5u5NtkeQsEPKLOQ0SoayLHps_7SAV97awp8UncyBAEkbFwD_mQzZyYktBuU5mjKqEqdNCUN-NDvF2uH6qz-T8gR7vzLY41owGinNv12zA7lBTonFIDOHtlN0UYtWZXxi9",
+        "title": "fnex.com"
+      },
+      {
+        "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFadiBr42gO_BFA2Nn0dRNJ_FTvRelWdGmUz-TCXU_f-mVp-aTDb_eTuCRG4zkHwJ7A47DRhAFwF6EoHi_Er8lD5ge-N9CCPjnooKUgp8emo5yymBYWWYa7wGw8hKBOOw==",
+        "title": "private.law"
+      },
+      {
+        "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHtflReov_dflMc9cesWIV9RaV5PL1X7yCddyOAPVC4ZTUEz-fZJy4S6Esm_dBhgB-DsJ1mk-XiExT-24bBeTF49z9ULzwDOzzJZDW9eDkZVo9xyhpnsQVajfpZ06Am5BKicXEWutUZyzr15V642xOIAoiKCDA=",
+        "title": "qz.com"
+      },
+      {
+        "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFIFKXDDPaf0_CK5xH2wSkpxTGlhuqhepQesDrwiKqfeHrLQTmT5A6TQxZvKz9hBy0qIWKB8Q_CoHMS0cuRJBQhBpIeIp8eMhGFkUi92KzbUdhFHoxZoUR_P6D8OC0vshfHhMT1DPn-eYePerXq8K60bgKXbhofbeNBDHYfmeJ6Xu6uB_zYvtU=",
+        "title": "aiweekly.co"
+      },
+      {
+        "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEJ1HsBdQ73SZee2FIfBzJnJ8g3TH7-0cs8wjVz3UBVO6IaiULxO68p_Phr9nEuUqSKdEcaYrU7u89EfeAROOK9pHY5Q80YFm9hnVPYWRc_LEd1r0epZcb9I9buMIaEjeXDl-j-Pt11m8ZL__W6tk6xp27EhRRnfaF7hmmaCDHUMAzM6pvNa16m-VLs2Zgt",
+        "title": "dealroom.co"
+      },
+      {
+        "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF_8RVcmLIvdlSiIggiLOCqLhmKH5IVnlM-3R7_cjgfbDaPsO25QzVzvTW6oB4bBFFkLp_RwDhjB9YGjzrVZG0ORyzIrrD5TzgxUnXw4MrYIs6p3TNK4Zp-YCWtWcid8m9XhisXMCxcgYmfGwXpnmOscXFMmu-RcUJPBPeEixh53YQoAkb7Q2mrbNhJBFXrPNLGTU7XaupLx8LPMOED6dRKpZ6KRDA7ApxhK_q3ER7ohy6ps-PI5IFnU4Zppsdq1ak=",
+        "title": "stripeassets.com"
+      },
+      {
+        "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFcn28Z_JNVXhNDFtLhqBjIADzwWotcYw3OQeBMMUqiumDHk3tdiguE6Q7HNXID0hrg7DNirIWPbGHjxEov1SDoAkNnInKcnD13mjKj6CW0TGzZbGrj-O7M4FZW",
+        "title": "itiger.com"
+      },
+      {
+        "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHfn9z_IKfL94mWUjMBuAUAlkXUd2fv5tyK8QgXyx-nuADMVf-EtKPvRde5lJI71EpbRUcqF-ZkJZTvGv-yxsh1lQVtSS21fdXUSh509N9X9g_rwTfZuRUpubt1mepzH6Tq",
+        "title": "okara.ai"
+      },
+      {
+        "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH0XAh7Q4Ugh8iyiTt53tW8tSH33HvEYmopza0Pe8IRKg-EhBPa4lcSZrjtGhpFVgU7ANI3BtUBqH4OrDAmeJ4xXYI6OWEbk7pZ2uJ4ixhxy4E-mD71G57QvGrcMO9MZQ_Mb6ywtIjo7YyJkXehb_FlgwVIZCmr32iPbABe7QeW3-t7CgYOxCTHsWKcq8x6mLOdBv-DU20=",
+        "title": "stripe.com"
+      },
+      {
+        "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEUdZCD4jaQPyD6587lrrmm64xwYXKX1cpJv_CoeKs92fTg5iyCKCtgWHqp6JFW7ENIVyqmWyv871TnbrBOw2fBILArsTprjuHz8T2wza5AQ-Lt1qOXccB1W2H70Oc5qCOr0sdQP3_qCOQkhDbtDHRf61sqlvEqVg==",
+        "title": "startup.jobs"
+      },
+      {
+        "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHDP9f1EDJu6RmqeLnb35ZNn5C6x07U_xeMiT5IziMsW52XnT4mmh8Qfwuf75HnIWz9SyOicO-RD7DOflAkzyn3_9JgsT9kddGGBQPKiboqPTnPDTeHYqRMqLBDPO1hngpzu944BWAT4BhQU0JTr3D7fGD-s32LZtgENk-SEhoIR0OC3sGoahvkiCcy1fam4u8K3W_8wIjCM6uF6A==",
+        "title": "stripe.com"
+      },
+      {
+        "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH_u3SrrkBTQo3I3yJ9KX_uOV-1xndmZCSvZJ0PcZtNE-TcmgVP6bbpLkXN7UGsgtR3YOVwr9n_yMoRmMfZlyEvPMTUXnbFv5yvdY3Mm9xkaqSlVSp4FmVE4j69Wo4=",
+        "title": "getlatka.com"
+      },
+      {
+        "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFiU_Tp8jhpDDEKUojcbt0MLn3kOab03WMpyOPnHlvKcQSMEifAajn8CDMaSvmY4GO2sfr-vLXXbVNGCVAzm-pr-5RsWXSC9A16UOCXbAmG-kVb9QTH-BwQoiymXlIvU0V4wf5kzfoVRu1qGlucWOTebM54uYYbfUE0K6d-941d8zBQKfRwjw==",
+        "title": "sharewatch.com"
+      },
+      {
+        "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH9c1hFS7CSQlNEkHXJ8n7kQDIkKuFRdoDAFybK8cBb3yBpY8dj1WTOYHMezrqSXFFtlr5YS4QVrxL-W8-L1qYMp7zWjezbzJPVv7Ht_rFW18u8aVN-IvlkCG70jiIaHok=",
+        "title": "okara.ai"
+      },
+      {
+        "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQENiLjlPWy9E0-UwU2DRSkEodVf5wkDzZdozccpu277YfvTn-PCtrpZ2GK20KpSyj2wI-RzU7yBpl0NqXRg_Q3yDuZIHuKnN__VRe8l1QVeiFV8k_17hkFTCJMyP3r9vldVUQ3s3VdvFF1Q6g0tdUlJhqwPRYLXClM_JVPKTqYY6l9B_tC9A3TskPPjBNq8rsw8m4SOH_Rv301hCgc=",
+        "title": "mlq.ai"
+      },
+      {
+        "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFvimf4W_Id9qgrpobqzK2EdTujN34cbkiv54QrgKuAjhM3OFddNQd4jfwnchGoOrmiNil0NU89ueFWxQJU1YDpzRnyj3R1bAxzynjZaIXOxK5kwWUE6S0IDQdrl-H4VZCfEDS0ZutCpa_a6UfPgivaisPXy9Exnf6bCnNOrlXwCZlLo5DiumgcgIbjDL4QFw==",
+        "title": "dealroom.co"
+      },
+      {
+        "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE0uj-BudWGagRK0cnUb8Fo7J_oGQfdbF0OVGlp3XaJCbgqs7iCK2kyW2JZlL-tJ2WVz5rUvjqnOURQzdm5gcWwU26bIq35TeV_TAoWXRo3bg==",
+        "title": "stripe.com"
+      },
+      {
+        "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHdw49Fx_8ZGkDxPj7XUJkKSECoJGtv4k3qfZOISmHW0_xS6vh81ZPkxCG_uq7CBIsczRmyvpl3EHByNglprNhbkYENANsG6ZKTJNUDg840-aFrKIRuFBcXCrOX",
+        "title": "stripe.com"
+      },
+      {
+        "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFGOTO4zEkyqPOBiO7jO2ogjOaAqyGSndqdOiAjcCrICxi_4WvrrChQavYJ1ZEUZzbhbvyMOej9gvQe89R_FQCtVCNm1-fqE_4CAdz4U4lVRGGqXZVjVrrrOQKtFZxKn7Ouit0p-WGK2mTq9-AH87WByKa1Lvg=",
+        "title": "github.com"
+      },
+      {
+        "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHOpPhplrgxOxRiXHWYwEltDpCqZEqejgTjLZDOHQdgaWhmSYkVGHWeaIi0XHmFAg33B7rwiEkgxf9UKVDJAJRiNbMlSPHN978alFDUmLg5SWsihkIxEg676NIxjlUX8Wr9fVc9DL3ttkwwzUZnS1W-ZaVNetA9n-Q3oS9bzA-TaNfU18icNPtq08Prk5nFTW0hHAW_v0QZmnlxjQywMoGwIjSqeMLWpSI2_ovT_DSnuF96svfnW22lxw==",
+        "title": "stripeassets.com"
+      },
+      {
+        "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEjrhsSOgn9f5MnrzX1q7RvXI19TG78NqldTMYJH38EmbkT5eVDd2lH9SRfBZ1duGlauyHIO-nlQVTVJeDjBgnUK4Ig1sA4nTB8FSUYjFbfzRPGd35S5A6Xy1kqVWD0DbENFra21F1lbQ8dtF5zU22UiUdu_s7ip8OPD-JEcbO1",
+        "title": "hraness.com"
+      },
+      {
+        "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFz263sH-SxFWg80gFjp9tc33AovcXnk5o9iKPjcVhtAAWBmWOTWQ3pZfLyc9EsmHjQ3Vdx_NoZgFySlwRLFoA_vHXPcAitz4bL4f4W0OYS8XY=",
+        "title": "sacra.com"
+      },
+      {
+        "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF0b759VnBU0rA1jABInohRCzHTptCm9vX92dJfEythi4sTF1uuwakAbMPmUBavdD3sUHkYost_uDIYHx4VmhJ1daof2ad5aPoyPVV-atH4rk9fvwlHJstnds6wyorLUObo",
+        "title": "okara.ai"
+      },
+      {
+        "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHAPJr5VbGYMktxLYg8ht52PNEMPa_anWGpGiwupelsBRlz7MRaeIGvtkApgMimKOac0mrYPQJ1jEiwe_S6WbF4Wb7pKn4I6njEgntHZzzRW-yGGe2nnHmm2XvavyCU8eBiEIRQ7SSUgwUSu9VXG3cva9W9Alb7VwuY_ZZSvOn2a220W6T3xUO0RUhkAad63rpsqF6FbqxU-0VOqcAKP3MI",
+        "title": "gate.com"
+      },
+      {
+        "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHc8TCr7tTFzjuByB9vyp08n2jrPUa_YWwqQ2pPNQ-yDtfdz1aVm_QazeLk5OLQif4QqKCK-1mwfpag26MqZ96RYTTiH0rILed1eAoA1jWJl4CjWu1z9w7HtezICq8qC9Xg_3nr7_4UfqM=",
+        "title": "stripe.com"
+      },
+      {
+        "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFAPoIdJpR_mCPKh-MPyJXL8LynWtJbrEdL8nGiPUsJmdiLVt5UJq796XWlcCmWlN6Dk4USn6YIXcL-pcBgMrbgNE6K4Pq97_Ik4HTlp2g5kkvjGh3VF7uB13Ym7A==",
+        "title": "stripe.com"
+      },
+      {
+        "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEz1cwMEPG0Oz3BavFBsAeNam8yt1oIth5OWTLlaZhU1gEQKg25To8k16l0dyHSBG6nZuH0L1Kl9LB7Tx4ewV_Md400BAqVNRZbDRK1yZ4wgpwBkpiJuCPM76sWWL61Hd0QEE6vO8CYYQ==",
+        "title": "faststaq.com"
+      },
+      {
+        "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHRqZHCPgLN73JbpESM6fwhDuDjyvwhCivQ-YvcqmLHTLbUAX6YE5MVYPM0G5beng6YXXNNulXOsztizyLmnLq2QlTxlDheSTmv_aKa63GM",
+        "title": "stripe.com"
+      },
+      {
+        "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHwvRQ1piNqVawRV5Ep47yLqo5729UroljvppmsT-wNXq0VNGY8GArMWwiJZA-7YOv2Ir1imBFvLYMnI5Do9-U9N7-2BesSJjzO5HEVBuQulUqSboUF-Ug=",
+        "title": "stripe.com"
+      },
+      {
+        "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHWpZGOEs6Dp6W_41SN6LzfYE4mfDq8-YpxDn7P_nbiumNNC3jT5xk2nav3UyH_Shlx_mgkHUowih8piItkJA1qNu4g6MJLsKcxjuQa0RlDzbzA4VvJv6aNXt9C8uESvJZur4ky",
+        "title": "anytime-capital.com"
+      },
+      {
+        "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHUyJWVPwlZVSfWbY_ZXMSbiW63fnI8rROIcbSf7OHdA__5__WQ3VYp8jDwNZP6wTCRtSPW7j3v34kZQL1PaKl9lRNmAWGFmEGwZqpOW38W4bP_voEWiRB3NMZWfnU5VIH55Ta5tZN4V6lm8IctmZ2Uo1H5TXZqWVs6BeCIZovWrhwjcLXkl9mFASrXRz4=",
+        "title": "stripe.com"
+      },
+      {
+        "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHWkGzT0OyUCLRr1yT8K4yiIdcfINOeIkl0nNfTiWks6TeLkEk7mVkp4zQVbCxyH7YWJLmvLT0vT1FGPoA2K-iJjIVmf5b4-aY5E1V9CqevdukBtc-EJ4McqgX-ZcNY38lWUQ1Fj4QfIL6OwF96c8TkDb9mnENyd6Ee9No6BZq0Gb22xJOo5681UmBe3oLk2w==",
+        "title": "dealroom.co"
+      },
+      {
+        "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGrZg6FjJWF-O7mX9V87LLs3VTp_7s3kwY_ecaVgnGuH652Hk92cLMR0CruKWrMJ5R_x9fuJPf_B46VJptbQZTTaJrm_JPP7osFXlDaAgcbIGeM8tUiWah1Mup0eFG8YblwTUlOUadvX3N6DMzyLW31yg==",
+        "title": "stripe.dev"
+      },
+      {
+        "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEvirwazBszXEGM2-Iemg8DdocJ4XSdihbE4iWMvK7ijlUa7XayhnZf4GDgmexyCvE_4zMpHjj5BHWXbM57BVCEuqMg49vvsuZFqP8MMmV62sMmahMckenvXwVZa5fdxPUJAP8X9KMVpWw6OGnNs-rLxDGPDO_6HixP7b11h1_yGnNscQXEW5WJcjzCtp9NnuE=",
+        "title": "medium.com"
+      },
+      {
+        "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF80VxqGzTu1d3DyLmxLZtEEwy7rs1U4em9frOr6z7jtgzf-9h2ump7_FYApw40MaTuvVrUmByaKmcbmxd-ASSeBn9IbjebCxBLBL18od8nRdFtfchM",
+        "title": "github.com"
+      },
+      {
+        "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF5rkcBDIsCFk7ZHq9gkLRrTGL2aXcSPjpxfs8BhMf5aOyfujONZXQFyi7DgfQX-7C2htqpJjPO6i5Rk2IG95T7Up61FJ3h3dhmnXJ5xVDdJRsZXtKSBpkMuI_6qCyvle6LPpAlqGLYWbZEfJg=",
+        "title": "craftingengstrategy.com"
+      },
+      {
+        "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG7__9z3QFpylXEPCrrWoNCD2tYsi0O-j6ICAGBFBAPG_Pv5yayHcN13jnFDDwkxrIPu6iDwb2OjgAQsv8aebyQvPpbtjy7CU1bJprfxq5F8UrMMy1Q45up4sa9gNlRCg_p4Fj1k6MJflh2qRQO5wx70s9EK4sakWV69Q==",
+        "title": "fxcintel.com"
+      },
+      {
+        "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFZ4YYSVbTnm8OFDZY79FZJY7GjRvncp0e6qZLaNB_yS9ShkCxjK8NOaUK9Z2bJ1bkCoUV-4sbg2n0ogvvqsC-PhO0pYT3kXsaC-3iBty7fVNiU6h4gMHp_5Wf3LYo=",
+        "title": "stripe.com"
+      },
+      {
+        "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGxUHptAyUYAsdtb7cfv9KAdURJWAfzekWHfDAYtogmk-D0vvVXueZwU8cXW9RXT1g9MZz5nCnMfoGtdxINmFTvWjvj9LsGA22NLw6a3jKL5qEk1OaPIbGag4eGi9L33j536USssnjq",
+        "title": "derrick-app.com"
+      },
+      {
+        "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFfUkx5p0ESeIKk5MDoqRjHBN-1jb9BUpKSHz2lq8ASQHLp7FxplQV7KT2zYTKxKXDKas0TUGj8Hr1X_liMbT_7w2ZIezdFdnlo0CMI5nLgRZZuhxmKZtFSZoA=",
+        "title": "a16z.com"
+      },
+      {
+        "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH-6p_4qQ4-mblHEe6u8k9lLKrEvlFXC1NQAZigtT16UveCDcJce6gY0R7ddcEPbBvKkttLNpyzWQoZplKhxSzKxZg4tiOB8ZWXHbdYmxBQGpgh6HTfRULiwQs7NzoiqiK7-udVacC-8jCl9Cco9O-UViD7nSTbvVVkT3jXqQW7Y-iSKbbSIkbe23ZhtjOWJfysg6g=",
+        "title": "medium.com"
+      },
+      {
+        "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE7fc90L3cO33kFPOMHOYlETtH-QJrseDqYMpnzzJLonOjvZ-L1QYyT-oUn_U6aSGgvxr-dXiUBZ8z5JvBrrlaOV0ynAnlXbUVMjIIvmC3t0g3vOoLHGuUYOK6rCB-BZYsgkJLIVsgCSvxwC1JAQOfpT8A=",
+        "title": "substack.com"
+      },
+      {
+        "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGGnrLnbdPM7n-FgQw5KeMijQP9luoUikDGGAdOyqKEnbI36SbCia5Cxyyq5W805r0ev1Kavi7zaLziwKpcBTOLWD1hcHPhykP4GyK3euf0vmuONo00LM5RqcinOHSMWNwG1EHwD3Dre3ooBzXX2MxIo5DPetQTCGA=",
+        "title": "fintechwrapup.com"
+      },
+      {
+        "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH-0gP0nz8fcako4sHWHyFh5Y4RLmDKGigl58nA2nn87krSnVQUFjySr9hYaOhLrXZdc2r_tqFl_lydxFuST1lmRAsp7s1xD2qoK4tt34Ar_3S9s7QIxBV5jo4s7R2qXtBcR3iJPL1xGhM5",
+        "title": "hellerhs.com"
+      },
+      {
+        "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGyMf8uAj7ZsFXwt6D6qTivsojbIjLk0L-OeMp62yPsj-kSsuy7Ge1UkGK7146IyBYpS-ux_8esIRMLp8NQB-SgaqTaZkDyepfkmTm1EEyUCuZl8hTuHPfAQ_DD1WK75LV-0KyJeqOd69sGa8t8UoW43xbnsobYdgs=",
+        "title": "cryptobriefing.com"
+      },
+      {
+        "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQESEG1GB_mBzxwuQ-3ACqHaRwtSAcgt4qt-d3XWvmIrAUKYHtnhKE47bOAIdPIxmhZkMLehdxcqI4ovxR9IrVHzD53n9ZOgPAoiJr0zz0zVFeim4PsRv7OlolxcRGUZsMZQjIxRU3YBmr8UYzuG",
+        "title": "unifygtm.com"
+      },
+      {
+        "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFUL9ZR553bzvHrPSYuHtlqGDOxnC8yOQyLo5T-J0_XmD7rSrj5mlS_kq3hDbp73gEsQ4tkdylv23G-LQtDo6ZMDczIpGzt3sttU1kQD4dZ_eUowVePtIbUrull9qYpRSFeH1DAP_pRIIooBUT1rmB5cY5qoS_zgpK_ZRt8FK6d81JWp1B3HMtTRYXRYEDliA==",
+        "title": "dealroom.co"
+      },
+      {
+        "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE3pNEZRF-xkHojxw1hpOfMkEqHJOnqBPySjU12Vfq7WgULP_lGNt2Y4rkgmGGeXuxPGdgWw8L6C6zFeyYTqAJYuBMb1w3dL-eVY7faXUI1KIMkBZRVmw==",
+        "title": "stripe.com"
+      },
+      {
+        "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF5hcmQir1bOm5Rv-lJcpXZNzQggwnCe8C9sprzE-AcfNTE73gkbIhUCwa6Kcp5vzm6qpkhrckKhknD0fscSEFCxDbv9hkjhDzsslNwf_BXTDjLB96Owysa6XzhAIhUiZ1mFDsy3b6g0E-hJcHdAwzv8cnMG1F4FRHhtLFC-_4GhZ3OhCONbqQCQjA=",
+        "title": "appleosophy.com"
+      },
+      {
+        "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE_qNwhOc-F4jXg1wvQ_7TgboUSqJF3x-KnZUhb3Sxq49DjOXLt6nYu2WNakIkrt8-AZEaM_8A5NxJYE7gqVoPLkDWLhaFBSyeXNANJRq3WasrTwtjXPf-J6DsQx2CeXpGCZ1PThAmVOjCHahwIHlVK4L5jDYvBSLSrsycG32IioFUfzusjnp5vr-jK8OGzoKfyXVRgdv30t9LcX4Fp6qM4VfGiHkuJpypxA016L-eivBfuh3moccVF98s6S9nSMclJ5U8=",
+        "title": "tradingview.com"
+      },
+      {
+        "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHHwlIN_uU5wlOFzHPFGKHxFAWeO_Ew-gRnH1PT5mhNM3TlqlMHcOA-rfxPGzkp1bnTHmHGezHg_sUNiLQO-5CJ_LWj8mcEj9VgrtCdN2WCwCDFnKWR3Z0nqHbe9eGlyocVY8Itvng0P5OGcWRAx9lcFkN-IJ-FN8g8vF9fTTZDvLcdEq_IqXFFagvbxoOMv_df7w==",
+        "title": "stripe.com"
+      },
+      {
+        "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGCEXd2a3ArCRv_sLQ3DLPoMe0TxmaoOHLNGOJ7yNLHRamhBxD7u8rSafSq08zj5-qgoL-2RzuXmDCAjNZ2e2_3vpmXBIdGoEevOn3z8tao1ZLupSXUea0CRxPBDEGg0PupNWV8ibvwBL16Oq0_Ous-gCrnxWzu-mHNDNbauJMlvw3a6Srd",
+        "title": "stripe.com"
+      },
+      {
+        "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFVxDWRxZHJgVJ32AQ5jV3081ibOyLYG8K9KtIVwlbnPaAohZeNI5QD6CbtjGKvBp0vvnG-Mcma9b8snfNH1PRrlGEUtqLMKrdexNAfZmdCRYjmQGK2VJvOtja2-7tfsvftfMbq_-xizQjmgxlb-E_1y46nMByesDb1OqCFzS3S0xGAGOpzF_UOxJsPFA==",
+        "title": "decrypt.co"
+      },
+      {
+        "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHpWX251eouMVcE6noOvu7bGgZTHYcUaG6n0Lax_syTatFNr-wwpSsxjTx3vezflR9lx7zyfrIdAkSpUl4qR_n0crbiq-bAU5gCHOD0HXBqS1Q6KJ1yLOePoWtxR62SuR0TNsnvqW9JQfUsJp3dDjgJBaDDYCT-3d5v9X1F3P18WHinPh_CVUboL5mqSfzjJcLULhKgu-IKb1r6BfY4",
+        "title": "startupfortune.com"
+      },
+      {
+        "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFZbD-eCBcOoYdQFobX9C6F2nUhxdJI3vtpeesH4abjKBy9OM5RZpcY-t0iZikawmkpH4cEAc2RWCvB_xm8rWrpCfX47rXWnyw4aKfR6tz-H2-bpxSgmJFuSmaswJPv-63PgJgB9J9M34Eoty2XbskxiiwcOmyuhIq0f97vfIiK1VByHIhFPNl-ZQNQ_PRJzw==",
+        "title": "mckinsey.com"
+      },
+      {
+        "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEEx71hVnkC_QZuXVCRIGfURdJtcjj3dFmCYAEMGgC7rmrIdsThnfb0OL6j73Sm-Kvinhhb_IgA_ZotbAjXAUWNeWmSZmgTHOiI65s-mJbIJqp8VI8O3vV63FV_7RSCzJzxpKnjWjMrHe9Wo2Kf1m5q-ROsPyNzj2aiB-SlXNTqHm1EBhtN3zUs1DTq4QH4yzemtcnizx1-hwcEBblJmdXYkOUkJzNXkmm9jupYnSCQtoDJgHlGnun_Y8nz1w==",
+        "title": "mckinsey.com"
+      },
+      {
+        "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFesQYlxCwQa2qbVMS_2CZWtbaMqO3ctmYIlz6LxS5Jfp2XZFIVpEwCinx_-7mZyv5wbX5wD8IPr9VOmiss6hJkc_Cg_nCt5hXA63Z9IQGzinciHViOLyGUOPMqODTi_jimLWWGqvcc9aFmoTlS6a_XvhT3RSqVZJj6t5apytoOGPSEaUnqbIRhB0QM4agFTySQKukeFW_OIZykIA6E1DV9SOn07AxXGMnUrAAahuyQxAgAUlVF2tFgHLvdkvu0qRYWdUQWa4pY9RCZqJBw3as8R6zjK0inAkziFTX4ZQUD2aF2XP8_Vcmc9BZDUnTMH88NEg==",
+        "title": "mckinsey.com"
+      },
+      {
+        "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGyRDPiWbE0YGNLr3UceVQmcehZxHjT1vzBi_QxNXS4cQBdWe0jG4GCNfgQIWtN5ZAL4UNcXQpXa1FjAFsQ-O_pdlB_K9qp05rJMw63btJIo2DMg-eMWQYOO9a150_aYDvmIO4BdJAwG_kzNMJ8ZjyEmyka0SSmaqx6ii7zcSCzafglMlmCkuxxa-GiLOEX2XjXzGOTiVGFHAQ=",
+        "title": "qedinvestors.com"
+      },
+      {
+        "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFCit8gmMsfmUoJupH57VBjf2T0UUW-NJJ1m450WEGMw3sbYjhr7XULh0-iDriiHx9fPe_Ms0Zq0EjIrFztLx7p0DfSsZ2xSeCQ0mAR9aaq9unmZlOttIQOSQ114fKwmnkD",
+        "title": "gartner.com"
+      },
+      {
+        "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFD3lEknE-0zTKhR7agvJKDLAvO4I3_42BBRGKaUYJgwcBDS0gHdTj46FH4vp33nHLkT81z8srWOjYwpJ9sKKldFA_PLiInzgtBecRl8q-V4aDXTHksqyrk9ZMJadqxBdxBJbPSfDlxVIwxYvSwUnfdAjiiDKZh8xV3Obrc26rFe_WeVlpUK22F8ZzHCLVQJ-UAx0xp1F5xJU7l",
+        "title": "cgi.com"
+      },
+      {
+        "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEg19Urwp8lvnITnT6_VYAQAtMNvVl-mVR6TpXxImh_dHBXbpX5DIGkxk_EMKNoUKOeuVRRz2f4z98su3xk_IXf7iMkBNeiWr5NHW8g7_0etQmTKyt7EMkX_vRszgYJg7rHQcaUbbPT9vHSGtD0DDDmsSDfJ9PJFYtXXw==",
+        "title": "iconsolutions.com"
+      },
+      {
+        "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG5y2thLeFsUAgLGeUIQ_zixYxgvOsFTyOdbGam3F-Jv_CdgMWz4S7JscMoo7GyJLRkH1RD608KflC2K49BcZpWJ1JSbiblVXYP_S7x3rtmln6J-9WwHMFs4jXu0xrR2CvkmCKbtHjqIgt3Rd1lAqi03cuNpGb54wapVdkK1m4u2IqzfSO_8fmYyBkUa99hWp3KUa8cE53TdrfnGw==",
+        "title": "mastercard.com"
+      },
+      {
+        "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGAArPckkvkTuzJMf6SeMFV3T34hqvKDbF3HvJTK-b7B100-xpJ3qjcvA30Q-ndppbjgVgDgkEQlUjrTp99CvHsWXNb3NJifWLX8D8QHCBYI_k1IEWPKcNn29nDIqzHl7b8xiLl1G62F8siR0ufQaaY7w==",
+        "title": "emarketer.com"
+      },
+      {
+        "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHRHTF7XpgLSBUew3vK-Ma7b_i-6q4hp2DaIV2XQgb-8S_zBxDPU5qGuf2YNFWNOTA6rDjnY7v7KqJdFDEDydfp0F5Mgt9x5l1fmUJmYfqIM5NuvhcTKGqD5wz1bigtI2-Xvce9LNNtv6D8c0BTCDw-T1UOQaP8Ow==",
+        "title": "decta.com"
+      },
+      {
+        "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGCLLpGYj7oXJyF8ywuY5YP1ItcP3nDpvYptlVws5jyrItxpw0iR5KS4_sud3Y6S9hicIWJpco9VmntIGUOlmuGKtBqdYbm0Zmmkm_lETxfcCRouEHi0NQyGVbk0RVd7eccZ1Y1nYGsIhKO945I",
+        "title": "kore1.com"
+      },
+      {
+        "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHx2pdfrslttiCCBpw5OZwA2l0rSvfXj2CTGa09zULY-JffZTn3ryOlbmRBii0J-n_2dxZ4JRj_6Hs63_He4TUhaSVcpcQA14KMV9mw9AaxoMMWF5buuI97qCY2jBMduX7z4ioqPH1ZNW940VGgt45bCyzaO4wgLBBCaakeZQclrXORD6wUsAx2rMIXvJVQFNGliLxtJoQBDsHvXUPcGgM=",
+        "title": "radleyjames.com"
+      },
+      {
+        "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFCI8Cg9_z-xHGEI8EWX9sI17XJypGh9hP6owbxBNBsaY-0vtOOq0LTP-1kbhxrX-87GbTtnQTZmQqbk7XSwGPCduduy9lio7sn8eexKpAu8JtCB_zw0PmVYuXY1WGtt_UBaVrKXVaoBVli3eBO5m7vDl2R3yQSh_5RNLcccgNCZMiKjN8oFJME1SubIWTCfL7IPrbi",
+        "title": "gmac.com"
+      },
+      {
+        "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFdPsI84W4TBaWDsqkZAaI8pc3BVfqfmZ-X_cywsIOf_imMltO8uWsOy4tobAQaNnlLYUqSiWUKIfFXmJWSz3enKeRtAv38n8VaGGzCeR60pFgEs6gE-RvHOMgK1EyV9FTXOAqeI-Xc_6_q44WaaoH3-2aG0fr5ePIKDCrLPBXVX_Dv",
+        "title": "mbapathfinders.com"
+      },
+      {
+        "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGNpn6qSVs9hwOD93HH9tG3RAhX-CuQ5hSUIn8RziyJ2o1XjoeZqJ-Yi5WcfPZ71Et10Thngn_E9vnQbgJ5C2Cm-7EJ7POFiGhl52EbXEqe--uhXitby1tzkoJRFxEc4hWIK0IREAfCa_s=",
+        "title": "adyen.com"
+      },
+      {
+        "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHLEE7zbjxS4DOcxwrPWFIk3eqbayeCBr5wOafjsSoa3Tmt9-L8T04HxRXkyAFYvoGgdApbX3RMqx50OP3eq80LRTVEy0HEv0ax2g9XkAFhEzt9XWl8srZ30lduR3PS1CpVjpVcoZxdKFjwdF0QkkwwXLWpCZw=",
+        "title": "fintechfutures.com"
+      },
+      {
+        "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEToKAi72k2x-IDgMzWYn8w4uhbVx07gBPKjB0dPjXCWlqv4X5g4FWE_oQ-YF8A6kej6MqVXPyLeoUrez2ky1FhDnDCITmdJowwXVyS4Vs9MEedWPhjxHP7MIH_cyr_ih3hl611L8tfd3EBPIMH_WxKK9c=",
+        "title": "mena.nl"
+      },
+      {
+        "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGi7Dh6bBTG2B4orbqL8-UOgVG8vmAzsrv7SxXCYvjDbztFs2eHVDk-ZcsScjMEO0UWKzLW0wNQyPnz9dedhpCfmiylovvbL49e8rIER_O8Il0qwi6LBjMb0vD1onEfi9lQOOAzNkoKR4Jx0SDOxu4=",
+        "title": "anatolishevtsov.com"
+      },
+      {
+        "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGIprUCdr4wFeMHzFs0MBwE6xqzWuPjuN2NOiR1purTeuNXXCiTNM09vhgGk5nhdGk363Yroc_Pw__glkTifjsZBwKEGIjK0Py3JY39a70iR9ZpUBBg4QEZhESzI_34tgxAF5UtP1eSx7a0tzOjaqp6BhthDMO-Ndwx00X5q0eXThX1f_S0FxbCXoJb5NCN0dnhgvAYg_Pp9rL6Wt2kaIWhcb4=",
+        "title": "adyen.com"
+      },
+      {
+        "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEnlzOeI09QVKl-MMEDYSnE4fRPAde-i2qFI3lMnJlPlI7YeuxTxbrKtinIsBenZO65wMjem_CvMBg5crYoE-oV8fdwcum9sKTwwV9dTlZYdL7_aPGyWT1wBAfBp75z7_KBVHpbh_6uoOE7GU98kZ1FRnO3UofYTs4hr1N6FgoqdRmHXbbMgIENdyR6OwS70Zl7TGZYuRsjxeVIZeN86Z5PxYakWMGtuPchNDY=",
+        "title": "electronicpaymentsinternational.com"
+      },
+      {
+        "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHX4REGAvm8h-uWEQ4Cdqe-zMql2lUMJzfus_r7IaCkNiRohai9EGxSvm-40t1NUQ98IPeWOP9l9vzR3wC6gk9JKhH7aGO0jYUqgOSN6Ids9QCu4ahgmotatET1Z8s0uOKu-HWjFs7izUFH_Xr9EyOcB0S3V83so4-sYc8SliEqmXmPxt2duNxeOmC_U9hUOoNniZRGoblbhyNMkSmIj-zU8BfdPMzjEEx16S7d3zcP6-sr9sGsTfJVEnaM4eoDd4RdZDPJ-1OtvA==",
+        "title": "publicnow.com"
+      },
+      {
+        "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHC9bQhsNnjP6ELHRrhi4cam72Jt2jHVAfgVch3MlQ7UkLd4mPpctxIZjVcCv197UgYchie8j1qnayeTwFJsEwZ0HbKC9zXv_sOUXN64yAR4yknz6zGyQp0fQGvhJnLJDHLu3mKvN5tgRFXD9KItRVkyNd8IXAF6d3lE2s8D4DA_SV1q9GY1LK9gc6Lh6aWJZQIW6bd9fPrBsLQlyZc0zug1Q==",
+        "title": "prnewswire.com"
+      },
+      {
+        "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEowai0XC68Hm2GrepqTGbXVAbTNUqniUs7ZixA3gI9YGN-m6iuGHVtbY8Cumq4hqmydpFqWLHgKZcWlcKElfdGRqcS-C1bqy3ljyNyWcZfJgKyYSfM5TcQUMc1jxRdTW-ECLS0FqZ2XNEfvSdA4JxNr6bt0Dfp-xUIEwAd818Sm1ZJB3qnkBw9rwDDrupO1JV33joA8y7qJ4KrbxdhqHQLJQp-ZZ38IrGjNK8vAjEXYaW8nB2IZcNLiZ7uNzZWVdjJt4FtBShb-Q==",
+        "title": "checkout.com"
+      },
+      {
+        "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGdo1KGZUrWsy07efPxMxfmRvXXMhCRKYBRqgrnBNRSfljIULC4IfVZ6swhW5udrshBZzDsWlSD7f6MrhktpzspLondwOKEdooLROSbyifYAy5YjsI6v_yYdw==",
+        "title": "checkout.com"
+      },
+      {
+        "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEJGIQtFiWc-N7eh4msL8ome-DcgeJS4giU0pvC1g-vxlFwY3IIg_BIhrvBmawdrHgsFLOxfG9QXSy8ADPi-Y1NvbSf4kLzjFBc0EjaXbDq7niM7RJUPn8KmRKzYu5uBGJ09riYA4YHjA6GWWTdLh8u3c3GBIqK5dB1vle_27YYbS6YJvzCEs7xVjgJfm1D02x523pLEQaTe4g=",
+        "title": "disruptsmedia.com"
+      },
+      {
+        "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFchFlDRCMwewdrMaw3GGCp8FiXBH_yVTTjVMUvBvn77z2Hn86brDZxjCBbZbNb5gF4Z4rKHFVsVD2BNZ7NLAs3GD32FdzAezrNjq07LXTqWT8Fa3T7RgLbiv-VSChN07xSO0xeyQCUarshSiojgA4XMPLWqSo3jO_yI8jfkS39inpEKkqnnaxh4ROfGcY=",
+        "title": "q4cdn.com"
+      },
+      {
+        "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE2OlZGlHECo2boGyz0JSv4BJe2sps9K_S5y42OlL_oz2kuF3bV74gLYlF7gdLeHSAnDJ78Na7jP5jbdcWKNRmSsp6GaYj9RamEO4kKxsDdAwVwIfClJZ7TexNgG-JceH4bbwssyf_x12lklHncp39TH5NJItdt5vcpmY5DEKAEP4pIOVD5oRbOaFHletKE4DpaSyHsYX2_Xw09HsW54GkNRd2ZuAiybp7tqNjWLdCLzEYzDLL7sV6d3ml4aSSCnEPUs4yDUj_j055bAC4G",
+        "title": "block.xyz"
+      },
+      {
+        "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFpOaLfofTLm6kGUViaqEpnm22IKD5D8SZC4DyDYqewsD_B-tW9BzstMKPCaV1lV53unSlS0xl5f794JNGMNS8h9fOnpjFwm6aOx1wH9X3kzHLmRGyeZyImtONJYFVjhV45H5UVpRi9XxQn1N2au8pZxmkPQDPyQKnGTPUZJV_t-Lw3oURJxZgxa7uTEpJS4rhwIhwXvctGsv7yOdGfDMnwGSNoezghw-xDPYIILcPeyeVwQA==",
+        "title": "paypal-corp.com"
+      },
+      {
+        "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHZJNR4rtGUkORzuQZfK9MtwnQePbb96NYEDQJTLWHL7bh2LRoRjejxL5tEmMypAXDbe_5m0hTPB-uHPCVGlF_rlxyeyqybzxQKWJVWTWPCNkzGsIt6KMJFcuMwMhXQY_bCq1yBGvTUALXS0qVivpM_B21wb53gVIGRjdcILR7sDD9VDk4sr00PiP_hISwcMVh1esYeri9CCtFAzb4bSEeAW-I0RRTpn02aLhCML8StaV9WpLnNCvlWyCv2WqeB",
+        "title": "pypl.com"
+      },
+      {
+        "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFQxmrmJYcz_xjepXaT7aDc5bunRrsmZ3DHkNNpWPBn2D_scaEhDbytD-F-8LLcquTJV1sIDSOTaRoVuyOJVOfEpQGMDMDpSIXH1ZTV9WY2eVWFm94ImfJ7Ia1p0YX3DY7t0oGz5ayOw3P61n5CSzPInc514kmkJ-x6NkV8E8iQkfrMK7-MMdhAUORfYtTqR_15RA-0Tx8kCkDM6jnc68Ij5yLba7GLOYRT",
+        "title": "pypl.com"
+      },
+      {
+        "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGqS-WVpbj7zu2aVq9rlXRz3WbqmOY9GA0wgex4UFu5mn__BfIKPsju8DjkkX0NXHFv5BThb3dR6YLY0EclmnidwpQh84IAKe3sDQJylNE-rfLRXaTkxf_I1f6xkAd-MkySnya9GWXBwdqnBh5X975ceEYsQ8o9",
+        "title": "adobe.com"
+      },
+      {
+        "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGxR5qFt9gvDGcW_unD4scfq0CNKRGe3ltmXOgkyC4pmVv8vI4Y0yGcGtZ51Qn09eqySokkmuG7bh7nC7-mNHARpFqxisi0ULaATsvP-fegHyX83DrCYnEa4pEjL6BgcyEE3q0r0DXkAllD82B8UM3JdU4Fw8vP0vC8i0sJL-TFPN7v_LZrPYF8P5yDJz4DUoPahQSAY3TdRV5UO6j5SLqc5GyTLPqALpg0zlECFNcfUIp_",
+        "title": "prnewswire.com"
+      }
+    ],
+    "queries": [
+      "\"Lena Park\" Stripe",
+      "Lena Park Stripe",
+      "Lena Park Stripe Product Manager",
+      "\"Lena Park\" \"Product Manager\" Stripe",
+      "Stripe 2025 financial results net income revenue",
+      "Stripe annual letter 2023 2024 revenue volume",
+      "Stripe careers MBA business operations strategy",
+      "Stripe 2025 revenue free cash flow The Information",
+      "Stripe bridge acquisition stablecoins",
+      "Stripe valuation tender offer 2024",
+      "Stripe standard pricing pay-as-you-go credit card",
+      "Stripe valuation tender offer 2024 revenue",
+      "Stripe annual letter 2023 payment volume revenue",
+      "Stripe annual letter 2024 total volume revenue",
+      "Stripe leadership executive team chief product officer",
+      "Stripe technology architecture Sorbet Ruby database",
+      "Stripe analyst challenges competition Adyen take rate margin compression",
+      "Stripe valuation 2026",
+      "Stripe news September 2026",
+      "Stripe \"Peru\" launch pilot",
+      "Stripe news October 2026",
+      "payments trends 2026 gartner",
+      "fintech trends report 2026 mckinsey",
+      "fintech payment processing trends 2025 2026 idc emarketer",
+      "fintech mba hiring trends 2026",
+      "Checkout com announcements 2026",
+      "Adyen financial results H1 2026 press release",
+      "PayPal Braintree Fastlane expansion 2026",
+      "Block shareholder letter Q2 Q3 2026",
+      "PayPal announcements press releases 2026",
+      "Adyen partnerships launches 2026",
+      "Adyen Talon One Orb acquisition 2026",
+      "Square Block announcements press release 2026"
+    ],
+    "suggestionsHtml": "<style>\n.container {\n  align-items: center;\n  border-radius: 8px;\n  display: flex;\n  font-family: Google Sans, Roboto, sans-serif;\n  font-size: 14px;\n  line-height: 20px;\n  padding: 8px 12px;\n}\n.chip {\n  display: inline-block;\n  border: solid 1px;\n  border-radius: 16px;\n  min-width: 14px;\n  padding: 5px 16px;\n  text-align: center;\n  user-select: none;\n  margin: 0 8px;\n  -webkit-tap-highlight-color: transparent;\n}\n.carousel {\n  overflow: auto;\n  scrollbar-width: none;\n  white-space: nowrap;\n  margin-right: -12px;\n}\n.headline {\n  display: flex;\n  margin-right: 4px;\n}\n.gradient-container {\n  position: relative;\n}\n.gradient {\n  position: absolute;\n  transform: translate(3px, -9px);\n  height: 36px;\n  width: 9px;\n}\n@media (prefers-color-scheme: light) {\n  .container {\n    background-color: #fafafa;\n    box-shadow: 0 0 0 1px #0000000f;\n  }\n  .headline-label {\n    color: #1f1f1f;\n  }\n  .chip {\n    background-color: #ffffff;\n    border-color: #d2d2d2;\n    color: #5e5e5e;\n    text-decoration: none;\n  }\n  .chip:hover {\n    background-color: #f2f2f2;\n  }\n  .chip:focus {\n    background-color: #f2f2f2;\n  }\n  .chip:active {\n    background-color: #d8d8d8;\n    border-color: #b6b6b6;\n  }\n  .logo-dark {\n    display: none;\n  }\n  .gradient {\n    background: linear-gradient(90deg, #fafafa 15%, #fafafa00 100%);\n  }\n}\n@media (prefers-color-scheme: dark) {\n  .container {\n    background-color: #1f1f1f;\n    box-shadow: 0 0 0 1px #ffffff26;\n  }\n  .headline-label {\n    color: #fff;\n  }\n  .chip {\n    background-color: #2c2c2c;\n    border-color: #3c4043;\n    color: #fff;\n    text-decoration: none;\n  }\n  .chip:hover {\n    background-color: #353536;\n  }\n  .chip:focus {\n    background-color: #353536;\n  }\n  .chip:active {\n    background-color: #464849;\n    border-color: #53575b;\n  }\n  .logo-light {\n    display: none;\n  }\n  .gradient {\n    background: linear-gradient(90deg, #1f1f1f 15%, #1f1f1f00 100%);\n  }\n}\n</style>\n<div class=\"container\">\n  <div class=\"headline\">\n    <svg class=\"logo-light\" width=\"18\" height=\"18\" viewBox=\"9 9 35 35\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M42.8622 27.0064C42.8622 25.7839 42.7525 24.6084 42.5487 23.4799H26.3109V30.1568H35.5897C35.1821 32.3041 33.9596 34.1222 32.1258 35.3448V39.6864H37.7213C40.9814 36.677 42.8622 32.2571 42.8622 27.0064V27.0064Z\" fill=\"#4285F4\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M26.3109 43.8555C30.9659 43.8555 34.8687 42.3195 37.7213 39.6863L32.1258 35.3447C30.5898 36.3792 28.6306 37.0061 26.3109 37.0061C21.8282 37.0061 18.0195 33.9811 16.6559 29.906H10.9194V34.3573C13.7563 39.9841 19.5712 43.8555 26.3109 43.8555V43.8555Z\" fill=\"#34A853\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M16.6559 29.8904C16.3111 28.8559 16.1074 27.7588 16.1074 26.6146C16.1074 25.4704 16.3111 24.3733 16.6559 23.3388V18.8875H10.9194C9.74388 21.2072 9.06992 23.8247 9.06992 26.6146C9.06992 29.4045 9.74388 32.022 10.9194 34.3417L15.3864 30.8621L16.6559 29.8904V29.8904Z\" fill=\"#FBBC05\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M26.3109 16.2386C28.85 16.2386 31.107 17.1164 32.9095 18.8091L37.8466 13.8719C34.853 11.082 30.9659 9.3736 26.3109 9.3736C19.5712 9.3736 13.7563 13.245 10.9194 18.8875L16.6559 23.3388C18.0195 19.2636 21.8282 16.2386 26.3109 16.2386V16.2386Z\" fill=\"#EA4335\"/>\n    </svg>\n    <svg class=\"logo-dark\" width=\"18\" height=\"18\" viewBox=\"0 0 48 48\" xmlns=\"http://www.w3.org/2000/svg\">\n      <circle cx=\"24\" cy=\"23\" fill=\"#FFF\" r=\"22\"/>\n      <path d=\"M33.76 34.26c2.75-2.56 4.49-6.37 4.49-11.26 0-.89-.08-1.84-.29-3H24.01v5.99h8.03c-.4 2.02-1.5 3.56-3.07 4.56v.75l3.91 2.97h.88z\" fill=\"#4285F4\"/>\n      <path d=\"M15.58 25.77A8.845 8.845 0 0 0 24 31.86c1.92 0 3.62-.46 4.97-1.31l4.79 3.71C31.14 36.7 27.65 38 24 38c-5.93 0-11.01-3.4-13.45-8.36l.17-1.01 4.06-2.85h.8z\" fill=\"#34A853\"/>\n      <path d=\"M15.59 20.21a8.864 8.864 0 0 0 0 5.58l-5.03 3.86c-.98-2-1.53-4.25-1.53-6.64 0-2.39.55-4.64 1.53-6.64l1-.22 3.81 2.98.22 1.08z\" fill=\"#FBBC05\"/>\n      <path d=\"M24 14.14c2.11 0 4.02.75 5.52 1.98l4.36-4.36C31.22 9.43 27.81 8 24 8c-5.93 0-11.01 3.4-13.45 8.36l5.03 3.85A8.86 8.86 0 0 1 24 14.14z\" fill=\"#EA4335\"/>\n    </svg>\n    <div class=\"gradient-container\"><div class=\"gradient\"></div></div>\n  </div>\n  <div class=\"carousel\">\n<a class=\"chip\" href=\"https://www.google.com/search?q=%22Lena+Park%22+Stripe&client=app-vertex-grounding&safesearch=active\">&quot;Lena Park&quot; Stripe</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=Lena+Park+Stripe&client=app-vertex-grounding&safesearch=active\">Lena Park Stripe</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=Lena+Park+Stripe+Product+Manager&client=app-vertex-grounding&safesearch=active\">Lena Park Stripe Product Manager</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=%22Lena+Park%22+%22Product+Manager%22+Stripe&client=app-vertex-grounding&safesearch=active\">&quot;Lena Park&quot; &quot;Product Manager&quot; Stripe</a>\n  </div>\n</div>"
+  },
+  "shape": "person",
+  "searches": 33,
+  "costUsd": 0.028345,
+  "searchListPriceUsd": 0.462,
+  "ms": 23864
+}

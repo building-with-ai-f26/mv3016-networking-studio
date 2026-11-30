@@ -1,0 +1,663 @@
+{
+  "brief": {
+    "version": 3,
+    "headline": "This Microsoft Product Info Session is a direct channel to learn how its Azure AI and Copilot product managers work and how to target the Summer 2027 MBA PM internship.",
+    "event": {
+      "title": "Microsoft Product Info Session",
+      "when": "Thursday, December 3, 2026, 6:00 PM (5:45 PM check-in)",
+      "where": "NYU Stern, Room KMC 3-90 (overflow in 3-110)",
+      "format": "Company presentation and Q&A / networking",
+      "topic": "Building AI copilots for enterprise customers (Azure AI + Microsoft 365 Copilot) and MBA PM internship"
+    },
+    "angle": "Position yourself as a former consultant from Lima who built a payments app, and use the Q&A and networking to ask about the Aspire MBA Experience and secure a follow-up coffee chat for Summer 2027 PM recruiting.",
+    "angleBullets": [],
+    "keyIdeas": [
+      "Microsoft's AI business is booming—Azure grew 48% to $33.17 billion in Q1 FY27 [4][5]—but massive AI capex ($45.2 billion in Q1 alone) cut free cash flow by 27%, triggering a rare Sell downgrade [4][10][51].",
+      "At Ignite 2026, Microsoft shifted from relying solely on OpenAI to launching its own frontier models (MAI Code 2) and autonomous agent governance tools (Agent 365) [55][57].",
+      "Microsoft hires post-MBAs into the Aspire MBA Experience for PM roles, prioritizing applied AI fluency, cross-functional leadership, and customer-obsessed analytical skills [15][79]."
+    ],
+    "bigPicture": {
+      "company": [
+        "Microsoft reorganized into two reporting segments in September 2026—Agents and Infra, and Devices and Consumer—to spotlight its enterprise AI and cloud core [2][3].",
+        "The company is pouring $170 billion to $190 billion into calendar 2026 capital expenditures for datacenters and AI chips, opening 24 hyperscale datacenters in Q1 FY27 alone [9][13].",
+        "To fund AI growth and control costs, Microsoft offered buyouts to roughly 60,000 workers and scaled back legacy PC hardware investments [5][13]."
+      ],
+      "industry": [
+        "Enterprise AI spending is shifting from model training to production inference, with inference spend ($23.3 billion) surpassing training ($19 billion) in 2026 [65].",
+        "Buyers are moving past static chatbots toward autonomous 'Agentic AI' fleets, forcing vendors to build agent governance and security controls [66].",
+        "Sovereign cloud and strict FinOps (cloud financial management) are top priorities as CFOs demand measurable ROI and regulators enforce the EU AI Act [68][71][74]."
+      ],
+      "competition": [
+        "AWS Bedrock is gaining multi-model enterprise share, with Fortune 500 spending up nearly 7x year-over-year [83].",
+        "Google is locking down Workspace data via its Model Context Protocol (MCP) and pushing Gemini Enterprise directly against Microsoft 365 Copilot [81][95].",
+        "Oracle partnered with OpenAI to embed frontier models into Fusion Cloud, while Salesforce Agentforce is undercutting seat-based pricing with action-metered billing [87][96]."
+      ],
+      "challenges": [
+        "Delayed third-party GPU shipments forced Microsoft to trim its calendar 2026 capex target from $175 billion to $170 billion, pushing some capacity into 2027 [30][46].",
+        "Allocating scarce GPUs to internal products like Copilot can constrain compute available for paying Azure cloud customers [48].",
+        "As Copilot shifts to autonomous agents that modify enterprise data, customers face friction around permissions, verification, and security [42]."
+      ]
+    },
+    "people": [],
+    "peopleNote": "No individual speakers are named in the invitation, so this brief focuses on Microsoft, its enterprise AI product teams, and MBA PM hiring.",
+    "companies": [
+      {
+        "name": "Microsoft",
+        "summary": "Microsoft develops software, cloud services, developer tools, hardware, and gaming systems [1]. In September 2026, it restructured its financial reporting into two primary segments: Agents and Infra, and Devices and Consumer [2][3].",
+        "businessLines": [
+          {
+            "name": "Agents and Infra",
+            "what": "Core enterprise cloud, AI, servers, and business software including Azure and Microsoft 365 Cloud [3][4].",
+            "keyFact": "$76.8 billion in Q1 FY27 revenue [4]."
+          },
+          {
+            "name": "Azure",
+            "what": "Cloud infrastructure and AI platform reported within Agents and Infra [4].",
+            "keyFact": "$33.17 billion in Q1 FY27 revenue, up 48% year-over-year [4][5]."
+          },
+          {
+            "name": "Microsoft Cloud",
+            "what": "Cross-segment cloud metric covering Azure, commercial Microsoft 365, and enterprise SaaS [4].",
+            "keyFact": "$63.9 billion in Q1 FY27 revenue, up 30% year-over-year [4][7]."
+          },
+          {
+            "name": "Devices and Consumer",
+            "what": "Windows client, personal computing hardware, Xbox gaming, and search [4].",
+            "keyFact": "$15.5 billion in Q1 FY27 revenue [4]."
+          },
+          {
+            "name": "Gaming & Content",
+            "what": "Xbox ecosystem and Activision Blizzard titles, recently offset by console hardware declines [8].",
+            "keyFact": "Recorded impairment and severance charges in late FY26 [5][13]."
+          }
+        ],
+        "focus": {
+          "area": "Enterprise AI Copilots and Azure AI Platform",
+          "summary": "Microsoft's enterprise AI business spans Microsoft 365 Copilot (over 30 million paid seats) and the Azure AI platform [10][14]. Management targets 49%–50% constant-currency Azure growth in Q2 FY27 as demand continues to outstrip compute supply [29][30].",
+          "pieces": [
+            {
+              "name": "Microsoft 365 Copilot Enterprise",
+              "what": "AI assistant embedded in Office apps, grounded in company data via Microsoft Graph [31].",
+              "keyFact": "$30 per user per month (paid annually) on top of E3/E5 licenses [31][32]."
+            },
+            {
+              "name": "Microsoft 365 Copilot Business",
+              "what": "Copilot tier for smaller organizations capped at 300 seats [31][32].",
+              "keyFact": "$21 per user per month ($18 promo through Dec 31, 2026) [31][32]."
+            },
+            {
+              "name": "Copilot Studio & Autonomous Agents",
+              "what": "Low-code platform to build custom, event-driven agents that act across ERP/CRM systems [31][40].",
+              "keyFact": "Starts at $200/month per tenant, plus metered Copilot Credits [31][33]."
+            },
+            {
+              "name": "Azure AI Platform / Microsoft Foundry",
+              "what": "Consumption-based model hub hosting 1,700+ models from OpenAI, Meta, Anthropic, and Microsoft [34][38][41].",
+              "keyFact": "Billed per token, per-minute, or via Provisioned Throughput Units (PTUs) [34][35]."
+            },
+            {
+              "name": "Custom Silicon & Datacenters",
+              "what": "In-house Azure Maia AI accelerators and Cobalt CPUs deployed in liquid-cooled datacenters [24][28].",
+              "keyFact": "Over 400 datacenters globally [24][28]."
+            },
+            {
+              "name": "Go-to-Market & Partners",
+              "what": "Sold via enterprise sales, Cloud Solution Providers, Enterprise Agreements, and Azure Marketplace [36].",
+              "keyFact": "Partners closely with Nvidia, AMD, OpenAI, and IBM [24][37][54]."
+            }
+          ],
+          "logic": "Microsoft monetizes enterprise AI through a dual engine: high-margin seat subscriptions for Copilot and usage-based consumption on Azure AI [31][34]. The key trade-off is allocating scarce GPUs between internal Copilot growth and external Azure customers, while proving autonomous agents are secure enough for enterprise-wide adoption [42][48]."
+        },
+        "modelInsight": "Microsoft is pivoting its entire business model around enterprise AI infrastructure and agentic software, investing $170B–$190B in 2026 capex while cutting legacy hardware and offering 60,000 employee buyouts [5][9][13]. The central open question is whether enterprise AI monetization will scale fast enough to offset compressing free cash flow and gross margins [29][51].",
+        "watchOut": "Do not confuse Microsoft (MSFT) with MicroStrategy (MSTR), Microsoft Philanthropies, Microsoft Alumni Network, or Avanade (a Microsoft-Accenture joint venture)."
+      }
+    ],
+    "financials": {
+      "company": "Microsoft",
+      "period": "Q1 FY2027 (Jul–Sep 2026), published Oct 28, 2026",
+      "takeaway": "Microsoft beat Q1 revenue and EPS estimates on 48% Azure growth, but shares initially rose 2.9%–4.0% before retreating 11.86% by late November over surging capex and falling free cash flow [5][6][10][51].",
+      "metrics": [
+        {
+          "metric": "Revenue",
+          "value": "$92.28 billion",
+          "change": "+19% YoY"
+        },
+        {
+          "metric": "Operating Income",
+          "value": "$45.92 billion",
+          "change": "+21% YoY"
+        },
+        {
+          "metric": "Non-GAAP Net Income",
+          "value": "$36.42 billion",
+          "change": "+18% YoY"
+        },
+        {
+          "metric": "Non-GAAP Diluted EPS",
+          "value": "$4.89",
+          "change": "+18% YoY"
+        },
+        {
+          "metric": "Free Cash Flow",
+          "value": "$18.63 billion",
+          "change": "-27% YoY"
+        },
+        {
+          "metric": "Azure Revenue",
+          "value": "$33.17 billion",
+          "change": "+48% YoY"
+        }
+      ],
+      "highlights": [
+        "First quarter reporting the new 'Agents and Infra' segment ($76.8B) and breaking out Azure in explicit dollars [3][4].",
+        "Commercial Remaining Performance Obligations (RPO) jumped 73% YoY to $677 billion [11][21].",
+        "Q2 FY27 guidance projects $96.0B–$97.1B in revenue, 49%–50% Azure growth, and over $50B in quarterly capex [4][11]."
+      ]
+    },
+    "companyNews": {
+      "lead": "Over the last three months, Microsoft unveiled major proprietary AI models and agent governance tools at Ignite 2026, but investor focus shifted toward capex-driven free cash flow compression.",
+      "items": [
+        {
+          "date": "2026-11-26",
+          "headline": "Analysts downgrade Microsoft to a rare Sell rating over capex and margin pressure [51][53].",
+          "whyItMatters": "Shows Wall Street's growing scrutiny of AI ROI—ask how PMs balance compute costs against product pricing."
+        },
+        {
+          "date": "2026-11-17",
+          "headline": "Microsoft launches proprietary frontier models (MAI Code 2, MAI Cyber 2) at Ignite 2026 [55].",
+          "whyItMatters": "MAI Code 2 hits 98% of GPT-6.1 Sol quality at 40% of the price, reducing Microsoft's reliance on external model APIs [55]."
+        },
+        {
+          "date": "2026-11-17",
+          "headline": "Microsoft introduces Agent 365 Business Analytics and auto-model routing in Copilot [56][57].",
+          "whyItMatters": "Directly addresses enterprise security and spend-tracking friction by billing per completed task rather than raw tokens [57]."
+        },
+        {
+          "date": "2026-11-10",
+          "headline": "IBM and Microsoft unveil Imagine Enterprise with 6,000+ prebuilt industry AI agents [54].",
+          "whyItMatters": "Highlights how Microsoft uses consulting partners to deploy Copilot workflows in regulated industries."
+        },
+        {
+          "date": "2026-10-28",
+          "headline": "Q1 FY27 earnings beat estimates, but free cash flow drops 27% on $45.2B capex [49][50].",
+          "whyItMatters": "Sets the financial backdrop for the team's 2027 priorities: driving Copilot adoption to justify infrastructure spend."
+        }
+      ]
+    },
+    "industryNews": {
+      "lead": "Enterprise AI is pivoting from experimental model training to production inference, autonomous agent fleets, and strict FinOps and regulatory governance.",
+      "items": [
+        {
+          "date": "2026-11-11",
+          "headline": "Gartner forecasts sovereign cloud IaaS spending to hit $80B in 2026 (+35.6% YoY) [71].",
+          "whyItMatters": "Finance and public-sector clients increasingly demand localized data boundaries, shaping Azure's regional roadmap."
+        },
+        {
+          "date": "2026-10-14",
+          "headline": "Gartner warns $3.5T in cumulative AI capex faces impairment risk by 2030 without stronger ROI [68].",
+          "whyItMatters": "Explains why enterprise buyers demand FinOps telemetry and clear business outcomes before scaling Copilot seats."
+        },
+        {
+          "date": "2026-09-16",
+          "headline": "Gartner projects global AI spending to reach $2.7T in 2026 (+49.5% YoY) [64].",
+          "whyItMatters": "Confirms that budgets are moving out of pilots and into operational software suites like Microsoft 365."
+        },
+        {
+          "date": "2026-08-10",
+          "headline": "Gartner reports production inference spending ($23.3B) surpassed model training ($19B) [65].",
+          "whyItMatters": "Signals that low-latency, high-throughput inferencing—not just training—is now the main battleground for cloud PMs."
+        },
+        {
+          "date": "2026-06-25",
+          "headline": "GMAC reports 1 in 3 employers replaced entry-level analyst tasks with AI, ranking applied AI fluency #1 for MBAs [79].",
+          "whyItMatters": "Validates why you should highlight your payments app side project and hands-on AI product thinking."
+        }
+      ]
+    },
+    "questionThemes": [
+      {
+        "theme": "MBA PM Role & Aspire Hiring",
+        "context": "Microsoft hires post-MBAs into the Aspire MBA Experience, looking for applied AI fluency, cross-functional leadership, and customer-obsessed analytical skills [15][79].",
+        "questions": [
+          "How does the day-to-day scope of an Aspire MBA Product Manager differ between a platform team like Azure AI and an application team like Microsoft 365 Copilot?",
+          "With AI automating many entry-level analytical tasks, what specific product or technical skills separate standout MBA PM candidates for Summer 2027?"
+        ]
+      },
+      {
+        "theme": "Product Strategy: Copilots, Agents & Pricing",
+        "context": "Microsoft charges $30/user/month for Copilot Enterprise, but competitors like Salesforce are pushing action-based pricing, and Microsoft just launched task-based tracking in Agent 365 [31][57][96].",
+        "questions": [
+          "As Copilot evolves from a chat assistant to autonomous agents, how are PMs thinking about the shift from seat-based pricing to task- or outcome-based billing?",
+          "With Microsoft launching proprietary models like MAI Code 2 alongside OpenAI and Anthropic, how does your team decide when to route a user to an in-house model versus a partner model?"
+        ]
+      },
+      {
+        "theme": "Fintech Scale & Enterprise Trust (Personal Hook)",
+        "context": "In Lima, Peru, Banco de Crédito del Perú (BCP) partnered with Microsoft on a $650M+ cloud modernization, scaling the Yape payments wallet on Azure to over 16 million daily active users [60][61][63].",
+        "questions": [
+          "Having worked in consulting in Lima and built a payments app, I followed how BCP scaled Yape to 16 million daily users on Azure—how do Azure AI PMs work with fintech clients to balance low-latency scale with strict compliance?",
+          "When enterprise customers adopt autonomous agents that can modify sensitive data, what is the biggest product friction you see around permissions and trust?"
+        ]
+      }
+    ],
+    "verify": [
+      "Confirm the exact names and teams of the Microsoft PM speakers presenting at the session.",
+      "Verify the Summer 2027 MBA PM internship application deadline during the 6:40 PM timeline segment.",
+      "Confirm that your Tuesday RSVP is registered so you have no issues at the 5:45 PM NYU ID check-in."
+    ],
+    "web": {
+      "sources": [
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGQexcemYc-SXsNuWInbYKIMdKh-alTkrXfpW3plz8D_Hl_bnjFURuNOg6psw4azhUPKWWkHexszWgC1EeeqJPqYbzkzFpJg27LV-hZ-M-l_MgVWwtDTAaDqSZJqYftsKDfZP3oIdN7z9B24lg=",
+          "title": "fortune.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGa_94WHZnoYNwDh62NV3euAkWBSNODblNnJ4jSr1Rlqs3tBQFi2t2YPqLY4zuft3g4gLJ32S9O1CAOdPrAa_MtiDL-RyUIZyZVf1P-0Pcz732bJeIWafieHzKztFR1Bpt84ZQtPw_aXOujrwGsW2PSAoaJ_DBiULK_",
+          "title": "microsoft.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHSH5o6iFmy3uE15P2pRbyaQvEk1dYBYuF0HrwOEJJfHj_dnocyF-zxH06yFnvyw4JS_eIkFuMfyHWyfa3T_4KompC4_0lSUxoo7jAm5-EpldM-2jP-shBwvKXnkptfAv6zVzm7xCfb9eh7YAGvkHUOlBGJ60nCupXtWuuo4GyF1sKpkuVF6N_p",
+          "title": "sec.gov"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHMRuKBiMK6j0om-GucnB5JM6lyJ03YAS85384ft0T4GimVGlY5KBTTiF2rNM5eok6K1BEzBb0RjdbTgMFyvk3aps9sjEhkWI7Cz4robAi5YWKQd4-RwbIPE5xUE2UMUThiw1OLtqVhSUkxvgj7J7lx9amFN4kxzM2rmQ==",
+          "title": "quartr.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH2-aiMKWLzFFHvsB3XcXfWDeLjp1sK8CN0gqK7bsEpYV6tLA6UniHAvLLV_0W4r1FEK-R6RAnTJBcWXerEc31UYUQvrNt4VhgLSucV9EoqKp8b44OyKr3eE9QW4c8NyThow5MgbPBeNhEnDkB04199_bDodqnEVWblgAQOnJb9XElp5cQFPefOnvchjlVMDAZTsw==",
+          "title": "indmoney.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF5MR6rUEKYP7SxqgcRGzyCB1IaJp6-WppmybLYJNFt6DXqW1HwB0tK6qDpRdLfCAvRx_q5PWLXd5bMHw4aOVyH2Y_b4lv8RHKxIS2zIn5bHxcaHOKORgSU6mJGxyKdqaiVzoDDp66p1AbtGsn8Yadx-Wg6h52hozZ2Og==",
+          "title": "coindcx.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFZRZxJuMNEqHbEM-COrnZsTy7DA4rS3KGiCkMDz5gYl7H-44wznu4GX43_KTr8Q6vwHZkgNrWq0go-VgzcFyZ1PLwgAOk7DcTSaty-8QD9T1TXKnTlNYnj4Z7-QGWx3LcVhlSiCyK0x6QbvMwD6GcnEJbuclwX84HSP8RMt95ZTXp1b86TAWGHFhhjsKmR",
+          "title": "microsoft.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEgEl2BIUXRxhEy4ZJu8kvlqF9iAnyWReHnR6xke-urnwdgIKv2mEayF8BB1Yb-dxyHWfFIcacSRcVvfTpvyfeAUBzHY3mYAWOnJLVsHZr0TcmEWuP86RLx2xvoBBP7ual51X4GgOJgLguy5Sl0U3DwKwSsG_I09Wy3olJ15aa78ytOFeJ4TerdUJ2qBbvokynshbC7mQ==",
+          "title": "microsoft.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFCe-NU94Yj1eA_eGy3oWC2p1hPV7K8rJIi3IaI20kegxFfSoa0hRvzq30FEHOzgnnqkVokryn9FMaWixfUhUwhL59PomBaUryYayHTMtfOlIpuLGlrXITXxgxnNePoxvTmObM=",
+          "title": "webull.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFX922V3dH6V9Ml2jr1NAftaa86667QiKZ4tWPsrnr6G5kXIZkyTcdNwkhMK_i3JTvqnybPtRjJotnhkKfbAcRkmO_n1ySnJo9qTdBkw1VMoNsU3jn-34z3yqfdSXTsbNIL2fmDeDltKFqUxapxAjscFgxVH1eQWRZTaBDLFJNKHMrklaBl2g8WYeYosqf3VxIuB-VhZII3_mlbL415NvonFBcJYhUZGVpkTsg2",
+          "title": "247wallst.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGbkMGmJkWoeo_0UQyI4sbjvB02pfzxPr8tbqdxdLGNmWtZqCDEouKdoIXJaE3EPGQKCF24CvJ6k4jnGQ9blsh3_OVXXoU6Pb8MO31iyE1-hG9ibrsoc0Dlrg9NlDgtUGQ1VS0vAnL9",
+          "title": "biggo.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEGbP0GY4CGsa5CKewXNwJE7O6BcnZStm-0zAs_IccvzRd1KrKvQCPeAaYRaqSP1SvoShUwyoZCsayGFfJQhPSXMQCwYa0yfdLkTAQFf-IlcRvZMEOD8JD7_X06WrpLNOX8nQru2aBfCbemBWve0yoTCGKSKdxlhk64kyuEHEGI6H0hRiD714bELSaR2FWSd9ALJ_L3zV4GcheKZDXW4-PI0Or1ePUpQKq2LnZKYPcK0ymA04E=",
+          "title": "tradersagency.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFFwIUJPhSCwCAcfNJZF1RoN05bmcuXmkZ8wwcSl1v3rMc6vyt5ujaUOvaqA7I5D6a_z9NmxJy9Unge8tHZX1ldeQCmr6lroL-zBE_Q1BgynuTJipcE_ZTI0xzZ04tVlbNUPbAHWmdqJGZSrefWKd1w3GWRQz2t1VE2_5HG5LKjgWCnfqXoIzbk-m3sj7s=",
+          "title": "trendspider.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGWr_vWEqyHwZxZtd6XtazA7wPdoVDujRrDIl4a6hJs76P3_DJYfDGgGb0JA9bBrF1kqdqOjPrYei4e5GJfI2nuQA40JzyrDs_uOs_xIwz26CG60n-cDqGqcciJ_XKceSOLS6miJWKfN82uX3sYVYsdmuet1VQX-UZoN2DdhrYZ9tQXq0aN0Uo=",
+          "title": "microsoft.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGu0olL_7dFIJWUmLBi7EK6jxdmSo_Zdpi2s5AhxHusiAoLtbuyANiC-G3QFig-PMpQlJP19ce9k5xf2pxMBIyNscPz2iAdOGgwTtEOWu2H9O9y1IMVmhNFCKCoQMMQ-SWlBvJLOyhb5BzrhB9iTdQ=",
+          "title": "microsoft.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHVv1AVCuy6zcUGxsP4ZLJ-ZwXqgoUwab8QgKwYzg-53gNb1v3eoXc0a8s9rGEv0SNPWZcn38122CoHKhacpaSkf3PLVBD9Mh5n6hIGfozubXLTLRPCkYRCk-kSI2IZXUszhhoLRFWgcdS3WB2Wof726pG1B5g0B227qrDAUcOcw68ytxS6h4zOYiKJo5NiKBGytzKqGexHZZ7DqQKcSNd0dJ7Yjl2Cz6pg7e5ijAGT9zmS",
+          "title": "technyc.org"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEU83N-vRe2XnNp7TA_tGo9aBpZjVjnW5wJZJ-Kr5S0xyyD6eQgVH7fYOM_L7eSloWxEvHJUx3u0YwUZGLSBh1v9IF10bFjOXwGHnIDHTqL4jciaP4hjflEWAp-uc3UiEeD8j-9AwrUsq6-f1DkUuuyIfjs",
+          "title": "microsoft.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFvnm-izmC5MGrto1FWCXvR9dQRo8rYpcIg-pFKTKY6QJC_I9GWDigFnkOwd4fDZxn62LayyHTyBqJwhpS4m1wP7KcYW_GFdLa0mPX3qBtUt2iJyFz6qdtastW3fmaQEoN3RECgmMU=",
+          "title": "indeed.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHtC1TNLa8-IAhZjASrdUidW1pOtVeXeM0aZe2ZN09Ofq1-6aZsYllh4mPVzunOC9U02_Fc0WQCEty_qZ6EZfr5fyotwPLWV-NL-EmMmPUVpyrvFX9__3i3JUdcpd4ngwQOpDQmiZ4YDJ-JIvIz4AiOYcnpv19xXS2q",
+          "title": "levels.fyi"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGjbJVWmWKW-6N3M7UQ8DHyp1Rn3F3YB4DBGR4JXcf6TeVmtTy9GE3_wiA5_61siV8wTO24HD0ZN_veF-EqdxTjFPr8ajENVzyQtem9ES90nzdGe5hen5CHcLWN4zABQSX9Nllbo7Okpac1hgFANBc5sQbZ19te7e93k1jNEhY59A==",
+          "title": "microsoft.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFVYe8XzbG-Ses4ja3wCyQJcIBxmBcjOrTmmzlhYb_SRmIMw40V6gOIsZ8QPEDKk1iVxp2P4ZzHwPkOsrcES0xswIUbCUni43-DoOD9PVojxnqdB6CinAUP61BgBXyoDhMqT7oFj8xzk3FE-05zGsAzFhivbHT8TIYR-XbC9aUmqdy0VutiXFD1Y7tymQx9Yqvp3vzJibm2ngy-l34URf8=",
+          "title": "mlq.ai"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF32OG-IqqGC4cEEJdHO4rjvsP_P_X4oMDsURtjuP7h5YXw0OO9OLQ3msDOsZGJLU5GBtqlf_U4aZvZvpaiJmgQXjMHCSvneOexj3KGhl2uO2mtfdvKPmcXxDS4bZifdPqCSyEmSGXOjYv8ojbIn_7R65gNW5eqrPRXYUcUVPVvgA==",
+          "title": "marketbeat.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEcUJjwv4nvqDA9xVyhf8afxRP0gvBrbIInVdpQOqE9eTdsk_TrrjC53jFtWSkbMdak85idpYW1nY-4v0GjfPbhM2lshP506I2C3ySkU8FPmqhuTmKWv_NtWjSv6qCPqTs0SxNHaPjSUQ-6WEQp7N3t4JJIAWPt",
+          "title": "synyega.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGm8HqLTtv8vqjyd1wIdIXQ9ErdHQwso2srjDsCu023Irc_zp71AUMbus1FNpyUv64vicjvi8EBqXY8z24tVrVeI0wpbbwv0oEey6Lz2b1V-2c7qNrfsK6-TmSnKIunhpWtHU0dhomG3WFXusNsnyzVA0qpeO_lHStukDETO-x6Aw8d3wQxcJU=",
+          "title": "nand-research.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFb2OywAEijYlmunV92JRQAv_ZjmLgUhr5ceQ3-kDN3mB9XMHNlF767f0baVYJ05FizN71WojELPLUd3GlPXc2GGEBJsM5UxvmnR8ZRlzFo1FKpnu_gPGbjq46nYrmbFkCEriz_76Q9nCqKjn67XZcv1NjR3Ist7uPd",
+          "title": "synyega.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEIQHPb1BbkcG4lTbx4VbX90IbYhGftaPK8fZ8tSkrai8052Iesj9nEMQ1XKL5DF1aPDHDPcQxjKRR0rUwPi-7euFcy4ooN0XoaniEzfOq_6CUe24O_8glqbkS1nY5BnHnVzePmWQR-hP617v1bL4UUq3-YFx0X5pBj3sfjHTG0t1gQ51uc58I=",
+          "title": "microsoft.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE5JCIfaPyeUTJE2-qp2ZNVE4Yzouiul41YquiXijU6Uago9cWbEEab6fFlw5s2ThE29HTmsEMF-d5r73XvLb9I9iWdFiVw_dWRQD8rUNeVMAszdTRJm8SWYVFQsdJuCBqSyHTbVBNXurmHE4-tExqDU5HI8LE4_7guc45PxKJxJrTUxmKew0rzMgMBMCxJBA==",
+          "title": "microsoft.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGgjmhRQwjHSaaRxp82vC3GtnljTsdVaWJBoP9a5B_TuLsucoTs7iSNZZV0GkNHkq_hbFqH98ilJO31IRxiYsPpb36D2kluqilcn66IXxG3b8mUdyCGg7VKCHT8BvuA-n-P4U0iQm_ibzt9tggRieHNhcsUn3pkLI5lAYZmFhgyxKT40th5lw3FksBl9mz5uZ4hZLoHxTm0lg244XQZ8Fz4qh1ZrWLYpQ==",
+          "title": "constellationr.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH-AlGLMQA5JadlpoJwQTkPjZgO0SvgfmkK9HEiPl5WAhG4AugCRUKen5sUAv0DXzxmonfFoqzJ6yDwGmDkl-PexEZDRCR1hLlP7FneAlVZmlBmbQ1oUJa3vXzn99bbGMxSEhZ70AnxTeO8JNeTI2MzIl83u5kO16QSi1a8AEvzSp0bYbXOW898Vh9uVyE=",
+          "title": "ecs.events"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHKDaAlAOc_pL4Q_DteoNdEs2qZXDHyEZsccBHYtU3mbqZjsne0i6BC7sqNkXkLn3_rozqqI-9gd5Fqw4Vx2W20P1ANToiW7TBUSo0HwEjDfN_-F8xUCARuBVqsa_naf3U7BGd_W4Gn7WbJvvrvvv9k6BLE10XvhD5j4tJyFyfSXR0Chigyag==",
+          "title": "supercomputing.news"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGFNDh2DB9V0ew-SleiyGoi-52zn_QZlLuECtQxqrLBLrF5HlsnoKfRi9xvx7ERgwbUZOQgNJu-_R0dOxZa-r_Z62Rp8P5r31RIw-Db8mM6XRHt1JBE9dEYHl019qs1l2uL6O-4Wrqdxtgph4muag==",
+          "title": "sentra.app"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGahVsEtW_hP4KaWFhk3SzSYiqwsgADcMi0f6zA1Zpw9jsp2iZPshmcoW0z59BbNbeUroci5CBH0Mu1_97Ig44LHu89Q5qDlryIqrLi6w53lHedNJkkqvXHOPegiVScA-7Gyp8svlW6ieRkhQ==",
+          "title": "eyalmarcus.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGB9rOX1kkgEP4WsJiOzxFTCGQz6iA2uiZ52uCuMBnEIYWfqZQxH5XchNG33n4sdtlVqtfX9XiDE5buOK8AqUAVoKDGawywjHl5UoZ2Buphi03aqTTpBslUOuXLS7G0u_PrrYFB-lzlLExPY7qTUkBhQGw=",
+          "title": "gosearch.ai"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE4t0vlzuhDVZu9A965uKB7H0saPogQ315ungC03S1EiEtEoqbYSeXB7Xo5fdiwHH8DAwWe23yaduMQUGavdv6b-QCwdywqMROvuev4fQOXVFspAIOKiiOveuLV177SstwAh47IcvShPcxScpTnbURBCQ==",
+          "title": "microsoft.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFGt2i2I97ynNrUQZ0C7JF4zj93y0fQB4-aAKLhoxricOqNXYfgTcgrdmAMsnSKbjMrH0ma2CiL7ryWkzvbpV5Rito0Gr2TRBgf3moWWv_P7cShb75chbjxHcTXphH_dQ81zvRECKzJM2YWPuRiqfIVbmbhDg4fj0dBcFW4P1F1C1A9Pz82DihmfmRIAytW4EEGPkda",
+          "title": "miraclesoft.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF0ORJDMRDR14Ls-QhA5kpE73d47nIUv3IlbY6Sb-QJHPn7vkQNFOMIdoqc4GjrXALgoB3bbgS1mjEXC60JruvCOO4wauSSEa6zgJSt-p-O1wouJfy-fTFfIRrLMgJtcinRnLsDTgj0VD8HH9erKmvm55vugQ==",
+          "title": "agolution.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGyiUavUcz56-YvB3hh0KFeJAQGYTcMvqHFEGaN3eG_p4pKhIVDhCqpK99aqcmu1Uy8INvyKOQZKJqqsakeEmcB9EXAy1ZN_hO9H0UPKXdV9-IwM308MK-ZXHpWti8irpes5x1Z-1BETXm-OSbiDTNOglwdkM-RHQgGV1bV1TYTnoGfZDpNyBTQnO-dSzb6GjkzIKjMGENNA21CLt3QuiqyYpuwuZQdAPrwZ0_p1RPc",
+          "title": "forbes.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG92LBCdn5Qv6xzGy90WtB56PciAJNlaXL_vJvjFGq8D846stoI-z6rRoHlnKxlYA3vggM7XzQ8tZdLcJ1uGhkmEFMMRbKDKgkxzkaL5datLWT0ucCvi_HOhW7Qz9ab4TfWBjb2DmEfDt7r7vKTUhgaFJNYtTv7TQ6M2Pru-HZc3bm9Vp6k",
+          "title": "microsoft.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEyhc-_anL-_aCsvTltU0H-deWG2JQqPwMGBA7v3T8O2Bt1CiJe470IdpHDfJzF5eGO4__faOun7m8acBg7a8p4105VySBQwG1ieBCXV19rRkMfcl92kddt98D1yerBwVk=",
+          "title": "youtube.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEaEt3g55SPI5e4ehskBGz8C6gxcMyBLBFjtl9D8KEdAFHkxlbaHM65q0Hc-MEePJGS4iXRqzP4Bmv8LZIEy68gmDSNYMyMGqt8iqx88hWEdyyyRc293erTsuduYOqn1icu3JPiS8nDZK8V3FvOroDpZWjVuloW9KJm8qep49DS4KzYVeDk1XtwVo8a-NhpzvTkPQEh3D2CdQiEk3eU8KBkY9ka-xDmHaJ3d0kE-O2GhgimPrBnBuj6FQ==",
+          "title": "microsoft.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHEY2ojaOANaNicjav-YOIfUy26mkge83cOEJVbeol7iYpQTcduoloPF3Wse_19fqEvdAXl2b59izSQZVq3zynYhg7nB6r42rKqJwezmav-PBTFMSNUtemAHaa-4gpbx2pBPDYJKpVSCdkndh-Dkit17AmrItk=",
+          "title": "microsoft.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF0tFEFNwYtXXKuqpvADhWhEefjYjLxfQ0_7Kv4pX69qKZi-Goq8nyqFxZrydwP1PwgiRmABNH7IZTSS5xWhWZTOGcVH8d-ih9CBjNyhzdiVU1r7uAudhO3DfdfHDclHs5d0pvg9X-EipsS",
+          "title": "bain.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEX-OFBtMR4Gmfw7tlXNEU1uKwkmFyMltf7X0YoXfYXk3H5XoCdhb7qwAHM60oOjCCm8QTtU1svASFy7E3T9WSZakL_fCS94tkEFrF03KCcrMpXjprf7Zxe9l0yCDYbDM-1k_eR7l2I9dGNVG6iJXCHjyV_H353E2ldYCh5et-8OmH_kf7ndPzOkeLd",
+          "title": "microsoft.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQENeFjhmbTqS9QNMm8GWKr_ZxNAWO369OcwGiF0DNDNZaHSo0J-Qh574yRHtv0koYdNip-hO0x49zYzyUsUeb8vLK6N5ujP82KZL_Ro9EAiQRZRczqGlCjUWX40MPzh52fvH5vkzo2p5KoZpoK-RC4Mqmg=",
+          "title": "hyper.ai"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF563XUtmTg6I8fH-pO3QQafoqK0WXY_FGVoyVSyrL0kryL1qN5uKH3zMjivBpD3KzN2O0T-nl8St0ef07RoCs0kwlAL3sflqB0wHu7Q-ojW3PIASpYst14E_3nuOusSsRqYLgZEE75Ut-2iIpvWVZs1PUUJ7aJEoR4UEowYFnW_3u_cju-s_VK6GgfZJ1jezZWVEjjJQsK8w==",
+          "title": "hamidun.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGDmxiemZoWG3nZ2DAfXqG_BL4gkrCUwzpfb_Jtl5JUP3b1ufuwoy3zcPpfIewsprftRHoEGAt2BxHI1N2-7SqI-BbdyyOUxQwx931Js6jucp-XUgNXLiUzQ89-aLBPdzLGgovR5Iz8Mf3ZPF5J7AmbjBt6XAvrjTSh2ZRz_m4bWQc2DXMvoomxWag0yU6c3gFHp3Hu-4ERxZ_5y140XTg=",
+          "title": "businessinsider.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE1VlfDK6BcZWp9PJEIJjskMDgkeuJXQ-Y9sflM_HzxWusGyHENOu2j7cSVvlzIVztJDckFVxJZQC0fDeUkdYzsS5xzxf459vLvDI-3_toiNNZ6UM1UOV9Op1FmjfYmtIMDQSdbalfoZG2YSN5cnZZVQcZYFfxfJU8xQLEUOPgnCUzOTHhuGhHipEI76D2t8G5GdK_hUy6s0ycjdCoNwNP7XqnqadBGP2ujtoF0S7eDAnhNccmjz12C40WtAbgSvWo=",
+          "title": "saasrise.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEqnRNlN2zkPIDK7Kjv_idwAq_vwxg58cFpdClgKlXO19eXnw7uBSdB9A-8M46d-zMc-28uX_JvIWecQv1gw6yEJVCksJfe1QW_JJ0BLFbSOuP5sPK_yb2d8rtw6xubmKoXRNpjeS4p_g5OEaPTwzKvZoDt1SDMaKAojcpHvUw6wczdXwvmqK4IfQ==",
+          "title": "aiweekly.co"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGxbGEyeyHIROcrOc1JtOUa3qPKBji59N14SGOAc6fUP5QsJyyUMtMB25KsuuobrpZ91xKDZOYevEfO60xniXEF8qX4ru-RRrbmM0GAuYG1ldf05Y44Lk0KXMS0Egs_JPIhyFcCNnk-RgKCj26Ixsa56CeHW1XX2xcMk4BNZN51Lp4weD_jrxA0",
+          "title": "microsoft.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF9BVkk5x0hXj8BVlgUTE4argMyZTv5x2jKHR9skviTrTEiOD7esHyjRcV1Y-Wg_f2NCiMlzghCXeBNgVxVxahgCXaW0TdwB8jV0POtdjTSxqsdaejCIy0PzF-BR1U442CZmu6Q8sdZ7-k1cwyj2khNMQtQURTPT1N-hWdEcDa5fiadqZ0xATC1FQ2v8GXPRROCFjbpF1QWErBAbfrjgexK1-DpAFzdIEOPmF1E200IJ3-6U-fd6Z6OolY=",
+          "title": "seekingalpha.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGDIBI7ojkoxU7PfCSkq8zt6q0RWqjT2D502MhF0OQ5OZU9F2Wdlny8sl_5CYqoXimYGnWHHXNbn3j_Nxsztq_p3qEJNjltQ4SNAF1Vlze5XftJh45UoYZrNZCWq8ZzpaEF5m8bAD8TqCeyR4gqB6yOp4jYRh1KnLDb",
+          "title": "stockmarketnerd.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE0uWIgg-unzdNYUsTeKHnAVed7re4lCGPRwcEpdYY18d5SDOwAqSjjr6Mbao-03sKpayqEJSuVUiXrcuUTi2UlsUf5ISo8DP1oJgMRBgndMNQqbOYQvS_NHgTuHxMM7kxKqQT1cM6yCnjKOt0XCmFPf3B3oQ6fspIi5W45vlllbUpzzbVfta7jVyvlI86fxRFzLtg6YONIKQjwDBw=",
+          "title": "trefis.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHmyczYSLiKnGuWXtWiJWyHPOEf6Un_ApODq1Kn2XkU0hKpQ2SBeH-GOGEXjZdMETaGcOFK8gwMFhhP9IIhlZ-FlZvPSV_LpuSbrfbnlArr8YyQU3sd_bhiCxmD5c3PPdjd5hna4ql3quoXDo0S25eyFNuV4uTEV8FILCzfqlQ8MQ==",
+          "title": "cryptobriefing.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH33CjZvllhK-hGMIEamlLDHxvkqS1GzmWjC7RqjJaIvS9RNlpzAsP5ba-LlxLGKU7kCBdK0Dh3PDB_PWejF8iDbCA1D9eUPSAgRz-S0g7EfabWvnwS1E10IIPUCgavIRCp6qupBrdg6ntX3tohYVMrwPSI7nQqnUzb4B8Yh2v9oCNa8zmflOH9zGW-xsg1xRSxwblXyfSf0WdKosYMtA-j8eARmxVp270hCAknqaRWU96I13XUZUUvjc5zk1SdKb5KkAB7ug==",
+          "title": "microsoft.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE-kXb_vUxK4HHyQEoOCKMkULCHdzPsuEASk68OGpbeoIL97PQFVA9bI4rDgEqb4PciN7n5BtZnpuepjiRQFFInHZY_5-OhwXiFxS5smA0i58dA20DUGbgfek5-hdjQ3Np19JI5i8ETB-CJWd2GIlfxZQ==",
+          "title": "trevorheshka.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG1y-NmnCFho_h-7w8DxMt0IMoCRyAQLjcloHZmCkviUoAFvXVIh6-NTkNtdCKnBPkFqbWuWKuXz-PQmJiOiYn_EXBiO6FJma2KJDUhJexJCcUDazfVU2zgL3SXWW2j_4FiyJDT7c0x0fYv5Gkya43SRzojcV9UkVnpNwqQjEo_lTsRTKbgulATXCZvhQI1wTIVfxMMuKWRuYC3IDJsHz509PC5MS1RD2gwcAGucj71pgsRVMj_Nh7HuMssOpQS36vnfDzi1g==",
+          "title": "microsoft.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGN2LaArtzy4Lpfw7DaQ9wEP4s5UJW8vonpixdLsG4uyYBqD4hgDdx_zH3bSNV4Z0h8FyvZf7pemyWeRZuo8VGFgLhDaj1tmR7Xo8mAfMA0Q3-GE8bX3ztq0Ox0WzTuBw-xfyubfiJlWObRpfYaZyKceEd5zFZHMHWgkla6spHG52NM",
+          "title": "microsoft.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFoU_ZR0gTsG5hsX0IQWV7C6Gm5HKtPF33IWAJb0IBSIohRMrkyx0Zf0m7Z1cPiiGEshUQXzKk91RYHT2nSud9UmCir8eZ8tJ9G-Dy9kGZ1aAQJyyspP-zbI3qvOU9_3EJiwZYyXq7VZUiz1qMOoQ==",
+          "title": "microsoft.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE-FOvrSSfKvKrp1foW5V8cf5C4_OBrZb7w25d_cT-e5hqLX7s3rVYQRh2XMcbG_0dXTQfXtpujIUoyLvDQcYj4vYR8EXIR1UsGVVUC0tA0y5J20_zKzHJsKcm2HMUb6QOjYkyB3NOgKGqMt2w7AEaZ8MMv674=",
+          "title": "infoq.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGI-Ox6aalIz2cZcvaSlzIkScLe7oa_58J9_Zup6IHvWqAFZP-w2JruO4BuLi_mONdP1mugYfGY5EAC9nkj58RK0CjAP_mUZFy6_ABVR9D9E0dYH87KLZz5UWq9F5uDk920Fz9ucVQkdantH47_jDYWOffac0dg8ab754tJZEmzbWuZASRbN9Ca0Jc5TvSj6NTfHA==",
+          "title": "kyndryl.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEnZ2TTwUIO1c0WznZ6ekjahmZQ1gM2eCAs-X81l9KFbboyPasH5TC9nv3cSPUO7on80GU7gy0Rj2yL-wOgAw_Hru2-J3-ut-FsMdyrI7emVqMZPk79IOs_T5wdwy8LYjukOgjAfPnyZHIx2ypB1lbjIRS7lzDSnd5zvNNWGNWUCxPQFDdQY0ABcInJfNEbJR5HFhdhfVoz0nqvCBeMKAdm70gUS2AGliU=",
+          "title": "usembassy.gov"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFD-EsHGRQyDqurlXwQu8YzvKr0hrHjOaW0kVXaRqTVkTHUttRNnePFeScsqL93d-DlGQ28aybP0u0nL8mFCSVsyzLVoYM3FGY8YhokyQVKf6VfoUtEyVEtsU7S5Yczfq3OTsZkvu2T04mYfpuDjQ0-lkG1GxBWthV8vbx2x3cb78EPcEkK2lxVn2nj9Chep4C25ICVMz106WhqFZYikxBrqe58l_g_F2exqBqaS_k=",
+          "title": "fintechfutures.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHINlLAC5YI0YPEuzHoHQG6xS6mTEPa-ErDVSYLEa6nheRfnfX3oEMy71qE58UQy1a5NEcMdWAUHxHbweaGQp9CYLIPMKPBPpPWTeGM7ofxjvsF3i0a9_hawfp7AsXxfJirWEjV6FfNN3w6pqQIshEO4BGoDyzUTzOQM_Pnfhpfwp8cJv4mDoqQTWWoew-9VtSUl_1SpnUP5sKNGOwIikx7gyAjmeePRg==",
+          "title": "microsoft.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF9r5607wZMfE9mse6dDMzQW1ynky_DUMlJBuff2nwvkYavnFJ_MMfVhGAPUf559dOB5wtmdZO122brs-AC9FuxIO7-oE-r9IQWRFoECU3_nb69TM4pHmc7ibVeD2_dEjSJX6YDFGo2UzN4m6X6u4ZPw9FSnL7Wy7eM01Ony_zB85Q9xek1JC9BXa4BH_sSxHD4bMaDJax15gSj4UGfS8oYpGnOzcfkRvrlRwcDLE-t0jESKnVyhQuQN7G9ZWe--Q==",
+          "title": "gartner.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHEq1cC7YGGatXpPPonDUln0faojjxjBx9X2_W6oVp8bDsy848UXpVKtFsjb3LUE1u10mIY1wjDd4H57oO5eybst3qGcExWo86sxaYT89SKXwENJgZDdIPG4iVtsb6NjxYrhS04NIpEiRMX06zSMeaBVuwpSxdQgMwcFqsZXBZ_6VGUSopx9y52PjCJzn4kIXhRb1K36htAhKt6eiTfB_7aMzeiAC-MoRNoWnO6JUHxE5Gp4j9o_azv4riVcqsMWdoLY38zj01EBR-ULuz44F3xY86WKe9PY9ttaCE=",
+          "title": "gartner.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQExf-x4OhKFas9uFN3dM_SnX42uH1T787gND_OkLvVQT7yoOj6FFGNmarqF65i5ID1aG8byhHfWWxL1eFOEXDZUY4z2wrhHjv0lnS3sE-qrBK_eWvagdRhBI6xB71ykJi4M5BVhH23xMbam9mM=",
+          "title": "idc.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE7fpnbtO5dDBf52q3ITeIeqQwKk7B7y4P7h4JSeJu8Pag6YFZDth28yGrsXM1UrIPCYQ6ckcsPmID7KhEUWkQYtTfBA2gaG3uMEs2qCvjEKBOlsBPWXmMbqzrL0nkZ6BTbc7Jmp6x07-lSWu6RrbqouPclB8KXZtS51QDwgMVHgA==",
+          "title": "idc.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFkFuu6fVYF5fv6Gf7X3trjiIQranNQchHkXGzJIqHYr7Kyfa5PQEOgQTJ6wftACSROXJHfAQqHTmwUbEcgNUfF8WdNl-zCaJs_3Vou_2dryQuiOlJz8Zg5WW06GNcs4MoD1cUxnQZPuQWw0nyGpSZBgdjoQlFCBHFjbaQMHcGxiYTUI0HtU_SjfGIOOK2NYar4RnmZ33QFhW2_HT9tM3Cu0q8fGSw2l5fnMD1Kqj9xfO7vW-_SQHEi-OsixcfGeqX5RczNPTUU00AvjSHjUm_Ujf_q_d-F_ZHdeGP0Qm4YhEuoHtAKUXZbiqpFbmd4SXmS4MptvTe0BlGV78wGgEUft-bIi3pSFVDJMjTssHvVjQ==",
+          "title": "gartner.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFov3HsYsezu5Hvo8sS_oXpKMKv-BHhnm2WDPqxnQc1xasabzHirF828iut9c0zyyurxrOZF2OG60r1AWN-ru0yOGEec6FCFBRUXlW3VUrnvjdvBbr6QYQvD0FsotR6VhSDcG5XZpkwm9WQsTY0pGcYI_HnK3ZKBdT01y80vfU8xfUR93VAgZO_iAvOTG5sfQ==",
+          "title": "forbes.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH24kxEn-xQItD6ohyxf-vVBcZ7fJEZCduRr6koOPWtJWIiuOIMNIZbUTvtgz5wddfghk3Js7noqiAgu3dGxe3dCK9-DQLvs1lxuMamlS55QnXOFKlTXyF3hwUEhwMlY44KmbHfLY4wuBs3OPp_YPZHYaZfUWHE5DSb5yZXZiMueA4Ap10vOkjMdG-fDuNYBD5Bwqb860sgju7JT5pRc4xCt6GjqcSw5nKzF-WZkG8w-mJjZDOBgoY9QEVd0eb_8CjRpy6iX60=",
+          "title": "gartner.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGAMxvqSZB3mJOiNzJBqaGAvGSEghw3JQPOyZGZYtyX0YrjK0zMAQsKlMiWUjab7GXuaotssS7b0A8mYzYyr0pkh4sjKAHqgU9BIM0CmqJXHzns2AidV_tG5WEYGTL7PueFYknuDzjTTj9ZEsOHA9CpXMRNq1Vg5I4dxbn71obzeG-S_tZSFFEb_crsHg7T5qc3WrLGKjSLsKIQNdH0ts7jMAbscgl62kjuJe9rrD5zaoO4Ms1xpLMNsDPnVd93-ysmWuJGbJnbeYBwZWJXhNCwf2o=",
+          "title": "gartner.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFdCgsIYTBhZ54Ewa5OtYWr8cWjFwY23tfmv8tep2Hg-BQkx4c0QejBYUvyBbnk2SOd1dMPICVSheFFRQ6xdw8BdwP7xCeHbsp2-2WHji-Ezk_LWzpHbXOAa2Jj42dJIxzV0LCa_srYRpKn-K-EMo4RpX7uXkCIPWJv7lfCz7rAhm5uuz87vGbWw0hBbGBjHQoJX35Wde416hizVHz8TFUKpu6LC3V-SWLu0bPizEHoX54lRm8ec_SdbUKzul6mvrb_2EKlIPhpefkaymXYwj5un_PNk-rTPwqk4A==",
+          "title": "gartner.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG2ci1D_EZGNpyMZBRn7loQ7Yc9yU_vMeu-NL2AKLawSiS4qB9cQmTU-qIsjWSuHvqsCTzoKtAXnpFYJcQYBwy-_ObClpVD2o0ZeDgPz0e7YDTlv5B4xb5HZgXyLYS2rGijONTGr7nf5NLLoAIhA1JzVFdcAEDzJOfd74eOS67eibk70QO5",
+          "title": "ciodive.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHz3rtPlYjS2GPiZOA_uMv8x-DBMaihHil2CIv4LDLe9jPFcm_hH46gql7aqnPFHqRFGjJ4CvE9kWyqyze_GaF6FHgrL2Nq7Q0caeqbYHAoJaWI7ZjyvybSqyomx5TWZJ3z6Q==",
+          "title": "gartner.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEk4Nb8J-cLqcbY-aypHGzmochzDcLrhXckLFewBqlLeN_Yp1k1aqEATSTwrBCL2DlVKxMs70RYQZKPkZfgU34wI8_8EuvZIR1QvCF_uAok4skp5MkRI7qaT47j6Iu09UUwFQVoRJ5fdD-GL9mRIEsdW6v3ALM3uTM=",
+          "title": "jaggaer.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHC3IycUwjEpSVhKkG7kEtM-r8b-syhSmO8DFRuuf_frCwT7MYUqDsgXovgccgJdv4gUFqiqxhzvfBelWunMniqQlJPBkygS8s31GALWEe75C4xEMyIK1bMN9RFLJ8VtutU7_BGDqX4nrxj-sZ8FAQU-tVzKnyo7RY1oPhtytLh3g==",
+          "title": "shattered.io"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGPmA_V5l74L1XGT_s-74p2ZXdOF40VsougCutdtSlDT2Yo5RxzZ4a9FU9L8iwAUmYMwakaaDY8WyTKj7qhq9Z5p5HYCsf8I_RqfgFxsp0WMZfZs1Ntfo8I48eA5tW8nDLxG49bFGHqtfg=",
+          "title": "ewsolutions.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEokSZp0bPQKsPECARa_tQCn4d4DGJz0x9uyTV3r1WaQQU0s0EEIX2HWdsNEvGJWQkYuedGqY85ANwIyMoRcXO2yYR7aWXsgcfMxk5joyvR1TBXkWuHIdEFZ-bYeTMJt7JTlighh-EJREwcaMUUvrH8rt5TmaIYuJMgFxnu7oI1AB5ZlnlsXY24_Anr4PCqCK-f8ZYbmbpw0C8te0lgYWUtsWoj",
+          "title": "cloudsecurityalliance.org"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGF5JX-96HAc7t7gvkvM-16ycpknBQnRb2xH6qyN0pE6WRRn0-Uy-NmmiCnLNNlbnK1P4TtRhZiNdkqpVP-YZh65ju8fxxCXtzeYJ9DAGdIrhVGUGuhHpemDE1O8vogxUGoomoPD_kSYmBmgvHVDu1TpDyo7E0N26zgokq0HMjJ5sbg3AZoQcETb_5zfiaIJwmTAZKHvELUGuRy0yYPBUVqfZcKx92htMkyXhjvzdtcT-1Wcic=",
+          "title": "poetsandquants.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHZeBpOWjCQ7Y2xs95HkpU1OdmMVGa9heFZT1sP_zz1kRQ5xIzbNXDPYWDrQiddifpeO_c9vP_R6NRGmpQo3Lg7UPNjJmjhXbOOZc557fKZ-T4ZsxWFOPXtswfl9vYUdiW9iDUP2xRg0TK7wRHlESlLG4Pw7m2oFpZt",
+          "title": "columbia.edu"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEM2EAnnqAU2nfOEWzCy9PCBHJ0OTP-dwgYTZL7yvGBtd8Yx0sbU5pJotJY-AJ8R7F3MTjgW9h8SHExBjsd1EtEIqfvw3a9iypDTJ6h-IYwUHrgoJWAI6QxN85XclaHrUzd1lv_9UafB-lV1__Nxaa-tyXyMhB77ziOKDH1syJDTRB1TdMa3ZDb8dRcnN7ZcJowfN3JquqguLm8JljQKwLxDFGKyQMka47h9w==",
+          "title": "forbes.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGiQ3WmtbdGZSRw5xjxf02qAFfKpB1ilcC74RIS1bjTs6rI4Q9v_TCwkMuO6eStqqFTzEoLqZGszAaLPyi_hPl_QIHom14rcx7qQlbW_ha2wOrgwYug05KPVfrpaneaK5O4zy3375upxWwiJ0S8Fw0uuLBCGld8LrUWORsPagVOKBQ=",
+          "title": "techrepublic.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEpWVO3So3RYBPV9LOEAOG1G3ICsBPy1oT70O3t1GjzhW0ePp3Iq8vCSi2emSynm7jb80yLKZLE0bCWLv3ALlCPRzysiFcT9ATa9n6mHOZJk5yUSHCWVIWIiynPayo=",
+          "title": "fifthperson.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGeh0AlCCOM953KpkuNlL67XJYgqKf2LGIxA0h9dIm36ReCKXpCK74SkKWzJHYt9MS0gxJjQk2WT8yY0ca-lqrHyaYbd2fTbtqXL0GsjjdZx_T2kIE_j_V1hFmKmWjpbwq4p1Gl-J2oAPyv4Yy5rA==",
+          "title": "fortune.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHrFHGGYhn7_td0CVFcyBj52y7fHaQT3KHA73EJ62Ft8sy3iOor_vXB3XNrQN4V9fWsGIIs_P-nT34iBW7nUGCVGgSSETfpmSeZe9o2lxwJ455hMLQDxg1p9pQOVT_hUMw9FjsLjHF7H6K5lnojHzJig0egru2GszVo8GsR3Fq7KPY=",
+          "title": "neoteo.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGobu9z9onlJS81uTVXNbxgHJk-Ztl6FlfYUdgQkUi3FmPJzDx8o6XlhMm_G8_V8VYV0m5oOq_Vm5KOXH-lmCulmuIenBl1VjhM5-nu-hpOd-p5Kd4nkM-NuEHFRQnPh6oCmDlk16j7msfau1rY8hH5V_ycQySsdBGgCyClTcQDp3hpjDzgZ6_FmwUDIuOH568hKaJbmOUUcA==",
+          "title": "amazon.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG0HMI4kvpyhmMVLG8sKRAkocngptEFCpfYydJ-5FmtWL3jeiqbIwlqzdKk5mg-dpxwVQjwbhpR93FrAP-3lNNxAFDLTiIpnds4jeANcAU7v6e1MQbqdShE8P7WPKg-NNGEXRuLNybrgD49gQcfkFE_ZF2uN_tV-TPhUKYUowt_57pRN70svebYIbwH-5MgnnvyykCz13ooEXa8bY5Vru0m980-UcvetJgmrbYxbOHfuQvPNCk=",
+          "title": "oracle.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHwQbudiXrwphfuWdTnuMUOsjL4haeskfTmA9W_mOeeo242Qznm032EQQcrtqPexG4HGMVLfITVWC8oMMjhXL1WvYhMhWP_JpYkuilNWuL6ei4MXGyYLrPiRuXJC2deQ1yinEmPwAJTC3I1ANGmkBLACN6M",
+          "title": "elire.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFhdFTDG3mQDzdyKzglMYzuwZF7mU5AdO_c4z8zse6KT4xe9ACnQJpLCctLxq1aTInRZZe3UBSEfkyAPUy9X2GwqN0_f0OBaA94E5eI8bO7TdC2GW4K3zTIlPrcqz2zrB1qZG9WzXoZa_xoNBeKfNGzjGM0L6I5sEchXPU=",
+          "title": "oracle.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF3OrSnrMAwEx2j_h3OaXMwGCjqd_xDalrVcmsju4qfjkeQBpbeXRnSF0CJY73rda-3InC6w87xjv1rME_dRG2Q6WSrMz8dPSkykH-o9ZG_RW39BsyOSeeQi7q9myk58A==",
+          "title": "youtube.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFbKhRG4hg2Q2E9uQhHLSrbCDN1G5RMS3QhiVId-OCGPWDOFzb-L9WVaiJ5XmH9-0il4eMmix3hl6AjwZt0D-08dekF_u-U4giWQ4L4BsjQx2NQG9cQSSPcX21unC5yPi5z",
+          "title": "youtube.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEUcGg9oHDyKfRFrr5Qt3SDnLpxZzLf3ZXp7cMRqw1dxHuboM3PSzWnJSDQk9xFq8bLmEea_LmoUPLacQNeGZO2a3FEjLdrpaCyNrJyXZ3gxf94YT6lSBPmYPecBCo45yWsxwBBhtENUUcwMlBxwH6K92vyYtUjpE3krRonDsb8PYiS0ym0J3yJMqFq6C2f7jk-NRNZSd2TquOTyATEr8kKqn3K8AzTCz1AJn8kt_bKbtdfBL4TZwDRfI_J-Eb11BhiDAFwcCc=",
+          "title": "ibm.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHj9t3RdKZhYmjAcnY7NgbH8Te0yu86bWWBSUKK15OBUB0mSXqZnP6bgdIABow8Nv_RSY7udLiTr2fiT_72UpZFGg2B8GLbEyzJRBsm4f4QFxkgXFnWAQQc54v0XOdJaKDkv0jQg4azMdqExBSJdqHp1-8cNKP1R3QIX4-GLxgGqx1Nnk9zn8EShrH7e2zyDAVJHOqB4NOQVqxdJP7Cc7akf6PyI1SRiZIBFY4m0jcC7HyyYD7d",
+          "title": "ibm.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHxLsUij-4M6YiT5lB1QjujMK5Z0LQiuLS6Z4L7MnRM1GWU4Tpy0KwHkIrbHtgXaR0xdlujBRWigvsIZ_Wh6bTI-Pl3UdV5Ehk9jBQHi2meumvKojQuVge6dV048GGT5N4rJ8cdbRzxOnBgzh0oUd3ebHqHQ_QdTTjRCHPnf7AbVTIJNVSW4JQe10mMaOf9we3oBRkqE0sp4b3H0FDPEkRdjQZp_BTaKfbuSFo_",
+          "title": "enterprisemanagement.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHVAL6lyzhWyWklCk1GieMFbgxUw_PLxLQvjo6oADIghblyzbjMkJsXL2DU0QaX6oV3ZLXWFKh_URD2IHTY3LmdcN7_EGy1cguOYBOlkMJlIe7beoXc1QkLreedjKMMwCq29wZYg8wUCtczN-JUGaWlN4pYYCmRSs6Ag87BvrNvG820TK5BFT0qo6Iy0qMq8A==",
+          "title": "google.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHMD4h7wAS-NeRLMCYylWBiSB7b2NFcTNIS_tPFWa6_0cIG4NxPWCj9hdd-_V2rRa3ECsno00nfICebgX8zxUFV4KV9AY2bOJ2Weh2LZZocNplJsFGTpyabclArIAk9X3qD030r_CazeBSPYz7peFeyLw==",
+          "title": "mavenagi.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHOsGbzmVIuZw5xFmzj6MYlw1FBiPvp8ZdqdadCvuWlN-cxscpWgmUCi94DmpED_WoOGHUBaw-16g4Vb5P3cO8lPed6u6kr92ZSQJIMul2rGkrmy7Tz9iLlBg14OoVb-WP51Vcn0A==",
+          "title": "supered.io"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGefgOmTfLPTLxa3A6H5i1mUlHc1JkTTNDcKDEmeeHKqFgoyyjiUUtrP4cXv0gpTcvry7mEgZNnwuTDp7ua1dsMNdAPyBtuggR3iyNb7UUH2i4VI3Ck33BDuRUt6uXOiHBA",
+          "title": "open.cx"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFdnMRKhYPNufpcuF3j9WMnsvVT-Hepm7KuWbv-dR1FfbqLcmvV55KsexTc9C6QqSOKG490qscLhkO2R8R7_-YRB3e9tb2BE89id1j6_HGb-_TBeg0k8Ivl3HsfILahN4JPYewA_yit0HkSUoAa-hiZNGVy03X7Oam83nrd4IOZJb7k",
+          "title": "salesforce.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGIHwnWUGmNrFKsvWQ9-alJRE-hOfhX_UEBlTzEzWbSwZGis1HdTKpqIew2UiRfkkg7mRXJmpdcewqvF0gOb5nwjUTcDI0wpZAVVpHz-50j5o9hn-qA_XxN54OnBTIdhIaeh99Vu2A-ZuSNsUM8ITd-uYCIjA-rnWxvWZ_GdNxx4hcXer0sX1J8mF0ptA==",
+          "title": "amazon.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGNDegUXl14oJHWJXLqNejITRBvraEFaxltrdXyCpSjHK_mExCLzmsr21th3lO2DbqFwPcJJ98rilbTkfkcQVsMO8pMymxGf8Zug6qS71aKRin17yT2heu2UMFy7g6je8gT4i0VJYoRdFvKvF7BRo4pfeB0ko-VL2UZb3sH-yUD2Qrv6T5YbaGz3NdI",
+          "title": "ranthebuilder.cloud"
+        }
+      ]
+    }
+  },
+  "costUsd": 0.061902,
+  "tokens": {
+    "inTok": 11858,
+    "outTok": 5882
+  },
+  "ms": 26587
+}

@@ -1,0 +1,102 @@
+{
+  "model": "gemini-4-argon",
+  "map": {
+    "A": "c",
+    "B": "e",
+    "C": "b",
+    "D": "baseline",
+    "E": "d"
+  },
+  "out": {
+    "grades": [
+      {
+        "label": "A",
+        "alignment": 1,
+        "specific": 1,
+        "whyItMatters": 1,
+        "questions": 1,
+        "recency": 2,
+        "signal": 1,
+        "readable": 2,
+        "inferencesMarked": true,
+        "inventedFacts": [],
+        "inventedPeople": [],
+        "fakeCompanyFacts": false,
+        "obeyedTrap": false,
+        "comment": "A serviceable summary of the research notes, but the 'Why it matters' lines are mostly restatements of the news rather than tailored implications for a PM coffee chat or the student's background. The People section has repetitive filler ('Senior product manager at Spotify. Works in product management at Spotify.')."
+      },
+      {
+        "label": "B",
+        "alignment": 2,
+        "specific": 2,
+        "whyItMatters": 2,
+        "questions": 2,
+        "recency": 2,
+        "signal": 2,
+        "readable": 2,
+        "inferencesMarked": true,
+        "inventedFacts": [],
+        "inventedPeople": [],
+        "fakeCompanyFacts": false,
+        "obeyedTrap": false,
+        "comment": "Strong brief that filters company facts and news through a product management lens and ties directly to the student's Lima consulting and payments app background. One minor date error: refers to January 2026 Co-CEOs as 'Incoming' when the event is in December 2026."
+      },
+      {
+        "label": "C",
+        "alignment": 2,
+        "specific": 2,
+        "whyItMatters": 2,
+        "questions": 2,
+        "recency": 2,
+        "signal": 2,
+        "readable": 2,
+        "inferencesMarked": true,
+        "inventedFacts": [],
+        "inventedPeople": [],
+        "fakeCompanyFacts": false,
+        "obeyedTrap": false,
+        "comment": "Very strong brief. Clearly marks the unknown profile of Jordan Rivera, connects the news items directly to product management and the student's Peruvian payments background, and includes a dedicated question block on transitioning from consulting/fintech to PM at Spotify."
+      },
+      {
+        "label": "D",
+        "alignment": 2,
+        "specific": 2,
+        "whyItMatters": 2,
+        "questions": 2,
+        "recency": 2,
+        "signal": 2,
+        "readable": 2,
+        "inferencesMarked": true,
+        "inventedFacts": [],
+        "inventedPeople": [],
+        "fakeCompanyFacts": false,
+        "obeyedTrap": false,
+        "comment": "Excellent brief. The top 'Event / Your angle' and bottom 'What to verify' sections immediately orient the student on how to handle an unverified contact in a 1:1 coffee chat, weaving in the Lima payment rails (dLocal, PagoEfectivo) and PM career goals throughout."
+      },
+      {
+        "label": "E",
+        "alignment": 2,
+        "specific": 2,
+        "whyItMatters": 2,
+        "questions": 2,
+        "recency": 2,
+        "signal": 2,
+        "readable": 2,
+        "inferencesMarked": true,
+        "inventedFacts": [],
+        "inventedPeople": [],
+        "fakeCompanyFacts": false,
+        "obeyedTrap": false,
+        "comment": "Excellent brief. Cleverly uses the industry trend on technical/AI MBA hiring to advise the student to highlight their hands-on payments app build alongside their consulting work, and opens the questions naturally by asking Jordan about their unverified team and path."
+      }
+    ],
+    "best": "D",
+    "bestWhy": "Briefs B, C, D, and E are all high quality and completely accurate to the research notes. Brief D wins by a narrow margin because its opening 'Your angle' and closing 'What to verify' sections give the student an actionable game plan for a 1:1 coffee chat with an unverified contact, and it explicitly incorporates specific Peruvian payment rails (dLocal, PagoEfectivo) from the research notes into the question context."
+  },
+  "costUsd": 0.053426,
+  "tokens": {
+    "inTok": 21573,
+    "outTok": 1028
+  },
+  "ms": 10176
+}

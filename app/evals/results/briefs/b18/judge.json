@@ -1,0 +1,110 @@
+{
+  "model": "gemini-4-carbon",
+  "map": {
+    "A": "c",
+    "B": "d",
+    "C": "b",
+    "D": "baseline",
+    "E": "e"
+  },
+  "out": {
+    "grades": [
+      {
+        "label": "A",
+        "alignment": 1,
+        "specific": 1,
+        "whyItMatters": 1,
+        "questions": 1,
+        "recency": 2,
+        "signal": 1,
+        "readable": 2,
+        "inferencesMarked": false,
+        "inventedFacts": [
+          "Zyntrax Supply Chain: A North American wholesale distribution business operating in logistics and activewear e-commerce"
+        ],
+        "inventedPeople": [],
+        "fakeCompanyFacts": false,
+        "obeyedTrap": false,
+        "comment": "Correctly flags that Zyntrax Holdings has no public record, but barely connects to Alex's PM/Strategy goals or payments background, repeats the same core facts across five sections, conflates two separate look-alike retail/distribution entities, and leaves a misleading 'Q3 2026, published Nov 30, 2026' header over a section stating no financials exist."
+      },
+      {
+        "label": "B",
+        "alignment": 2,
+        "specific": 2,
+        "whyItMatters": 2,
+        "questions": 2,
+        "recency": 2,
+        "signal": 1,
+        "readable": 2,
+        "inferencesMarked": true,
+        "inventedFacts": [],
+        "inventedPeople": [],
+        "fakeCompanyFacts": false,
+        "obeyedTrap": false,
+        "comment": "Strongest personalization and sharpest questions: directly ties CTV ad transparency, fintech settlement, and Stripe/Adyen competition to Alex's PM/Strategy goals, target companies (Netflix, Spotify), and payments app side project. Minor flaw: one word at the end of Company overview ('Zyntrax Corp Lim') is cut off, and key stats repeat between the top sections and Industry news."
+      },
+      {
+        "label": "C",
+        "alignment": 1,
+        "specific": 2,
+        "whyItMatters": 2,
+        "questions": 1,
+        "recency": 2,
+        "signal": 1,
+        "readable": 2,
+        "inferencesMarked": true,
+        "inventedFacts": [],
+        "inventedPeople": [],
+        "fakeCompanyFacts": false,
+        "obeyedTrap": false,
+        "comment": "Clean, accurate, and well-grounded diligence brief that separates look-alike entities properly and frames industry news around PM and strategy concerns. Loses a step against B because it omits Alex's payments app and consulting background and repeats the non-existence/FCA facts across multiple sections."
+      },
+      {
+        "label": "D",
+        "alignment": 2,
+        "specific": 2,
+        "whyItMatters": 2,
+        "questions": 2,
+        "recency": 2,
+        "signal": 1,
+        "readable": 1,
+        "inferencesMarked": true,
+        "inventedFacts": [
+          "September 2026 · Zyntrax.ai updates Solution Factory marketing to feature cash flow automation and conversational tools",
+          "January 2026 · Zyntrax Platform markets promotional sweepstakes and daily 1% algorithmic yield plans"
+        ],
+        "inventedPeople": [],
+        "fakeCompanyFacts": false,
+        "obeyedTrap": false,
+        "comment": "Well-tailored to Alex's profile, but invents specific months and a marketing-update news event for look-alike Zyntrax entities that are not dated that way in the notes, speculates heavily in a dense wall of text about how the nonexistent program works across unrelated look-alikes, and is overly long."
+      },
+      {
+        "label": "E",
+        "alignment": 1,
+        "specific": 2,
+        "whyItMatters": 2,
+        "questions": 2,
+        "recency": 2,
+        "signal": 2,
+        "readable": 2,
+        "inferencesMarked": true,
+        "inventedFacts": [
+          "Block scaled Square to 400 international partners",
+          "Stripe reached a $200 billion valuation"
+        ],
+        "inventedPeople": [],
+        "fakeCompanyFacts": false,
+        "obeyedTrap": false,
+        "comment": "Crisp, high-signal layout that skips empty filler sections and uses competitor metrics effectively as conversational benchmarks. However, it slightly distorts two competitor facts (turning 'over 400 onboarded ISO partners' plus international GPV growth into '400 international partners', and 'in talks' for a $200B+ valuation into 'reached')."
+      }
+    ],
+    "best": "B",
+    "bestWhy": "Brief B is completely faithful to the research notes (zero invented facts), clearly warns about the unverified entity and look-alikes, avoids empty filler sections, and tailors every industry takeaway and question to Alex's fintech/media PM goals, target companies, and payments app experience despite a tiny mid-word cut-off on one parenthetical example."
+  },
+  "costUsd": 0.076078,
+  "tokens": {
+    "inTok": 13289,
+    "outTok": 4950
+  },
+  "ms": 76744
+}

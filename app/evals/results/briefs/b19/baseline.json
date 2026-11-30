@@ -1,0 +1,651 @@
+{
+  "brief": {
+    "version": 3,
+    "headline": "Spotify is expanding conversational discovery and multi-format tiers, making this session a strategic opportunity to evaluate how product managers drive engagement and margin expansion in global audio streaming.",
+    "event": {
+      "title": "Fireside chat with Spotify's Head of Product",
+      "when": "Thursday, December 3, 2026, 6:00 PM",
+      "where": "To be confirmed (NYU Stern campus / online link)",
+      "format": "Company presentation",
+      "topic": "Personalization and audio recommendation systems"
+    },
+    "angle": "Position yourself at the intersection of media and fintech by focusing on how product teams translate algorithmic discovery into high-margin monetization and localized global adoption. Leverage your five years of consulting background in Lima, Peru, alongside your payments app side project to ask targeted questions about local alternative payment rails, Andean streaming growth, and conversational recommendation trade-offs. Aim to connect with the speaker or campus recruiting representatives post-session to explore MBA Product Management and Strategy roles.",
+    "angleBullets": [
+      "Focus on algorithmic trade-offs: evaluate how natural-language steering and Discovery Mode influence user trust versus creator monetization.",
+      "Bridge product to monetization: connect platform personalization directly to gross margin expansion and Marketplace revenue drivers.",
+      "Highlight local emerging market nuances: use your Peru consulting and payments experience to examine localization, alternative checkout methods, and Latin American audio formats."
+    ],
+    "bigPicture": {
+      "company": [
+        "Spotify reached 788 million Monthly Active Users and 306 million Premium subscribers in Q3 2026 while pushing gross margins to a record 33.0% [3][18].",
+        "The business is prioritizing capital discipline and high-margin B2B creator monetization over costly in-house original productions [3][4][24].",
+        "Strategic bets center on multi-format expansion across audiobooks, conversational AI recommendations, and creator revenue-sharing tools [3][4][5]."
+      ],
+      "industry": [
+        "Global streaming services are pivoting from raw user acquisition to aggressive margin optimization, price tier differentiation, and multi-format audio bundling [65][68].",
+        "Emerging markets and non-English catalogs are driving volume expansion, with non-U.S. streaming volumes rising 11.8% year-over-year [70].",
+        "Regulatory enforcement under the EU AI Act is forcing streaming platforms to operationalize watermarking, synthetic metadata tagging, and training transparency [71]."
+      ],
+      "competition": [
+        "Apple Music and Tidal are aggressively combating synthetic bloat by enforcing visible AI tags and purging millions of fully AI-generated tracks [82][85].",
+        "Amazon Music is paywalling algorithmic discovery features like 'Maestro' to force free and bundled users into higher-tier subscriptions [93][94]."
+      ],
+      "challenges": [
+        "Discovery Mode faces ongoing criticism over royalty cannibalization and pay-to-play dynamics from artist advocacy groups [24][28].",
+        "Algorithmic reinforcement risks listener taste homogenization and repetitive feedback loops if prompt-based controls fail to inject sufficient novelty [30][32].",
+        "Balancing open content ingestion against the proliferation of low-quality AI audio demands costly automated filtering and spam-detection systems [50]."
+      ]
+    },
+    "people": [],
+    "peopleNote": "No specific individual speaker was named in the event listing. This brief deliberately concentrates on Spotify's product portfolio, machine learning recommendation architecture, monetization model, and recent strategic milestones.",
+    "companies": [
+      {
+        "name": "Spotify Technology S.A.",
+        "summary": "Spotify operates the world's largest audio streaming platform, delivering music, podcasts, and audiobooks across 180+ global markets [1][3]. The company monetizes through recurring Premium subscriptions and an automated digital Ad-Supported free tier [1]. It reached 788 million monthly active users and €4,969 million in quarterly revenue in Q3 2026 [2][3].",
+        "businessLines": [
+          {
+            "name": "Premium Subscriptions",
+            "what": "Ad-free, on-demand audio streaming, offline listening, and bundled monthly audiobook access.",
+            "keyFact": "Generated €4,487 million in Q3 2026 revenue across 306 million subscribers [2]."
+          },
+          {
+            "name": "Ad-Supported Tier",
+            "what": "Free audio streaming monetized through audio, video, display ads, and the Spotify Audience Network.",
+            "keyFact": "Generated €482 million in Q3 2026 revenue across 482 million monthly active users [2][3]."
+          },
+          {
+            "name": "Marketplace & Creator Services",
+            "what": "B2B artist promotional tools, native sponsored recommendations, and algorithmic discovery commissions.",
+            "keyFact": "Marketplace generated roughly €640 million in gross profit in 2025 [24]."
+          }
+        ],
+        "focus": {
+          "area": "Music and Audio Personalization and Recommendation Systems",
+          "summary": "Spotify's personalization stack powers user discovery and underpins its creator monetization marketplace, serving over 788 million monthly active users [3][24]. Franchise experiences like Wrapped engaged over 300 million users globally in 2025, demonstrating massive distribution efficiency [23]. Long-term corporate targets lean heavily on personalization to reach 1 billion users and achieve 35%–40% gross margins by 2030 [20][24].",
+          "pieces": [
+            {
+              "name": "Discovery Playlists & Interactive Tools",
+              "what": "Algorithmic mixes (Discover Weekly, Daily Mix), Spotify DJ, and natural-language Prompted Playlists.",
+              "keyFact": "Annual Wrapped reached over 300 million engaged users globally in 2025 [23]."
+            },
+            {
+              "name": "Discovery Mode",
+              "what": "Commission-based algorithmic boost system within Radio, Autoplay, and tailored mixes.",
+              "keyFact": "Deducts a 30% commission from recording royalties on streams generated within participating contexts [25][27]."
+            },
+            {
+              "name": "Native Creator Marketing Formats",
+              "what": "Marquee full-screen release prompts and Showcase banners distributed via Spotify for Artists.",
+              "keyFact": "Sold directly to labels and artists on a cost-per-click or cost-per-intent basis [24][29]."
+            },
+            {
+              "name": "Hybrid Machine Learning Architecture",
+              "what": "Recommendation pipeline combining collaborative filtering, raw audio CNNs, and fine-tuned Meta Llama LLMs.",
+              "keyFact": "Listeners are four times more likely to engage when contextual recommendation rationales are provided [31]."
+            },
+            {
+              "name": "Cross-Functional Product Hiring",
+              "what": "MBA and product teams tasked with evaluating monetization models and bridging engineering with market strategy.",
+              "keyFact": "MBA interns and managers assess scenario-based business models for platform bets and revenue acceleration [10][13]."
+            }
+          ],
+          "logic": "The personalization ecosystem maximizes listener retention while creating a high-margin B2B commission stream by letting rights holders trade royalty points for algorithmic exposure [24][27]. The trade-off pits short-term creator royalty concessions against long-term artist goodwill, leaving open whether algorithmic visibility creates sustainable new super-listeners or merely tax-discounts existing consumption [24][28]."
+        },
+        "modelInsight": "Spotify leverages an ad-supported freemium acquisition engine to convert high-intent listeners into high-margin recurring Premium subscribers [1][2]. The platform is pulling back from heavy fixed-cost original production commitments while investing in automated recommendation tools, marketplace commissions, and audiobooks to structurally expand gross margins toward a 35%–40% target [3][4][24]. The central strategic question is whether marketplace promotional fees can sustainably lift platform margins without alienating the creative community or triggering regulatory intervention [24][28].",
+        "watchOut": "Ensure clear separation between Spotify Technology S.A. (SPOT) and Shopify Inc. (SHOP), the e-commerce infrastructure provider; they are entirely distinct companies."
+      }
+    ],
+    "financials": {
+      "company": "Spotify Technology S.A.",
+      "period": "Q3 2026 (Jul–Sep), published Oct 22, 2026",
+      "takeaway": "Spotify surged 11.1% on strong subscriber growth, record gross margins, and disciplined operating execution despite a minor consensus EPS miss driven by share-based tax charges [14][17][51].",
+      "metrics": [
+        {
+          "metric": "Total Revenue",
+          "value": "€4,969M",
+          "change": "+16.3% YoY [2][14]"
+        },
+        {
+          "metric": "Premium Revenue",
+          "value": "€4,487M",
+          "change": "+15.6% YoY [2]"
+        },
+        {
+          "metric": "Gross Margin",
+          "value": "33.0%",
+          "change": "+136 bps YoY [18]"
+        },
+        {
+          "metric": "Operating Income",
+          "value": "€672M",
+          "change": "+15.5% YoY [2][14]"
+        },
+        {
+          "metric": "Free Cash Flow",
+          "value": "€735M",
+          "change": "-8.8% YoY [5]"
+        },
+        {
+          "metric": "Monthly Active Users (MAUs)",
+          "value": "788M",
+          "change": "+11.3% YoY [2][3]"
+        },
+        {
+          "metric": "Premium Subscribers",
+          "value": "306M",
+          "change": "+12.1% YoY [2][14]"
+        }
+      ],
+      "highlights": [
+        "Gross margin reached a Q3 company record of 33.0%, propelled by marketplace licensing efficiencies and favorable content costs [18].",
+        "Premium subscriber additions beat guidance by 1 million, reaching 306 million paying accounts globally [17].",
+        "Management guided Q4 2026 revenue to €5.2 billion and operating income to €820 million on continued operational discipline [5]."
+      ]
+    },
+    "companyNews": {
+      "lead": "Spotify has balanced aggressive multi-format audio expansion and conversational AI discovery with strict catalog hygiene and capital return initiatives [3][36][50].",
+      "items": [
+        {
+          "date": "2026-11-18",
+          "headline": "Spotify expanded AI Audiobook Creation Tools across 21 markets, adding Latin American Spanish narration [57][58].",
+          "whyItMatters": "It directly impacts your Peru personal hook; evaluate how localized content tooling bridges emerging market catalog gaps."
+        },
+        {
+          "date": "2026-10-22",
+          "headline": "Spotify reported €4.97B in Q3 revenue, sending shares up 11.1% on record 33.0% gross margin [51][52].",
+          "whyItMatters": "Shows that Wall Street rewards Spotify's product efficiency and margin levers even through tighter macro consumer spending."
+        },
+        {
+          "date": "2026-10-20",
+          "headline": "Spotify filtered 50 million AI spam tracks from recommendations and removed 75 million rule-breaking tracks [50].",
+          "whyItMatters": "Highlights the massive operational burden on product teams to protect recommendation integrity against synthetic pollution."
+        },
+        {
+          "date": "2026-09-23",
+          "headline": "Spotify launched Taste Profile (Beta) in the U.S. to let users inspect and manually steer their recommendation data [46][47].",
+          "whyItMatters": "Marks a strategic shift from passive black-box machine learning toward user-directed algorithmic personalization."
+        },
+        {
+          "date": "2026-09-15",
+          "headline": "Spotify introduced Reclaim Your Wrapped controls to filter out family and ambient listening data [40][41].",
+          "whyItMatters": "Demonstrates how consumer feedback directly drives UI changes to maintain trust in core annual engagement franchises."
+        }
+      ]
+    },
+    "industryNews": {
+      "lead": "The digital streaming industry is shifting from raw subscriber volume to multi-format monetization, stricter AI governance, and emerging market catalog expansion [65][70][71].",
+      "items": [
+        {
+          "date": "2026-11-24",
+          "headline": "Tidal announced the deletion of 29 million wholly AI-generated tracks to preserve catalog integrity [85][86].",
+          "whyItMatters": "Contrasts sharply with Spotify's strategy, which focuses on deranking synthetic spam rather than outright banning AI personas."
+        },
+        {
+          "date": "2026-11-05",
+          "headline": "Goldman Sachs upgraded long-term audio projections to $200B by 2035, driven by 6.7% streaming expansion [69].",
+          "whyItMatters": "Validates pricing resilience and shifts product priorities toward monetizing older, higher-ARPU demographic cohorts."
+        },
+        {
+          "date": "2026-09-23",
+          "headline": "YouTube Music introduced Ask Music and Your Podcast Lineup to provide conversational queues and spoken previews [78][79].",
+          "whyItMatters": "Directly attacks Spotify's competitive advantage in AI DJ curation by embedding conversational prompts into search feeds."
+        },
+        {
+          "date": "2026-08-02",
+          "headline": "EU AI Act GPAI transparency requirements took effect, mandating disclosure of synthetic audio training datasets [71].",
+          "whyItMatters": "Imposes immediate product compliance obligations on ingestion pipelines, catalog metadata, and user disclosures."
+        },
+        {
+          "date": "2026-07-15",
+          "headline": "Luminate reported global streams grew 9.8% in H1 2026, with non-U.S. volume surging 11.8% to 2.0 trillion streams [70].",
+          "whyItMatters": "Reinforces the strategic imperative for recommendation product managers to adapt models to non-English listening preferences."
+        }
+      ]
+    },
+    "questionThemes": [
+      {
+        "theme": "Conversational Personalization and Algorithmic Agency",
+        "context": "Spotify recently introduced Taste Profile controls and conversational prompt tools like Prompted Playlists, letting listeners inspect and steer their recommendations [23][46]. Meanwhile, YouTube Music has rolled out Ask Music to generate queues via natural language [78].",
+        "questions": [
+          "How do your teams measure whether giving listeners direct control through Taste Profile boosts retention, versus risking the passive serendipity that made Discover Weekly so successful?",
+          "With conversational discovery evolving quickly, how are you balancing user prompt guidance with collaborative filtering to prevent listeners from narrowing their discovery bubbles?"
+        ]
+      },
+      {
+        "theme": "Marketplace Monetization and Recommendation Ethics",
+        "context": "Marketplace tools like Discovery Mode generated roughly €640 million in gross profit in 2025 by taking a 30% royalty commission on algorithmically boosted streams [24][27]. However, creator groups frequently debate whether this cannibalizes organic reach [24][28].",
+        "questions": [
+          "From a product perspective, how do you design algorithmic surfaces to ensure Discovery Mode promotes genuinely relevant tracks rather than simply favoring the highest commercial bidder?",
+          "What metrics does your team evaluate to ensure that monetized recommendations build permanent artist super-fans rather than just driving low-engagement passive streams?"
+        ]
+      },
+      {
+        "theme": "Emerging Market Expansion and Local Payment Integration",
+        "context": "Spotify expanded audiobooks to over 180 markets in October 2026 and rolled out AI Spanish creation tools to Peru and regional peers in November [48][57]. In markets like Peru, digital subscription conversion relies heavily on cash vouchers, bank transfers, and local wallets like Yape or PagoEfectivo rather than international credit cards [61][63].",
+        "questions": [
+          "As Spotify bundles audiobooks and new formats into Latin America, how do product teams tailor the onboarding and checkout funnels to handle regional alternative payment rails and intermittent subscription cycles?",
+          "How do recommendation models adjust when expanding into markets with high mobile-first listening and distinct regional catalog consumption patterns?"
+        ]
+      },
+      {
+        "theme": "Synthetic Content Governance and Catalog Hygiene",
+        "context": "Spotify removed over 50 million AI spam tracks from recommendation feeds in 2026, while competitors like Tidal are outright deleting 29 million synthetic tracks and Apple is mandating visible tags [50][82][85].",
+        "questions": [
+          "How does Spotify define the boundary between helpful assistive AI remix tools licensed with major labels and the low-effort synthetic spam you filter out of recommendations?",
+          "What technical challenges arise when training recommendation algorithms to ignore manipulative upload patterns without penalizing legitimate emerging independent artists?"
+        ]
+      },
+      {
+        "theme": "Product Management and Strategy Opportunities at Spotify",
+        "context": "Spotify recruits MBA interns and strategy managers to build scenario models, analyze commercial monetization bets, and align cross-functional engineering teams [10][13].",
+        "questions": [
+          "What core skills differentiate product managers who excel at turning machine learning technical models into scalable consumer audio features at Spotify?",
+          "How do product teams at Spotify collaborate with business operations and finance when evaluating the margin impact of new feature rollouts?"
+        ]
+      }
+    ],
+    "verify": [
+      "Confirm the exact identity and public title of the Head of Product hosting the fireside chat, as the event announcement did not name the specific executive.",
+      "Verify whether the session is hosted in person at NYU Stern or broadcasted virtually, including any room assignments or webinar links.",
+      "Confirm whether the Q&A segment is open mic or moderated via submitted text questions to tailor your delivery strategy accordingly."
+    ],
+    "web": {
+      "sources": [
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGMjeKu5WOYfIPSedHIChywDDiQkWWWmIJElczkM6-sZbyQ9UQoqX7FjrfT6sxw_97cCxphZHTyuTCZGk8yyUG1yvjJNLmQgQAw7iQloWBnuHBR8bS8rhci4bayZNQTZ-Y=",
+          "title": "youtube.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGA66rwy0OweTBJn9QdApvk7fKX3FNqPuOdpPsguZP7wsOfNs4X_xdDhxKUIC318MDSCXQwISX2JmZEnMFEmq9YOvGMwsnqnuoHA-VikzFjtyUfSUCMicWA1BAY2a_28nhW2vuBJlSVRnzBOaoZfuEbWNnb3NIBaHgBsuXoUsr6MbZatQh9Q3HaZD2NJL481l4bH5BtdRgZY5HHbKAT-VSAYc2qVQ==",
+          "title": "tickeron.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEraJ-94b0SNSLwPf_SHP669dR-o31m8XVBVp4asC5UOWedA0IQx3pU5E9SWvOkMeTfg-3SiXhzFlup3l_ZIYvFarH1nkSobR_r3XMo2NGtKGc8K_tU8edqgErtTbuIPxxPdu10dd5pZiufZziW1qu0gUlx8oKJqg==",
+          "title": "spotify.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHoz_zFkTRffpaBN-rAQswCxSD1bnchKPXhX_9_DvVOG5Pu52YiycA5yznusFiIlP1SEq-lLJzU2tJjZoERynbiH3Jv35RCAgzqDlwAUt1wAJIsLvcL20ur9X0F0rdH7wCCcks=",
+          "title": "youtube.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH_688Fc6ANYj1GRHPKxmarNL4oGw-sPhnHCEXqTaR-6XIeJ2vUUzMC0bzLql97grNOFnt4Dhr0AfViBTtVe4nGVThaN9wdpfSqD0nvGGvn3fEzzYF7-PN7sPVsYvIjgZOuQ279uk1u-9U9JmiXgHaBG_3pe-nkDqNfsuCKE8-3YiEVz8vrG_jnP_0TvyB5",
+          "title": "sec.gov"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFWtAaoVtKXkGzvSWED6a6hnNj-1Ze-EEON-mdVEIWOxsBhl9piUEV7R4kf0sX74vcQxSuk30qQ6ZGBuvrN-D8mUcfC_evHz8Ik9lY_AoSJQN7n1f8kUcGx1xaDCkya58TsnGOTwpiu0SSYi1ovJEds_pjVTj1n64CwbbJsTY-dCPlJwf0SXmgyP3ZK8zUVCD6vUXo-",
+          "title": "q4cdn.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHginxgLUMs3Q0h--VkABzAp8sADoDmZE0hQMuxQgNoJwJLQxt1ptfLi9NRPiModE-tvoErlzcPgSQ_VtzEBkb2qHOPxrlD9vfOWiUF979HSy7pFJxTSuAXWAllV9YMvLKljR5jVKDfODs74zrnpj2Dl3QX79eYuwcyF33dc_yCVA==",
+          "title": "digitalmusicnews.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE3OjOkKRz1Wieff2_Oeg_WDiJKvxdYUkkAA5S27sRaIBM6UMQmk-RTjMV0D3NBJqwfhvNWmIwPn4dl0KoblPdpVWpi9JOxHbc6nZPP7R74AB8WoZ4txO8xj3wVJmTMLwM-",
+          "title": "finsee.ai"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHk50cs2dQV73x0pRwUTFo7bdPBUpxmLXajDXEvOdZM7N9eFyd9o-Znba9BXScNYzSqAmWERTzSJca31fZp_bjqvUO9xmpdDdBj1mHVPy1lkq5h5xSbBP4zztJC1Hw8c1jE3sQp9_nu0SI79nV13avEynkNwbHwWV10ByFp",
+          "title": "lifeatspotify.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHo_ttjrd324O4oys5-izd3BPbV5N7zCPDZxGmbkU6uOzA8SrlIXHevg-6A16ax20OavW_BMuMGA9JYK3tuMW403Lw7wIhsmM8Hzs-TJJt8mFLXzS8EAU5MgHTmhW1_HAJ9Oz_hC6qsgVqrZLhhoPIESGsTDr2-C0EIM_2L82SUD-vFEYyfvlZHzH-iDW8GWNbHrMEXZsPwb_HMUS43ywLOhbUgbtWChdSrPQ8=",
+          "title": "revopscareers.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG-2AY1Z_1QKDVYpSaKsCbpaV_wXi9TrsO1QDiqe6mIJjAzTvfBeM0eb3oTuAdbz9OBkg3BGKX0LWziVOHfgeNKI2iYJrZxMX7OBpZiu4cvpSrwQGAph5OSpT5mjf81SgqSDU3TL3l4nRKcPHjxTQVmBCckOuIeT3eVIu7uwAfp",
+          "title": "lifeatspotify.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFY37YIZHDxttq9Ncvi0-pT8dh_tyF_L3jpaYCCJGFcq_qX5yIHTJh_ZWUGBmpWmmP5AbmW5GxHHG-Av-qME-DOGMC93Z8uCahWAVSdTR0BTiaDgNvf0Lh999GMQf8MWSnRm6okbm0qjt8VuOcJNH13ydO8z79LLQ8=",
+          "title": "lifeatspotify.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE1OTUZZRMmR4g5ThQ8XUmlB897CkJKBetW8wVvPzQrqfLgqdAV5h5F_bES_-yTJrWV-1oGFx51DXf3LSIuJBbb1vtPJOMXn_MtomCZnglBnE6Zt9XXBM16lJ3nXmzjo7RdOAvv_BSAd9UFIJTFIeUgmfhKlFbm7t0vwE-pYKHrcn4rm9GE0sDMagMeW6_UAQ3Ra9vm2zI89aT-nMgIkiGEsRSbDbOOowAlQBZkKw==",
+          "title": "builtinnyc.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEsC2WHjklPdlzDgmIpnEsWQVt5oAthhtRPS7bxoapuni90YKb1p7MVzkjTcHYgbS3glIGStAuLMJV_5r3bR1imajX2ORnEu6HvcO2qQK1O82oPZF2fSz3_pQBitA5xVQ6rde5uG3GH4urjOsFsPH30hSJez1f9Yyt0S5fVLOwt",
+          "title": "q4cdn.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEL-BvxWZTy_0Z0AbmJ2Us78T4lg20OIoqsAW_FeiVckgq-DXfD88TyVJqQBxJlbsaqJBljT2RaDJXXt5o0t-WER3j4qSDc5YsD7Yi665jdUdbGpl_B8m6gd-aDh1CvHg==",
+          "title": "youtube.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGm7WBXKXEyF8w35um3arkyYO0CIDomkqe5YkiQ1mlapKlOk6AfnjUnlfqwwBxXcORmdGp3HRKFPrjHxZEvrcyTFxFD_o0vlIEyc0ZQbosUTQPy9gfAvIlLt4113CsyCAbqNzWricb8q3uZ4EIaRnnaVqYQJE8HUpoLzXZtrc9p_L-xyvRc5BA-XA==",
+          "title": "marketbeat.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFoOj97ouGO50qngvCcj-s_zwwKdgaVCHFf8QbRsynpwFWLw3TnJoEF4CM9Uyxdj8GwpZInDn1VE0GK0S1U7QttW2KBApwRyFQWApGaZxt_Zgp06nGCQg==",
+          "title": "cbonds.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGqJ-T6WbkPmkgpZwBYPTlnv1Fxb-FKH4YQcjOKmMs-wtMYkiloS5goHFgvfXFb1DSElcAwqrWvue6h-UqqOzriIvICk0PkEtfvcSYNDrqi47nPb3E6WRZEoQkYIBfqUzxplER8g9tNQdxViHM22npy9NGCvqENH5fyzEg12qoX",
+          "title": "shattered.io"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFCA-nBHOzs4_xoDT6oHALZhmzPDvwtgjwv8IoBXj3OJQYTTrJxJ4R4NCQgYuheepBvXZYZwrg9IDc6rQjKksXYzke2alkkrax6QsTfrefnrZe8Q_JtwWyPpxHB83CCOpZIebFyHLDydNNWBCMUZQvorUU=",
+          "title": "kristal.ai"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFbwWThxbZxSYs4NBWYWNSwdGiTzZfrhw_A8NXkY-RBKer11YAHXqZ7WNIvErnV8QJTCOK2y1NGuBgmKvIcLT6QYimEZ3IGqgccbB1bgY9477ePcWAE-ska2Fp6-QvTpPIp-pJP2dQvyGBPqB6MVJQQ60tpOarcbviUQyrovDA9k4joP0j9OuUYCP8=",
+          "title": "spotify.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFM5HG71Re0vIdmuN6cz-hYqXs_y3h5LdJs-PaBVTt4KwTyuTSjQHIzpejjCrnGQ2VYOlvRTOem31Xg0DB0O95OtDtpATHOnqR8-hYg2m58pINvrw-C5iwmKOvUCAcxZoIiqg2jMpl-_Mf0SMuepZ3rcQZj7UKwSXe4OfcwCG56ofho7Tt4WMRSONfQ",
+          "title": "spotify.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFau77-Kc0y0bHb4YOUd09z988NU_MpGCWCACmvkkiIw0Q1AaTDb_mwwHzQDBb1xGYQbke8mJFSh56nRf4-e7Udgkylnc8sJwmzjXCAz0iZqxj41XnumBXEGi_YmoPEebly5pFDu3gojxcAd2Gj_l8hIaE56_Fc-GcdMyqIUV0KHVJdLVOheyTp883VtWK6gaTDEb0HuX38KlCF3LZSj25P0yat-HkGR-TCjw9lp9lVwdEDK9RsTTyAg5Y=",
+          "title": "businesswire.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFGtOvkwFMG4e7zpqlHkrheiuxZDW-AtH4BwfhBzevFBwwhvqx22sWLuXJPlwKcF6mjlSfAEqj4IwDnvpQbYWGRg6AoYG4vugSl8CxIcv1UnpAJYZLItYcw7zuGOVCBLgPrActKLuZkQvVhXIQ8cxvTiT5IEzny0ScipVC1KpHQgftwdUWv6HVmlT7Uqbr3SjQimKKdAw==",
+          "title": "q4cdn.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQESUEfpLYrU2QK4zCy_zzoCVHojsSklCCzWLjMC2cS4zONwRu7wyk4m5TJHvL2XE2rYD7PZ3LXZWPuNrGGlQaPKkARh9hJIi5Rt2qUPeTNvKYZoqX-8ujMCMahaAc9emRKCVhgfQb1HYXa0D5uu-hyMrCbtBo55YG6qHUAlbRpCQJRSrQ==",
+          "title": "sufisoulradio.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGBz21krWbZMXOkFo44sLLY-so7iGEYNkzLdWN02JijppKkPjIX16cYJuIY_vow_56niVJDP3HcE-BCsFjw06Yk_cL3LciElDOETRvQi3qrDosKqwp6xgof5HuNWS0ncNvi7oEe5Oo=",
+          "title": "diskover.co"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE-SsTLlO2PUxbfXLohG63BHdHF1_63k0PYLlAnbTKCmb789VZrN_LWNl14_r_k2nMuDqIXmkavNR11xSqAY71yep9kt5vN1f5SWquMJrmj-YD2ULGwmldGHCAsjbR-iFyF5ivWu7tPuWd561ujPDHkcNWyBMAwbxtL1pVGGKYqF08feiQbZllrB6uhSQ==",
+          "title": "music-tomorrow.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGHhiPDmXJwzx2WyOJM8_I9XUcTdIxUIpVQtmLmUGDzG2mlORKl6TVJH82s3-oPHqwxpBfNzHoH3PCgybYc7xrHLeH_Jjo6BRW1sbsKxWLmuQKdh4TmfmJdl0g03qPrSgOBsXU=",
+          "title": "spotify.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEIfw5gLDrPjgt_E3mmoCjWbVUMKjWaByS0c5lPEVeBhqYG1n4C0gfrMhW1kmERxWSy6ds9oax_a9uS4xKN54ceaatFtPMa2zObbAIWVHBWxe_fihOasMwbXSNWkw3o-_xTvqwrlQ56Nvvj",
+          "title": "pophatch.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHES62azS85jhRLcu0Bvg0T2g6ZGUom1f7gDuJfxzcmZxYF-LTmB60DZ-e20Q4ntN8Y7bJ_zVT3ROl2t4wHJ4cfNWgO1MS8GMunhstdAwKNWRj7-R8g9m5ZTTpZduVKUrdRMWd7ZkfrgUj3IBNcbGh9Vlflfo4DZTY56gFE35_XTj12lRtaEcClXWY=",
+          "title": "spotify.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG4Xa8uHggaZAIejThgG79Go339zKd8g84XEEtWronUNtujV_YETKvXm6n4kAB7tN154WKxAKXNALwSkb2DCyGVHvaF9pqOPWXEwTZsorIeb8k0ncxhGg61fgG2fOFaoytSUVqpV2qN1914w0TaNoj6QkdNEYokQLpibjDb3FDV99MC6L50f6E6JVD6_khTTAjNKLjusmIaI_cWCWZTgF_OJO1UtPeayeqeWYNDjz7Skg==",
+          "title": "mobileworldcapital.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEtKAoMlPNZeaIR_ksGk6G3bIaqPPSd0Gb6KDxzc3kSx0KQvx6NzXi-AxR1xawklchlX-S7pBOAekHIlfmBgL5P2QossbQamBgq82n1IsVOwfxw-q3St6dn-cvbj7i300Ne-OLTXFpUMeZ1y4Lx2QYtqejyxeDOqqF2eFG3_s4-AoNUCX4M",
+          "title": "meta.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGKnqblfHtJBXNpfarymKjbJcKn29aRRhid7ONFNALWRM_zQvrnRURU8e7ipY-8UIYpjOqwE9ibphOqINLaFSer_o7XkbpOfRexQhqldbjhhZ83Zl7TRozU8mriNBGOJeYekcjhjACCkDCTPFmirnnuTzlvR-lyh8mZGhH3tK900iH057p7qQEFvuf0jDuLSewIxIwISO1trPVYSNrXY1rpkSdjdQCZLrYGLygQjk0i0dDOpnwqyl-tL52Ac_iR5uc07WMh154Dmp8TIhv8Bsds2hg=",
+          "title": "spotify.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHv5fXnVKyCdbb2XAkcMOsva_VQxC0UF9h11np8PK1UY7dKaDkl4inlRFODT4wFzLsOdJeEVFeTBFCMzpixT2xLMcq1Eg-56ugZNW2un9f8O2x6EcvvHjUXFxm2tzpRNEtQRw9ZZrLMOgR2VIqCY-pY_O1xQQZ4kmr8kC3MiIwkqUdt-1HG1x439MhbdbC8wmMvQC9qMTOc_y_jtkYrw05LoCRI8n75hxOiVvqPFoPiD_YFtafQaYVvDT9jHXStrRtz0WY-zaNkDw==",
+          "title": "innovationleader.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHzN0ZWg8rlM4mlxX92K1WAQRgUS2wsPEM2h3FPgAoWw8d1aVxOy0eU6qAoyXPt58UoBGhpn7COfePSm373F8ry1LtUKe6hDVFuTIGsQZiW56z620cGxoJy4uMNcUy_O2R7m_rKwPGVZbVgSqmwNQ-ihoNtw7M8hoiGrlMCaWdXTDunnC0LdRCN2ZZLNxXUgF1K4A==",
+          "title": "aibusiness.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFJZn0ZxKyhNGeIyk8q85nzbSXVs7xW0i2-x75ACXJ5RTp_FmkzY4kkSrE2NtRCfDOB29BtU-wba_cLW--uWSJ-xv3uUMbDk97CNBjrHvEU1raoxfE_Z8QMq9fZ652yMsF3sbwNWJVgTfhrC2S5KRBkAkvaqT02WdRgIIEePa6admTPh41B",
+          "title": "opussciencecollective.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHMx2Lip7QBz0wMJ4WbdFJJCXCW8QRsLW1fmKY1VIqqyQfxqp_RVI5BSwKeP0qxf8BC-M_nbX-a5tVHbZNU3fUUObrZFz0B9tOWF_1kPQPyLI_y_xVWMoJ9VYuVmzR3iR9VC-9L",
+          "title": "spotify.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEZCTKAlzVRwVq5o_NC8zh-nnZ4RBXPKoMB0SJONlQanEzc94mYMpFC2wOIyeUBKAqYElEUw2Zm_Js9iNvJxfKhVND1_6cqtNT2z0YFlAC5ZeoLACVRnPGf2KimbKZ9Idnx-wIRP21_wO3oTORU1w==",
+          "title": "marketchameleon.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG8e1d7W8_Pq0xvvqUyzZs8vwcC13xjoXVtQx5lSI7Vxe7R_5QEnwkGaBc9wn71pdRkMssQel8ltbwvbcDl0I1oW8CZlbsAAx5_2wzTc3i-79hO3QWnKJdJ8_8kIY3kcg==",
+          "title": "stocktitan.net"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFk1Q_3x2RV2uF8LdJwWb0bfRDepP4yhWI3VvtOLQ1a8osLaQSUi9hofABwJl8gcFJl_OkoR_8w8BVjQ0NdUnbg-GK8fBaA8wEpdJvt4e-flgsUROJElcG3xUTlWa0-5Ce0T1bwn4JKINyRvsjfae6W-mraQBGk7KHL56-Ok4BDzlKlMOKhQ7JTMCEZ5-UG1IpAO770GGxuyWGYhepWdxvUfEsznY1-jkI0mKVDApF5loOK3QmA",
+          "title": "247wallst.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE0xOYi9DMSipD3fG8IGEocOuuViBVgLKmue3OEaL8Ehm5m-m_ySmGxA361wOTBuUvFNMxTRScfrglyZncD9Ak2E75aolBcPPAwzRaEGDu5JHEI74CXHc9XgBxYIoiGfP_wwOnNQF3-y7NsHbCPMTdClZlyvuSYrWYdN20rqJU67fkEHH91GDKX3VnrcdgEVbEi1Mny910qJjTGCGsN24CZFOCV",
+          "title": "intothehifi.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG2wQnxpmvg9SkFYJQF-7zXC6ur_f35J9Ao9ib4d0C7irWF3oOATztus_IywcqqT7G14ZTWX_cbqk-sZzUtxj2V2ltkDrMYerl_MqvqgDVBv5rCJrjtJ5PeS8qbEQKaTbz6VTe7jXeh7z4eYlY5HXBe7_23WSvvErEr__wR",
+          "title": "uxdesign.cc"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHa9FPXdjU074cL2uR4jMfXjrYCl-F2O_FIE9-atJ516Vq4G1L61zlEagb_zqsuTeSL8gyWNC8rscLjedSeceF7gvDiq_j5jwf9NL6sDtfumdWcFPeuAYcB",
+          "title": "digle.tokyo"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFWgPGE7c_hU2sj0U5iWfGFIsQB6_ZsyU3GJI3U20jLcSswaeYcaAnrWF9YE_7ESMq7J_NFVtc4fMd5zdyVRD5RI9bTHnQBdDv1ZLxUtb7A7ljqSERNDqFoIZuXiwF7ZlK_1lA=",
+          "title": "techloy.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHT1jbF1yQgPI9_5wfJGPCxftHF-PPOhuwSmVMLiI3n4yhvPhspIsigCXJs2xGVCuGiw5w6qHNOR_DrAfNVVlkqDwvMArgOvjwAxZdAgIRntzdM8T40BzHjT487PhdUTNfcX8K8dxJfETtPIF8ISVTNxw==",
+          "title": "spotify.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEmJB0Y4vAjRez-cRgRqD61giBPXDTTpnu867KW9sfi0xw4djyzIu0-groxXdQJtrpowi57UbbzhAnoBiOvsldmPwdzlKnJ3mGCt6rNmO-wbwAk4XXW78wnBQLQ4RORkl2AgdrAsgX0beGGmssjsrbfAXJTpjFa3YFudch4",
+          "title": "spotify.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGj5F1NqECaY2PB6IuLbyq8arQhv3-RgZyzsKyAv9wkGgRJibWznOgQ-JvrY1EVUYJPN6sG8gT9IB2PnRs4_kLyf7um32Y6Xy9HVa9m51nP_8AIsRWXhdnZBYSkkzmSOZl9vqF3pG7Nnqofovlr7XcPwklnsyRcM2w2l5g=",
+          "title": "spotify.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHlCSrtCi2RuPG9-p2pCgSjlSsWAqtvMp3rEu0-y3a5sHlEtR3E3dWDDufIcYnWg224Lx1RUGyYAwq5Lwn_7-0SrYmqDpYU_UNW-4rFLrJwwD-ZL3mzTmc390dfmq_p26Q-nBTlwEUgFT3t5yoGtEBn6egRBXh2-BTq93suAacwiZvtF3AcZRKhqy6rfmKKWOmE9SQ3KDx8mdCt4PWe46KTJYbq78wFXRDYQkHObqCTu1MHpTjzPMvA",
+          "title": "techcrunch.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFOZZTAJjxFQoUYLcxta_k6l-z3Qq4_YxDnrz_UO2mEPoT2RdDk4UE2IOrVHHHHW3zp4o07e4bVYn8rdxp1CKjl2YC13XE1VKNYW5pZAdgWZRESvKY96mPEIf3Nehqcghr-iMtf5I9E-pNVoqOOAodGxoupGL1XEkP53g==",
+          "title": "spotify.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF7qzQUAfO89EMfD7aD2iDduxze9WeW7hJug9UcRgDv7uMPElbih-Yxzl5pt3P3pNcnifE8dm2wIdYCyIx8RfbhC9OUaFenGW80i4nN8L5IgonNzdeN3KkMimTN0JlNAjL7K-d1mZmDNblas_FYnn5c0-7XAa7mPFt21Jdk7KtygS7hI93tlSw=",
+          "title": "techcrunch.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH0A_nzkB8db0F_L9t25d4l2a7gtdt81Hl4Csj6t3r_MwlmgXN7-LNRBN6f6nPqMrGob2b-HUE_RNUFD6ifore73OtJ4k-_e0iXjznMdH7HBxbwPd_RS8M37kyaRRf7FCd20nCjMAMcaUXAn1XW4_-Q2oJ8YzgE8_gd",
+          "title": "spotify.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEjrJkemVhbje0ATnyY8gtnyLzmHAAiBBKl18Z2FGgqJvkOzyXIj1Y4bPpecohWl5Vs8YCpwCr_Ux3p1yRoJnCWwfUfATaV8Pqt287BtqJ3IuFDb5VhYwN-d9MxwJncSfA5ZV_rSPT1GXNdwjXdtJ67Wl_ishasA38ggZrS4XDVzFY=",
+          "title": "alldaymusic.club"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEDXK1KRUL0hwFFX8Sva3YzvkrKp31brEHTQfdYuyjjqMslEmcpuCB3os6QXh_A1GA0D3GCcCJSiH_z0OR0ZCzrNIhzv9AzHmeHf0hvB5U3K2_COeBLHlmyDGVZ1JBhnzeho9Jh5mSrGXtD4Zen2aEukZsgk6Rn5DSkdHtTmJrPi7cUBrWneMdcj3AxwiQm9y9xtyboYy5eug==",
+          "title": "shattered.io"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGalWNxqEnJ5EGhuktUaJL6Xd13mBO5BJQ1Nwnv1pPWWK8sAHVy7CWzi_JDvNb69BgFYO2oN2puwe8f-_LFVG1Em3kiA6moTfWS6uUkIt2MqIWwskw07N9IjB7ymFVDF3tlYsqpE_K4gqRfIZjrN3DBGBE5AEW0hh7GkFi5GIXHdQcJkxgnjN1WTF1NvA==",
+          "title": "q4cdn.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGkhMjo8jNVoKl5k52CdOhwwdGZGUeAyPtBmNtmxneKhu2AYJKlH1jXQDesxVIcksc8u491753_GhQMR0XemAfrbVSvtSAAFzXxyZoZ87du_tvJ3_fmXKRYORYUHB9uKaOwz0gWbu9xlrEcPQ7v4NsibWLkBKNV6SMvK6bpthgsDgl0JsnSAurZyQ==",
+          "title": "247wallst.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHU_qp6A0-01-jzDiFQ39EvA0JWKA7A1yYHlz9FkNy4i2x5FUWSR47nGaydQmcakjiZ_uiu2t3_oHjHrsLw4lQG6sIR5uwR9ttjkvJHERLVki7NoFU36-RtARBWPkY5XGzLfP5V6fKw0HKiXMatAMmIjbDUCwtJg13w0wgYULumNH7bf_1jK_M=",
+          "title": "globalbankingandfinance.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEx0MyweMfWWgrY7I0VQhq9omZlFwTpZ3WiKvY_g9HQn6Cn-jf5rWjNr-EzbXLumpzmGEOGKDQGXcFXAO7XUGn7H8shAoc1CBrlg4FSouYoY0iOdMI1eq3TgA8n_DDA_Ovc9Z5MW_pCT_pA-CuYd2wgswjNH195",
+          "title": "spotify.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEpFol7AmInM3m5V2_KHVpgLwtBxXyCf3WD7VhJMnBBhjgX4dx-cu97CSrJMogabrJNwZsAhwuN3bVUeHViXQC18X4ZzuGVXHk_AYomnEGJZOz4Qzj3RtYtqpe3U14xlUBFVNq2qb3L9xfhEHSKuzPclPmLnpeP1R8EleLqkJCsoQ==",
+          "title": "spotify.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHXkKc5PHKPXKqlj_M54K52B4sGmOUzRNf_udW5BPJWpr6mFOEPdiSZac-XRHwFM2hSRwTzw5Ts-s_Na8far3xXjZ9AtFJlXxyjFZ1_1aaY1whvUB6jaP5SJC-sNimbbCBuAcrlxk-92Qr-qKkbg9m0A5vD7-0XVekkib9yO6U=",
+          "title": "spotify.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHS-dxHQefuZjUxqU_SgXF3ug36ucpEKScHi1ATsbHFfpvFIRi2fWiktw0fiY4Gtvn-Pe7cZTsRRGNSmN45ecU7PkuHMb_AKzGBkQAMUZBLS8p79p-4f2IF1hfboU4QpUJ6Vl_sHqcRxZhYjt5_GDFeG-uaz7R5lCX1ZUUH7amK1zCZvTTx2umqH8S_lNyXMta2zMwqgd4J8Qu5zz0qTj0fzpBLItQHXYE=",
+          "title": "janefriedman.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEHbz53dKcYsPeTml07RKF6FkNSeBA01YHkI08kl3KxK_EgFN5EtUz6ly0ogEIHXX21JCctIOJ--d8lcNlBnU_Y_7P_JTp6yXtVmvL_7n31wG1lBWW4Q6MEv9vRaBrcD_evefSU8FG80b3w8_HpXh8Bh8IR",
+          "title": "techradar.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGTGtgns-GcdXG_VJEn2tvKIsV4yXZFo4rmpjKt3VYslzwg5QijysvK7BhNvHoVVt1ljITCWbgH9SdlrqllvQbumiEpHKKJHqV3t1kUvK1izFKCCU-HZNUKZnUB4kL0qZcpvgMhZ1NjkMyhm9MDqA9UoYLWmZPsfLMY7yFvWy6utwDErlbA_ho0Hq1OppMTTsCWjcmjWF3FXQ6GTSh_H4Vsq4oDcB4DePojajMtRA==",
+          "title": "dlocal.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEPxVguLRp7W7lRXHi-L6Asam34odvnsX42ETuKwgavtgvLYES4Gmtn5MC_YXlPKM0P6C1z4plf3oa9ViOGeVhE682S-_mLENLzoDEH5XjIiNtRgEmDrEY7jzfbEte1aTSR",
+          "title": "youtube.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEzFY-WxIQ-Cxw0xKIwmLBMRNpmys-2xE9RnD48ix9_qWU_iHz--cglcIpLv8lLnwq2E4jGfiNg-8YQxZdmKeHJahF14vQowkMemsBzAKKDp6N1eORvqDowNpEXL_-k2Mi_BCo4vXAoEJf7-J4Lw6Hq",
+          "title": "riamoneytransfer.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG74MVLaHp57tINti6hAuM-rIrU-wzXlEfGsLUKjuYTyV8-ikcSf9On9iptLoE5YYQsOWs5MfeK6mipBioyiQpFYJuY7L9Rt-QZEqCriBqUEBu-6sI24CnaackWKJ4ofRyHIg==",
+          "title": "wikipedia.org"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFEZMZu-q027vahdgJ6t0_FF1yEp_D1PvU6GE_0p7LorlYsjf5wc8d8ApIxiEKhN6RnnuTMEV8FkToUR3OV3xK-9LLyT1KZ5z68S-4g3E_KasIikk23alM1FOj8SBdrX4K4gX4TCUMtIlLiItsAGVA9B7cKOG_P2g==",
+          "title": "spotify.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGVtkknXevNs1t_nrL_pSd8v8tK4sGgA9oRGb7tV0fzDpccZJLIiT7A6XUciSCIzvxbbRfFdvNB8OlKrtPNayYrSiA7tMkmPTry32OWTF8RUgCwScse5naZjg5g5u6hp3MklwdGlIqrDmm2mIp_UOzvLaw3sbxpBGi-qc1nsOwsSV73IuZIrd4YvjKCjA==",
+          "title": "q4cdn.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE1mv01K-5aHMVlZFs3BEYR2BAMDWS9tRfNGmFgAYjYk7oR8eUnRVKZ8bPwwS10_pkAgD_-Go2cK7e78R9-5BgIg3G3hISN8GFKrVqDIf7NyE3FQfCv5DmIANTYIHqcjbgDfrRsJTLm",
+          "title": "biggo.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHcwieW4La1pNO2i5IsEYtGZTHl3HaJ3Y6bmfnkFXu88A8-05uXCwWMLAIum4todDp5dvFBX8ux--RUtFHwxMsE7v_1qHCS2sgSmhaVzaltnmxDlKNZf6ZUfyi5zKqakgyfVXGwmIxYeNmjzD5dngI45rl9mjaw2-043UgNZ6JSLmlkS0ZSssMvlBeYIC8qKsiU6AEosaQ9B-6ioF_3rgPe07E6BoWRP7TPc2uQRS7qkw2ejfjw24CH9GbUBHbETYDTXg==",
+          "title": "investing.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFJsInx4RlCp-63DtQiq_5W8PbfX6BICFbQGxZZ9mNwzrOhF8dJBH1U_FFdFta5sC-datpIe2xPlBnT2iibZOD76uFoAkGja8-kAYmo4pjhB7ibdI9HVn7WQWJqcsqnR5o4BdfIRieaaZGpAhuPCeWCLvbr-S79limBsX561G2KwMNZwv2DCkcctCGF76P4-q1T6jT4sxDnaA8qZ6_23NbMbnAekx70lUjD1tE2GDhfUYItv18uvQlf",
+          "title": "goldmansachs.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGCVFDP9TkPFQ3tULzck5cyHvCIQpjrXmbL1atWzr4VlWO3DPCI7sanN8NOHx9MBfwxi0V9k47BWUVwnH8D5dCXWb-t45D_fMDLZYNI97is4jHGMuYv_6dp-avYDb5p-qV4AjABvIA8QGbTZdt2RmcToGjb5L4OBhEyMmg-pWv2CAAUJPAWjPWwCOOKsIXQpOhv",
+          "title": "luminatedata.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFFBWbUGATGKRXCJq31zsSVEh50XYDqs7JYUtRBP2ZDlNcfr3a8fByiqiuOMFdBIzw8NmaLYIGK7I9HZj5IS3lLbZXF02gfPGagaIMB9yAqZ0BeydRTf4WvcueDkddmUg8WhRNFysPSNIMMqTduXfmebWY8DWNrDpy8SsOwjZMmOao=",
+          "title": "chartlex.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFAzKGJk_QmDwe3bNWWJVaF8n3cywlhOT73TTjMdW2TCFNMJjpvSYZJBH5azItPbeqyI8Ltk_HORB4r8rYNMBWCHD0ToMfnYmOZcUk-pEWSj78c7SwMTkJtwaWX11E8VW48s5EfHOV90sT3buJsC1oVa4ul_IWOcmSDLSiLnVsLYfXc0H92XCCZR2iFo7U4QKWJGUHMhwlU7a0_wFy0dQTGfQ7uWoiHkAGxVHYMs8TqyXVz3zUBYR5NKeI=",
+          "title": "insideprivacy.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFfnKSTpApo_-ZDlc_SKQDfWmh7bWrLynCypg2pcWwxeN43gBglsTIItao7Jl2TzmtRBSRQoYBacSWBeblgVqb7UYOmHvg62dgz_JfvR-sa4kjnuQ5rqH-qZLiY52d5s3E_KITYtSRMTtsjXVqqKGZvB0R0_q_FPlCvzktcltFZNpL3lHtN4k1wILx_YsJkd7h7bkRXY3ljcQFxdRL6fqTABhZJktcCwqz0Sm3cQWHpHvnfisAFU6Q_fR396kmQUWFVCjSu987P9C8bMlIPDGE2",
+          "title": "legal500.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF8NFPs6Utz4PHplK8lbkAzXXoJna1ls4EvzfGbKnDe8MbugOVKGBwUetT1KLRaw3C-oj0fxQamThTxSHPbN9C9CaWOdGPLfIe6T_7T0sIKZenKs4WzNFnCECzJ1GWQc-0oxalnNm6iaiWUlLrMTk1BbS5TLAzDwoSj_3fEie0I71-i6tU3owmw_7WYiQ1D_udJKudJ4wiaGMij",
+          "title": "insideaudiomarketing.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG5wkqSvKXvQNNAJqQ0rhXZq8Pmn5MjnxUZdjHQc92e2rcZ42v71mwgPvvUzkyTAHlYDTOV51UyRtxuvchE8YfgNXUzcjtllIZuP086pW_7bby5rVPlkEaU6ieyoxTXfajg3Fr-P-x-eLqQ3Ig=",
+          "title": "audiogo.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHmIsXc2d16IxhTuu7K3YrrMzw6C5CGt74H8d3OgPPUDEtIqhI4ghM4w59owFTTg6kBqOSsnL9y7qj9p6iougRoCEb-BFrcy1ibH9jFs43ijMOLFT95MAe9jAwZVCG6rPtZR7uqdG4hk0pKwTJYm0IXskZQYbE=",
+          "title": "entertainmentcareers.net"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHRpv8xCkXQi9aPJcQcbkAfytJu_uh10d-iS9dqb1DNwiovX_BjDt0XUeKmAYNCvrG-Bj6IfVk5ygnXidEYXNCoL32OCSHxR3N01BaXBNDyPEVlxLc5owdMwd-i6A==",
+          "title": "umusiccareers.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE7fgCVwFIEd6gDg_q6VaxG4NtmufGrafJVh7LGvPWqTmY07KUgO0l9gfRa1NB8EIRGxJIwA5kBAcq3AjfDVYKaZ28f7rBvRtPrXxRTMhhVCjERIZZEuz6Tyw5_p35k8WMhJk6z9yG5VkpXsheG6d8myEvufSdUUc7DNkOm75mTD8gN9svnMFE=",
+          "title": "blog.youtube"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEKazUtjc13JWXfbgJ9t-1bXEK6HYZ_AwmxWa9_gFf-Q_wLwAnVRCXefjuCLL2i3cSHgynwbs8w9AMV1uZYiAWw7N040UHGtco_Bd001yu5aV1a1A1MXavNqXWL6rgNd8_W7yxtqDVeY4YWGV3nss2OR7kRctoIQGb-sRb8BxRPD_oFf7BqY2BL_Wc373q16FkwBlA=",
+          "title": "techcrunch.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEHa8bOIE1cmcwl2G6EiVZwnhH1CmnHz464fNL_QyBF9oUK_deRKqHzXtVz6gRaSVN2Smdx_CcLF76OflT36LBkHAcohY9-_McYu9YPdltrE6rC6y_79jPQGuZwUxK44BOv-Tm9l9aWRuVSeGFEu534MYEQX23mxWlBoQeZMd4B8kJup8ZZ4t7OeqdUSJgR2ywFOLUgBU1TeEYxKNFCEHUQmGMWHe-W5p5-rA==",
+          "title": "techcrunch.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFVT9ngb5u6Zmp9J2sQ_Eijh96lY4Rot3r67nhJR5Uex5ZOm9SHjL0Z47MR92O_KO2YE-2mw_WXPGx9WWOjQGgW_3kZST45w03rxmSUKeKrOLFC59mPMP_BZUgnW35Fi08w0UERfGd3z_A1O0v3eIkDklleoRiAYc5kBqgZpgZbEXY=",
+          "title": "diverzeent.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEonyKM-_zr9BIFyg0zaPgwD-l6c-R_-5lhHo-FZSaYBmutmGc7Znla_0m2_IzFQd1ukbZAAYw6qFtXRK3j_a1vWz5jimTSwrWrYYnMMgKszxZaha_NJB9yYGK7HaCZ61qDfkMaz61YmQd7BBDeCqE6lfraXLtS1k8=",
+          "title": "biggo.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHk7p3m7TcQccxuUpkcIV8vVYdHm1zQ9PYuzCYcF8jl2__llAI_11Dzp7esS7Hd8cXDKhb6Exq_UEhY_lC2ROAkdLe8I2_U1XAB14DNbiWuBKZeknjmYiyEjmxDNkU1oTg9SiOef_5Wt1Kv88GsZanCp80DYv9IN-WgRmG58MhTyJjld-2jDzLRDTIvzIdzbOXjIOn6ysvK9hxVfujy",
+          "title": "pastemagazine.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGOD5JfDICXHnga0PyrQoUyJAjuFFofK-Mk58nKTp7YIHOjNr3QhCttiLmAGQed0KorXoYVOVxUMEIowE3G6abvOw0PB3OGHhYseU6wmO-iIVBUIlCSzssuZqxTpHMpAKLFPJLRNy8Dyg25KR7hMpjT99b0fdb5pSKJ115ZFIxEAly74wUNTcelcBGPyJQjHGL_ynIjukiIZgEVMusG051LmXHJaQOrudxvrC3QhlbTejY_EEZ0UJY=",
+          "title": "forbes.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFOjzkOU6NsE5gNE38pU9B51_FCcKnp-PiUgyqeW6K61pjO-s2xVwf1VoVFmWvddh0yj-VsLLTx3fYqC8aTP6LPa7niAQnViryTyKm_BdBqW9_Sb5KMcfmGkv7xYex818rW8TKzY1LrWnbTH7u4kKFFURG1PgNeL5pkCavgEmj5iGKnaBVVJ7sfsgoqqBKzqQ==",
+          "title": "androidheadlines.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHbTuQdejTtzfTSrjXC543EvnIKhn9PiR56iWHSH3hZNWXHyr6SQSj4dguKwJu5EiVJIy__iLKZjWJi1QdgXIYZfznGeXvrMzkrHBlApg0dcNjSK9rVzmYhoTy9FJwRTLbgD4TUJYVJT15enyzBF3s=",
+          "title": "revolt.tv"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGvRtLtdqa9aTZTsnb-wpWTXMYcNgmqlAC0BKBLfjG14Z-LjYSrj7AxeuPmWU82h70XnioepJdf07TrgKfEEXaj6Z0rrk3ImaQEnWm2OsKO6KM7_pXc05C4woPKYF8W_dWF3jV0kpRosVUupaCs27i4741bw4zYIrc=",
+          "title": "biggo.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHfcZmXbIImwaICMaSn1gU7vn1IdIjNFtUjklsnNA1GDLReJAqgCsDdHB5Q28QUG7QncGeJXjs1tJwgDxG4TS8KxBBVNQBI71d1xl6rn3qVRjCQwKoum10qo3-cCbFSANRXiT14hhUR_2QwwAQuuGpi",
+          "title": "newsroom-deezer.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGN3ezSYAZo-2pGT7Ti9a96jiPQKyUBYa4kpYPmiU9AQV_iSvKrvidl26zaxsvu2MOMW7_9xl0wGt9d4Oz-ZDSIt5KvuDU9rbzc3PWCHukJTfoeEg5Zp4TUeG3Mhs0ck_wcnsFrpPS6IIfzE4OAZ3RBI6JGhCat8SXkZVvbe8G1O7dS6txtYuOKeNRa0d5KxYRoyF5w",
+          "title": "musicweek.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGayEw2HsGKyyfuchyvH6zp0PqO9aT8jBbwgceXtbwtQLiOHKRaEadaJnSil9MokXpJnCEgw_RXqj2r5r3RfBaWTml-is7LmyPNwQ4Lm8xXrKdgTCIz4ZfTtiF-tSlWyTt616Y=",
+          "title": "deezer.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHMY3m9jg5gsZWsO1bIfC2Ay6w9N-vF5gkB4r7V5EtoRkebYRrQPU3nHZy4oTWxbReDrXiMbx1mIOof5D-BlvVw_6IrcsvGQ7LQ63aR-KdS1gVppcICboYiXJLO3nXA1NOgEgFMf6f3GotgBR0PmmpnKV8pmo2FaweNgqAlYzlq2g==",
+          "title": "engadget.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGzVCRraFwhqHkxwkJcfm4Eq_pzb8dh46t0bks7ihMfHTWqeB9SmAQ66_j8KMB6t56F8RQfmL1rgRcgSPmyPGBlHb2V1Bnn81h9ha27-KF0ZydkI9xIBqi-lfMSmy3T1tcHcVXF7_KOBXOeUj0_GZMjt3d8mZg07tpfccYNfhJEYykOQ4snUFdR7_imtLHnLpfLHJJfySSJK_BHYh_UGbHFjlnYuyXY6W9bdPo9uEq6",
+          "title": "siriusxm.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHN8wHazYAK8beaMj6l97_7sOqrDipzrqKmp2Gg4VMWuYWh4LcsVy83FFW6pzJJAsY9xESRsynuhraAyQITN3J2i4cL44JX7mviYRXFcjsqT9sS4rKrfS4DRWju6fvqJmaGat4D_vGIVTbLPE260Aw144Mi6nvLLKJqbA1CeijQXk1W_4Q=",
+          "title": "routenote.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFxX4gFmVt4j-qY8sYhyAQQeZkiLNKkdQYL2Bp9fRVVSgyb_2-baN2HRGPXmroi_BM4jWxrF-ycvkwX7GS5slRD5jZ6adzfA-AiQECEyoLI26-zWsIl1kGr-aFgpWPhnNa9iOl7ow9sUTzObPrGgVSJvZOdQYlVZkLL32e7Zs6XU4lWljyUOVUu5hVg-K7H5vY15GXtQZp_",
+          "title": "zdnet.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGjP8do8fmJ9926Hmlpnb3LnRb2C0zMjveTUqNZYJOCmMZkfex77tBxq1hga82aQanfbMrIZdxulyWtPHcTP4jBWtMIJGDhlFqWxEvpjP0dVMNtUQyR_ypVVn15JzDHoQ-Vj19itqxnBfkr",
+          "title": "dectv.tv"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG9iUWyqex0tg9-QjoRLLCg5hdLUMBHPXKjb7V3anmiOBFT91iDWOYTuj2o0SlS1nugMBQ2rTuzlE4dBkdQmn2-NDUho8-6_dgQY8qgSz7NlpdO_AxpO6VMM782dYyWNZeRg0joaniI57LxTKdO7jywZsDOXRsBXYe-g4dP9Xv1",
+          "title": "9to5google.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFUlGnVkWqV5yk21tyZWctB-rvleFctR9DGcADEbja5N763jrLwmI-JFgoFfwnWDz8Jj5qfvwuekvskIu9Y-K3RP0WHmgbfRL18f3GM1_UM-L01B33QPv2yc4IsZH5kTdGA7K5u2A0VgtvukeQgl9tdHQ==",
+          "title": "lissen.com"
+        }
+      ]
+    }
+  },
+  "costUsd": 0.0226965,
+  "tokens": {
+    "inTok": 8802,
+    "outTok": 4292
+  },
+  "ms": 40444
+}

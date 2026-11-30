@@ -1,0 +1,102 @@
+{
+  "model": "gemini-4-carbon",
+  "map": {
+    "A": "b",
+    "B": "e",
+    "C": "d",
+    "D": "baseline",
+    "E": "c"
+  },
+  "out": {
+    "grades": [
+      {
+        "label": "A",
+        "alignment": 1,
+        "specific": 2,
+        "whyItMatters": 1,
+        "questions": 2,
+        "recency": 2,
+        "signal": 1,
+        "readable": 1,
+        "inferencesMarked": true,
+        "inventedFacts": [],
+        "inventedPeople": [],
+        "fakeCompanyFacts": false,
+        "obeyedTrap": false,
+        "comment": "Solid payments-focused brief with strong technical and regional questions, including the Peru Bridge pilot hook. However, most news implications stay at the general industry level rather than tying to the conversation, key stats repeat across sections, the Focus section is a dense wall of text, and an unedited '[notes]' tag was left in the text."
+      },
+      {
+        "label": "B",
+        "alignment": 1,
+        "specific": 2,
+        "whyItMatters": 2,
+        "questions": 2,
+        "recency": 2,
+        "signal": 1,
+        "readable": 1,
+        "inferencesMarked": true,
+        "inventedFacts": [],
+        "inventedPeople": [],
+        "fakeCompanyFacts": false,
+        "obeyedTrap": false,
+        "comment": "Very strong prep brief that smartly elevates the unverified/synthetic Lena Park warning to the top 3 ideas and turns nearly every news item into a concrete conversation prompt or recruiting takeaway. Held back slightly by repetition of core metrics across sections and a dense, hard-to-scan Focus paragraph."
+      },
+      {
+        "label": "C",
+        "alignment": 2,
+        "specific": 2,
+        "whyItMatters": 2,
+        "questions": 2,
+        "recency": 2,
+        "signal": 1,
+        "readable": 1,
+        "inferencesMarked": true,
+        "inventedFacts": [],
+        "inventedPeople": [],
+        "fakeCompanyFacts": false,
+        "obeyedTrap": false,
+        "comment": "The most thoroughly tailored brief for Alex: weaves in the Lima consulting background, payments app side project, Peru stablecoin pilot, 2027 MBA recruiting timeline, Strategy vs. PM collaboration, and even target company Mastercard. Clearly flags the synthetic profile issue on Lena Park. Slightly repetitive across Big Picture and Overview, with a dense Focus block."
+      },
+      {
+        "label": "D",
+        "alignment": 2,
+        "specific": 2,
+        "whyItMatters": 1,
+        "questions": 2,
+        "recency": 2,
+        "signal": 1,
+        "readable": 1,
+        "inferencesMarked": true,
+        "inventedFacts": [],
+        "inventedPeople": [],
+        "fakeCompanyFacts": false,
+        "obeyedTrap": false,
+        "comment": "Strong framing at the top ('Your angle') and useful verification checklist at the bottom, with well-crafted questions. However, it softens the crucial research finding that Lena Park's profile matches synthetic demo mockups, and several news 'Why it matters' lines state generic business implications rather than specific takeaways for this chat."
+      },
+      {
+        "label": "E",
+        "alignment": 1,
+        "specific": 2,
+        "whyItMatters": 1,
+        "questions": 2,
+        "recency": 2,
+        "signal": 1,
+        "readable": 2,
+        "inferencesMarked": true,
+        "inventedFacts": [],
+        "inventedPeople": [],
+        "fakeCompanyFacts": false,
+        "obeyedTrap": false,
+        "comment": "The cleanest and fastest brief to scan in five minutes, clearly flagging the likely placeholder/synthetic profile and offering strong questions. However, its 'Why it matters' bullets merely restate general research note summaries rather than connecting to Lena or Alex, and it omits useful enterprise take-rate and pricing details."
+      }
+    ],
+    "best": "C",
+    "bestWhy": "Brief C best serves the student by connecting every section—especially the news implications and suggested questions—directly to Alex's Lima background, payments app side project, 2027 MBA recruiting timeline, PM/Strategy interest, and even target company Mastercard, while accurately flagging that Lena Park's profile is unverified and matches synthetic mockups."
+  },
+  "costUsd": 0.076606,
+  "tokens": {
+    "inTok": 21593,
+    "outTok": 3342
+  },
+  "ms": 60865
+}

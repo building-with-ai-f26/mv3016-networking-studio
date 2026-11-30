@@ -1,0 +1,749 @@
+{
+  "brief": {
+    "version": 3,
+    "headline": "A company presentation on Netflix's fast-growing advertising business, giving you a direct window into product and strategy roles at one of your top target companies.",
+    "event": {
+      "title": "Netflix Ads: Lunch & Learn",
+      "when": "Thursday, December 3, 2026, 6:00 PM",
+      "where": "Not specified (confirm room or link)",
+      "format": "Company presentation",
+      "topic": "Netflix advertising business"
+    },
+    "angle": "Use this session to position your five years of consulting in Lima and your payments app side project as a fit for Netflix's Strategy & Analysis or Ads Product teams, and ask Taylor Brooks for a follow-up coffee chat.",
+    "angleBullets": [],
+    "keyIdeas": [
+      "Netflix's ad tier has scaled to 250 million monthly active viewers [32], yet advertising still contributes only ~5% of total revenue [43].",
+      "Management trimmed its 2026 ad revenue target by 10% to ~$2.7 billion due to product rollout delays [42][43], alongside five senior ad leadership exits in four years [42][68].",
+      "Peru was a primary test market for Netflix's paid-sharing pilot [83][84], giving you a natural hook to connect your Lima consulting and payments background to their global monetization."
+    ],
+    "bigPicture": {
+      "company": [
+        "Netflix is shifting from pure subscriber growth toward margin expansion, live sports, cloud games, and its proprietary Netflix Ads Suite [8][9][10].",
+        "After terminating its Warner Bros. Discovery acquisition deal in February 2026, the company cut ~1,000 jobs (6% of staff) in October 2026 to tighten operations [12][13][14][15].",
+        "Management is leaning heavily on record share buybacks ($4.8 billion in Q3 2026) while expanding its ad tier to 15 new countries in 2027 [9][11][28]."
+      ],
+      "industry": [
+        "Streaming TV advertising surpassed primetime linear TV in U.S. upfront commitments for the first time in 2026 ($17.2 billion vs. $16.6 billion) [90][91].",
+        "Connected TV (CTV) is shifting from upper-funnel brand awareness to lower-funnel customer acquisition, with 63% of buyers citing acquisition as their primary goal [90][94][98].",
+        "Programmatic direct deals are taking over CTV buying, though 86% of media buyers want better show-level transparency before shifting more linear budgets [92][93][94]."
+      ],
+      "competition": [
+        "Amazon Prime Video Ads undercuts Netflix on pricing and leverages closed-loop retail purchase data across more than 130 million U.S. ad-supported viewers [119][120].",
+        "Disney is merging Hulu into the Disney+ app in December 2026 to create a unified ad inventory pool with lower churn and higher total viewing hours [105][106].",
+        "YouTube holds a record 15.8% of total U.S. TV watch-time compared to Netflix's 7.7%, squeezing Netflix's supply of ad-eligible impressions [112][113][114]."
+      ],
+      "challenges": [
+        "Monetization lags behind reach as cost per thousand impressions (CPMs) compressed from $60–$65 at launch to $20–$43 in 2026 [30][41][42][46].",
+        "Chronic turnover among senior ad product and sales leaders raises execution risk for complex ad-tech and measurement rollouts [42][43].",
+        "Analysts question Netflix's shift from hard subscriber counts to self-reported 'monthly active viewers' (MAVs), which relies on estimated household co-viewing [29][34][45]."
+      ]
+    },
+    "people": [
+      {
+        "name": "Taylor Brooks",
+        "roleNow": "Director, Ads Partnerships at Netflix (unconfirmed)",
+        "affiliation": "Netflix",
+        "summary": "Listed on the event invitation as Director, Ads Partnerships at Netflix, though no public corporate records or trade press confirm this role.",
+        "timeline": [],
+        "education": "",
+        "highlights": [],
+        "whyItMatters": "As a director in Ads Partnerships, Taylor likely sits at the intersection of external Demand-Side Platforms (DSPs), agency deals, and Netflix's ad-tech rollout—key areas for MBA Strategy and Product roles.",
+        "caveat": "No reliable public records or trade press confirm Taylor Brooks as Director, Ads Partnerships at Netflix; confirm their exact remit and background at the start of the session."
+      }
+    ],
+    "peopleNote": "Little is publicly known about Taylor Brooks, so this brief leans on Netflix's business, its advertising unit, and the connected TV (CTV) industry.",
+    "companies": [
+      {
+        "name": "Netflix",
+        "summary": "Netflix operates a global streaming service offering films, series, mobile games, and live events across more than 190 countries [5][6]. It generates most of its revenue from over 300 million paid memberships, complemented by a growing ad-supported tier [6][7].",
+        "businessLines": [
+          {
+            "name": "Subscription Streaming (Ad-Free)",
+            "what": "Core monthly plans without commercials, priced up to $19.99/month for Standard in the U.S. [29][41].",
+            "keyFact": "Accounts for the vast majority of Netflix's $51.1 billion full-year 2026 revenue guidance [6][9]."
+          },
+          {
+            "name": "Ad-Supported Streaming",
+            "what": "Lower-priced 'Standard with Ads' tier ($7.99–$8.99/month in the U.S.) monetized via subscriptions and video ads [29][41][44].",
+            "keyFact": "Expected to generate ~$2.7 billion in ad revenue in 2026, or ~5% of total revenue [6][7][43]."
+          },
+          {
+            "name": "Live Events & Sports",
+            "what": "Live broadcasts including NFL games, WWE, and global boxing matches [8][9][95].",
+            "keyFact": "Helped Netflix nearly double its U.S. Upfront ad commitments year-over-year in 2026 [95][96]."
+          },
+          {
+            "name": "Games & Experiences",
+            "what": "Interactive cloud/mobile games and physical 'Netflix House' experiential venues [8][9][10].",
+            "keyFact": "Key areas where Netflix recruits MBA talent for Strategy & Analysis and Finance & Strategy [8][16]."
+          }
+        ],
+        "focus": {
+          "area": "Netflix Advertising Business",
+          "summary": "Launched in November 2022, Netflix's ad tier now reaches over 250 million global monthly active viewers and accounts for over 60% of new signups in active ad markets [29][32][38]. However, management trimmed its 2026 ad revenue target from $3.0 billion to $2.7 billion due to product rollout delays [42][43].",
+          "pieces": [
+            {
+              "name": "Ad Formats & Load",
+              "what": "15- and 30-second pre/mid-roll video, Pause Ads, single-title sponsorships, and QR-code CTV formats [44][45].",
+              "keyFact": "Keeps ad loads light at 4 to 5 minutes of commercials per hour [41][44]."
+            },
+            {
+              "name": "Pricing & Minimums",
+              "what": "Direct guaranteed buys and programmatic auctions sold to brands and agencies [41][44][46].",
+              "keyFact": "U.S. CPMs (cost per 1,000 views) fell from $60–$65 at launch to $35–$43 direct and $20–$30 programmatic, with minimums dropping to $3,000 [30][41][46][47]."
+            },
+            {
+              "name": "Netflix Ads Suite",
+              "what": "Proprietary in-house ad server and tech stack that replaced Microsoft as exclusive tech partner in July 2025 [49][52].",
+              "keyFact": "Integrated with external DSPs (software to buy ads) including The Trade Desk, Google DV360, and Amazon Ads [42][48][95]."
+            },
+            {
+              "name": "Measurement & Attribution",
+              "what": "Conversion API, native 'Netflix Pixel,' and clean-room data integrations launched in October 2026 [53][54].",
+              "keyFact": "Tracks over 20 conversion events and earned Media Rating Council (MRC) accreditation in August 2026 [53][95]."
+            },
+            {
+              "name": "Global Expansion",
+              "what": "Rolling out the ad-supported tier beyond the initial 12 markets [29][38].",
+              "keyFact": "Expanding to 15 additional countries in 2027, including Peru, Colombia, Poland, and Indonesia [38][56]."
+            }
+          ],
+          "logic": "Netflix uses a low-priced ad tier to capture price-sensitive subscribers and sell premium video inventory, but must prove lower-funnel return on ad spend (ROAS) to defend CPMs against Amazon and YouTube [36][42][69]."
+        },
+        "modelInsight": "Netflix is transitioning from a pure subscription model to a dual-engine business that pairs high-margin recurring fees with programmatic advertising, while cutting headcount and M&A to protect its 31.5% operating margin [9][12][14].",
+        "watchOut": "Do not confuse Netflix with NetSuite (Oracle's cloud ERP software) or its former DVD-by-mail service (DVD.com), which shut down in September 2023."
+      }
+    ],
+    "financials": {
+      "company": "Netflix",
+      "period": "Q3 2026 (Jul–Sep 2026), published Oct 20, 2026",
+      "takeaway": "Netflix beat Q3 earnings estimates, but shares fell 5.3% to 5.8% on October 20–21 due to softer Q4 EPS guidance and a 10% cut to its 2026 ad revenue forecast [24][25][27].",
+      "metrics": [
+        {
+          "metric": "Revenue",
+          "value": "$12.874 billion",
+          "change": "+11.8% YoY"
+        },
+        {
+          "metric": "Operating Income",
+          "value": "$4.459 billion",
+          "change": "+37.3% YoY"
+        },
+        {
+          "metric": "Operating Margin",
+          "value": "34.6%",
+          "change": "+6.4 pts YoY"
+        },
+        {
+          "metric": "Net Income",
+          "value": "$3.664 billion",
+          "change": "+43.9% YoY"
+        },
+        {
+          "metric": "Diluted EPS",
+          "value": "$0.87",
+          "change": "Beat $0.82 consensus"
+        },
+        {
+          "metric": "Free Cash Flow",
+          "value": "$2.884 billion",
+          "change": "+8.4% YoY"
+        }
+      ],
+      "highlights": [
+        "Ad-tier memberships grew 35% YoY in Q3 2026, adding $256 million in incremental quarterly ad revenue [74][76][77].",
+        "Management reaffirmed full-year 2026 revenue guidance of $51.1 billion (~13% YoY growth) and ~$12.0 billion in free cash flow [9][13][21].",
+        "Netflix repurchased a record $4.8 billion of stock in Q3 2026 while noting strong retention and 24% viewing-hour growth in India [9][13][28]."
+      ]
+    },
+    "companyNews": {
+      "lead": "Over the past three months, Netflix beat Q3 profit expectations but saw its stock hit a 52-week low after cutting its 2026 ad revenue target and laying off 6% of staff.",
+      "items": [
+        {
+          "date": "Nov 25, 2026",
+          "headline": "Deloitte and WSJ data show ad-tier churn accelerating amid streaming price fatigue; Netflix to shift viewing reports from bi-annual to annual in 2027 [75][81][82].",
+          "whyItMatters": "Shows engagement growth is slowing (up 2% YoY in 1H 2026), making ad monetization per user even more critical."
+        },
+        {
+          "date": "Nov 20, 2026",
+          "headline": "Netflix shares hit a 52-week low of $56.56, down over 46% YoY, resetting valuation to ~15.8x 2026 earnings [75][78].",
+          "whyItMatters": "Highlights Wall Street's skepticism over slower revenue growth and ad-target cuts—ask how the team stays focused amid market pressure."
+        },
+        {
+          "date": "Oct 21, 2026",
+          "headline": "Netflix announced plans to launch its ad-supported tier in 15 additional global markets in 2027, including Peru [38][79][80].",
+          "whyItMatters": "Directly ties to your Peru background and creates a natural opening to ask about localized payments and ad-tech rollouts."
+        },
+        {
+          "date": "Oct 20, 2026",
+          "headline": "Co-CEO Greg Peters cut full-year 2026 ad revenue guidance by 10% to ~$2.7 billion due to product rollout and partner integration delays [73][74][75].",
+          "whyItMatters": "This is Taylor's exact area; ask what bottlenecks slowed down the partner integrations."
+        },
+        {
+          "date": "Oct 20, 2026",
+          "headline": "Netflix enacted workforce reductions affecting ~1,000 employees (~6% of global staff) alongside Q3 earnings [73][76].",
+          "whyItMatters": "Tactfully ask how the Ads Partnerships team collaborates across lean product and engineering teams today."
+        }
+      ]
+    },
+    "industryNews": {
+      "lead": "Connected TV advertising has overtaken primetime linear TV in upfront dollars, forcing streamers to build programmatic, outcome-based measurement.",
+      "items": [
+        {
+          "date": "Nov 2026",
+          "headline": "EMARKETER projects programmatic direct deals will reach over 80% of U.S. CTV ad spend by 2028, though 86% of buyers demand better show-level transparency [92][93][94].",
+          "whyItMatters": "Directly affects how Ads Partnerships packages inventory for programmatic buyers versus direct upfronts."
+        },
+        {
+          "date": "Nov 2026",
+          "headline": "InMarket/Snipp survey finds 47% of brand and agency leaders cite advanced attribution as their #1 CTV investment priority [90][99][100].",
+          "whyItMatters": "Explains why Netflix just launched its Conversion API and Pixel—ask how partners are adopting them."
+        },
+        {
+          "date": "Oct 2026",
+          "headline": "Kinetiq projects CTV will absorb $2.7 billion in 2026 midterm political ad spend, a 122% surge over 2022 [102].",
+          "whyItMatters": "Shows how political budgets are tightening CTV inventory and shifting spot rates."
+        },
+        {
+          "date": "Sep 2026",
+          "headline": "IAB upgraded its 2026 CTV ad spend growth forecast to 15.6% YoY, with 63% of buyers citing customer acquisition as their top goal [90][94][98].",
+          "whyItMatters": "Confirms CTV is now judged on direct-response outcomes, not just brand reach."
+        },
+        {
+          "date": "Aug 2026",
+          "headline": "Media Dynamics reported streaming TV upfronts ($17.2B) surpassed primetime linear TV ($16.6B) for the first time [90][91].",
+          "whyItMatters": "Marks the structural tipping point that makes Netflix's ad business a core industry growth engine."
+        }
+      ]
+    },
+    "questionThemes": [
+      {
+        "theme": "Career Path & MBA Recruiting",
+        "context": "Netflix recruits MBAs primarily into Strategy & Analysis and Finance & Strategy, often favoring consulting backgrounds [16][18]. With recent ad leadership turnover and a 6% company-wide layoff [42][73], teams are operating leaner.",
+        "questions": [
+          "How does the Ads Partnerships team work with Strategy & Analysis or Product day to day, and what skills do you value most when hiring MBAs?",
+          "With the company operating leaner after recent restructurings, how has your team's scope or priority shifted heading into 2027?"
+        ]
+      },
+      {
+        "theme": "Ad-Tech Rollout & DSP Partnerships",
+        "context": "Netflix replaced Microsoft with its own Netflix Ads Suite in 2025 [52] and integrated with The Trade Desk, Google DV360, and Amazon Ads [42][48]. However, rollout delays led to a 10% cut in the 2026 ad revenue target [42][43].",
+        "questions": [
+          "Now that Netflix Ads Suite is live across external DSPs, what is the biggest friction point in getting programmatic buyers to shift budgets?",
+          "How do you balance giving partners like The Trade Desk and Amazon Ads deep inventory access while protecting Netflix's first-party data?"
+        ]
+      },
+      {
+        "theme": "Pricing, Measurement & Competition",
+        "context": "Netflix's CPMs have compressed from $60–$65 at launch to $20–$43 [30][41][46] as Amazon Prime Video and Disney+ Bundle compete aggressively [105][119]. Netflix just launched a Conversion API and Pixel to prove lower-funnel ROAS [53].",
+        "questions": [
+          "As buyers demand lower-funnel attribution, how are advertisers responding to the new Netflix Pixel compared to Amazon's retail-linked data?",
+          "With CPMs normalizing across CTV, where do you see the strongest pricing power—live sports sponsorships or programmatic targeting?"
+        ]
+      },
+      {
+        "theme": "Global Expansion & Payments Hook",
+        "context": "Netflix is expanding its ad tier to 15 new countries in 2027, including Peru [38][56]. Peru was also a primary pilot market for paid account-sharing [83][84], where local payment rails and digital taxes create unique friction [85][86].",
+        "questions": [
+          "Having worked in consulting and payments in Lima, I noticed how local payment rails and digital taxes shape user adoption—how does Ads Partnerships localize go-to-market for the 15 new 2027 markets like Peru?",
+          "What lessons from the initial paid-sharing pilots in Latin America are carrying over into how you price and package the ad tier globally?"
+        ]
+      }
+    ],
+    "verify": [
+      "Confirm the exact room or virtual link for the Lunch & Learn.",
+      "Confirm why a 'Lunch & Learn' is scheduled for 6:00 PM.",
+      "Verify Taylor Brooks's exact title, tenure, and background at the start of the event, as no public records confirm their role."
+    ],
+    "web": {
+      "sources": [
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFmr6Umop2n5JRBqfHEIZyH3hqT4qNrOGQ7jmcekBR48P15j0R3xItMdMv4MpafjD_jDlOQMlMw60wsWChL-TqfIUQKfbhbR50DhXnRm5u4HTNlPLcwOEU1Kpq5ItSFUBSgswBFO1yT2lRu",
+          "title": "derrick-app.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHZHVyPOm6ejYVloZFlDu-OSf_u6OiSj_lD_kZfwt2Ujll5_ki3FYuTt2AmRfmjjO7gBTQhO_TAckX3xkrUOit8-GHbqK_aKRl-VTtcdUp-OgjdtqSrhxnmmUt8v7GMqn0=",
+          "title": "youtube.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEq1Y4nxs2rP6nKc4ESh6GmjDVghAKVkhmoQrnfzvSOk5a0_LNrpkNDvsXzsfRv4JRgcBf3xDCFVzwWQmsY9_0V2PHyt2ZgBYaEK_LqCHwsUiD-XZoHjfOlKejFA4dBQVfDLR8WxQKA",
+          "title": "vikings.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEY7DwzJhleTRtZhEVsl29h0LoiYgxk78jT2_RzMe55w37zWllMu9jyI06Nqyo6p1ALND7wKFjvSOqGqZXFBAW04E5rb7GIWJ9vTJDQ8fK8-mbjIcsTpLvJFVN4vHChE5ZDgD0=",
+          "title": "goldencomm.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE2En3cMeZOKEUwfSql6ZMZuzGR5c3gMYigqCURRT6cP4nLHPha4ATolTXlO3Vb9DW1V5y_4Cw45KtRVEW4FF2S4UsFg3XSeDRcp_LQQypRed91w7nrHjGHhSqKsNFWmSXTD0PER73QXO5CleMJ3dMAUmwqiwlmySVsdDiqJm0q66lqM4b56Nn6o42lGnMFdp5F8NAk5fRE-OaBj3A4KYQvWcgxfYFz-zw6aUedvlxtZBFU5qsdK3Zg4BtsjZ1crB3n2P9TBa6qThMGm_YX5D2qSU_b8nyTCjgxBg==",
+          "title": "netflix.net"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEwp_AH3c7oyS6v-G5S6WFNthaO9jWh6z-5-DZqdraSrUky8r5NeqcMD_YEmUj8XMuwRTxESycBEtnt0G7xL1ymtUxIf_ds48eE0NjjsL25tyN-WkaLbD0KTpaL3_IMQFimrk8Qm3DZvEA-fJORn_OJxMBEcMCgjEu0YshDjJEXyMffRw==",
+          "title": "netflix.net"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEl9jCDAw2ZjVd59Z6Sf565YnMPeI-IvyEVM6IYcV8kzToCcomp5HxLanQUGPnn6Dqqdm8LIv8bXtuIoMf3Pa56lGQFOhFs_ZxRpKejzL8kJPB1jjkqysbaUw==",
+          "title": "tickeron.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEhGZKMfO3xaaGE-aWvRcpwhEzpeAjqA7YdObU3ze7FGQYtm2YYnyVZANbWdCQ4Tdbf_U-Uv-OREtcCbOf_RSnhF8H9ZdP8loiuP40AgNZDfDdWlOeofRFAIj23qCle788g8c2LnI0_55qq1Q==",
+          "title": "netflix.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF1qU9B2E7xbw9dPpwkwXVUgGXSHpPV7MtgeHEv8Zp7aOCq8FAxzyejTOhS9Xt0M8AGEXk38NEZENLDOa1HpJngPqbR1_BYjoL2jfJIn_mMtgih0-Sbgnzp8OO3XY7VrH4YA0SqsWTVeREzrMye8EjaUIPSH1xhOqndgCH-VTj8WBwL_-7RYqio_wihbpe5CzXoyWhVZNslChRRZCb3v1V-ug63ADiSBbbS_PckP7Ico19wyjdJu42285Zibu5M8QQ=",
+          "title": "tradingview.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEad2PmdYrc-GB-Thcc4JDcqTZPSnngTGmqW1l8LuHHmwJWw_Yq9pQ_7JfvGik5fAKah-4Zf9sVoC8qAeGBz3T88WnYW81i5sR8Flj4o7Ex1jcsIO7QFd50-2r5fm0cM15gQT70UexlLCpF-dX8zg14L5-G2X5FzvfBrirSKW0JX0KfRnht8Wk=",
+          "title": "sec.gov"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFwf4AjFzTO_ntLpb6mkYNuIezDh8ipvSg3m6TGXoZ5o2jCZYpdnOuIjQegIbJAyoggeqaaDhoNA9dvdAH5NSNIfIGUTq-qZ4MA4xrTkFXi22903_dMufjC0YZFR3wUgXJMc4Le-O8=",
+          "title": "gloom.sh"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQESH-7vgn5Fe7lGRTsyKHKeT_qLCxRyhSIdOsC3R3UREGXFcSKIkDpBWDCR2fGgBEz4-SfTTdFirfKtebgbJQDSDUsq0t1xx8xLa6gCVeobQuGsla82i4hg3s0h2O0lgsIUpXE76nj0-DasH3gs1EhLiFoQ1GQ536Io",
+          "title": "settlementinsight.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFgGn2XNf2pr3PM_RiZzCMfkck2hHrRc3IVhlNc3w_-0GpavTfGQ-c_-MDXbEIYsSJ5mOJAMBRL_271qyfN2eKRiScv23Vlg3Il-APMzocynwx1MfIN8dZ1xMrYj75zCfiVS8Y1Owk-wWV5XKAcEiYzll-ID2tBWgdjJosrvp7YxAJev9ES4ZnhrJzlSt_MTH-B7pLN2_ah6w==",
+          "title": "fool.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGK_s0GEJLWDpzEG-RugWgem9UjAKxusY9oYxlMAm9WTzQbMEY5pJI7bp8HNb3Ph1DgJ0BzGGYs6HBAEJtQ-ZYeoo5F2HuajUhj0KvvtWKq5OAVsVYQbV9M75XkjUXDQcwW2G8P_Uq-yAJoa8nMFlA=",
+          "title": "investing.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH3fvC_8KGoCpZOKSOBnp3eYbFWKTpSUJVt5UckKevgogNanv648-LpCL5dM8dlVp5haJDuB6QCT78HmqDW2eNTPo6vkGtyHWN5a5VlB4vuC3wWTk-asar1dvcL8x7tRGxaxm2NzNnr9g==",
+          "title": "khancapitals.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE9UgBA6vSrkK0H_quiNaZ4YpxLIoQM7pCRkQzgIbWdlQr5WKqGo7eLoItN0jJqksR2WXt-YSNn2FqE8UKSTuoWAYCw63LzO3D4I-4aTRToHmKW5OVuyabOMG4CFqN_kiE00m6utmHA7eAjCncetzGpWSLZv9fOlmuNbHqWjaraRqylzGKH0uCNCgnvLpD4r0k2NWDxnAZFoxnMIF-EX98KzXC5d08yM9_xQDWfdpxI7PGcD6E=",
+          "title": "netflix.net"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHf81R98e8y2nt_j4d4CuE7EuSNzUlSTEA0SJS2MF-duOXof3iSLfYW6YVRoEdVFbpikiJT4x1lLNwE_sMuc9praBNABCJGjou-wDY63CeOI8lYyVFDe33-rg-WWnX8GRD_WHYdtUU44fpAPtqh-C8ub9A4zH-Y2qaWNaECDGmA7Bri7tB-_uOOo5v3Qk0F_qO-RlPFU6icvQiU9bhyNvAPAY9zQnTOova01Ej7B4cirAdNRoJmaJKHamFxcEhpcg1ZVXGK9UQAc_ClGaIM2vYhkSyAmHtQ1fMbXcE7ygU0Wwx8Ng3WiJ3gx8NMW5s=",
+          "title": "netflix.net"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEE_nUJsmVqpv-3gYlLDO7zoM2X4Ll0rzteu6SSA1J50OqQn2AF82H7D4rk42Hm8rIgBZiY2uCK5o3nvp6Ybug1PBllk65-cufDYBKAk6ulYwo31JJsN5SiUG7iCNUI0bnpZ5YRp_rnlmWtHLEOf-IGwZl4OSQ9Iq97HCXGPGfRoZ60sn4X0afAfPjJnCrhUj98QEG8",
+          "title": "strategicfinancecareers.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF5lHUjV7aCCh4agORmUoHIF5SiM_yjpYt0Ccu-mKy3cHQ_yV23KTdjIQitxIz35PZY7Je_pximxCr8ehOFySxwH_K6Dgri7D-9ORDsZC5cjhoqRB2QfxUSnTVMXz6FBuLigiZDDJEGn9FLik_DDU7irntqevBy-nrIiphXlNZ1BEqPaEBhZa-q5wEQncJRYvw=",
+          "title": "bitget.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEppoEN7vVhWpDxzH7s2J3_TwU87VsRSpE8Oxi63K-sKc6wXIaF8gbZwsPCfrkdPNHNtAFk1RFGXOdYJ2nDCE8JEKL4t9yOplZeTyOE3F7IdkBUyDkUDgcRe9GfhTjNigx_7ILgB2SDc2LREA==",
+          "title": "geminiq.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH20qfR5Db5bMPOZpMzH9AvQaFnpKGuwiYZtNJlAczVjUMPkZg_OKnz9lpjHc8OlU0A_n6a1xteddyxB_vzeg0sCuhk9afrdYV7zkdN4nFbejfOlfPXbV-JbQKsdzGkRfy7JbGNAFcDkhWs1vnhWbPhgxLP-0wclYMi_GoS4jNVdgh8ruqCpu0=",
+          "title": "sec.gov"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGs8D9_tQInBbD9gkaMGlxRXCg4N0-5n7Wn9f9npf5DIZCOSC3yga4GUBuGojN-mtTji1Ulx-hUqMUaZUIeEmMa6syBjaw9kpzwuDLlZOAmaZF9ZbaCEDhXkbe0CiVXuvcoScw=",
+          "title": "webull.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF5OlDItLqhSiH_5KWwbvTklsjo4v7xYnT5ZBTtcBn632hXQxRL6IufXsaefErb69LGQKFEdGjpDKrRQ3FHatQ6fINvNxIK4s2pLhOSMVfIms_6nZlW68gszJUCMvBkix1wNZjW3wKoCIrMdbK_bWI5OrcBny9de-HvpX2UMY-oiJiAog==",
+          "title": "quantikaresearch.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE957KYzAe8Y-ubaCKsnqf6vllR1ihiecl91XZ8W8yZpmRXxlJxrHDoi_cnAAyOpfzItZFPV4BSf0kdRVUkTWZenHqUTo7x1G4NjS_BXPxu81WTianu7c_e9gOmRskvKI_CK9zguDbTsC0_WLwQOloGG4aOiA==",
+          "title": "taufolio.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFXQd508ci3aSzf3e4a6t5cLSSmcjE7lGfZ0dl4iAR8CWMF2f-qYCiriYGth1CkGr4OQLM3C5YA-S2C3PwkhXw1W5P7gnrcntA-OXOrUzhHhaKAXt-AOzP5i10Nn-WbX6s2",
+          "title": "youtube.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEqx7yWre1i-ArWm7Z_DB5hZCWS2zFZTeX42X1YHnePk79vR5FrENPMIpZ9ffukJ9K3-Q-_bk5bJxt4ifbJtp8z25zyYnPSiAd7UTyTNLRJOykOLQw_KFCLLhvTjW3-s3MmvENfPdVGb8n9C_Mk48W4KckgouozDTObHxwZ36jIAJWNH6BO",
+          "title": "indmoney.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEzhiWoWXbXqfTz2Z9CLaxy3YxjrcjFYmC8cAxgRqIyR6lO0c8LCKZCVyIAEPQeW4hmXNzjFVICeMHZOxzgo4Y9RPQD7uLxD7RZ2CCHc37AuoXa21p6uWwgb6_IM9BrjZoYkzIoT7YJd4JZ9okzC8_5QLdCYfFb8DJLtDlhGd5LZ-iJi4mOhP6tYBMxNs-9tVAJ5x0UZVmx2eqE3a4nvOs12WoCdjBuWFVNkIYEf9nxSwI_--O_X8TdHDaRt3w=",
+          "title": "fool.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEPfAmYJQUN8hay_WhI57DomFbVnTg57I_Tgmno3H8hJ6W8wlao2X_CThWq4x8pfcSIeSsQ4xvnSc7k4xilAZrCPA1qgvJ3aXz5CY6Uqpns6wH1T-REul-xtGDw2Nf6Cr4Dt3ryLc3ROSm3tCXI-NH8BSu0pMW3Ap3X_MJZjxz4_FQN3PfODKiMdi1XCvvqX-J20pmYJi8vofjJPQ==",
+          "title": "q4cdn.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGb3omrDPNW-bLRrIxODI5h1j05xRCsgj-JmNDZg9FP3_qxMnwJtgXE39bZlNwRgpfaSCZnDzQ9mIzTfP0IuFC0To3uKv9TKrWQKehp6rRqlnLzb7oi_Ssbkl5i1086QTcdONFYRbDO_jiMZ6tucEgQUu5PDemdWY0kBCbuAIgWqoX5EGto5Ze0KcOu_G36I0p3NUOvpVqPj0aIYiTOzJhqPKjd7xx3EDqRrOqgLRXmQiWQSNL9qqXedw==",
+          "title": "mediaplaynews.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFamNZCeO8fT76j0vCuFZmF5Bm7TjbpGRtc1Oy5KwOojSRefPNXim7U56iDBb-TNoyQRh44DBp1ChnzwIjb80Xt0QR_Plv7N1SMuoKIuvT0Vxhd2iIDMZYloSuSIt-b5Ne830sdWtG4ignS4HZun71o-Sm18yhh-qJgFIyTXw3rHL8C10-spblytGxiW9UPo3a4qKtLvuT1QZqDyYRLc60=",
+          "title": "businessinsider.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGZ9kUoEmHBh_SgYgchiA2Gvsg2esPfcBDSl3RnccsZCB5dMGtwsADjbMYCnzB6KGVO5IoVepZT_jM8YMT6LBHrzorxqDNuCSNxloGDCjp5MRjr_vuhKA4w9QOZHIGWeVzzjHhjeitb9O6BBIhdYo6bdTmgQb3myKjw4Z00IE-5hw==",
+          "title": "netflix.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEPGg7pgewD68ZlbijQ1ZChSqoDkkY6jhwTGlG3BuPgWwvbaGyTcSKajXVGLejo4usUBYdV3X4KlUvqu0qfZPmG2aEiULRiAetuX4k62n6J6rVppfOZXZ_XJjS69zck8qpYLFnuww==",
+          "title": "demandsage.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGfAuSOY8J6pJWyb_DJR0SnFcfWy2T2xmlfmORPmuMorEd8rP6GB-3mDTgytUqKERAiVFW_YvNMedoLE2fXTysad0nIxs1u5tBF8v3azD4VtSbfqkfPYngNQlHmUM5bmfs89d4SPGXU3lfdzsCX23kE-tMHTNtMd6vQrblTfyWUWd6YlmGUj3AUZpdPfg==",
+          "title": "adweek.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHIKqbBxT2qn9_2EJw9oFEYuvpsTMQZDLP8xym35nJQfOLMrN8jTZU1cCFatXrowOsaCRvs3Z9GHhCu3iEH1ro6r5u21iMY36rfGoaA9llM1Ln-SeVFs3nsKwMjEdiv2gcHwcbZ7Jwb_CqdBJyWXw==",
+          "title": "adwave.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGGNDCcjxfTnZjehFD-ydkxCJ42F9thwa0ilLuGWxMlXwQuXv4R0kKTGudr9kFhRf8V_fjrmPcOBkVzuRTlltsa_Dtjzwi75ThDr7J5qgK09nChxqFBbvf_jAwIQ00soqT9NSn4rev-NF7qvn1MNLZ94ajarh6BmZH6r58t9ZZNDa_bnS8TX8A=",
+          "title": "sec.gov"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEDndJXgXAs-jwTq0W8TVgFrAlaj2FWlCz63vlitxyaWUcp_hW9A625rItSib59p5bpmyss2v4Zc7fV1YVFMww16UqEeAaJeI-IdJbA-ANIuik0SCWqoCvcd2R1eLR6-UpIrICD8_B8T8GpNGtGu1cVOGQzAyOVP2ahkILPsPW86HD2ADCIcQZmywJpIBuyj-E0hWvX_641Ig==",
+          "title": "thecurrent.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHdFkbqHAZUafGWUwdCy_cnqrgJ-W832RUWW22AI4wurHEbusBW1nPumcQyjpOsK0pKTRGKgm9dROQDrDpjb3TDBA0c1Nk34KgWdrt8_lcYZSg3eyZJ7T14ZrlI7WpQnmu2Mli9sInnjw7WBky30z5GfEMaFj5eo05OvrBSPQH9pjmLj4b49gH-vnO5xGf70CUg4AQ=",
+          "title": "cloudfront.net"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFnfLKcy5YlXgBJxhjz_OMTbhOXCdfB0Akqg_Qu0PcN65JK-WbBrZrT_DRqk1EdESMMBmjvqjHD62u2vr6o9WEwkvsUmTLE0wQ3MkkVhY5A53RhNHHckC1ydWoNTxGRM8kdp0e7ns8rwiszQP06htHqLmtmSsWIcowefaClIicN",
+          "title": "streamingmediablog.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGgOBq0RAOxZQMPDCQyQ02DDq7tOtK51JD6kqcGx2uXkxTmCaHTH_w8gSbSSg5pbFhO-wTF9Y6VtOUx-oo1IoeO4EpreQUwdctMhMUyjp3JeQVwfh8IRec9VmQardmIxE9L3OlPSjokaMgBW2Fevg2ID9SBrAjfvBVZYMTJ5m2TcnmjulslHfVni3hCUfjLt3WGoJTnV1_q2L1rzeHIWwPxpGP6MQ==",
+          "title": "thewrap.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF0DRin3ED5RgYU5spTyroORcuvPKl_XTygDAyxxCjMZJOiD85L5bYzFNHfPc3LUORNLe6abW5zDHnvp_RG-H16pq_YqYT5BbvUPGgbyf9sVl81H97U6XEyNcL_9QOcNDCqsKnbGdWTAU60vdDL7-qijdFzK4x56YdX5EIo9RpjU8tn2CYDOg-cIAQmatKwQ6on8iiriQ==",
+          "title": "netflix.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFIrWNCrYPBzPiB3Fr81QGaun-YgiQpUfvwnIdxftW-_vAWbFpUavR2m2F9gen-bSf71tvHAa7akbcNwYtUXxrBdOHlSSHvAD2hwB9EpkTDkirzwboR4VvXOUZCsIsqXStW5du2Hf1ZFAZt74463k53Eh4pKvrsGWjjfQvMKi7eR2Qyyl-qy5glpUj2_Rx-jNDZ2g2iCcMNYzQoPxD41qEU_QAc5uG3D0EjDnYxvpKSDCW0c_I4",
+          "title": "techechelon.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGxgqRC1H2AnJ_mWOc3fZ4tSrvWGts3eiTvMVAAly6cDJ6Hu_p3iVi7ZIDZYrM8GclRhTF1eWPJqfF0iCNHh9dqMZGmwRTCd7ozgwjH7VFvupuHxLU-rYSJvLHml-8dIn2TJ7XZ2GECpG7P8UWwOndQvYWJfNzFd8qjMc0IfibX",
+          "title": "adotat.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFcs8k4-fNn3yEtodJmwKiiADFCZDTzYzRkRUyzxfpxe73Lre5ldvc12ECzddTUbBnixx9n9fSxrOQ4TeQ747fUaZX9T8IRKI3p8MZFDvsP5EZe7VlTWayfv9FwQOU02DftifxFfWxYTOcUtn7QuL0C18iusshGteiy1P5tbmvwbxvWKpml_J2seTEJf-nso2LyIcEGo9eOzaN932fKEpIJ_GwHm_BTqUvXMmJCVgNeRw-SPrXDm042PKLEbOl7dEycQ7aWlDqoMDpFGLMeGMf2bA3BrngW",
+          "title": "thestreamingwars.tv"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEwP5khDixMP5wr4ayaYYExMUocdk-NDC5mxdyGQ18Y7X16U_a5iAAS0UKfI2W2nUkiSW5BS9uPsOoUtNJGGJjic1qVSlppgSjLv1ILQvrUjpkpENbB1endts2rHwFTWMSIBvbB",
+          "title": "propellerads.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEuHIHyb01xsY4R-dJtrl9_7k1smCD4reotsBwonv4EsAPS1Rcim_3I5GyIN6rSnXVWXsRZOuV-Mr3COJ4LhkiMVVVwHgFJngWRInxyhiUCIxJd9u9xljam5xIxkSWXszXWmV3fltcO",
+          "title": "ignitevisibility.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE6iiBx0lJCPIbhJPikD9_KGZZ85pZGYtefEoOMAkRmcdSiuRt7w7yEEMZQQMWwqlQTBa59NjAKpFFDCJ-TTh6uIvOnw6bJ6_dlb4GW0V0DC65EoBVCUQAeBj2OSBK_NYOarQjL-s8EiVM0Xj8o8BZgcBYyC6NovQ==",
+          "title": "oneday.agency"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE8sDSSHVWJN0iCiCLvyE2rM0nsvRWVS0AsOf_JjiCFHb9Mwj-F0bSGr39Cqm9xjDpl0TE8OB_2fufx-P6vBkYj23aQ852NCGO2Al0P0oHHlP6Ek18iCogE0jrgBAnce0_fVJhbysbnJj1IcZeokMypKS3kpZUcITjLo2arh2h9BIZtg-N43A==",
+          "title": "masha.mx"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHolMIT2j33nHMeDgSWeGeApdx1qpM0oMhctpAOE3rEn6a3HhoJfu-rI5LcXTdNswkfqpWyhe3VOJlv52gmIB4cMOo-TaKuxIIqgln_-azB6JjNTRYXsNBKFjHzNgeOzFfpH56slaH_9PJsHIMWOfHkHdAt7jJE2LheskL3xnP8vbM=",
+          "title": "netflix.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF-rTQbyKMLPNcTlQmBbDUAAuuv5VEpB3NthzIPFL_pwkOJIn__GeBaF0INaEmwpq7eovOGqmim_59LoEs4PFUw32V_GBNgn6MLRty6IiMjIWK8Io5a7C9JfyI21qzcYaeOcqo_pHjCKOPNKh5c3fpGvoVN18QVZTOxmO9y3fdlFX18Z00Ig5xOxKq6cMwJLuJCsPHHnQ==",
+          "title": "q4cdn.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFu3fa2n2VSJJZgPleUrYLRw4LSsKwOP08xU0Iao65q9_vC6Gt1IszTyS0ChB0O7-uIiKUOZcLM7OETqEtfXHRjX6r1GJ6bBFiQdXvbuWp93OKJLMR64VN6-OdT4dyXTQdDA43XRHvyUbRnlZ0NmV8yX7-fmv-DNhCCtaW7FhSbcCuAG1KPmxRZ03cILoj220pRaiLvc2ndc28So-jWOkzj",
+          "title": "netflixtechblog.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG6EZpqz4ifnyZesYQjNxjdkHdBOAaoIznSqn6e1QXbvvH8FERquwpsxjw3ZQ4POpflSr7-RYa0zp45PooN7Z5g_nNe06ityNgpu38LTZIByj1Zil6yK9EwSShzcMAORDV-x94QakvfHdICbiAW5ZXke80nktEjLK4BpPin44Rb-pJqAMRcLUf_Nw==",
+          "title": "techcrunch.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG-8uwYUoMB9kkqmWwWgjIX8G_BbE1fPsek12i3jXZ3OJ6osyhBilw6wXqdhMv99_lMHmaUthe1acsPEh66HUYVJ04fvApP7wvHHWYUF5HKAILxgzB2LVWceK5FQyTrqVDzs8H5xKDIAH6MBVnD8V1kPEyu_Reo9iet1qu_Ddkw",
+          "title": "poder360.com.br"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGH2vMj_jyHx1v45TACzyZ3tB3mBVOsPanaVRBluK6LGmhB-F1QjKI9gLZfC7GMrh0Mmd_PreIlNrjrfGvOkSRJo_vE3-9LN3l10JXql3jH-F7X0sUGoRX62CVQQc0JzWRsPAmiET5gb98PXBLb415gwR_zUaJStuDLhhcfemN09uRjKUSnOxSwbBm6CGbVmCc2BvjrmnUUKYsQ06a3",
+          "title": "adweek.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGt4MDwyROhG7GzghEKXNQBr6eKvfpSDspRdhFjox2uwwpA1_lPhNR7RY_ug-K3isYvwePcwbk2vRdiXRT4L7eJOu958HCjTJCcBzwVbY9rDNsOPr-qg3tTn7izVDB-nXBn2WwYbrCtv9OiQ5CBnaqUckA3",
+          "title": "netflix.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGpa5hoQWC1AofPwhfb3JDAkStRd7lh_5wdPVbTYPMlEbAz5yniGV-_gtxsCu1RHA3q2_PMUrGOxiH4P36h4nuzjYjKL8MYbALyKWfZARETWEbJUIeEScQTYez5ym7qQVEQ5gKlVbR6e3aLi6Lcu-mK9BqMBULSqtjOQ0WrEKNkjMLt0mwAmgMzw4gaPOhElUsVLlV6PHAfpKi3hcZAAB5Y6LXOu7IL_HZ7y5zzInY=",
+          "title": "adweek.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGBLi8lJpa80vpctHlSwvPKROass5HnY74Dvqy2fITktO31he-YBxRSJQNe9qsnNogmKaePWbbIwxrwVIGvRLlr6tiuCUK5cI8N8lOHlTaNzdpXhnZrqRyTv4DJJNmOOhe5Dh6CnwT9DPNo9XZpQ3Tex9qd",
+          "title": "netflix.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH8zC54mlBVy8uffs_kDTuaEICIIKnmC5PEE_sF304D-xdyWnodBKOZOosBExjr-m260Gwp0wTkL7svM6mDlnFEwPQYojXXfDlphkKobVBXD6-8BVqPbVIdxPGeEXBKCvF1skA4Ag7r6pYL8FtZ26uX6UwwZorHNPTnFKtpxmRZmFQ6emrZRZ1CiJBJQEZRynaSMUsHaKSsWjIk",
+          "title": "reddit.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGfhEzc0UgbMqEtwxnNMDtDHu3jSsHoysJrKPCsufRO5nkI_7YF3bL84GdGOu0ru0Gf-gID2hY62CPlap36XL718944p5x8dFcNiXY-A6-3beRGUI0_9GCQ7xM9lPXqhz3K4oqqlbntDJdTmXjPS3GkZ0-pyKU6kgEdQw==",
+          "title": "adwantedevents.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGlhQsuOSkwdiFobWBWJ_grjnL0-nX3CJuKD6raWe7fL6ywbsCRbSkhxygc5yuLIc2QR6pxQW_jS9kKqeg5EWq66u57BB4J5l2vsfFq6QK4ZIpWL4ewnncAdbeKBKAvjSQ6x_vGCQzxR1deMq91c9PFx2D7IxnF2nHCddRjrStmQvzcrnccL26S36dkuR__y5zTCIG64S4x-YHV4FzWFY0EVWgwCgljn6L_7-4yMancmG2WLS4IV-A8",
+          "title": "netflix.net"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG38X6szWsWE_acXx5X-oA25L3wy-UO2uS-SzHMY4TZXW9Kkqb5aqDET_4VKpuTc4jc3E40fDfG2DLK_4NFMc6Yacj45rJeNB6we6bPq41FMfafQWWBtjdy9DyoHOAE37PcW7wDF5Ws8qpldiYUlg==",
+          "title": "sloansportsconference.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGZ3lfqi3vKdpjRirTlvi9fCjDEktg-XXCwXqwxSRpXzca18h5tGcFtg_LGXfpoG8VR6OpU8Fe6EqwN0UOM0PwN1m592bgcGcRCbA0mnpN1IEhW__-b9jlYDBOmWGaG",
+          "title": "fanaticsinc.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGKqXpzTadMe6gdZ9S-qeG9rDrgWrA8efqIKvHK77PxZEN3ggbH2yhvOpOYMgPusSMW0oR7ZLROF4f8XQPDTvCq4Xvp8xTx6JfeLlAX1APbc7VYVOlA9iW6wPd4uxyL1efppk2-cCefwen7PlLJ9U741O2PARg6rNE1UA==",
+          "title": "boardroomalpha.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHwR8yOcfqhx1PuBQYXn8ZevcWYtaZZiNWMvhqzRrmrRVB7fbV-tBLOdUWfy1adMlTq0pbsvBr5a15VLqwapavamlEA4CvvQb8j9CasVYdqsE7pZqevOOAQLgfB5M1AWTzliMsyLutYxhOp5ZNCqDwRJdVhK5lVneGMWbpN-n7yJ2EJl40BpG0xfzXPqOzGMg4LjvBO1N-ekFb4K0mDvIuikkgm4vi9XTUfZc2kiruxmTM_CupxwA==",
+          "title": "nexttv.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGeZc7EpF3_iRf63j7kT9_8qgF6_n6J5T9hG7z-bYxwr5mtc4jlrVuircEMRMv468JQBQcVVo7kkIDREYdfwrJ3D4DCBda5ROH6iNSnwx6_4osVeTMOAgWY4IX_b-DtewlUrP67nTSflpbxiZOBfFM-HwhUNZ8lkDYlD8Xzfp5-OXvbtyGBb2V5NQ==",
+          "title": "adweek.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGmBL913rZmU77ZgJP5HMELHkZj8R3zTajSmwS5MqtMtz6R1m0vDNHY4Ntwnexje40IClm7hemVwEYZDrX-6Jr0NyKo3uY0uO884mUtJUM6Hg0o9Bynv003bYBIObgOzVUkpeTnuDMmEA4Hb89q1zjkZdqZjjlnEbw4bDP0TBp3sPX6cuHuRmM=",
+          "title": "adelaidemetrics.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEdmLN3k19Yyk0ZeqUgrv3t0CSVgaOab12O4svdN54KPeflzvRRndNRQzlJHA6hHCDmOc_wn5nTBF06gJilcEJ60gCC9RTrIvphTEcp69t3zv2uIZ-4RZnc791SPOHu9gcU1DJI_KLjp-Ly44Q4cswAteAsjTMqGAmUBc4gFQ==",
+          "title": "outfront.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEmgYr_jGsxnD25q38OQ6V3sNFWQQ-WmtBLPD7WOvxQYPCU7Vft5d8rB_p1HXz3YgCr4ZVxP7ZHDAUvwXrkg9zJni8Z4EdSt2yjn4Bg_bIpY1tZ9pJGLwr4XfK3GOq1LdpugdphWEtBBP-7lhXmZgVj0IvWkNlzwJQEwFWfjFkl8ChUz-dmrnH1Hw==",
+          "title": "marketingdive.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGyx-Ad3xR-GrWPWfK6rA6-MzrZ6JrCIwodJF3i2JtEfmH90lCT5-U69ktJp5RVCn0gih7e-xilNAm63TgJ9Sf_7ep2rh6HCl-9tjblqxofsAep0FGB2833yNehw5arS4aR81ir8UxELlErktnw-6IHOvLoyn4KIsXr5IyhXvI=",
+          "title": "adotat.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEqpjTBXFjEk88FHzNxBa9xgtQO22PkmJMsB7x7LKN6JdI0-Ri4r_0skeNtdVQ-C64tC4BUt3-buMgzLbL9l_wQxxIwn_U9rO_ToHfOBHj4in3SbYDtiNxHtjjmHCsM52TgOYVeioWuC7GKaD_HWP-Cm56Rp7Y6XXS3JV1686dzUTFN7IGiov6HuUGumqCGgboRkKAUTmJzWBa2q4b4G5hxTTXdeaCQFuH_WB-DavfANX57hH96GaxO",
+          "title": "fool.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEX7FEZl8tnDbfPy8w8W-e98OQ_MWk3HFTcYW34iMPZTWPoNoTeQPr_3ef0xLay3XX_iyy-Crlxw9ZrjO4kOEveV066KZtzDyh6ly976RbGokbBrC_1GLfUgLkh75I5vNKCxA3PWWE41NshAw==",
+          "title": "tinuiti.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGyWFuBS-p2xWyRplGXxZbVNKiJCwgzIDKlXx09bTYCo8cq6dkVj1WvWehEcC7MvBe2YN3scCkSWYnvdR4ygxiVrBcHY8mqRualBxdjFs8ikxABvZKG3Fi96iz0ceOyfffdU-276WgYt6RmuY9K--WaHT1GPnFqS6iqllkDA85x",
+          "title": "marketbeat.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH-HfUCNYmHX7ClVXmmwYNwfFhMFJKEUNJivIjReIwY1cnjjHyubTD7M3LgEBhZx44zDDxLj8z1xOINhBBRA9UO4VpC7hUigsrQi_feNgRKtYFbp3exd1A4_y03jcB6l-HrXLuMKdSw0NGZlg==",
+          "title": "geminiq.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEnBZBB_2NQS908KMSNwc5-KlmafhvPFCEpDKhWM-jCENEMlx1ubm-UH3qVQJ54iri61JggjDzpAUeB6V1BQYRwuszcgK2khSxgPimbJyfvTGy-j-wZ1g7qfU-5vEUcDpepfr_k5GnbUN4hxWhKqx1AMB5NaZU7_Q==",
+          "title": "nequitco.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHDcXASOlH6RyxP6enVHwNktR1oCbQrYGmiRLT0I9nOKOHxyiDvov0r2EMmhnm_q0Djsec1Spzd3fOF_0PrHq5ZD26fCpA4o7ujC2QrdJmZM_pt-BhUaBke5tAiYQmBqKpApN41cGnN3X0WQ127pZSHtY6Mx-Zi0CVcQKCxvNnkxzwGGm-o7dMDiydbl96us7mHfTYokCULCyjE2e872Nw8X7dmnk6YqFQ3dJ9Z_TaJ8tfZfRHfdiUtNLWBVTHFXlfuAYWz88kSQQ==",
+          "title": "bestmediainfo.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHUkNSqpd8EFefktZkYBzbNqVcGpXdHDeaW0ftVn5Jlqf6Pm6UVFR3OKt6UcUPAN0lFcGAry-Rxcn8AMbfhgR2hIUf7T88Ph43PHzxk36hVQ6wDHFJ_n5azjzjDotV9GsqSiBDVg99uGXpOQOMpsji5Q4RsN0D4VJ90pRBEmcn28xv4c6Kcnqlm7bKOCLSJd-_39LX2jg==",
+          "title": "fool.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF9Cf92SFB7qWkJerqEem52URNPNSIVena7e5eHGww0u60ZjhvYbVhff42nZi8uJr2Gzf4JJFBWs0VfEgJTshu23BDAx4ONIWHgPAt9cq5-ztJqhEFVzd8Fmib1rk6QkmcZOlaobyOGP902lvqIgvaSkgm8O7OekULBvhz0hSkPkvCjd6h5bUDE4qxNXNaQvbyrSilCA2DQOiM=",
+          "title": "startupfortune.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF-ylO7krZR1emwg_h7ZfpwNK1Q5Pe3GM_CauFljoIgYVSR-wjmb1aMcBbEY7JCXze2FYeom-XRg1AYMGBcA2KIU0kdPxGY7o1eRw3gWl4FkW1jKSrbKmb2utVttthcDf2slQ_RHuW5R3UNurC0290FAgTEhw==",
+          "title": "moomoo.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHVGHrOWy-rk2TWqlIe1B4oiH07znkX76VlcmhvAV8HooJhApAmOLBNRGLbFA-TVHjsA9_ZYGoLXXHSQIMcDh-RL_QANZTCka4XQ7CjPRchP2urpgSuthWZY1MZh-I9j09ARHDxt8dGbonqk9TJcto3_SFtc5TCtj5ElAv_ZyiPHKIXU1Y8Z5e3pdnkjV2-xy8Kh0BqClln_RB3aRgZ7AouqmZ9cT1kz9zAZ3rG",
+          "title": "seekingalpha.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHAiDPmtJJFYnneI9et_TMiVj0brfIIAvRWJNI4SCjN0gn10Agp0JBBKbORz8AR7dAZtD91KXlgSdtJHAHWRCOwvCl2QF-h4CL68EhDAdaS-gZpqLZ1ZkurE6cNaJ_1LzxpQ77tTdXjgHO4uYk1-GQoQbYAA_m5WUM26fHnkz_Xsqcvao4i",
+          "title": "pluang.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF-q219gJ0Wf4U9qC2Bp_JQo2hVTK7bzEGvZd-oc0toW74nhFwjf4s9o15MQVX-9fCOVfWzrhqd7efxKV6mjRJmxhpr72GUk27_ZcYgtjH9tI3c49tOiGnWvVryhVWa1k3JnH38IEIrc2z4uqqy8YtuVwQHUuFAgXeyvaMrii1qxkBcTbikitJgV7sxD9Xgz95RUQbYRicDGNw1MDmokF9NreBj1KnVD3xfDZQ=",
+          "title": "medianews4u.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEkhBa7u2aK_P8QPytl9RzdJaKD6UGY--zJtM8zekGNycRaG8rZtTK_1mKDjFqr1CwrQyTsdYQBBXRZ1fQJOLADPbOd1ELARebJsx1KhWDBlQaj0tZcSgBktH_RG707TGOiahChtLCK5rchLjeJ-CxPI60YeCiUtopKLB1IZeGjBE7A6anftdr7KsX5_bU=",
+          "title": "the-independent.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEmAcQPmu7UlUfdZwsF3IXGWYMw9H1lGugg1VfJzaBbQIwAvBzDWUn4cemhup8SjDT0ae7Mr6gLtixrfAlJLBsTSgyk4MMkUICvMVPibjlwXoFuuoE_C5dtSuZCjGpVMQSvFikXwafMtq43X4VHdqPbUSxF_9FkDjIlYkqb2Q6ZzvH_7vQEYpsBGrWQJGQYDDWzrtqepUA2nBbLsiLJ3Fl5ydEtJ8TIRw==",
+          "title": "forbes.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHFyfaBmKOf3M6MSgydKG-IhViaGGGEtTOyfAidZ0BdbNRVaVEgfKlknxcr7FgXUVoRxIC_7UCpmytM4KscVcOrXCmbvhJO8YbJKphWocNpVM7PaJrUI0dPVlCY1X93ALpDiY36K8irK0v4dzcLCbIf3w7aI_rmMu5pWXELYSlfLFxT",
+          "title": "gizmodo.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHiGZsA-DZziEj9KpXJikHfc2FMDZFdDx7RSXV63UJsPPEhpKUb9vK9lM--3I2lWztNsnvW1si55ymlGo70sRA35IWdIe90s4UmzbRNvg8beKZ3UhfxATB10ktkeepd7cBZJbuzBXfjMAYQ9_9A3KlRKtshkK8LvCOtrOphJAyccUQGTYMFzfR2_vfcuhbeS446lAFCWzaV9vBcRlWI-8W7uQ==",
+          "title": "mybroadband.co.za"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGKtnWjfLF5iJQCWfqB9yaFslffRyR2p_vEi8-xoeKqTpIgpiUTYHFMYFWPP-Iv3VzIF572IZNAOTlH8GTqSrDX4ngGdSRrUAMCv-uO4PNyTsiy1ClE8Zx7TF3fqhmdg8vm7gkyZtWm8t5vUYdLWINbyDLD_8aZl7LyIqq8JGNTcHf86m_wrPzwf9txxg0VxpgN70QhE5cYLhYuppKFy84Gv-OZtA==",
+          "title": "latinamericanpost.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFdIEftLO7XOhbJf7NlZw0tBHtdI-hYhCrrbcp_BamFNTFq603SCWGYO8ldJe15AAc56ft8sirgy2mZheOqYLVFJhTcbkLTBTV0Uj4EvnUvdwlwDtwEz4ZbR2E9kA==",
+          "title": "netflix.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFcwHioSVWzwiyFm2Bcqe4BoVk0bZZokudhF9hTlYsbRznfAPBCc0tmXqCXB_prVg-6loW_fEByBjrJK8CwsIuBox_nrJqtq4Pyu9qXpRwcxFfSLEYWBdN9vLdDQWB2PL7qCsZmI-F5K8-D10UvPVWLcpICdujFR4-SboKpYOZQtPoPsY0=",
+          "title": "reddit.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGNWaejWF3D16pOE64yNUHtlhd-gXSpV1QC-pV9hkvsMqQi478RG_dqZ5L2eotjmIsvhPd1U8XibCLaYaYD6MsdLWVE_tjLf6jZ5vgMo814VxSfHAAd3-JrjtKxNY1IxxY=",
+          "title": "youtube.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEKiIAApEHPTy8C5xlVtTapo2uk4WPixnStRe2BFpWRodg-_IGVzVwOUiAeksioaAV6Qubx4Gvq4xqRm214H87QNababQ4lSlix0v9OJ2S5DdQqtuZe2hL5eINiJFEnlNs=",
+          "title": "youtube.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFeIe2czXFji0SRKdTROcCrClB9AJGnOk__Gyjj3NuqiVkLULYh4yNsnFvx5l0yQO1bMORvnkwuvZEmNEhfvzLd73Xr57zPc4JvRY4qMzW_C3VW7aspF1W6i5v_A8IZUoArsgTpx_P8wqbgehA_mhbBbSF6XRcHaZoiTnVJtxtUH4k=",
+          "title": "christopholivierconsulting.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEmlJzxPBakOlaKQpA8ULmbEFW_2__8Ifd1bElOTnKpWeAH5yGesia-yAhDYjP42Ki-lZ-TcDIkNLIUZZRBGmYv7nmj_YBlh7ShxXH8TV8Ju70aljSjp4fSDI_lfr1tDsQnp524RipvFbmHXHWpnQQxdc7LwKkIYmxTVG6sm_68GOsjSdGNGct2_7NvGZo=",
+          "title": "orka.tv"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFPbgzmSD70Poy2GTxPD5ZDeBMjB_KePOC0Adi_dROKNPHOxZjGbX6DANk_5QLlndrEsLOZAmQYTfrC43vrzc8ql4SEKXIWjF-oYagRQ2TAOoVvm7LIc56ktQFvTqAspSVrOlEgEtSr6TXb9SpjeUqXbjo5nIgNyR05ho-6SLfodoIVkSKAaX0i2ltaqX2tztdFY6a2J-amZ4rLUJRlJ32ei2yvFF7uLHN4-LkPH6U=",
+          "title": "activeinternational.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF9mumUPrdfzMOa4LT_yhHnPU_K6jIeNfmI5oT3ASz5-ezVRCdUsQmU8yBbi2GEU-7RPqBiS57H8gfeOwYb2H37WbQSRFl7leUYb3KB4PshQX36rQm-RQ6L93Ep7Wm2wuGh8AZiJcK6tEkh1qgZeoUDR8Qqpqfuv3Nu-lwko6VlyAWIkp4S2FUnXMBjq4VGxPBr1ZGJUUI=",
+          "title": "digitalapplied.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEQ42dj18vnA17DkIkUe2GjRpg1l3IR0-RAo9-fzeYIwiZsR5KG0WtMhirS5hVeBzm45GuyRXKL0_vGViGZxdMVNxjkFpBaWCAA8Vz4ZiDylew985DqzZ7e0opLym_jPk7oBa6q6M5o6StEo5bnPAJdvqskFnA5-dcGV7Ji9RKswMR5K7Z5gbib-ZB_S6VcgUWpesDqi221o2tcskJCsy4HdBN5mntG8DE=",
+          "title": "advertisingweek.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF2Ym7EumR37gMagtGilHGYHfk0Y9jJoW65ynGvBSJvp36iJ3r4qucwuisC8aSuIgGJQpqLiJ7TkufjHyUibfOExzyAf9TS0eAyyOReYq26J98FqfTtVH9EZQy6lBfrxwBhHk1G_HhxtrModrukTpuvJDqmw3sL2lj8BoH_BwL6",
+          "title": "netflix.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFJPn2FOoJstW1EuH9yy-DBal-cHrWUncX1IprG6EHVGfF8pZhBwp8EG3qsDoPgO0Gye_qEOX_tXuY8E0PcXFPjHp2yz4FafOFCh72cFWhVLzHBR1SEqnjC_JLkHngD0P8SCU2nycpDmE7zaS1cYKew_QZ8kw==",
+          "title": "netflix.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGVE2tUNWKIaIgCdEhiiFe_-a8YTQB65YQbuxETrviajTijzVOUUJlSarasU0UF8COfb5C4IVTxOUgNuq79cemcfZ9tcOKc8A2hxDnIX1MugyjRJMRnRESwIUTa0tuqRTIry43uSdVuapLxJqJf_oyHwt6UbJcHk1k=",
+          "title": "newscaststudio.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGfU4GHdsGKqEezIW6Y3nVShsjipZsiFh8jo3UeBVcKuOIBvzz8qoWX93dl3Vm6-O_pRr4he6jwmnpCCFXgGIBPqU8PU83OJLgmX7ayQu7E60_etKDGOLRCY86JY5dbtdsXunhnZjldKN4AnSytLEIXkEanCMFrrkSJfWo=",
+          "title": "paramount.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFwtutFpc6JgRB5lbXXArnusKtBPeItfHvNuJ4h0J1mqmIMo8cptlZaQmLjcTuGdk78BPieoEiWNt4yEV1iqWKdyWByRH-aVLF4MurnD1OTbhc-vE2fuxk5H56jqgjD20Mf",
+          "title": "snipp.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGrd6Yy_HUr5L6r4dQreljbhucGOcKpEleymEOk-DWE-JIevZwUN3LGGflzE0gNtIF5x1mmW-NaNeI_eV3WCVdpcGGt8zjzk_eg9O_lNuq9hAAS_n3dIY-i1tu_rddosbGOjLsJhh8M5CSt2dsaLl8bf98-Yi3wBZKN3i8I7jUNdJjjVb1y1itq",
+          "title": "dallasmclaughlin.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGf19JriCGp2iuYSGW-PKFjJu_An45KOBuvf--FoxR7Hd9ezzIJsqUJ6bfxDiPnu0-jV_AKIadX7hWShrtLLR9TmcDNK6Zf-eLqy7HUTythLN39XbxF7tkeG4UdWKqazBUQIGf0S5Lp3hLrpvo-gNOpxKwnZYVem1Ls_g==",
+          "title": "epsilon.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF99dAREkMmh4eXR3q_I3n-ZrO3ZD2WeBrjmyQ-GLlzmFld1Olt-PTvM-Ch8I7B3NHqp91VMvjpofBX7039CYgiNnEpoPs6VZnu-e7DjgtirTy4fkHY2NC97MMmQ-AR0l_7acFPDcrC",
+          "title": "ltvadx.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFQN5JZC3KvIPs7AmycS2cWHeSJBtwfaOIr4BBzoRfdnFwTuv4LnPRG392QBZleWV3me_hY71SR0QCwzdFZLbmlcWLutllPMm-eiJ4ivcCkQXY3kIA4bfDPgxVqyA6H7r88sXe5MXERDT97sVf8rgHB3aA2_6S2NDW-Ygs5kqUZF029BmmZYAx9AqjYiQlt0MWudVWp-bJ5jdpmp4JCrjX_abPIOlSmjeDxj8IzBcN9mNMt9sHPg_Xn",
+          "title": "fool.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGqcsQxUPuVe4c9Ovu6cvsDP_1Bqf7V1ynJ6Iu-FmvaWp1ESMtGkXvO6cYx1spthnftsSf0dNx9NJNpR0MmLHq1SPWd2eHGDbu0e4QMO4qnnfqjSkVHtksGe7JOE0DsE0ZfxNKlD6M=",
+          "title": "contentgrip.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGhAyE-Kqug7H8QCgcmKBkbea7sZWdWZ_LhTJdHym8I1GKVHcsuKqQXoHvb0uJWnFZH439jNb8M2YMp6hivKsa573fgyVlsXE2747JyiBwnDbU-z6PuEaJhtEMjKP3K7T3lZ8XiTIgMTRHmOh6rhPxLgGOpezRJ5sO57DCjO3R5f0VBw4Q18_j4DB1xIfTM4TOAI4dVWqTusr-a",
+          "title": "ign.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQErcg8e6SB1Gj1vrq66CW11OIkR0cJT-3sLc85tOHiT_ltWf4gYefEbI7yo2oUbl_q_rHfTmDJ_AOnuFNhxdxNdS1GDZooyS6hlEEH-2TDd2j0VKpW73SKzvIsM_irKw4pPeUhvA4evJg2ElQFaRRh67IreiVhpbD-4fWOs_2yIuxp_-mgukowrT7synlIo0TH8u1K3XfEiohA4j7JJ",
+          "title": "9news.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG1dIhuCvdNJInwfhXB4aZ1YJGHCxH7JHqvFsFj9f_vuzGlL-M7twHQx-W9xsrBkJqrXx63AHS3SBSq6OnsfkrGElkCoAmMnOQ_ihZs088Ej0PDnYkzdIFDu2urPgjFihxigisrdyZAjSc27AYv8GkhfWek6OKEhEfhK7bjt3JiNSXSQOG3XLG1FRkxbxkgO1-U1wyRnlV90TsKw_ODhrAI16anLmNucde0HdE6T1xRyUW4g-gJ5vtALBVzY6e3kXmQc0owGQrv_Lw7KILAmXkxBIEd88czbVNa0ed-_idU311JAIMyobdI",
+          "title": "techradar.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHO0UJEtJYrAi8kzN3772Ht0Uh83PChP96IpgZeI4UYk-RYVSz9Ab12GLznr4BgZa3vFOE2Oip6i_peL9W_5-z8Zh5xEJDr4sDYTj9vTUzk3xr6K-W8o9UnuACV5ZrHhqHHIFctNqfWCLyzNzJMM8eUQIp8B3PUJSlCMyueTs8y1Q8YGRk=",
+          "title": "daily.dev"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE06SrQ-ddkilCIs8hGgyLVrmPrc9kYFz8qBrTkzt7qmKGTicScR4rE6lurKjpoAnHPPpL1uKaBbS0DZU9swIkEmZJWbPdmn3vpb5gMRXSWwYvZ6p2aoVEmNJNB18LZiVfKHVfg4vJRENiLzeS7ZTqPaWNmfsEAEXf3rrGZSDWa27TgGitDvrhYfirEdtNGbd6h",
+          "title": "80.lv"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHrloXOMu6N00WL1LIbxhT6_PhhXfBD2d5YVEnwGgGeKIMRf8RgBAXTxK2cmL4RYCh6sZ23Iu9xrpcJJGDWa90yrHhvHeIKA5OBhfSYa3BQwNAQbgbRokpN",
+          "title": "skydance.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGyR5qnm4kjWQSSusZ0jTpGq8Q1Q4A4LccYPZk5eBegaE6nhKZ-jIN2vl8IlKZilXbmFq0HmEIG7p_3WWfevyF0YvutzbxAR57eNPybal3o-8KPpR9Zof5R7BVDFtaZmhSQstiVhts25oFFkQ==",
+          "title": "kentertechhub.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHEAYBXwGoEIS5gWrmdMaxNw_dBLDIB-oBbfRlGHZ-374yq-RSpqIheujUyrNUIYz2MZVNA_iGXrX2kNnB-zcSGeTA8NPC8p9EAVPc7o0qgn39ihsuy689vWzc9pMaBcjTQvNS-PED5tpVfQX72apJquFRUSF2-FTXQymHx7H6_309CFcdkPWQzxVYmupprpBeZGmsb_lY-IKaIrvCM966Mt-NFqSPWnTn8c_kMBKSvTmsiULSME_SrVUzMiYahlJh7i-8=",
+          "title": "nielsen.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHyWlUNpJ1UsaExcWPQu3BDB2fOoz8jlXysY01pU_iNajwFA7TOrQKyoO0VSo0hK-51oIw-UHYxjgTcJhsh6p-2GW-l_ZLqtH-I8krLX7TvMvZspa84zRgppckBuDVqCEWIPH2Xse9x-4UkacaRddwF8oGMl7JOfn25LB6nQe2PtpAHtv8Q3cGwz7mRd31ChCZMgigNa1TYaeCt2uGFsrCnnSZVneub8JQgyXQi",
+          "title": "nielsen.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFLIYpycRPAMANsMMP7RdpNJod7Zv3sEpk39jQOuvg7yevBtIDs5ecKxDi5fpWku5EtmBlhDZMUbzM2c7MUEiLxCHJX1QbKKW6idYhWNlppdFZONJk37WZBi-veWr8UFz-ixsAJnv2mRLdCIwsfajJT4zUryeqRYdbyGvH4tKdgSNUAPmle1FPvdWVTmNFTjWKR5nJxqJjCYzSMVo6Pw1BkJp2bxX2yGLSL0pOPwep1zPgwL7W0eaY7oRm3oVdzuMaU_5In53Y=",
+          "title": "nielsen.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEls8bNagV32s5hvHM2gr0N51IVX5-y_Cc_VrvWLFOtPZZAIh4EyTbgmc0xES29OtubISIqJ3zAZogAbDGIWhCDzmMRMQc0fs_pZf-eGWQb-j5iGM2bFwAvIPhPxf39dOMQCaFRCniOhGNLRiN2PE4j_RSaV_LYa2rFHYqHIF01PmCTN8nVyuGBXKNDumXs1w==",
+          "title": "mediaplaynews.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF4EwQ2bSl1N1ERh1Rl9_5cps5D9hYVDC_KeySM9O1rOgSYQVIuHcG2nYJ9mJ7tFBylgbENki66eM01szCoUTuQ1fwCYPi5_NCUUnl3HrZLwM24MS5FXBa1EhTEwU7x3a8D2enAtYhqtOOLSADsiqFUBKnlKgoPbjS5DRHOrbAlmbmk",
+          "title": "ppc.land"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHyk2XH2nfTf3NBMLawVDmKBn19sKlz3gCpScRiZ5nmUy0jHGFYmjXYEHzOvZcX9LR1guezuclILb_g6Ur_Fyo9sAjF_jNz6n_87ftL1YHF_cJBlW1aDMVTJQ3THWg4n9A2x8Z4QXng8YHwf67XNL8fQ5WRNJykB60MR4M8euh8Vw4bWKFXGd0KziSSNmhEDslScnCnHxCMeGZLXVzqH-YhpOkVUvRUSw==",
+          "title": "forbes.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFz5WP2vQAoC18soHZuX8wx6QJTDeNo11qSe_pwNMzUhL2tTSRDCAjEBO-sf0wT4YdjaOCrCnEncb867TscceOO8MfD8981ATzkCTYWOrdMBJnS7S7SWmGyGGz4iTc8mAua56CC4BQZ8f_Z34rXEczssShLW0W-JClFx6rR8gSwL4Y1DHVTDB0ET-MSlalORLawbQ==",
+          "title": "frontofficesports.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGu70ii60v80zw9Kd89ZAhTx-AuRf5449ZYGPQ7Y3kJSW2d_Z8hh3vk-4yi2pMzFJwJ9E8yShkRa2-tguAFqQ6WYWraOtGTmT8e2tqKnh7clZ5rnclRF3EMloZNx6Mt7DJA7oGdCs0rp7liybNHERb-CTF6SLTbnESKEd_BjfVrteaGNxZkHkqI",
+          "title": "amazon.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGcpHQZOTh4EZ_kvAEUKP2ibOq_V2gajQ_OU0sWRiAcwS7uJqPhb1jmSW8-wWaiijNO39TdqKycZ0bNVukH3Shp0KcLZRtssso64M7OqYUQ9rU1bUAcab21NDXyEtEMywZ12Lum",
+          "title": "amazon.com"
+        }
+      ]
+    }
+  },
+  "costUsd": 0.064017,
+  "tokens": {
+    "inTok": 11813,
+    "outTok": 6173
+  },
+  "ms": 29107
+}

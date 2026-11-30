@@ -1,0 +1,690 @@
+{
+  "brief": {
+    "version": 3,
+    "headline": "Siemens is presenting its Industrial AI and manufacturing software strategy, offering a look at how a 175-year-old industrial giant is building a €10.9 billion SaaS and agentic AI business [30].",
+    "event": {
+      "title": "Siemens: Industrial AI in Manufacturing",
+      "when": "Thursday, December 3, 2026, 6:00 PM",
+      "where": "Not specified",
+      "format": "Company presentation",
+      "topic": "Industrial AI"
+    },
+    "angle": "Connect your five years of enterprise consulting in Lima and your payments app side project to Siemens' push to commercialize cloud SaaS and marketplace workflows via Xcelerator [30][35], and ask for a coffee chat to learn how non-industrial MBAs land Product Manager or Strategy roles.",
+    "angleBullets": [],
+    "keyIdeas": [
+      "Siemens' digital business grew 16% to €10.9 billion in FY2026, and management just raised its mid-term group growth target to 7%–11% [30].",
+      "The company is pivoting from hardware to software and AI data centers—spinning off 34.1% of Healthineers [4][16] while sitting on a €7.0+ billion AI data center backlog [12].",
+      "Roughly 74% of enterprise manufacturing AI pilots fail to scale [38], so Siemens is betting on autonomous agents (Intelligence Center X) and Microsoft/NVIDIA partnerships to close the execution gap [34][35]."
+    ],
+    "bigPicture": {
+      "company": [
+        "Siemens is shedding legacy hardware and healthcare stakes to focus on high-margin industrial software and AI data center electrification [4][12][16].",
+        "Management is deploying billions into software M&A—acquiring Altair, Dotmatics, and Breker—to build an end-to-end digital twin stack [4][11].",
+        "Traditional automation is restructuring, with 5,600 jobs being cut by late FY2027 as the company retrains staff for software and electrical engineering [51]."
+      ],
+      "industry": [
+        "Enterprise AI spending is surging to $2.7 trillion in 2026, shifting from standalone generative AI pilots toward embedded agentic automation (Gartner) [71].",
+        "Industrial buyers face a strict trust hurdle, demanding human-in-the-loop controls and edge deployments before letting AI run physical plants (Gartner) [72][73].",
+        "Factory automation M&A is consolidating rapidly around plant-floor operational data and maintenance platforms to feed physical AI models [81][82]."
+      ],
+      "competition": [
+        "Schneider Electric is acquiring PTC for $23.7 billion to mirror Siemens' end-to-end design-to-factory software loop [105][106].",
+        "Rockwell Automation is partnering with NVIDIA on Blackwell-powered edge PCs and launching multi-agent orchestration to challenge Siemens' shop-floor copilot [97][102].",
+        "Emerson Electric and ABB are attacking Siemens' data layer by connecting OT telemetry directly to Databricks and embedding edge AI into raw motors [93][96]."
+      ],
+      "challenges": [
+        "Integrating mega-acquisitions like Altair and Dotmatics already dragged Digital Industries software profit by €0.1 billion in FY2025 [46].",
+        "CEO Roland Busch warned in November 2026 that lower-cost open AI models from China could threaten the pricing power of proprietary Western industrial suites [53].",
+        "Opening plant-floor PLCs to cloud LLMs raises cybersecurity risks, following U.S. government advisories on AI-driven exploits targeting Siemens S7 controllers [52]."
+      ]
+    },
+    "people": [],
+    "peopleNote": "No individual speakers are named for this presentation, so the brief focuses on Siemens and its industrial AI business.",
+    "companies": [
+      {
+        "name": "Siemens AG",
+        "summary": "Siemens AG is a global industrial technology conglomerate focused on factory automation, industrial software, grid electrification, and rail mobility [1][2]. In FY2026, the company accelerated its transformation into a software-led 'ONE Tech Company' while spinning down its healthcare and energy stakes [4][7][28].",
+        "businessLines": [
+          {
+            "name": "Smart Infrastructure",
+            "what": "Grid electrification, data center power systems, and intelligent building controls [2][3].",
+            "keyFact": "€7.24 billion revenue in Q4 FY2026 [2][3]."
+          },
+          {
+            "name": "Digital Industries",
+            "what": "Factory automation systems and industrial software including PLM (product lifecycle management) and EDA (electronic design automation) [2][4].",
+            "keyFact": "€5.59 billion revenue in Q4 FY2026 [2][4]."
+          },
+          {
+            "name": "Siemens Healthineers",
+            "what": "Majority-owned (75%) medical imaging and diagnostics subsidiary, soon to be deconsolidated [2][4][5].",
+            "keyFact": "€6.80 billion revenue in Q4 FY2026 [2][5]."
+          },
+          {
+            "name": "Mobility",
+            "what": "Rolling stock, rail infrastructure, and signaling systems [2].",
+            "keyFact": "€3.50 billion revenue in Q4 FY2026 [2]."
+          },
+          {
+            "name": "Siemens Financial Services",
+            "what": "Commercial finance, equity leasing, and debt funding for business customers [1][6].",
+            "keyFact": "€150 million profit before tax in Q4 FY2026 [6]."
+          }
+        ],
+        "focus": {
+          "area": "Siemens' Industrial AI Software and Manufacturing Solutions",
+          "summary": "Siemens' digital business reached €10.9 billion in FY2026 (up 16%), with Digital Industries software ARR (Annual Recurring Revenue) growing 12% to €6.1 billion [30]. Backed by a €1 billion+ three-year AI investment plan, the unit is moving from assistive copilots to autonomous factory agents [31][35].",
+          "pieces": [
+            {
+              "name": "Core Products",
+              "what": "Siemens Industrial Copilot (generative AI for engineering/shopfloors), Senseye Predictive Maintenance, Teamcenter, Simcenter, and Intelligence Center X (ICX) agentic architecture [34][35][36][37].",
+              "keyFact": "9 specialized factory copilots previewed in 2026 [35]."
+            },
+            {
+              "name": "Packaging & Channels",
+              "what": "Delivered via the Siemens Xcelerator Marketplace as cloud SaaS or hybrid edge add-ons [30][35].",
+              "keyFact": "Serves over 120,000 industrial engineers via Azure OpenAI integration [33]."
+            },
+            {
+              "name": "Pricing & Monetization",
+              "what": "Sales-led enterprise contracts billed via SaaS subscriptions, hybrid capacity licenses, or ARR agreements [30][35][39].",
+              "keyFact": "Paid Industrial AI licenses more than tripled between July and October 2026 [54][56]."
+            },
+            {
+              "name": "Key Customers & Partners",
+              "what": "Manufacturers like Schaeffler, thyssenkrupp, Evonik, and P&G, co-developed with Microsoft (Azure OpenAI) and NVIDIA (Omniverse) [33][34][36][40].",
+              "keyFact": "thyssenkrupp generates PLC code in 30 seconds using Industrial Copilot [36]."
+            },
+            {
+              "name": "M&A & Next-Gen Tech",
+              "what": "Integrating Altair ($10.6B) and Dotmatics to power physics-validated AI agents and 'Pop-Up Factories' [41][42][46].",
+              "keyFact": "Eigen Engineering Agent cuts plant engineering time by 20% to 60% [54][55]."
+            }
+          ],
+          "logic": "Siemens monetizes industrial AI by locking manufacturers into recurring Xcelerator SaaS subscriptions rather than one-off hardware sales [30][35]. The trade-off is convincing risk-averse plant operators to trust autonomous agents with physical machinery while defending proprietary pricing against cheaper open AI models [53][72]."
+        },
+        "modelInsight": "Siemens uses its massive installed base of factory hardware and grid equipment to sell high-margin, recurring SaaS and AI workflows. It is actively divesting lower-margin hardware (Innomotics) and healthcare (Healthineers) to fund software M&A, though integration costs and open-source AI competition test its margin expansion [4][13][46][53].",
+        "watchOut": "Do not confuse Siemens AG with Siemens Energy AG (spun off in 2020; Siemens AG cut its stake to 4.9% by Sept 2026) or Siemens Healthineers AG (separately listed under ticker SHL, with a 34.1% stake spin-off announced in Nov 2026) [4][7][8]."
+      }
+    ],
+    "financials": {
+      "company": "Siemens AG",
+      "period": "Q4 FY2026 (Jul–Sep 2026), published Nov 12, 2026",
+      "takeaway": "Siemens beat revenue and profit expectations and raised its mid-term growth outlook, sending shares up 1.7% to €281.70 on November 12, 2026 [6][25][26].",
+      "metrics": [
+        {
+          "metric": "Group Revenue",
+          "value": "€23.68 billion",
+          "change": "+11% YoY (+10% comparable)"
+        },
+        {
+          "metric": "Industrial Business Profit",
+          "value": "€3.90 billion",
+          "change": "+22% YoY"
+        },
+        {
+          "metric": "Industrial Business Margin",
+          "value": "16.8%",
+          "change": "+1.5 pts YoY (vs. 15.3%)"
+        },
+        {
+          "metric": "Net Income",
+          "value": "€2.43 billion",
+          "change": "+32% YoY"
+        },
+        {
+          "metric": "Basic EPS (pre-PPA)",
+          "value": "€3.01",
+          "change": "+31% YoY (vs. €2.30)"
+        },
+        {
+          "metric": "Group Free Cash Flow",
+          "value": "€5.60 billion",
+          "change": "Record quarter (€12.10B FY2026)"
+        },
+        {
+          "metric": "Quarterly Order Intake",
+          "value": "€34.77 billion",
+          "change": "+58% YoY (1.47 book-to-bill)"
+        }
+      ],
+      "highlights": [
+        "AI data center order backlog topped €7.0 billion as of November 2026 [12].",
+        "FY2027 guidance (excluding Healthineers) projects 9%–11% comparable revenue growth and €10.20–€10.80 EPS pre-PPA [4][27].",
+        "Management proposed raising the annual dividend to €5.50 per share [6][28]."
+      ]
+    },
+    "companyNews": {
+      "lead": "Over the past three months, Siemens reorganized its automation divisions, launched autonomous factory AI agents, and raised its multi-year growth targets [54][60][63].",
+      "items": [
+        {
+          "date": "Nov 24, 2026",
+          "headline": "Siemens launches Eigen Engineering Agent and autonomous 'Pop-Up Factory' demos at SPS 2026 [54][55].",
+          "whyItMatters": "Shows Siemens moving from basic chat copilots to autonomous agents; ask how product managers measure ROI when paid AI licenses triple in four months [54][56]."
+        },
+        {
+          "date": "Nov 18, 2026",
+          "headline": "Siemens and Microsoft expand partnership to bring Simcenter X physics simulation to Azure [57][58].",
+          "whyItMatters": "Highlights Siemens' shift to cloud-native SaaS delivery—a great opening to ask how they price and package cloud compute for industrial customers."
+        },
+        {
+          "date": "Nov 17, 2026",
+          "headline": "Siemens signs agreement to acquire semiconductor verification firm Breker Verification Systems [11][59].",
+          "whyItMatters": "Demonstrates ongoing M&A in electronic design automation (EDA), an area where Siemens actively hires MBAs for Strategy & Operations roles [22]."
+        },
+        {
+          "date": "Nov 12, 2026",
+          "headline": "Siemens reports record FY2026 orders (€108.2B) and announces 34.1% Healthineers spin-off [4][16][60].",
+          "whyItMatters": "Signals a decisive pivot toward a pure-play industrial tech company; ask how this restructuring changes capital allocation for Digital Industries."
+        },
+        {
+          "date": "Oct 1, 2026",
+          "headline": "Siemens consolidates four automation units into one unified Automation division under Rainer Brehm [63][64].",
+          "whyItMatters": "Directly impacts how teams operate; combined with 5,600 planned traditional automation job cuts, ask tactfully how the new unified unit hires software and strategy talent [51]."
+        }
+      ]
+    },
+    "industryNews": {
+      "lead": "Industrial AI is shifting from experimental pilots to embedded agentic workflows, sparking massive M&A and hardware-edge competition [71][81][97].",
+      "items": [
+        {
+          "date": "Nov 24, 2026",
+          "headline": "ABB launches Intelleqt™, a low-voltage motor with factory-integrated edge AI sensing [93].",
+          "whyItMatters": "Rivals are embedding intelligence directly into raw hardware to bypass Siemens' proprietary IoT stack [93][94]."
+        },
+        {
+          "date": "Nov 17, 2026",
+          "headline": "Rockwell Automation debuts NVIDIA Blackwell-powered edge PCs for shop-floor AI [97].",
+          "whyItMatters": "Tests whether customers prefer Rockwell's local edge hardware or Siemens' cloud-connected Industrial Copilot [97]."
+        },
+        {
+          "date": "Oct 5, 2026",
+          "headline": "Schneider Electric agrees to acquire PTC Inc. for $23.7 billion [105][106].",
+          "whyItMatters": "Creates a direct rival to Siemens' Teamcenter/NX digital twin stack; ask how Siemens defends its end-to-end software lead [107]."
+        },
+        {
+          "date": "Sep 22, 2026",
+          "headline": "Gartner forecasts industrial AI agent adoption will jump from 3% to 65% by 2030 [72].",
+          "whyItMatters": "Validates Siemens' agentic AI bet, though Gartner notes buyers still demand human-in-the-loop safety controls [72]."
+        },
+        {
+          "date": "Jul 31, 2026",
+          "headline": "GMAC reports 35% of MBA recruiters prioritize AI fluency and data translation over coding [88].",
+          "whyItMatters": "Directly supports your consulting-plus-product background when pitching yourself for Siemens' strategy and PM roles."
+        }
+      ]
+    },
+    "questionThemes": [
+      {
+        "theme": "Product Strategy & Monetization (Xcelerator & Agentic AI)",
+        "context": "Siemens' digital business hit €10.9 billion in FY2026, and paid Industrial AI licenses tripled between July and October 2026 [30][54]. However, 74% of manufacturing AI pilots still fail to scale [38], and Schneider Electric just spent $23.7 billion on PTC to rival Siemens' software stack [105][106].",
+        "questions": [
+          "With 74% of manufacturing AI pilots stalling before production, what is the biggest product bottleneck you see—data readiness on the plant floor, or pricing and packaging via Xcelerator?",
+          "As you move from assistive copilots to autonomous agents like Intelligence Center X, how do you balance recurring SaaS pricing with customers' demand for human-in-the-loop safety?"
+        ]
+      },
+      {
+        "theme": "MBA Roles & Non-Industrial Backgrounds",
+        "context": "Siemens recruits MBAs for its XPS Leadership Program and Strategy & Operations roles in Digital Industries, often seeking 7+ years of experience [18][21][22]. You have five years of enterprise consulting in Lima, Peru (where Siemens has operated for 30 years on projects like Quellaveco) and built a payments app [65][67].",
+        "questions": [
+          "Coming from enterprise consulting in Lima and building a fintech payments app, what skills translate best into Product Management or Strategy roles within Digital Industries?",
+          "Following the consolidation of your four automation units in October, what does the team look for when hiring MBAs into software and strategy tracks today?"
+        ]
+      },
+      {
+        "theme": "Competitive Edge & Open-Source Risk",
+        "context": "In November 2026, CEO Roland Busch warned that lower-cost open AI models from China could pressure Western enterprise AI margins [53], while Rockwell and ABB are pushing intelligence directly into shop-floor hardware [93][97].",
+        "questions": [
+          "How does Siemens protect its software pricing power if open-source AI models achieve industrial parity—is the moat your proprietary OT telemetry, or your Microsoft and NVIDIA partnerships?"
+        ]
+      }
+    ],
+    "verify": [
+      "Confirm the exact campus room or virtual link for the 6:00 PM presentation.",
+      "Check who is presenting (e.g., Digital Industries leadership, campus recruiters, or alumni) to tailor your coffee chat ask.",
+      "Confirm whether Siemens' XPS Leadership Program or Digital Industries Strategy roles sponsor or recruit from your specific MBA class."
+    ],
+    "web": {
+      "sources": [
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHNLW5ToiC7gbiIRMICI8mmpPukExsdnDrn2pEqvHhRzCDd90sYVo8ElCjt43zuGXLv3TOme3v-qkBq5KthJSOcvBiog9uJMOKCRXC3tqRjrMAahyp1L_L_GfszCpp71nylokKZseNRgqKe9Gzpts7YCeXJs7pbLWn783ZL1TvBTu7giTmtvB4Gb4VWEvXJvP6Dq2HFmRm1r_30QhiCX6a_c9wI6mPHlPMuyFOOveCFG0hVhxM=",
+          "title": "siemens.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG1PvaWTC0qRCLtjuWhQKccKac2PLc8eP1LZqyOipYGBkCAGt6-3rYHmiFWFmrtbWbQAAQS9jQvcP-nyPikhE2oQdLcP37XDiu23TktxZ-sNT6I74S6MRoI9lMDQ8ic2LmPK8jjkmg9PtlCBt-UXUebZFycR5m3",
+          "title": "detailed-charts.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEr8eRoKqgN9XgYP-G-E2qkokM5xyyAU3hkmoCT_OWKluXW2S_1uygCpxiLZrh0FTBlhmNFI6fIRzECIHx-W8pkKH8cKN55Lh0yNGvNpQH2hQVC2yliKBpF_XkzhXLF4vgkWtaV-4QhCSUF7UsuAiVwYqnhaVjMR96v",
+          "title": "biggo.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH-sfN5GywoVoWdvCq-cVNvUFe2SG73K9Edj5bufc6JBbOQ9ZVMlnWxEpaIg26gm8_t01NW-UWGvMuUk8DcMEkCcjOhmoboc4ZUqBR6sXRE31BvDt4Xu52FxznAIWR6WyVhFrSi2hPXUK8ERjnMvxHjGV-RcEEm1pxnDw2p8f_wmnNjl_-w2Mv8GHxwfK6qObqCVAnYsCR3O_sgEDkoNO9Z3rLI_7Ej8Y4Wv7aIGH6lpf8W4KNDFABld9CKMP9a9LhJ",
+          "title": "mlq.ai"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEWUQoPVHClLg4EOxAqZdIuMaSbGy42bxD2PLwtUqe8QlohjZ74fxx2aaNNnq9GTxxQPpm5_qhST6a91x2uXBW0Xxg8Ub1Bh2jU2pp3Eh7otwhbBeRX6Ye4MlmIE3HcYOWnoZrFXnhFW1lzl5-3YMwoR_iQmamCCQwB97taDnU9VzivbS6KYOuQYXSJWj2jSfRQQU1RkAbBLd2oi1Ha3uEIaPyNyOjaNsiigt-iyJ66",
+          "title": "siemens.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQElFWuQM2dDTES7rje8NR1v4O8V5j1xmA9vlb16S5A_SvvaF30OJ0ktHdXe37TCe3JtnFN2amrgc1rgsNNQcnOoUihx2IHaK22zP4dtt5YvOUrFWRm4DKBm0u_tkg0P9gy_rVrMqsg4Yf7vQmvVQyXudutcKiDDdgSV",
+          "title": "substack.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEJSK0WOOEBGrOxfsweXzd2XWyxzrmdxoZFUMCu9pwJVJ04_kq8maly2m3AGPE0MCltpX1KrqqOxKNrdtqTuyFzVzI9P4Z00pt_w_EY-qrPfG9MiOstUuVo6Q05BuUdBSrcf-0FWjlgzgt5enoE0uuiaOZlGXrr3ASW9gDi49NfImZKBwcsx0IK7xswQIft-6gxOHAkxdKhHkjimuuRfBogk6n9AvVCbtK2hox6FAbU",
+          "title": "siemens.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHLVxDKAbpnPv_AFGKkefZfz_kqVsZd20361KEo7nTbfTq36NPNC_plluVkMCYfPgZCtSvebKG4IYILxCr5YVO7faghFN6z5V6K3YaPv9It5-wayoLf0rDHfWFeIDOHwaYelcW8VN2MfWhDY0ikMWTxcqF66n1mbsPvPql_fq-OyhjIqhgeXuBc1nZgoPRyDL5v5Z2T28iMwAv5Pt9R9UvsvWg=",
+          "title": "coinpaper.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEncT2HuuGOQVxdwWPee7WspOErOq5WYq2IO8A1nRGLC8NcbaoX0pTEcxqlnXLKXbNnFttil7J5WcCTY0Tp__oS30L2ZJednh5zCoRDjxmCBYaoeUmOcCScgrzZNfr3kR6qdqh5NQT9dkWy0AYs_LIMrARVBB7_H9q2_eeIsEEYdVIZr8Ez13XzhxtYr_7zC1kuFSjESYxrgpc_BdWgasQ4dG5jRc-MEK9SfCBAwFOc43SRvrn_2wHa",
+          "title": "ctfassets.net"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHhgoIH0Z5TY1T7NWy1Z2k7q6aUGjMWf6t_i0OOv9A6fmrSUyJ8CU9RQKwcnop51HAQ4ZN7e84atFPRx_VQSR6kGeBZ4JB9eF28IfxWAKmWXzStmAcuMR9JsW5EvUmroBk9JSeFCDWGyKiRFAYWhs5r9L5TmpcC_DvR1gRTJxqQll6K6w==",
+          "title": "xtb.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEOeTLViyDxwb2zM8WFGrtQbMOrLs9WXcMPJLhq3-of2LrCeogoYB97bdtG0N4IFFlHSPotAzaFSXhXgrgVnMJAl2R4mEpNkhVZO_hw3I7u_URkuX6q5I5zjgyCznv4CBq70YakzP8KA8h--_x2YRX9v0vsETOIXSMCMQ==",
+          "title": "simplywall.st"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHduNH55p-xo8cLfIDYCfA2mvBbCYy-hRj7ZHdTvJFqo3n2AMX1l0cmEPpTY-_ilxC9EB_blMCCo-CwWWNP9PM4_U2E8akhm9tKQIdugNxlRzhDzICeW01aXzaRo6diYOzIK3hfSe2iehDUiZXjuUouDWuGT8CsshhcBg==",
+          "title": "data-central.co.uk"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFxE0O0Ok3DtrqRnHtXL_W44PjQ7DvnSEqyTTtOL_TWjHWlKSrah8wNWWdrrQxX3gGFmEPe8kXV536wQYkUOfZBqkCg7SBepgaP4zfExwf6rOAERWiBgiLY4zUS1TldQwk9u0ttmDbiuvWnNgOELE6G8ASLcp0Mx6rW4vl8UncvuQE6uFs94dUNTjQ9YMdpcn1V-SKu8wF1smHuTcXcMHTcnLgI-qadQlY5Fe5vUhnjZkM=",
+          "title": "siemens.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHPUxSnOvYHjHxA87b0tJ-9KCL-ASOGEMS_ZHUIvZv476MnXArEtb4knJLXgGfcaKxtLMa18Fui6aETVQPKBUyCe2HE0otP-Wj-KejV7uUzjmjrKr76J44wrZTpOOps6yaC7JPRcmOFnxkgsPW1_Ot0XegA6n8f1H4-gCemDIWBasp-EpZUGtnDSCPWruA70rjeus5nDdQ3tO_9VmzW",
+          "title": "siemens.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHMi49dyY5ht_zL9Evune_Ataa3PzsWceSJuIGxMgsZPK1k2PqwIhwa0nLXpb3mBon7ZkD25EAqAAOHTeydzqJvhkMCOiOpOm8YFbO_VAQ3SHqHRmFCgGhlygaW8AyVGqkiPWl4BcGBWBuP7AU7ZZ40ToOcc_xHGyr2bglvaHl70zAxULp0ZHXAyto=",
+          "title": "fourweekmba.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF8AXY-G6otCQtSdR9W50sV9toZdnJ9lUM80vKSr1NZTbLdBAbbrT05U_WbxNOmi9Mgq4_LRgQ-cTTu0JuMWUABXC_Vvr7H4yL2TgG5n-vjpy6_60mxuAUTL0xutcsZjR2TzSpL4ymOGkmLulWkAMxbZUXMlaoH_DRV1V875vITqBh--kqKOD6y_dFTuGdgdpW00zl6TCZfXIGkojuJg5YPm3ah3c3IvMp5AawhKbx3CA==",
+          "title": "siemens.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEtAMfrga2CwP04GlXhiKQMsWI5awq-UEiqZGTmEPQiB0jhTUbgNq-Rlrcpk4qetxGfBtXedzZbDnBtcIWrVvNbsfq0EdI1h9G9bwhrRv4iAf-aDPDvjbVom75hKOzWDPjPkK7ig6s0h-8Bjrq_crbSE9L6pkcw1mCp9twcAq75gbgjoheucRpU6PtEbcR8-le3UG5fCWE9KHsGjmP2EkDB",
+          "title": "thenewsbooth.co.ke"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFF5DvmUC6dBlxXSfTJnfyhKZ5hA7fcnDbMx1D0Wgw-X4r5JTjPNFJufQaFekyI-KgVZD6_gXExbYR2Br79XKHmDTAutvfNa0iFlfefrTymmzNdE1h4Qkz-Te3JOTZgNK0iCPvz_gEG4XzNgxRW1cPsDXc=",
+          "title": "siemens.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEX7tPZMIu-y6HTLiXzonmUe6Kp5xmxlJjW_Gby4T2DlnbBI-VKWPWOBaqw5O7ihQqiIoFvPUNwM6tIQiMATgJ7SO4PzcaZdWAbGWcW45-plglCdVhHku9fE4eE6ROvJu_9cvaW-9pwPpF01TNWkY6T1Fh8kEXemGw6ntoO8dU38VzAJlE3UC4bmXl8",
+          "title": "siemens.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEUnM_YTpV1j7QmZIE2Tx6Ow3rAR5nXQFU6NEVWtxkTgTpFTTLjiJ0U5HAFGnCZzM8PJYprLOGF-dUjyElRQPeXOdlF8Bvhm2vRMFDTYn8w4Bgh6pSxQGJh4MLd6_dTk5u1qLxI52b0FsJyH7ag2SJVqFg=",
+          "title": "siemens.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGXG6tZ1cAwGdXy1sayYEM01JMzgxvScntIEJhY1IMn8LzfkIkEehxivRHIurhvKljdlE_R_a7N-PbFvdw0e7Q85dKmPhsJMKQC0rupatsZqtPHeidhXSOB4z5pWuY9Xmxnuf-Bn_sjfXQ448oMzRoXSYI=",
+          "title": "siemens.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEPZOV_mC0MRpSToZNszK81ZFIvy1HQRzyKPv9s3YWINEkMKI3YuhB09uTd2EwvTPmj-zoh5qUw7fjYOSs6TTbfhPNUjHAjYdItFziPv5BLd7GauErGp2H3K4uNaywArsS3v1c4jN2VgPGaUJiIl4AocJk=",
+          "title": "siemens.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEwnWsiQPSHFMzNKQT7Rgq110IDIKAkUBOso6HARGBOZUYT2AywwlOrhAgoUPYLv_wxaCZh6avj-UMSI7N0A-dwf2orv_nDwaOSg1t2WwQA18_mdZAaIagyiDoZHyFe1wxz-1dZ4hmkiQ2LwTQ_P4xviNI=",
+          "title": "siemens.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHK5iRPmQjbdlLrUcNB6D42JJNG_mTxcWshKNoaipf492aUDf4Q-8Oeznn_gLakbyFx6s_7qSFhAXzSAIZlELZnkhMR5oWqkGqlieS_kOHI3j2vZL9UXstkwe97eHbuMR6iGX5ITwB9KFD8HeXvD1bbb2Sri18KHCYKEddT4iTXLfYuu1QaxjWEil4FSFtg4CgX7yRiSFYVr3nVq6bLan0__OtAVEi2zvBk-xq7nIGvnm8=",
+          "title": "siemens.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEiT5SQBcdwXXqB8tzBGD008txjVCA_u-3-FmerE15vho5JYh_6tiGK64iIlYHpua-n9ERUOcJVQU7QpJBifow_QUZipXhJTkMj7lvtmMa3NQIOdVsjt4vePQMeWllLx-u3ER7VdDWNXQ3LG8seKOwXsH4ZPdmhpAEhgd1y77nBEW_Uy7D2Stc04NxpdTWe1Nz8gqlIVw28",
+          "title": "siemens.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFqlRtbRdMpEPkUE5OcQKf5AjTsJaFVW3UI6kQxfpAA6Y7SLI81439lrQ3hVsda1K1cxLwoU3QtW1izXB2PWLOkcbszWtbed3iYJDmNacbYskjOOsU3L4amSv9kvjQtx88-W1qyW0IUDp-rI_5u1e6FNot9W2MAU7l9zLfX-OGLnXMdCimzygABzeDB-zSP5drbXqyFwgmfYYPb_Wa8wl11GyAnxcc=",
+          "title": "seekingalpha.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFpJQfCUsO7I8zxsqRAk4VX5wnYEdgULwouRs0DB0BmEfn6_3dV6Ym6sBaX1ybTl0DCy0ViCYniacyKoDz34cQzk_SMtWCDn2CyBz9_1V6blG0TICMaZk3tdRUzHahlmXlRLPLsBu152IXIAJO-IyClXSl8NiJnQRepgTMh1cAEoLSTTSVoQNtC6p_xWsX0jRr5Z1dq_E-mskjppuR3j_bwCEi405qVXld7mAQwSa0=",
+          "title": "siemens.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGnUvCkcOsfB4mmlU8lK1K4ixq7m3dA0aKQvIIr99B5S9pbpCqwgVsVSaMtjLj3Zr1GXbyNI1dbaVwOhnT_NOYNdnznU28TgEoVW199M9Hs_-2q9L9Xu7o8OgXuXMFacXmXJfKzt8lIZujD_UMtncPcQhN5fYkRlQn5qPaobKFYuhY140UzNDfF8nLcl8pPGeJatpfHwT2OsBV3OWI4Whu86B_lbotxLqiyvic0",
+          "title": "siemens.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGBLCyzYb1TF7Bblpu25lpKSU3OuYlANcpvP_wdCyYU1bU3AD5gkNntsa55b3QkRQQPzuaKqMki_aAD1GBwp4rvp1eYHUhEvg8Mi28Uv3s2NeCGDU7tVzU7YUy4Mcu1eWhnDUr2lZM9un95jhaYy0n3o_X60D4zaZbc459TV3Tp6Nob5q4YKqb0v5XNXV_W",
+          "title": "ictbusiness.biz"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGhg-8MWcboQToR21JWj1NbJJF1K9thoetwR1Tnt24Lq3590Af9SQlezPL2LQM8TGosZr-ujdVy3cRAxei2u2ZU0-T3nO6R1Sw7Z7zldumqpj_T1LbfOFgtPjQ5VQzr-CXFou7ByJlu32lhcZGhQ3F_Tp4DC9h1vOFyMcOnvUrk0gah3B_BsL9iRRJV_cVe0yDcPXltrgt_6v3W0jpg3sE1aqg3JEG_EQK4ujTy",
+          "title": "siemens.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG6TcTm3zrw7CfNskTnH9zy-N85fvej1nyqfrPM8h4hLbc3aF-yhfI_UCMqRljMsYpNNUQaKnxCXtLouNKqoTg8p2msgxyZR9jeoPLpLZLGXylRp4ceAwB3poUSGPWrxqXOGEQaRoZO8L8pInS6c9uDmihQzFwrrq0DkhRMYlAfU7balg==",
+          "title": "tedmag.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEjgYuW97vc8YaTjL8qhMQGc-a42l4W6-x3bsOL558RqtjCmDHrO68wIWVcITcMM7tRfdXRwKvjpLcQu4XeQC0knmAotIKNLsPeK34LSMQjLFKEG17uhpLGF1XISIXyLeC1ALU=",
+          "title": "leadwithai.co"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEiBM2J_BnbCZYB-NIgJ0Mjxy7bNpZ3oTw1Hgd7pGGVK6lGw2yIhVtJ6TUY9DOFZ0e1IenWSVXZcSxIX-PUxx7wLBmW1nlUsvNOPw5qkzMEtf200gLOgtEibIAxB-QsVWaU0E6ymVkvzDMisrNGvr8hdHGPUp894NU7fpun",
+          "title": "evolvancemarketresearch.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE339Ez_P8_hogdu8TyxsNIeqNyNfyTzifUNoxz__1skL-5bzHPpvWPZ7AcVw1FdRfsOmjBkF_lk6ou6TJmedoRP9LPWiBSVUyQEGl8vHFVZxYVKQN7ILnsX35BVEehgHC0CS0ucGBlaokTwKUnY5Sh_Ra00aOwU4zCaS3zIJtDVJLzGSNXKZmpV_Jx1GY=",
+          "title": "microsoft.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGdZTpLaytYAwYhmG94P_7cVED_Ga3VWpBhipmVPLW6uoMa5Zr3fWVjGEm7AQC9o6OvrGkdhoJD7Inwvj3aNXusZTtVlHZB5rdC7M51mlQpRKfjtEMhupyTatUmMXdLBy6NDgDy_Ob0Dvf9O5EsuUN5rvhyjtY=",
+          "title": "newsprint.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQETTe6NM_bWnkGXQnQU7bbV6g0qw0ZxafY6J-LBWK2GGVvO2Ty9K39ORCDRfuWDvYoHWt9QaAScFLTTIQgm4p5U-g4iHZGCz7wqAcRD-TutsEkbWlMaey4oaPQjtd2gM1XYd3ouSJmvKXV9v3JuPwTbHQw6-acf3W080Zgzio7ms-gHQE5v-pv3KwBoLiQm1f087b8=",
+          "title": "siemens.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF-P9G3XEP2uB_NIKQKPYRc1MtWnOkt1w1tVfgpniljxM1spA3_DXSIsBPd5glO2XVfA2N4ak7e5byxB4H_J_7-KGVWJ2_VXkPrhRn4PMnZlJh7NlCyz14-IUOYUwSiXknndwNb3NOHNhlqzm1tHnplNzkrvpnfNHFcBcI=",
+          "title": "siemens.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE0udlZw3k_pqHK_h9KFS2fjK0l2tNMrqjqm8cdESu3_hkiclbzn8CVpjhmr916d1RsqnwOHDtKgO_6qugsOMGjiEFspFdWKEsD3drq7MfjzhvNEnsybAetCOSRJujIMYI67cWDI8t1cNSbTrThCPAwRZbmF6ma7UU=",
+          "title": "biggo.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHGkJNbds1cOkJDIei5hGWpp8noSHyXSvF5tA4wdNR10krQ1GFVxLtsa1YbStB8VM7LPXFrn30He1qLGvCHOEeoBke_tI1-ZMFLzGX022SRCZLo0fo1kv5x0lrFIWqBu1JmjHDJ-U_gvItL0SdNTHZS0Y-ASdqnlCljrxJquO45t15Tsus-DvZRpPm_j6-_rLc5ULfBQpRp1tOQWMP_9auT0ueO_Anhz206K-xOQVOR49iLtg==",
+          "title": "ctfassets.net"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHK5_vX-57R266MlgHbz1B6x1QOjFvsD7USJ2uNu4tGe9rcFD4WBXossM1wBcb5m2n3SHFcYeJoFhEZgE7OHjfQbCAZmPrVh9frW19Nc-u_vA0eMzDzxBxOTPGS3iksszP6OQsJs4lx7d4k5gqItmKVBVwF46uZ0Lnf2dTTRC2BUK7qNX2u46X_UPv5HLpN5mcJnXFP1yPxSn-Xyzp18vguGYC5pO1PKs4qXUi6",
+          "title": "siemens.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHdj9gWwBQbO8T2jIf_Lmhv3ihLvZUDu-rupENm6d5kWhIGKhqWTZPfmQheEAZ1wRYqK9FWQ-7SNJHPUfFqJbZYAZQ76-cPeMZpx61jf0ELlrkOmFzUHViNciW5E8b8virOCjcg_RRWEL_zPvxjSllGRgpMn2K6yYWh9aaWjvLAziU=",
+          "title": "iiot-world.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEAP9on2L9BsIDIuL9rcu9F-hg1qNvhauyLJRV8DCoSgUr9mgLwRlpBfvb5C0VVuvg-AeaaHbUaMQUiGccemlpDeNvkh7ypLgs3oQVU8-xFvkn-xxzXv9Id4b4NDyD0Ih7KvApzUA-KY_wza0t3747ShckcIVpLh7v0QeFZmvZS3twNKZ2C27poOw==",
+          "title": "sec.gov"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHj-6d30QyXg5-9WvQ_YIEpCC-JFWhBgQKi3BltOJCIynRFvzCXGZiTbGBbNrvObDLDXmYN9WHFcJanJGhebyM8N9IO1BRwvhmDUFBnNwQ6NthYgO45lfpadDxSSwRHyeUJS4-Qt2S3E5L5mPhwgRdqt1Xh",
+          "title": "top-company-guide.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFNyN7XjrBiET1QCBB1tQK9hqqX8Mfpa0_8BCTccUMNfQ8Yru2IlUqS71b2urRG4hZFfPJECuPujKpYjj9Cao4TkFrTQWuj8WAetyn5uamFCoYkq0KABVuW0wmEq9AA6PssWh3gBHzDRVKSpsi1znYgG0987jlqprZON7UKERXWJxZ88OPcYc-vvwddBJIypmOj2J2n2YSUg6rPNVKcqTeAPE9vbBlnNnMo8nn_3HyMRZNL",
+          "title": "siemens.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHea-r4OH7KehXyEcc2kKPGwUqHHkcxjNjJdJLZR7SVdv_Qy36GLT2ItYIpXs_LmQr6RKS_z-jr9u8C2uzbpzPbfTQF9qmMkrWc6daWSsYDZ-SXcL4mJ2Mb2w4MZwOHRbH2F5LhzZE7YFPgNLkG_JzGIZZ3WXiDIvxqTTSCtBUZVmGRwLDN7HB5o8mQ",
+          "title": "althima.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGX1-P1wSXzR55kHiFeh84ph7fSSgtG85ILN8dCkTT_ugwI-Re0BLMXVTcFk_sxaF893iEeBUzvOpeHtBo4izhDw2OeU9NEu4BIuR_oSH-rOCqPTJGFs7HfGGpSbHqMDpbyQ3gaYDHL5IL8t2mqN9bFPiS72YbzKvHY7V2WxMLm8LTtBWIil2obWdP_XyEMnFobj4bhnSEbYq8wJc433-tAsNdXTtu7jTBW64tM5RS42SQnmL6Vffw=",
+          "title": "ctfassets.net"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFhQl1ihBuY3vcako7mzz8TFciwIhnxIJeucf0OeZc9j_CAOp2-j6hRf0sSVIsk0td1K8iJssvGJSpBhrT02iw8TpTwVDYNFXSpOcipefLuHp8O-cD6GVQgAq2B_YnA-RqIJtsLk7JSBP5oOEcF8vHoCUrn5_NLvw==",
+          "title": "vivatech.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEAhJ7bm2h23O4I_53eB_ZBS2g2u9EQcVb-7IvNGJGQEja4C1Gl7NbfcnAnZalnlSYRaPHXbJbSXZG7zY4vs5WQkibe8JyUSe59xLpWGnYwh6qg6cCXSJRQOIBowAYQhFi6mw0FJUjaLdKw6Y-ihsxLGBOMMAK__1zO88HfvVzYFcmDsNC38SRbcftSP9946v4VTOQ71HcD5kreBb6oPHyiR8CryFdjuYB8OgGG",
+          "title": "siemens.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFai9IMT3MJm5X95AZPMc6_NneIVfNRFrwj_X4rPTkOvisX0z0I_1X6vUi26ZbTOHiBmHCSMwuIeC2uFdmCcERTG4rxEdJvPeDf4iE0CBzPcdPbg8y7Ag45-47aZLNT0Gwqy-o60_LfUNuxnLF-",
+          "title": "siemensgovt.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEfqFfegYKCYNoCsNVLYu9c7D5o8At6SWOnvQccgYFkz3ZlCaKc59QxfOjLdGcHjjhCn_6AgVbZyQplaM4-vgF-WaC1U5XemxbJ0blcN3KsYAHszC5qIBrB_QJzxvmzF6zsBSRV_Dne-V6Xx-yaA9I3I-7T8g==",
+          "title": "siemens.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEUs5qulyPqP-MhkRTewMVEWnZEE6UfPZabq6C2yMdDZMoKz8HV1b_LMrNOMuE8qcqvxS4g1Nl7xAXMKRVshLxoZALA-41ZcW0WqvcEpIz0hNkILqucJ5dXxRQsKyL_Owk912NcReAhZCOyLzhshARvQo4vnZPhP9aOzezIitTWBhmcVm-5_6hM4aoGtaINUY8=",
+          "title": "aiweekly.co"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEqk4oraFD1E4_otRdXfxJzqTy3BG1XxDDO_Wrx_KnYZ1gSp1WPOGx3noeRpKISGCdewk5i9bnQaev20hatnQe3sWKmoiy9pL40JccXTm0l1HgvT6Gtf7PEHwuQB_PQ4vFgXphVmvfD49EfyDeZxhqVNOla9YqE2_Gk7k8_1z51u4YUXJW2k2oRSPy9S-cZG-1-nSdMfdq2CCntOyI_75OAvyw=",
+          "title": "cloudsecurityalliance.org"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFY75ugT0b0TdKBUdG8tUxKOtZJTUJntstuCe4R5F-LqA4txdsUtQ6yLaqyRmN7ddy1OeuYhhgo4IsWoii6x1lVqvYh3Z-6onQStewOHAyuWb_NAOBogjw4NSxuyzzVBpaRdImQA11iyEcaHGH95A-ufuNUqsxD82aGDREoB8QHqmG9njCA77jp6xtVeb_3vh-rYKXybgtVgLWky93k7APZ9V6qLn61Kh4bKeIKQEh8cA==",
+          "title": "freemalaysiatoday.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGXMVWO7L6pFlumYCMQGKiuLclGZKiM2wzYA73Yn-UuhoNplNr8BO_PQfhb99WpazlDm1o2MFpnlW-wcfq1p0Cwy3imhyjEipoqM0l4F2QbbbmfpmtsYgs4iCud8eggTles-vQZzOv23wspbwtViiqRSAJfhqkeG1MmNPBxzKvcKfW4kDz0RVGBUOY6iRkWQPF4yBz0iCapdHwcidALqdcg-lt-XIcx-34uD0Lfb7d-NJxihVq5joI7",
+          "title": "siemens.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGBn7om9D6v3PkYQz_OXORXmp9HViacRF_lE-TFpZFXNjYkI9ckHchXA6TfEwDdeSK9hA3UryyHvUz8u87jmSWYHYktZ_wJ2JmOW7TTLr1E5EOD4oZH6Qpx5AeB5zfo11VJNag4_Eh8eLoq7_GmjraW4Vx08PqYlEHZzTfwCR4sO70VWBacJeEbqEV2c-q7FQQEemg8eDiDgz-9xmo=",
+          "title": "siemens.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEo_RyUMGckgdWtK8eelBEdi6uS7CT-FI7uKTAXNFyguo-9VtrrfAtp-LzheIdLJXLI3rgC3Q_kVtmnNGX7xTioXdHyM6O4pL_36X0uPRRnLP17GKUuu0rM",
+          "title": "siemens.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEcRWvcWV7ZBsu_Qkez5wjLJy6wLFq-ViZ1KaSUUBSvgFXwXVfuPG6a3wRTP6n2nPDd9LhQbl_IKKSerwOBodokGNEcN3v_0Fed9o-fnMxv8RU6EMkmp9N_c_J9pM7JJQz-qOZIK4ZyIDSetiAueIPdbMYPW31PBbE=",
+          "title": "siemens.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEav6l2xOw6RkwszfM9LCkPDG463rzB-n_45FFMkftJZTOkOmkKQpMnZ7wSu89phbdIW5MsFL3RKE30pzZFQYz_gJzMVG5CjHRXrKG4lrj_jKvFGpQ6xALE9kQLQBabyaXibU7wy1kUqTI=",
+          "title": "siemens.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGwi4HAGfd6182Bm0Q8QH8bwdrx2OWGZDQPeFrCs92z2uyGfL8Whka_exfdUyx0ufI4bpoAhDtEO3fjdcXGR7P7ParVFrVaDK0aphlHEL5u28UYcOibQsYjJYyx9nA1vNC5Omcs_JRsSloYXjK-CXsxdsfAb7W8L7zXx2R1s0NICsFwlg==",
+          "title": "siemens.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHsTBnRo3pkdgtp54fv_JQbGF97xesCg6iR6AxSq7qaVNi5t3twrHMEIotcEuLkZCxZklhNzjD2u5xvFMaWjkyigxBFfZwCgLmuJb25uEmBydtt-R6dhLVYUWSowgqShT5IOTiwZKcMVA7OdIL50XenHejvQ0QswFjWVU0E8k4zfhEoQ86gstFmHLcMRQpMcBdK4QjBshORFXwzNl_YWNfHrisoGgGYYQJMLas=",
+          "title": "siemens.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG1PMyEjBQUDBEj4eS5ixfBhPGZ4Ee1_1BZu-nIPldJTN3N6kfrnLprX7x16v3Hb50VFxK8fXLPgfvsmLUMeEfaD2x4_43wnkAsYgfJvjetvr8SjzV5Fn5CWZUcIb86rfSqFv6lVa1MNr7qAQkv3nqrpOSrsF5PF3fyCc-09kDRSXWyvt9mUbBFo6UJXQk56P_lIXcjfjOb",
+          "title": "siemens.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFM0GssqQTYmob53g_h5W9RXKT_YBQFz58r0z68PDZheC2QYE-d09C_jRso2h5eiz0MOK0QI-AqUfGGhMOESVP0c8bU8Z1HynhOzgVFpHJapNJQY5f56PPfHcysEP8MWDN8Bj4WhyzWy2YK02XwzpU1O_5oDbjmd8uHn47mZ_dXcRRCfsqXfR1BmLm2tUsD0yMhwt3dt4ZvUY46Rx1DCfMGyuGvSZ8PgqaRGH1ZEbK1lLrmOciqaymGwUfN3ZFzPO0=",
+          "title": "mlq.ai"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHY8NN2sruyf5NYoZGdDlsVcop40IFBJtNcjOz6iLMhO5AGkHxsLwsAWgXAQ2NYWnVruj2ElAXAaclIKoKdZEeM5kjNH7yoZlxvsFs8_F7u-BxhgjN_e1d8M6K1ORBwepAIH0vtLycm9XRGmGb_6pFt_DpbFJNiIdk=",
+          "title": "tedmag.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEzE0sZa-_sfteDxE9JBJdGxAeG1WXT3wSyhcu7aehpG8r8A611B_6Nd3rnCtg36VqS5bvlLEONLTfwb92gLuDU8MiB-A53PgERqUbUoKGxovTFOkBXuPWoRg-h76kfzBvKsUU_YHGEWsCLic8haEMqWEtGxOiPBRrcblKUt4WuTTC0b9_VThqSoe-sLigWG7smTIDiT986r2YM9liLPYKgRVE-qYCl5_2A",
+          "title": "wileyindustrynews.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGFofyhLNMb2yFp2FxPy-cxk_6dyZ3IXWwCiVLEoT9EbM4vmJdSUqkTSVVvN4HZa0eTjjocHygLXM3qEzK5X0f3gFW4-xBhIzQPOcI8NlCEsdi7-Xb_9IOICzuS756e3apn_FSFCtQknAYbWdU=",
+          "title": "siemens.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEORlwOCK8JoBxyPSPzwZTaWdfPXQ6x73LxRwDMV8ncQIbdGEPc_2wbf8hzTwsmpZNdnIbbg_j0r0OR7RlvqXA7zm0asBqZqq31EODQBWta_MbF27KQO18NZy0-tFcVzK01no_1DI6QhxkDlETVKg==",
+          "title": "bnamericas.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEABnFWaHGoIaERZiWOM0Yj_tmPyOzr5_PZCLUj1P6Xisw5fNWjvYUcwKD7APLIjuBrAT-xueOwU_2JQq_K1zwFtgN28iD5KO9Ocz9IA8lfoqemg-bzZYO5bhxYZDL6EiE=",
+          "title": "youtube.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGxlWDcOEeRLmxuaVL9tsuOjvEMxDYvzyMfSRFhbCo5N7oZsvoocAWBtd7avUVps6RKvfjvvk6xyryBmORraDmctHXUSOnGDDATwyQKKW-pbgqVvdWx9abCN-zKltz0ghuC2OXfiSP4tnzLUcmcZeL1mN9goHmCl0z7r2wOgo0LGw==",
+          "title": "proactivo.com.pe"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHt7oJYEvvtn-EHRJ7CDUt7Rs9S3O8xBM57IuTWR9DeWWn47_z9S-XtQwW4Bdgxc9JudyPrknk5209zlSiitDHg6FQzQms6E1Y9yfdi92t3YlL9bfLkwWWBz7emjC0zE5ssytA4K0GtDe3fEXzIib02-JDWUg50nKwDsiz_XaUWlQux1JD2EK7y",
+          "title": "siemens.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEIgv4eC4CoFZI-PBwTX7g4SbbCmL89K4VTyMjUCnMhGxSQ84lqc7TvK7g5fxpQJgrNWelyw9xAP7HtnjQTwFimTYVmHkTSX0lNOyNbQBBElKzTsxav8KM0bHlOVhwzAXpgcOqhpxg9LZ9_zrAVWHzJj4p6WzbAjot9Qos12iWTVN1fuIqK",
+          "title": "innomotics.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFQkxN7Q89aFnH5XkYxrC94ZA1Qh3qJO5KGebV4W7xc_t8azXkCS9K6cf02wa6dZnqZOH1euJW5XBjnDYPyI4xv_1FUjHaY8v89W0IUBR9zV8aCBmfIl9una-1zf90iE4fvomnudjgk3TMSBx-BH7B0jNdteTeGu2Rcn7MD35NpAbrhjjn1pORMiSRZG-Unu1wcKU9m-lIUm1q7EHohWqbGdyk3us-H0piLmrqNTy36KKctGZhVEBsx68uGo8nCgw==",
+          "title": "gartner.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHfaHaWsmATl_LYBVf4jIZYOS6nTEOxKACY1jNry2Pki-J8iMpChJ3XOY4krah43wghKSpKpgtFAtVBTzvJEzhxweuPCjSLd3tpYd8nnRNhYE-8MNfuZAUJccUpjcaU0P6XZaBhu8a5sy_n2tbCH3JCjfP6UMdL3v0B9rLXAvBaggonMIDycIQ4No0Ssuxw5IcaCEPvBfroFk3IHR5ZAE9mAW-g1AMwYuNYCbWUfpq6CMJgbm-OBYQ5geeBPZGyMw==",
+          "title": "virtualizationreview.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHWQZPSHYP7CGW-kuepMSdjxvMinlvEnk_vZK2c-eNft3DrFpXJ4vrW0R7MRt7UnS-H_spjUjUCKVr_NIet9NIB75u9MA5j12xh-NCQwspX6Rqe3-lFznIy527pqiPXyI9cgw==",
+          "title": "gartner.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGgEvc0R879gvV55aUAUmfTxWo_L-Op7ZHZgGDhCB1UfYImJ5mDuPk0vsLYnnTyaGvSTdfr1q7iVVVOfO5sPZoOyFfsEW0RYrm82__h1jQFELD7aJegSMPeSDEmXzsa1o_tXT_IGbxSh5t6sikiSX_T0-8ZN0ljNlFsrk_eHyEZs_rodAxww5u2FHGxmUY8",
+          "title": "idc.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH-RbI5-ubeKSM43TU7KMz9lsdnT5iTBRm-OrZoD5scm6o39_HNL7r6DF9ylD5DH8QAmlI1fSdOOOPnBcho5y6Om4dOApV8yKPfawQh3v80gOn17qKIjMH29VWtTkDx_RhkL-X_WP4PNHpa",
+          "title": "idc.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEjLztpfRVUgtDEsRDIa5r15oryXKwzwGlQ4JU1FN533KA85-B7-9TAEiLMD0dqxD2fWSjylOAKBb4kXpaA1sxcVgR1PXz0usb9ozYrHFZ8j1j8SBqC1RwoUaFbZWnzW3-F",
+          "title": "youtube.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH-ZRP6PLevhvpEtlZGA3ANTBXqtb4QV4HiCYXPFfhle4bDSExj3RWJ17l0nyguyR-hPkneqMNLC5-18uICH_vxHMDz10Xt5ueK8yn-J6b_aqMJgLPtD1jfsJngZkfzh1Pg2UzHBU6fKIKXkrCc",
+          "title": "articsledge.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHTKjgAxaqRxA8GjE7mq7hY05RVPSIK7muAXdfGjTH0A2MZ6Mjb4hy6Vk4REYgjdZx_D_9cv37W_OOQ2aOxB24kMfZo_oTZ4w0likd8Llc7bgpKiRDbir9NjNwj6vvWumgDshoaPVYKhpvfEuTNM95Q",
+          "title": "electives.io"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEu-r0l9VIm3NoaqhUERPij2MFiL0OIPID2mMOIAYVNYHXnEOKs41uX2K5ActOkIOJzC-fl9Yw1Dn2G2EVCoQOhKXCYmauFXe2n7N6sHd_smw52_fiUu-IWRFoUwmlxNscW82V5B9hXSjz_UyX8YVlEPUZXPEMddFiW3qOhd7tX3dpb-umL",
+          "title": "mckinsey.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGGacOfndzniyUs3SzQIR1-rRnt21XGnWtVkNkoLB6U73dUft9fQTq7CmnJT7WgPJO2UXijpbupbCPqNKqFrNtyRYhBt0LEPoeuwlPSfPdX8ehrSU2-Y4Erqvsw2aKcpQkcJUBo2sYgZ-ZP-5K2z58xU7QJD6MVOhjsk94_2cIq3nIkZXpIpN0DjuUPF9yL4TO8GS8yuWe3sNf7alazY_3lxITo5BmCH7E74mgvvXURQ9fV3LWmhZClqu1p4zk=",
+          "title": "mckinsey.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF8vG00XHj9Ti4sye0s51fTr3GdzzZpptQxqL3r_eUi6X8LIED5ekVGH-IJ4g7mcJAdpOFGFMWrHLYPSkPj_vszP42zc8WKo10X9s2MDm_sTXTI_okyyUqjjMk4oh2WkcPa3RsH7PNm7RFgKhqPy8-IrSb56Z6MpCAn",
+          "title": "threadmoat.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFSW2fcHZVOl-HRIRW5sNm65oEF2vDgvdQYJFhQOxqg4wP6_JMdztbHg-HBfqiGEuDIX3mdAZBQW6AnV5UrU1F00NsHbcDu0eldT6OdO9OJFxaDUSMG8ng0dIS-gDyf0EMUFGpZsYYo-uY3a9kxrcel_O8iMOeRbsjmsA==",
+          "title": "mp-corporatefinance.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHzKtsj6BC5gM-msvm4nJXDZgdp0qdaQUgCQ1udMDyOfh3MBMd0O-uDdrW7GAGGQ3oW5XQjuwTOKdHTXC4VphZEZgshp_EQ2XM8r3-LBGB3X-31fsWOqp42dRD4M_jIQmptAFdvzdJlAsIy0FyOO67XV2uzBgn6uICauTjfPLiRUo9O7VQD6PDpoo8wjYvRhQTblcDG331erdd74huDx_DU9vKufip0wCPuIp-FRmw8RFCJebJd7Rc=",
+          "title": "kennedyslaw.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFDr8yQ8svQ7ZVg_e7jo-llbsWFaSN82tiHoNarFkE3abDsVGP4ar646aUqKF8_whyfITAoq8mHoKcyFKYS-yaCefwKS7ubvuL927M4QhPd-yOPkpe7yPStGwnLDMJGzZuAHMHG127X9GwXL4gwQQ1iBVO9Ilnhevy9V9heHvd2z1QiuOPtfQSydwn4tL42VfyQbLP7QxUG-478Gc--uk-zuM6ViwoRjrCe-hsgjcgBU5FqbETvdeM7UZ8c2YyZ4lhH",
+          "title": "upenn.edu"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHdMurHmWJuR2dw-fkaYm2KVllQQzkA2bGVkkUu1CK3Vhnj5LSJwgPY3IL1mr6EYrZsvaROv-1okGcZWcG9qiqeF3tr8FN5nmkDK345bLQkIeqtYXpn4vibTm8LSy2jd4NtKrG9ef_MNJSDjvVqsFs-xLfi4jQztA11ZGLBdBwOtSIWLxt_hZuuLraykGUUV8rfzX7d1WETJA==",
+          "title": "intertek.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG_Erga5XHjokwvBZwxnUnzqEZifembLdeKfs2kdurTD38Ti-Pd2VRlHPPlyVDIApwVxab3UQvvoatr7G5khn_BlzLkSTiylKnpQLcNxP01OxohaZLqAC86_6X1k_c7Veil24RRZyTkRE5WCijOMf260B2a320xUQGj797UBno=",
+          "title": "gamingtechlaw.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE0aciQjuDEkiYzCXgnsOcAyIupelnSVJXu34wm1AwMVhs1r9hFmfvezCFVks9WiaNAUqIdfTC2W9bjRXgP742JPFtZIimIrwMrknuyLMqc0ns-sdWHAcJsRMiWOcMRviVC6A==",
+          "title": "euaiact.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF40X7fpm32SVy4TZ4r3pJM6kxpSipZHYe0OBsrzc0BfwNmUIUhE96hOMUqX4SytGWYFAWk5ffYlwlanIDi5Va1svupzTul4iwQg5-SnUgQnuGM49yCeRKtLdG5x8nR5siesHKXf2lJxZtvrM12I5TaaeluuYCrZqSF-OgK8DJ6arRRkkMmAUtxvX5-SSO_FWav5UIueKAIfkwVtbtJqlZvcPn_VJCjeiLF-pM=",
+          "title": "csp.edu"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFsmoasH_YSVEC6SPKUDSGKsmxF_JzH2BO3MoJXUUtUAHR0ipAmPlxSEkP_yWAeRJPtOXInQIPV3_Fi7J0Y9WwGxWfA6ZUzdsNtme90FI9DIT8KPt_YIZmwR_HxdkUXmo0om9qymuUgHadoodDvG_av0ZqBow8TddQhXScxkNDg4-TlmO_n89zVphD6k95Wq2f_dIo4Bo2ic8yYVlH08tRGFsMJ2I6dwJqR",
+          "title": "gmac.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHMtcDhIOOc-f1SqRB1HbUZJbLLV-VshQpM4Z574SafV-J1-T26SblizGmV5g0P-rA6m_rqAGjConooJDcHbGJ8WldPEIIeR3NoHfBzvDu9OaI4L7AWcttNI_xY4D5qSKR73lSImT3VKIuI5xZ6gPo_8YLsBxu6tRtG5YUjxSxnsqNIzGAq36bngczRi8OfmZ71zbc=",
+          "title": "accessmba.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGQc3B7S-ovIJKVeEi9dD1M-UipZ6dcf_ncWKlzbIOBoRML2o8AxaDokGatptS6sL5XX3ihDMH8d0348B_k9kj20wqyDCWQjnq34XiEyclXUktGCUbLjo45wUYq3xjxQioRafedHAVQ4AnbTifyrOdwVI4p6HBVOvqJe93Ygo7b",
+          "title": "nvidia.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEd1AUydnhVrF1wRV1qI9tM-MdarfxKIiBM1GvE2v36WIYbSAzlXB7WZhhA-TDgmmchZuGFbMLpO4s-udtFIROI6T3xjB8uqUyTTFAgEB2rehe1p2NKKdPfbdGkm8HNoqZJ7phRiioe2K10jXlnw210XSAcE5_8xF4FAX1EBE4ewoeNztdzU-5a8VidExLXOM5OlmKTB7qjVj4FE-FQ4eC6UnIVc4WxdRS-KgeNSGhDQ8dFZPbhhjzMOwagvGHgUUIarDwPCePJ5sJWlQ_uAqNoLT1NqwHOOLyJptxmJsfW",
+          "title": "monster.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH8Aen9hPwFsPylJvvkLRdXJ5DsTvG2BpW6YUn4BJNiGMhDMgciY_TWpyf2zcZfpZ0T43BcgK4hEh30NngF98gTG19jExydjN35BIeArXJSj8xZkHHHRBG6bx_q42pOWKqryavR4_L0qlPswVkCYySw9YNOXrs_KGZgg5rf08Gem_IKbx98bmaNNtIMK44ll_-pTGjj-gx8IJeo85CgDxLAD3Wz2jBwaJF-Af2Wbyc7VknP",
+          "title": "abb.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEMOCJFKHHgxxJ17XpUAyzE3H2hjzPSsLgXQXdIEqI6_6fgkeexikevi7YGduXGTMY2BxCjZ0ULrgfQjz7rmMjnm5eIGk9W3R4rX2ftsnl08ZhPkGdq4lLb6yfp_1DbRu2UKfRVrONOwHzByF1_Hk8lRhXgo73lMCoY6cNqvAju2l30cSv-IdSkcI5OXpTjyc6BUzV9drfBx_RkrYLcrDIZPak0CjNh_CJJB0_mHNGitsnnuvw-8r9m2mEUg5p9Lys=",
+          "title": "constructionworld.in"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGzR1gQkBZZP6IKvUUoz6CGrg1Sdngry0CTunoASsGOwaGautaWGY382gTkEzpxd2MRmYq7GgeMkV1GK0M0u8dPTtG2D-CyEfI-hmoXfjl9LWJ-QK8u7pSITxmyxMHUc6ShX4bXmwWLSI_fXOi7Sb6NlSYB2xjAVTa1oeEo_dWztMIWk1HWKdlIUOuqlLMhKNz1",
+          "title": "machinery-market.co.uk"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHmgMe8c8mACZVKcix7nXcKvv-69rajAy0fbogYnWdqni4J0_dGmkQZZhS4WdxuQ0UOzoINhWImz7z5oveRFjQhZ_mvCD0hF2_sMRmINcZaLPqerQYZD2uH4KNPivJj0C_Dx9zGr9hessQudFQLrsv3KYJhFgVsafBqv-HsdFjTbyHZKaeco_ZOoudgfwobsZEZjhB9q11ynEBzCfLy6IXjuGAT",
+          "title": "emerson.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFXndxFN7NlEnFtFYPP7zrxT-Rh7XROlOCTKiZqD4kE5AF5onpnhlc5ae0kmSeG56VVWFEyhaWQdnovjipzk1onHQDhDneo8WvDvUGfGV67Vnh_OLEsm0UoEvpgvMHKAgcxysFhb7DIEziZxKkmpb4Z3SIekbFtSxJOgtsehQIAZHbTjLzOAc78JNCjmbMgVM-UJItL4fixHRiw_1t4DAMwBJooJjsPdMGYtAqZYGKoY6xXNWye8hmtuoYJ2jJqtTeMszih",
+          "title": "prnewswire.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGrWextgbvX9MqvnsbUjJR3BFI6wad9iD1FJWgpnl87XJCRlLW5ysexHHwTEgFSkwsipRgF09S_nQ-zHk0_LIT_ti7OHX7ShJ32OUfyH7HkHNODV50nkDzw-_ZDfC8hWUOG998kqV1BU1hyvS9cnCA7lrWRcscNX0Rf6yYCuGYmIvdkPeeM3A-9iLUMTz0L1-Pi6sleWrt1BN_evUKu8K20WHvxgCbRCo1ZdGVQmrXpPBzGhVkDM8--ktWwylPyLCRrjfYg8nwyzaslQXoIcG1LbA==",
+          "title": "businesswire.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFXfiViOIeRBjeFrN98TX53uHxaHPHa9Tu4huLP8bDqOXtHod4oTpp9orTAdexIjF_Ep2F6ZecIl6a3FJfMMHmBBLdAh3L7EIGFjglYsOZIvMZxhTWl99eUjDibKceOnbyGFgn3dPld-eod-KbfvH8EweD5kRRFi3J_1eI6IXZKaqZks-VFGVXtfc7vxjT8r5PArZVF",
+          "title": "tpg.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGPVYF04qISZ-4vL6BREEdJi8yhLTBPsOPB2Rpbbwk_f3fwPeWHUyUVznwzpjPstSkbG222wj_-tgfdHode0prLf0wd3vOTV2nckkluKsfJQpGAdHpqlDdEQWr18z4-LRAS0cpmVdBMGqnNfqxZdK39OpxVzyJ7zOG_F6_uZedbkMGShjt-mJxagR18kBydbRTy6uiM",
+          "title": "ifs.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHuZGxej3qcIuOtBN70kz8hClc8hd1_EuA2rMm6ASVoWjpy4Cl6qYJMMzEoTeb6_tu0g3ReFYACY8wJDO7j9jDhEY5CsjYU6z1BXMhyfJqa5lblYjY8dOlPJ9j5hWGLsc_ueDrqN76SIjmbUXOyWPzyQgBytVdDQ2Pz78fViqUfJP5LJwpSptJ8c4ncQBN8qxM0Rqs0shUPSb3sKp1u94m2Bb0sG8QXCbrTWBlOa28=",
+          "title": "maxwellplc.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEnUjlDYgqneTXTdFWQX3xO641ji85y78MoA8uXjKCE9z2ImJM6JcJk-BD2ouCaXmvuumo2pyl8e0hacFgR_DnNriOBKvhfWXL6g5vrHsv-63XQfxPK-aBpmseJafpwhUZst9Hs0PnMNTp1GghkRVeOx5dN2wvoq11BMdQ8z9V0r3lR2Otq3zKDR0f4aO3OWoJ94eejIb_N9B7q1R3i0zDFh4pQs8htX3QPn8Ze6KPF5jfS3s80q7ywBYcNAWWMwKESFs3MrIz0tWiIoVK69GE7aVMQC74cSp199I4Dxh-zw_kSu-3krOSBOPGuwHC_5OA5Ky4=",
+          "title": "rockwellautomation.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF5n_2cJ4Trx_Fp4-0CWWPtYdAPhdb_jivIwekTzYdLybXplJRQ950N1FCSS9Y34I6h10d73YOPj6iQNwDsfraOVcIxnwV8IbdaVFopfx3nfydt1_OItHbfcvhQtJJ2jA6EKda9S_LqOMBWttLsleD2yBVvE9ZdBtc8",
+          "title": "biggo.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHOfJUpxzaBSKo0rBLSJdZOwauVxuARe2F8zhfH00riZMYI-1y8Q3vwIJQnMHyS-0PeC9Lbdvb9FkdFqxXYIKFkj8YQrzM_zjUU4QRnqdS-_dZ2wz7NjoZ89wMqK-x7JbWPxIrHGZr4cvMAqz0hhrBpfOAxsNgNLExoBq9Nhz3J27h2xxdxrfXktJ5oCym1tTxlCoBobSMrrFWvW26jOpSnbVeE5N-txBTOKtjZAoRR-SVjOjyswKE8yleqrUg34XxcISE0uHTE8J1l1mCC9kdSk67k2Nclri9L9t48PEJj7gyEgEPtJDu042di",
+          "title": "aveva.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFG7Ubx3lZky4F6ZHXHozPOSGufcxLp_Co3LEhGibNGCrRMGo2YCQBfjC_PKRRH42CMIr-S5JvKkRz8lyTe5XIMDnQJ_ZsWtoMDKv-ayRLQr6xziQmwGAs-AcVslBqmFb6AGFm9KDKiz_XCsFGV6LvRj0B223b_vXk=",
+          "title": "ptc.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHq74rX1tA_8eFm_vYUv5gd7VAVOTMG44iwuvOAYNRYmvlqCdnI8kbRBFPfkLq0mH1MxOQacpRYh3v53ZBBBqN4BTw_fzyyN0-lz2EyABj2NF6Ipq0Ed_3nuG6AJCTcNN5h",
+          "title": "youtube.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGPJY__gsdvJpNs6fWZf3vFN88fHWr3u8jw4pHxIoAc5hUlawoQV0RV2vHASjwmqOhoRU3dAvQsvS0NiYXwKYv7Cv19NXh4TDEkRHm2J2BjyEObSYkIQpSc7Y0UXsGltjySlkBP1rPD0IdCCkBzasNhbmuYz7EF56OUKuwyo6Wh3KEyk3HuaJknRffTDe9Ngbhepyi-V5zR",
+          "title": "naw.org"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG4PRsaWi6j914Dqm91mMRa--y1pYYB6DQxb_KSf9cL7VrZR0vm3ol1julc3vyiF6BCNXHICSw3NUvJ6-jfe9ODOQ-dhC98aDs0s3vVe5rvN9SORT5z-0qVhS-nX7x5cWzN",
+          "title": "youtube.com"
+        }
+      ]
+    }
+  },
+  "costUsd": 0.0589365,
+  "tokens": {
+    "inTok": 11271,
+    "outTok": 5604
+  },
+  "ms": 28016
+}

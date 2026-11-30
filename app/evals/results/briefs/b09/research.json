@@ -1,0 +1,546 @@
+{
+  "notes": "Focus area of this event: Plaid's financial technology data network and open banking services. Industry: financial technology (fintech). Main competitors: Yodlee, Finicity, Stripe Financial Connections, MX, Akoya.\n\n### COMPANY: Plaid\n## Business\n- Core Functionality & Revenue Model: Plaid Inc. operates a financial data network and API platform that connects consumer bank accounts to fintech applications, financial institutions, and enterprise software; it monetizes primarily via usage-based API call fees, recurring subscription fees, and transaction-based payment processing. [1][2]\n- Financial Account Connectivity (Core Link & Auth): Plaid's baseline connectivity platform connects to over 12,000 financial institutions across North America and Europe, powering account linking and data retrieval for over 8,000 corporate customers. [3][4]\n- Fraud & Verification Suite: The company offers identity verification, KYC/AML compliance, and risk intelligence through products like Plaid Protect, Plaid Signal, and Plaid Beacon, which alongside credit and payment solutions expanded to comprise over 20% of Plaid's ARR by 2024. [5]\n- Payments Infrastructure: Plaid offers account-to-account (A2A) and ACH payment initiation through Plaid Transfer and Signal, driving pay-by-bank experiences that bypass card network fees. [2][5]\n- Credit & Lending Intelligence: Through Plaid Check and LendScore, Plaid translates cash-flow analytics and asset verification into underwriting tools for lenders. [2][5]\n- Name Confusion to Avoid: Plaid Inc. (private US fintech founded by Zach Perret and William Hockey in 2013) must not be confused with PLAID, Inc. (Tokyo Stock Exchange: 4165.T, a publicly traded Japanese customer data platform founded by Kenta Kurahashi). [2][6][7]\n---\n## Bets\n- AI-Powered \"Intelligent Finance\" Infrastructure: In February 2026, Plaid announced a foundational model initiative tailored for financial data, noting that AI companies accounted for 20% of its newly onboarded customers. [8]\n- Newsletter Media Acquisition: In March 2026, Plaid acquired *This Week in Fintech* (TWIF), a financial technology newsletter and community platform with roughly 200,000 subscribers, to build out owned industry media and marketing distribution. [9]\n- Major Banking & Open Banking Integrations: In March 2026, Plaid established an expanded open banking data-sharing agreement with Truist Financial to replace screen-scraping with direct API connectivity. [10]\n- Risk & Fraud Joint Ventures: In late 2026, Plaid partnered with Riskified to combine machine-learning risk intelligence with Plaid's network to mitigate fraud and non-sufficient funds (NSF) risk in ACH payment flows. [10]\n- Workforce Reductions & Cost Retrenchment: On December 7, 2022, Plaid laid off 260 employees (approximately 20% of its workforce) as CEO Zach Perret announced that cost growth had outstripped revenue growth following pandemic-era hiring. [11][12]\n---\n## Hiring\n- Strategic Partnerships Roles (e.g., Strategic Partnerships – Credit | Product & Data / Capital Markets): Job postings specify that these hires own external commercial data agreements, negotiate ecosystem partnerships with capital providers and alternative data vendors, and require 8–10+ years in business development/partnerships in financial services. [13][14]\n- Product Marketing Leadership (e.g., Fraud Product Marketing Lead; PMM – Payments / Credit): Postings outline that these roles own go-to-market (GTM) launches, messaging, competitive positioning, and field enablement across fraud and lending suites, seeking cross-functional operators experienced in B2B enterprise SaaS and fintech. [15][16][17]\n- Product Management Roles (e.g., PM – Agent Trust, PM – Growth, PM – Connectivity Platform): Postings show ownership over user onboarding funnels, automated bank migration pipelines, and emerging machine-agent identity verification frameworks, looking for 4–5+ years of PM experience with strong data fluency and cross-functional leadership. [18][19][20]\n- Candidate Profiles: While Plaid's active job descriptions emphasize relevant domain experience in banking, capital markets, and high-growth B2B SaaS over specific degree mandates, MBA backgrounds are traditionally recruited into Strategy, Business Operations, Product Marketing, and Partnerships. [21][22][23][24]\n---\n## Latest results\n- Private Company Status: Plaid remains a privately held company and does not publicly release quarterly GAAP filings; therefore, consensus EPS and public stock reactions do not exist. [2][25]\n- Most Recent Reference Valuation Event: On February 26, 2026, Plaid announced an employee share tender offer transaction valuing the company at $8.0 billion. [8][26]\n- Valuation Trajectory: The $8.0 billion valuation in February 2026 marked a 31% rebound from its $6.1 billion valuation set during a $575 million primary round in April 2025, though still below its peak private valuation of $13.4 billion from April 2021. [8][27]\n- Full-Year 2025 Revenue & ARR (Independent & Third-Party Estimates): Sacra estimated in April 2026 that Plaid reached $546 million in annual recurring revenue (ARR) exiting FY2025, representing 40% year-over-year growth compared to $390 million in FY2024 (a separate estimate by GetLatka cited $575 million in annual revenue as of November 2025, up 44% YoY). [5][25]\n- Reported Historical Revenue: Forbes reported that Plaid generated $308 million in revenue for FY2023 (12% YoY growth). [28]\n- Profitability Metrics: According to Sacra research published in April 2026, Plaid flipped from an estimated ~$50 million operating loss in 2024 to positive full-year adjusted EBITDA in 2025, supported by ~80% gross margins. [5]\n- Total Primary Capital Raised: Disclosed cumulative equity funding raised across six funding rounds stands at approximately $1.31 billion. [25][27]\n- Operational Headcount & Customer Scale: Self-reported and workforce registry figures place Plaid's headcount between 900 and 1,200 employees, servicing over 8,000 corporate customers across 12,000 financial institutions. [25][27][29]\n\n### COMPANY: Ramp\n## Business\n- Core Offering: Ramp Business Corporation is a financial operations and spend management platform that provides corporate charge cards, expense management, accounts payable/bill payments, procurement, travel booking, and automated accounting workflows. [30]\n- Monetization & Card Interchange: Ramp generates revenue primarily from interchange fees when customers spend on its corporate cards, as well as software subscription fees and payment processing; the platform facilitates over $275 billion in annualized purchase volume as of October 2026. [30][31]\n- Software & AI Add-ons: Ramp also monetizes software subscriptions for enterprise tools and new infrastructure lines, including automated Accounts Receivable (AR) and AI Token Spend Management. [32][33]\n- Name Confusion: Do not confuse Ramp (Ramp Business Corporation, a private corporate spend management company) with LiveRamp Holdings, Inc. (NYSE: RAMP, a publicly traded enterprise data enablement platform) or Ramp Network (a crypto on-/off-ramp provider). [30][34]\n---\n## Bets\n- AI Infrastructure & Inference Routing: On October 15, 2026, Ramp highlighted investments into AI spending infrastructure, including \"Router.com\" (which routes LLM requests dynamically by cost and performance to reduce inference costs by up to 40%) and \"AI Token Spend Management\" (monitoring API token consumption across enterprise engineering teams). [32][35]\n- Autonomous Agent Workflows (\"Glass\" & Accounting): In October 2026, Ramp rolled out \"Glass,\" a shared workspace to capture organizational AI prompts, workflows, and skills, as well as \"Ramp Stack,\" an AI platform designed for accounting firms to automate month-end close procedures. [31][32]\n- Recent Acquisitions: On October 21–23, 2026, Ramp acquired Vesto to expand its multi-bank treasury management capabilities; earlier in 2026, it acquired UK/European corporate payments startup Billhop and guest travel platform Juno to power its European expansion. [36][37][38]\n- Partnerships: On March 31, 2026, Ramp expanded its issuing and agentic commerce agreement with Visa to support autonomous AI-agent corporate payments; on September 4, 2026, Ramp executed a Strategic Collaboration Agreement (SCA) with Amazon Web Services (AWS) to sell directly through the AWS Marketplace. [38][39][40]\n- Cutbacks / Disinvestments: No material workforce reductions or business line divestments were reported in 2026; the company has focused resources on consolidating software tools and automating back-office finance workflows. [31][33]\n---\n## Hiring\n- Target Profiles: Ramp explicitly hires for \"high agency, high urgency,\" favoring builder mentalities and \"slope over intercept\" over formal pedigree alone. [41]\n- Product Operations / General Builder Roles: Open postings seek MBA-type operators to own cross-functional problem areas end-to-end, partnering with Product, Engineering, and Data Science to discover workflow friction, build automation, and launch product features. [41]\n- GTM Operations & Strategy Associates: Postings (updated November 2026) actively look for candidates with 2–4 years of experience from top-tier management consulting, investment banking, or high-growth tech strategy roles to manage sales enablement, pricing, and pipeline metrics. [42]\n- Product Management (Growth / AI Operations): Postings recruit leaders to identify growth levers, develop AI workflows, and scale product monetization, requiring structured quantitative thinking and customer empathy. [41][43]\n---\n## Latest results\n*(Ramp is a venture-backed private company; performance metrics reflect its most recent financing and business update published on October 15, 2026)*\n- Valuation: $60 billion pre-money valuation, marking a 36% step-up from its $44 billion valuation set in June 2026. [31][33]\n- Funding Raised: $1.85 billion in primary financing announced on October 15, 2026, co-led by Dragoneer Investment Group, Thrive Capital, Founders Fund, Sands Capital, and Avenir Growth (bringing total equity financing to ~$5 billion). [31][33]\n- Revenue / Run-Rate: Crossed $2.0 billion in annualized revenue (ARR), up from $1.5 billion reported in June 2026 and $1.0 billion reported in late 2025. [31][35][44]\n- Growth Rate: Ramp stated its revenue growth rate in October 2026 was 25% faster than the same period a year before. [31][35]\n- Enterprise Momentum: The number of enterprise customers generating more than $100,000 in revenue grew 113% year-over-year. [33][35]\n- Profitability / Cash Flow: Ramp reported being positive cash-flow positive. [32][35]\n- Transaction Volume & Customers: Reached 85,000 corporate customers (up from 70,000 in June 2026), facilitating over $275 billion in annualized purchase volume (a 175% increase year-over-year). [31]\n- Team Size: Approximately 1,200 employees (per secondary directory data from late 2025/2026). [45]\n\n### COMPANY: Chime\n## Business\n- Payments / Interchange Revenue: Chime operates a consumer financial platform that partners with chartered banks (such as The Bancorp Bank and Stride Bank) to offer no-fee checking and credit-builder accounts, earning a share of the debit and credit card interchange fees paid by merchants; in Q3 2026, payments revenue reached $444 million. [46][47]\n- Platform Products (Earned Wage Access & Credit): Chime monetizes short-term liquidity features, led by \"MyPay\" (its earned-wage-access product launched at scale in 2024–2025), Outbound Instant Transfer fees (launched in January 2025 at a 1.75% fee), and Instant Loans; platform revenue generated $274 million in Q3 2026, accounting for roughly 40% of total company revenue. [46][48]\n## Bets\n- Bank Acquisition: In September 2026, Chime agreed to acquire its long-term deposit partner, Stride Bank, N.A., for $590 million in cash, transitioning from renting bank charters to owning a national bank charter directly and targeting over $100 million in annual cost savings. [49]\n- Proprietary Core Technology (\"ChimeCore\"): Chime invested in deploying ChimeCore, its proprietary payment processor and ledger launched in 2024, to internally process platform transactions, reduce vendor dependencies, and improve transaction gross margins (which stood at 90% in Q3 2026). [46][50]\n- ATM Infrastructure Partnership: In August 2024, Chime expanded its partnership with NCR Atleos to co-brand ATMs across 4,000 Walgreens locations, complementing its access to more than 50,000 fee-free Allpoint ATMs nationwide. [51]\n- Workforce Cuts and AI Restructuring: On July 31, 2026, Chime initiated a restructuring to flatten management and adopt artificial intelligence workflows, laying off approximately 10% of its workforce (around 150 employees out of approximately 1,500 total staff). [47][52][53]\n## Latest results\n- Public Listing & Valuation: Chime completed its initial public offering on the Nasdaq under ticker symbol \"CHYM\" on June 12, 2025, pricing 32 million shares at $27.00 per share to raise $864 million at an initial fully diluted valuation of approximately $11.6 billion (down from its $25 billion private valuation in August 2021). [54][55]\n- Q3 2026 Revenue & Growth: For the third quarter ended September 30, 2026, Chime reported net revenue of $718 million, up 32% year-over-year from Q3 2025. [46]\n- Q3 2026 Profitability: Chime reported GAAP net income of $44 million (a 6% net margin) for Q3 2026, marking its third consecutive quarter of GAAP profitability. [46]\n- Traction & Member Base: As of September 30, 2026, Chime reached 10.9 million active members (a 20% year-over-year increase), with average revenue per active member rising 10% to $270 and quarterly card purchase volume reaching $38.5 billion (up 19% year-over-year). [46]\n\n### FOCUS AREA: Plaid's financial technology data network and open banking services\n## Area: Plaid’s Financial Technology Data Network and Open Banking Services\n## Size and Growth\n- Annual Recurring Revenue (ARR) and Revenue: Sacra estimated Plaid reached $546 million in ARR by year-end 2025, representing a 40% year-over-year increase from $390 million in 2024 (derived recognized full-year 2025 revenue was approximately $464 million to $465 million). [56][57][58]\n- Growth Acceleration and Targets: Chief Financial Officer Seun Sodipo reported in early 2026 that Plaid's 40% ARR growth in 2025 accelerated from 27% in 2024, enabling Plaid to achieve its first full-year adjusted EBITDA profit in 2025 and giving the company flexibility around the timing of an initial public offering. [59]\n- Valuation History: Following a peak Series D private valuation of $13.4 billion in April 2021, Plaid raised $575 million in an undisclosed/primary funding round in April 2025 at a $6.0 billion to $6.1 billion valuation, and was later valued at $8.0 billion during an employee secondary share sale in February 2026. [58][60][61]\n- Consumer and Account Penetration: Plaid self-reports in its 2025 Shareholder Letter and platform metrics that more than 1 in 2 people with a US bank account have used Plaid to connect their accounts, powering over 1 million daily connections. [62][63]\n- Customer and Institution Scale: Plaid connects to more than 10,000 to 12,000 financial institutions across the United States, Canada, the UK, and Europe, serving more than 8,000 customer applications including Venmo, Robinhood, SoFi, Chime, and OpenAI. [60][61][63][64]\n## How It Works and How It Makes Money\n- Core Mechanism: Plaid acts as a secure software middleware layer; via its front-end widget (`Plaid Link`), end users authenticate and link bank accounts, granting consent for third-party apps to access account information, verify balances, and initiate payments via APIs. [60][64]\n- Product Portfolio: Products span account linking and verification (`Link`, `Auth`, `Balance`, `Identity`), payment rails and risk scoring (`Transfer`, `Signal`, `Guaranteed Payments`), fraud prevention and compliance (`Identity Verification`, `Monitor`, `Beacon`), and credit underwriting data (`Assets`, `Income`, `LendScore` via consumer reporting agency Plaid Check). [60][62][66]\n- Commercial Pricing Models: Plaid charges business customers across five production billing models (consumers use Plaid free):\n- *One-time fees*: Billed per connected Item (e.g., `Auth` and `Identity`). [67]\n- *Monthly subscription fees*: Billed per active Item ongoing (e.g., `Transactions`, `Liabilities`, and `Investments`). [67]\n- *Per-request flat fees*: Fixed charge per successful API call, typically ranging from $0.10 to $1.75 depending on endpoint and volume (e.g., `Balance` checks, `Signal` risk evaluations, and `Identity Match`). [67][68][69]\n- *Per-request / per-Item flexible fees*: Varying with parameters or amount of data pulled (e.g., `Assets`, `Statements`, and `Enrich`). [67]\n- *Special product fees*: Percentage-of-volume or event fees for `Transfer` (ACH processing) and dedicated pricing for `Identity Verification`. [67]\n- Sales and Contracts: Plaid sells direct to developers via a self-serve \"Pay-as-You-Go\" tier (with monthly metered usage) and to mid-market/enterprise clients through sales contracts featuring tiered volume discounts and monthly platform minimums ($1,000 to $10,000+ per month). [68][70][71]\n- Channels and Partnerships: Plaid distributes through platform partnerships and pre-built integrations with core providers and fintech tools, including modern treasury platforms (Dwolla, Modern Treasury, Moov), Banking-as-a-Service providers (Unit, Synctera, Treasury Prime), and payment orchestrators (Adyen, Checkout.com). [72][73]\n## Technology, Data, and What It Is Building Next\n- Data Ingestion Infrastructure: Plaid has shifted from legacy credential-based screen scraping to direct standard bank API connections utilizing Financial Data Exchange (FDX) standards, OAuth agreements, and its own `Core Exchange` portal for automated bank data sharing. [74][75][76]\n- AI Foundation Models and Transformers: In 2025 and 2026, Plaid rolled out proprietary transformer-based sequential models that treat consumer transaction streams as contextual sequences rather than snapshots, powering its fraud suite (`Trust Index 3`), income verification (`Plaid Income`), and credit models (`LendScore Arc` / `LendScore 2`). [65][77][78][79]\n- AI Agent Integrations (MCP & Conversational Finance): Plaid is extending connectivity to personal AI agents, launching integrations that power ChatGPT’s personal-finance preview (May 2026), Meta’s Muse agent (September 2026), customer-support agents via Sierra and Decagon, and developer Model Context Protocol (MCP) servers. [65]\n- Instant Link: Plaid launched `Instant Link` in late 2026, allowing returning consumers across the network to provide instant cash-flow data directly into new applications without manually re-authenticating bank credentials. [78]\n## Leadership and Team Changes\n- Chief Executive Officer: Co-founder Zach Perret continues to serve as CEO, leading Plaid's strategy pivot into AI-native financial intelligence and payments risk. [80][81]\n- Co-founder Status: Co-founder William Hockey departed day-to-day operations at Plaid (subsequently co-founding Column N.A.) while remaining a major stakeholder. [58]\n- Chief Technology Officer: Will Robinson serves as Chief Technology Officer, overseeing technical execution across foundation model rollouts and API platforms. [65][80]\n- Chief Financial Officer: Plaid appointed Seun Sodipo as CFO in October 2025, taking over financial stewardship, steering the company to adjusted full-year profitability, and setting IPO readiness strategy. [59][82]\n- Key Division Leads: Michelle Young leads Plaid's Credit and Underwriting product division as Credit Product Lead. [83]\n## Challenges and Open Questions\n- CFPB Section 1033 Open Banking Rulemaking: The CFPB's Dodd-Frank Section 1033 rulemaking (published in late 2024 to formalize open banking, mandate secure APIs, and phase out screen scraping) faces procedural stays and ongoing legal pushback from bank trade groups over liability apportionment, standard accreditation, and implementation timelines. [74][75][84]\n- Data Access Economics and Bank Resistance: Large retail banks (such as JPMorgan Chase and Wells Fargo) have pushed to charge fees or establish bilateral limits for programmatic API access, challenging Plaid’s historical free-access aggregation margins. [75][85]\n- Algorithmic Underwriting and Fair Lending Scrutiny: Analysts highlight regulatory risk regarding model explainability and Fair Credit Reporting Act (FCRA) compliance as Plaid uses transformer deep-learning models (`LendScore`) to displace legacy credit scoring. [79]\n- Agentic AI Security and Disintermediation: As consumer AI agents act autonomously to move funds and analyze balances, banks and security teams have moved to block or throttle bot-driven actions, creating ongoing policy friction regarding third-party agent authorization vs. traditional credential access. [85]\n\n### COMPANY NEWS: Plaid\n## News\n- November 20, 2026 · Trade media and regulatory trackers reported that the Consumer Financial Protection Bureau’s (CFPB) rewrite of the Dodd-Frank Section 1033 open banking rule remained stalled under White House Office of Information and Regulatory Affairs (OIRA) review past the 100-day mark following a federal court injunction. · The consequence is that data aggregators like Plaid must operate without a binding free-data mandate, leaving them exposed to bilateral commercial fee structures instituted by large lenders like JPMorgan Chase. [86][87][88][89]\n- November 18, 2026 · Instinct partnered with Plaid to embed the Plaid Network into its conversational AI assistant. · The integration enables users to hold real-time, personalized financial dialogues by directly pulling connected bank balance and transaction streams into the model. [90][91]\n- November 16, 2026 · Plaid introduced \"Agent Detection,\" a new security capability built for agentic finance ecosystems. · The tool is designed to monitor, identify, and verify autonomous AI agents transacting or linking accounts across Plaid's financial data network to mitigate automated account-takeover and transactional fraud. [91][92]\n- November 13, 2026 · Google partnered with Plaid to link user bank accounts via Plaid into Google Wallet within the Gemini app. · Consequence: Broadens Plaid's consumer touchpoints across Google's AI ecosystem, giving consumers direct access to native, real-time balance and spending insights inside conversational AI flows. [90][91]\n- November 11, 2026 · Plaid announced a direct integration partnership with DoorDash's Crimson platform. · This deal allows Dashers to connect their earnings and accounts seamlessly to external fintech applications and personal financial management tools. [91][93]\n- November 10, 2026 · Plaid publicly announced an expansion of its engineering hub in Seattle, Washington. · The expansion focuses on scaling technical teams dedicated to its core financial data infrastructure and machine-learning intelligence layers. [91][92][94]\n- November 5, 2026 · Anthropic partnered with Plaid to embed financial data connectivity into Claude. · Through Plaid's APIs, Claude can ingest permissioned financial insights and transactions, accelerating Plaid's footprint across major frontier AI model platforms. [90][91]\n- October 12, 2026 · Plaid launched \"Home Lending Insights\" to streamline underwriting for mortgage and property lenders. · The product allows originators to assess borrower cash flows earlier in the application funnel, cutting manual document verification steps. [91][95]\n- October 6, 2026 · Plaid rolled out its Fall 2026 Platform Release, launching next-generation AI foundation models across lending, fraud, and money movement (including Instant Link, LendScore 2 / LendScore Arc, Fraud Foundation Model, and Signal 4). · Early performance benchmarks reported by Plaid show LendScore Arc driving a 20% approval lift for subprime borrowers, Signal 4 catching 126% more risky ACH dollars, and upgraded Guaranteed Payments approving 22% more transaction volume. [91][95][96]\n- September 17, 2026 · ID.me teamed up with Plaid to enhance benefit payment verification and digital identity checks. · The partnership leverages Plaid's account verification and network data to curb payment fraud and accelerate disbursement onboarding for public and private sector disbursements. [90]\n*(Note: In financial/valuation tracking, private secondary pricing pegged Plaid at an $8.0 billion valuation following an employee tender offer earlier in the year, while reports circulated of a potential upcoming U.S. IPO. Be aware of the unrelated Tokyo-listed marketing firm PLAID, Inc., which revised its financial guidance downwards following a server incident in November 2026).*\n---\n## Personal Hook\n- Consulting background in Lima, Peru & Latin American payments: Plaid currently concentrates its primary coverage network across 20 countries in North America and Europe (US, Canada, UK, and the EU), leaving Latin American open-banking connectivity open to regional players (such as Belvo, Prometeo, and Floid). In Peru, the payments landscape has rapidly moved toward account interoperability—driven by the Banco Central de Reserva del Perú (BCRP) and private clearing initiatives linking payment apps and digital wallets like Yape and Plin. Having spent five years in management/strategy consulting in Lima and built a payments application side project, the candidate offers firsthand perspective on the local rails, interoperability dynamics, and unbanked market friction in Peru, which can serve as an ideal talking point on how Plaid might eventually evaluate cross-border remittance ties or regional expansion into South America. [98][99][100][101]\n\n### COMPANY NEWS: Ramp\n## News\n- November 21, 2026 · Plaid and Ramp open banking integrations detailed account-level verification architecture, allowing businesses using Ramp Checking Accounts to connect via Plaid’s consent-based bank link and open finance data network. Ramp also supports Plaid's Pay by Bank feature to send and receive funds directly over ACH without manual routing entry. [107][108]\n- November 19, 2026 · Ramp announced a multi-year sports partnership with Kroenke Sports & Entertainment (KSE), covering the Los Angeles Rams, Denver Nuggets, Colorado Avalanche, and SoFi Stadium/Hollywood Park. Ramp will automate KSE's corporate cards, expense tracking, procurement, and accounts payable across its operations and venues. [109]\n- November 18, 2026 · Reports emerged that Ramp is in early-stage talks with Coatue Management and Thrive Capital to raise $1B+ at a $70B to $75B valuation, which would mark its third funding raise in a single year. [110][111]\n- October 15, 2026 · Ramp closed a $1.85 billion primary funding round led by Dragoneer Investment Group with Thrive Capital, Founders Fund, Sands Capital, and Avenir Growth co-leading, setting its valuation at $60 billion. The company disclosed that it crossed $2 billion in annualized revenue, generated positive cash flow, and reached over 85,000 customers. [111][112]\n- September 27, 2026 · Ramp released Purchase Order Accruals, syncing unbilled purchase-order spend with accrual reporting, journal previews, and enterprise resource planning (ERP) systems. [113]\n- September 21, 2026 · Ramp launched Ramp Receivables, an AI-powered accounts receivable product that drafts invoices, automates late-payment follow-ups, and reconciles cash collections. [113]\n- September 15, 2026 · Ramp introduced dynamic international mileage rates and multi-stop per diem expense tracking, letting multi-currency teams configure localized distance units and destination-specific reimbursement rates per country. [113]\n- September 8, 2026 · Ramp completed its cross-border expansion rollout by officially entering Canada and the UK/Europe (following its acquisitions of Swedish payment provider Billhop and guest travel engine Juno), opening new offices in London, Stockholm, and Toronto. [114][115]\n- September 4, 2026 · Ramp signed a Strategic Collaboration Agreement (SCA) with Amazon Web Services (AWS), making Ramp's AI spend tools and Ramp Stack available directly through the AWS Marketplace. [116]\n---\n## Personal Hook\n- Latin America Cross-Border Rails & Corporate Card Capabilities: While Ramp primarily serves US and European corporate entities, it has focused its international payments strategy heavily on Latin America over the past two years. Ramp partnered with Stripe and global stablecoin payout rails (such as Bridge and Due Payments) to enable local card issuing in Latin America (including Brazil and Mexico) and to clear B2B cross-border payments with minimal FX friction. [117][118][119]\n- Connection to Lima & Payments Engineering: With five years of consulting experience in Lima, Peru, and hands-on experience building a payments side project, the student brings direct, on-the-ground knowledge of Andean and broader Latin American banking integrations, local rails (such as real-time bank transfers and wallets), and cross-border currency friction. As Ramp broadens its global spend capabilities and international vendor coverage across Latin America, this operational background bridges Ramp's product roadmap with real-world payments mechanics in the region. *(Note: Be careful to distinguish Ramp Financial [tryramp.com] from Ramp Network [ramp.network], a separate Web3 fiat-crypto provider operating in Brazil and Mexico.)* [119][120]\n\n### INDUSTRY TRENDS\n## Industry\n- October 2026 · Global fintech venture investment reached $10.6 billion in Q3 2026, dropping 21.4% year over year, while deal count fell 31% to 687 rounds, indicating market concentration in fewer, larger rounds · Crunchbase News · Forces emerging fintechs to demonstrate strict unit economics, capital efficiency, and profitability over narrative-driven growth to secure Series A/B funding.\n- October 2026 · Despite overall deal count contractions, 50% of fintechs that raised capital in 2026 incorporated AI into their core products, capturing two-thirds of all fintech venture funding, with US fintech investment pacing 42% higher year over year · First Citizens Innovation Banking / PitchBook · Shifts technology and product budgets heavily toward embedded AI, agentic workflows, and automated financial decisioning engines.\n- September 2026 · Global payments revenue is projected to decelerate from 9% annual growth (2020–2025) to approximately 4% annually through 2030, even as the global revenue pool expands toward $3.2 trillion · McKinsey & Company · Moves buyer value away from visible consumer checkout screens/interfaces to the underlying control layer—machine credentials, dynamic transaction routing, and policy guardrails.\n- August 2026 · The CFPB submitted a revised Section 1033 Open Banking Notice of Proposed Rulemaking to the White House (OIRA) after federal courts stayed the original rules and the first April 1, 2026 compliance deadline lapsed · CFPB / Trade Regulatory Filings · Delays mandatory compliance triggers for banks while reopening debates on whether financial institutions may charge third-party aggregators (like Plaid) fees for customer-permissioned data access.\n- June 2026 · Global fintech revenue reached record highs above $500 billion (surpassing $650 billion across extended definitions), expanding at a 22% rate—more than four times faster than incumbent financial institutions · Boston Consulting Group (BCG) · Pressures midsize traditional banks to invest in modern API infrastructure or partner with scaled platforms to prevent enterprise deposits and payments volume from eroding.\n- April 2026 · Annual stablecoin transaction volume touched $35 trillion globally, yet only approximately 1% ($390 billion) represents genuine end-user merchant payments or remittance settlement, with institutional projections targeting a $2 trillion to $4 trillion market cap by 2030 · McKinsey & Company · Accelerates enterprise B2B fintech demand for compliant, programmable rails and digital-asset treasury management rather than speculative retail trading.\n- January 2026 · Structured fall MBA recruiting across tech and fintech has largely been replaced by just-in-time hiring cycles, with employers shifting talent acquisition directly to specialized roles bridging technical ML architecture, compliance governance (e.g., Basel IV, open banking), and risk management · UC Berkeley Haas School of Business / Radley James · Requires business school candidates to present deep technical fluency, data analytics expertise, and regulatory fluency over generalist corporate-strategy profiles.\n\n### COMPETITION\n## Competition\n- October 20, 2026 · Akoya · Partnered with TD Bank U.S. to deploy Akoya’s Open Finance Solution (OFS), migrating TD's consumer and third-party data connections to secure, permissioned APIs and scheduling the onboarding of apps and aggregators in Q4 2026. · *Why it matters for Plaid:* Major bank-backed consortium networks like Akoya are capturing direct, bilateral core connections with top-tier depository institutions, directly limiting Plaid's credential-scraping legacy and forcing aggregators to interact through Akoya’s mediated framework.\n- October 21, 2026 · Finicity (Mastercard Open Finance) · Expanded its partnership with Equifax by integrating three open finance analytics tools—Cashflow Analytics (analyzing up to 24 months of credits, debits, and balances), Payment Risk Insights, and cleansed Transaction Reports (at least 6 months of data)—into Equifax’s lending suite. · *Why it matters for Plaid:* Mastercard/Finicity is leveraging its credit bureau distribution to bypass Plaid’s cash-flow underwriting and verification products (such as Plaid Income and Assets) directly inside established tier-1 lender workflows.\n- October 2026 · Stripe (Stripe Financial Connections) · Slated a major geographical expansion of Stripe Financial Connections into Canada on its Q4 2026 public product roadmap for bank account linking, payment processing, payouts, and financial data access. · *Why it matters for Plaid:* Stripe connects over 97% of U.S. bank accounts and leverages its Link network (over 300 million consumer profiles, authenticating saved accounts 50% faster); pushing Financial Connections across North American borders eats into Plaid’s merchant checkout and verification market share.\n- September 28, 2026 · Stripe · Updated its global Services Agreement and legal documentation to introduce formal, dedicated Service Terms for Stripe Financial Connections alongside the launch of agentic commerce terms and unified payout infrastructure. · *Why it matters for Plaid:* Stripe is bundling financial data connectivity natively into its end-to-end merchant billing, payout, and agentic commerce stacks, incentivizing software platforms to adopt Financial Connections at zero integration friction instead of maintaining a third-party Plaid contract.\n- September 16, 2026 · Finicity (Mastercard Open Finance) · Integrated Mastercard Open Finance's Payment Risk Insights and Cash Flow Analytics into commercial lending SaaS provider Lenders Cooperative, citing live connectivity across ~95% of U.S. deposit accounts. · *Why it matters for Plaid:* Mastercard is encroaching on SME underwriting workflows and core banking credit decisioning, competing directly against Plaid’s signal products and credit risk data services.\n- August 6, 2026 · Federal Open Banking Ecosystem / Regulatory Landscape (Affecting Plaid, Finicity, Yodlee, Akoya) · The CFPB submitted a rewritten Notice of Proposed Rulemaking for Section 1033 (Personal Financial Data Rights) to the White House's Office of Information and Regulatory Affairs (OIRA), following court injunctions and reopening whether banks may charge aggregators fees for API data calls. · *Why it matters for Plaid:* After FDX reported over 130 million accounts connected via open APIs by 2026, the regulatory shift permitting bank-assessed data access fees alters the unit economics of aggregators; it favors bank-aligned utility models like Akoya over independent aggregators like Plaid that consume massive data volumes.\n- June 30, 2026 · MX Technologies · Launched an enterprise-grade conversational \"Financial Intelligence Assistant\" directly for banks, credit unions, and fintechs, powered by MX's enriched financial data engine to deliver automated forecasting and transaction workflows. · *Why it matters for Plaid:* While Plaid focuses heavily on raw connectivity, developer pipelines, and money movement, MX is defending and expanding its share inside community banks and credit unions by transforming data enrichment directly into white-label AI consumer interfaces.",
+  "registry": {
+    "sources": [
+      {
+        "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF3igeWu7rFbmV2iFdpkIjYyZknHwOn02dvcRpxAWT-KetGuOLb7EoGXjiI_94uDTjP_F3GQlzzcS107YVKg1pfEKIuDT5Ky3K73CpnrvyHldyh_kRUaCwZo5hZQROIlHeOdUkDCneZ8C1lZuklamh4vEfnMhVVFeM=",
+        "title": "joinplank.com"
+      },
+      {
+        "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF1nkSksOgUzRKiXUDLWFiN7bX_T-pvb9bRrzcryGFJ40Jh9v41_-SNtdk0kgCK46XhbXR7aOIWeQiGAGJePCevYuPvuvCb6ZlCejBy3fo-1MCKromSY0Ep2X5uz-9j",
+        "title": "multiples.vc"
+      },
+      {
+        "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEdhaBMQEzUQiYqu8hMJenNiGRygurt2cj6w39kJ30W9MZd7mK8e9PRee6NWwSEbDPn2i2jciWEojyEl_-ev6MZ-haCEbqr2zcnkQNOouVGDh5TmzyTRpG38M0V",
+        "title": "rebelcapital.vc"
+      },
+      {
+        "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGQyDZERESTQD6yGbHa2vqOrpud57zztpbc2zmYt6MvnG7sdK9us8MenzBTMjutQX2jBdK4VCdWYN0wUnBVy03WIYbpy3Y586GmQcCJUty8P3QcPE7UIMrpB61LPMAwTvrNOtTb3PuJLGaYP9OnIvLNtKYIaSDASvA8VM9eTLCjH8F6rwD_UPVx6dbszwoWLn1C",
+        "title": "plaid.com"
+      },
+      {
+        "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFl4kPPY2Ylpg8WMgFVpaXFXCCUib4s3zUFLraIhX0UA3Zk-EVzFVFQUdXICIjaS6YalOhcz404O6s4QsKwoqWpMS8W1b9moBQJ5TSL8O7nkYRy7TEEEbF9s5dzsWB8sJGMAnPrFFry0HtGqyWwEjWyaUM=",
+        "title": "sacra.com"
+      },
+      {
+        "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFrdUnBzug-z240SGbjFQTfJs3eeFKStVaVClOEqGQBi-hz45n98vNpcWF5PEb_qcJB0pL49cfBViIwogQAvvav1pDw40MurVXeV-SmPDheSMfZr8bfpkNjUhta9kdYGXFS8SdVPWfgnjM=",
+        "title": "companiesmarketcap.com"
+      },
+      {
+        "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE6sNkfe5adm6M0L6DRFbl60somhA5uE5COcKSvoatVa1KQF0XibrbY0VEnFeEa0rrl6J3rij0FMpf84cEZtTwI9rQFy5TGUd6A6op_gnLYGjb0alEKQ4RplMJ9qg==",
+        "title": "getlatka.com"
+      },
+      {
+        "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG_Yjib-NDyGl44iDFPNLTvw9V3uIzoARnSVdwChR8gi-oZpFVheaRIZo4QxrSIHL0K4crfc5WfOXULe6r7bhmzyceb4uMlc37kMctedUxRFKDSANWc8cPU_x_P6D_WzfcmjayWyiPFZv9mvtdLLgiydPd3AdSel9HKQv-ysAMb8bQuMP8=",
+        "title": "crunchbase.com"
+      },
+      {
+        "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH1ZYZULqSQYHqzjcbcvIh0N0TkOy4rxOYo0Jetu9dgyyWlzgIfsU7sR_i9G6nfZynTyg351blGObrQugkRtHzA2cPPHYtf4knK1M9h8h_9XjY6Xg4hYXk_dBq4tLk-7ijMgI4aiCm9jLfcP2sMYnDNTX7loaHZ9uj9LA==",
+        "title": "fintechgrowthinsider.com"
+      },
+      {
+        "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG8zIyZtTSPsXYxPsUL0qsRv48Cuhpc3sm2GhooPaTEt2J_HcCncxzmH7u7es3JdgymJuFZHdygR7oZemAxjwAbZyOsNHLKcHI2YuDt86ioxCBzPoau_aoWKCxAXijq",
+        "title": "stockanalysis.com"
+      },
+      {
+        "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQED_b0r6SOYMK8SkOgkFYzryasQWNnlKa3yb-seVOJ9RadIXjBmK-6hjWkRpuMQkiLhHBfAsyyXiyNyy9fZfVnaSDgjlGCDhAz-XfpzBlixzhw2KxiBYZouf-lgbeC1lHCK6Tg4sxO4Ff_VecuEKayb1myBbWCiigsZ5fm2tOiPigDQvExrFJz5VCXz1FR2S6bufPU=",
+        "title": "forbes.com"
+      },
+      {
+        "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH5UG00Yo9YWuvzmQyr__1ebfbwIQFWehayZImbSAubeHVi18LjgoyHip74kv2GwG9S1tA_LicifpNUo34Z_LTwGIOhtYD9YwyZm8NHe1qHStD7t_0=",
+        "title": "plaid.com"
+      },
+      {
+        "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEw3U5WCQxcGm8UtAEY50vmjBWz53acpjHwbt9fgJSbA8-Bnb5PIUJ_qkGxMa4jdkysfnXLChjPjPAGkaB0VdWg8xLrU9wLI5kF7Dnoqnpv-E8ehuwaQiYhMKZlqx819sytTB7AzeQ44AdM9PnqxKQekKhyK8eJTPh5NTdY_o26G3mi5x_En9jatd3ygshM-_uW",
+        "title": "plaid.com"
+      },
+      {
+        "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEhD0uIf9oFoiqQQCEtmMYr5xGTNtwRPTQfvi3qjefCr2cATRLjcPT1drmcmNwGWoU6YV4bCc4g8z1nVK-7wwNXXEz-DLAyr-seuhfGf5mk2y28NQvRvJLGVRab6_0lB40XtNlKsNBP5c3PjJ9Tbm6SNBUb9yKay5q7gENBJP7_c8egNKgMCtZsuh8SyJOhjAFxj8nn",
+        "title": "plaid.com"
+      },
+      {
+        "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFDtZdyKrZm_dnvSEQtSP-b5DbznUcLOkqzcjNz6b2-NSQ-52ksOw0lUlOagFIzFHB_DSbLJBnvSdxhDunIkz4j9E-y7JOqGU9LvsvINxfqQ8qXcFJ_-3uNSy6hPeFLC-5KO1jVYLnTrBmP5-9aEd4E4U3lnbHNX0pSl-n1ad9Kg7QCu1Yaa8FkA0yjdEIOTF0Qgam9EiO0Anc=",
+        "title": "plaid.com"
+      },
+      {
+        "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGII9supGT88ZcALhpmY-6zxzS0EJ2XMmzucsyhUR9HT007V_Ya0dB_MpCtyafnlLsUfoL9dqvFJix8eWhzJZxvPi4OMCwqJ7XWCFq2Nn6j5xNTjSgoyp5d2uGPK6iP2gQ7X6sOxvnhYeT9KglTheNttfFfyx4b7mGlHChCX851095GjCd5Lc2bqf6Iu2qu",
+        "title": "plaid.com"
+      },
+      {
+        "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHMCpLKvWa8tkrGSx5mgFLGkDI0Pfi3YAD29ff7j_FcF9VGWlgUU1uMIYA15BmIJocEgkjqIf211NM_KDWIFpAQ5CnI5aCdaNrV0hq6iOoJ-Gcd2f_7WwTBtkclV6X5C9EqABf03Q3g8GCOL7VggD6x4llb34zRmN-CsNAu-4w2JhkN8EHZE8irDPRjgQ==",
+        "title": "plaid.com"
+      },
+      {
+        "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHk_CxmHgJ01gYEkKIiItWkCEgy1mvTaUY7xxgNDBtDYm49AOGkgvXR0uC4ROCEUa76N_A9S75fUstVzysmHpJx2xVSbqaeqibENQJbi-zn6vwOiswRJcj3xCmolVFxgT-R2_wNuR19WO4Ajtpl4v13q2gDNODI4GbuNhyFn0j3-VCfh6GzMjhPCrNnUWKzUo5OmBgR9_LniiRNRPM=",
+        "title": "plaid.com"
+      },
+      {
+        "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFJptGWcbyWbVuASNmqO1CPJfnr_qVEKe2oXe7bAajvK96CRz6PzRNsNtRuGV3HG96a8HANzZ4PzpSfhZmH18aTKT6VHnqyn06_ZN2_uWPl2ppOdZUEaAOiZzIZEcc8vpyN3VN7RiJeJrEjEmG15GPrwsWpl0_VhRuQPYFRu8j22_Hd-GteuDDtK_iChrZzxVDNUw==",
+        "title": "plaid.com"
+      },
+      {
+        "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFvyy2NSqpvg4Mtud4wHsgf5gnpk1b7S3cYRcKE6vLOhvdGHmpf6QFXMiM65QIbXE8K5nie3DUUOAHGG4oYGIXHWQQ8dLPw6NZMWyROLXqr0LilPm1xY9aRyBYx4wq3yZIJmFO4-mS6Or6h1sNt4zbuWuZqFiYbD6Xtu04nk4MVyTioZO4HjttsYOvUWnM=",
+        "title": "plaid.com"
+      },
+      {
+        "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHq0ZfQJitWCh7AtbUQpGxpDzQs0SDan18lYOOKFJSx4iPr-HvAf0LMvhwT-EdsitKFoW9Vn9LcoWJrKXZe4OYCZ69Q8_x5zzwSyDzepz7Scbn-B9E=",
+        "title": "ashbyhq.com"
+      },
+      {
+        "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE0qJIMazqQLxh4-1_C2DEo5u10BcJ0ol4NrwyZivjfNgCggw0bBC13LtdmOhOVqRRxTf78XqT4XgYkBqfT5SVebMn_RdKCnXX-L0bDxzzGKR_vQd4appT7fymK2P-xamKBVZT4O380GT5NPXsg69XJMIxa3tgFOtZaOAZflfQ=",
+        "title": "consider.com"
+      },
+      {
+        "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGxYGjjvfLTnSwQrSsBu-zybvyLHKV7m9UsLU6Yy8YALOfQjzBwCGoafNvKytSBOWj6JrHoljnHBKfsPuuMjTxG-uyk9gfixN6Emf65cHNu2MKcwPJzDQk87k24Cp5RL0jXsF_Hp8NCwWmr7QV_yBZWcmtj6SnepgKKP94JM0XbCe4q29jQcQM_TUxgcnWdJSm3BSL-DPIxeGjfuLBt_SJJaBZlHw==",
+        "title": "btv.vc"
+      },
+      {
+        "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHlSoZYN5AFBp0eVb7n45q9yY0BxvGqPtqeG2RJBVPCJ2Y94_prURfMHWNAxsaJos1eYgdjT0RQsKZ0JcndxixMoD6VX8J5A8X3aUJUDI5lrw7dbFyCd8QkBGEExzWYf-ttsqlsTSLAw-Rm0i1QGyCVwS2Z-UPFkg3Rn9KxEtlnm00S6mPdIGnwhqBMaUEBKwCHdSKg84rzjWkKUd0Ixqnvqj30H8rl8cBIzca4BoG89f8i",
+        "title": "remoterocketship.com"
+      },
+      {
+        "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF1PHtmjBmbG6v5w_l3wNx9diwrF5j9-awMNK_AfabmJC0TUhgI0jIVvmDg-V_mN02SV2sdv0NoQ97IhSlN0mfbbH-q4YjHH50qONZUlaNRUcJvoAVMhMb_d50ufdkw",
+        "title": "getlatka.com"
+      },
+      {
+        "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG4qtufoeoT5-q9PHgWy3MfmTTF7ENEBwCl3T370SDQIeFgZRvK5klZPM-Xkvs03PgYSfekDbz-kiYhWqjkTc1W5fmZTC4bynLWu0Ey4NvTNsXt0RU2NQS9MqS6WvarQQC767glkCz4iVY68kYkivVe-v0_qjJzIfzUoRIRLNsWrCIaSqgmV8URK_w=",
+        "title": "dealroom.co"
+      },
+      {
+        "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEj5Ru_mE3foTxxiLxVSj2DRhKIvxSTpes-PNFAkTq15n3LKEp8x-ptCxPDpbRqVOi8_Z1UrOqzzYxmIC2UgwFgZnachl6KzsCMzqyQFUJsfw==",
+        "title": "sacra.com"
+      },
+      {
+        "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEZb5BO_5zi-vcNriYvP1Y0V3v6h-5XA3hosg27QKB-mSfhnlW8lBeLR-4Zo9556CNkS9elNxMFBVJxcAlydmZe8iqcAqazS7wXmSq8LGdpF6qSaOz1QCur2hRaGcSE66nIF8u2JU839cybyjTCyZg9HypnArIcXjkK8IpVoD90bYKlie_ukSadpbaY8Q2NK7ALtZ5CEx9U2tk_Fze6p_SNCKZ8NwRlG9ivKSQ2iQ==",
+        "title": "forbes.com"
+      },
+      {
+        "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGVusOL2aeryVxebB6DaN01oKKSEdckIleCd6fGdc4i-MDZMtQ6NLHGz9Am0EsBgggdj2OPbHH15OqJptULAf6X66MjwsdMni4uN6gpi55KxEGcpOT_UJrwmvIK3X6vB06mdhiQP11l",
+        "title": "coinlaw.io"
+      },
+      {
+        "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEZh0rhHIjUw1MjsqFjqH8WYgjVsBv6XzsXeITecrYCrfVoMqPcj8EqeBlnHn67kI1gvyoI8YpX9bqro5wghmzyPl1AYNKeNMp9znYYQxbTZtp391cDYQanivx9VtI=",
+        "title": "multiples.vc"
+      },
+      {
+        "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEMOZpOiAqs-hnfhGVYzpuqlV809XN-gBlJMgpWm-4hnkblvMMcEChg8is6ZpC7zJJiaooBOIdJk4Ue65UIjxF-U4oQ35xRGeDe01v3KzCgvdZWnY4a5DC9CFByXj2geN4H3QL5xgAfHfdH3olRYWyMVt-cPmqgwzQ3wJoPLs5MOSppTFolhdm7RabKPruKqQ==",
+        "title": "techcrunch.com"
+      },
+      {
+        "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEBtUpr5Z9jjHNdk7yrb_4l4NEUDzWtKEvOBaGt15iqVY7WdIb-ddmLF6ZAx93BJrw6nV-ixC9Hg6scoZtiESXLbXkilW2BSSBAIWO2TcwVWBHCAPKjF0mqYKoXWsiv",
+        "title": "ramp.com"
+      },
+      {
+        "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGZH8vdSOkHnh7LVpPbHunEPYysg19k7jCQB5-ByNVDHMjCa2Wibd-WSXSyCW9e01CBNzshPx16ruO3CSGMVMcxUhkxwb4NEq_5wiRDmQwdjMquGw-hYmJ15ulEBxxr0uI8zNh9dDND9Nr5Uq7WiIElHGQ2b0uHXPjn5_ZrZK0sWkU3SybANmyHWAW1QvtoY6GMZCu7rq41D-96uJM=",
+        "title": "channelinsider.com"
+      },
+      {
+        "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF0NR4ZkLS7dLjGcJHk4XusjPVsFATrB1CUXaKcoE5fIjwHiQL1qclPY4pV4K3jHHMANOc7gjE0xbrP3Sve3scHfsHqntkeaz4Fkui1zUCGAkXH6vIYIz1rItNKQetRsfAL",
+        "title": "stocktitan.net"
+      },
+      {
+        "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFdUYjP9xPVkl10g5Kn5q5DvhGUz-7Lt0OW2Rlz9rLGfV26meQ42-DXfl564Vw4oWeDeb4GgtJWfg2rXD94B43fG9R1dptti_R7WgD9f9HTbCkTxxcBPryp9C5Kk5SiNTLawIEPn2a7gajyPiAdC2HZAxX0pvS2dgXla-yAqkymhcFWkCJijrOE-2-uBzJyIWPHk6rstkBvlxfUqlUU87CjTp3hJSwZYC1mtJ6_AfDcuga6bGHRXVRZM3U=",
+        "title": "morningstar.com"
+      },
+      {
+        "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFBMe4vlbiLKNHWXzBpwNOnheup_QGDDWfTczvqQsU2QH72VLU8XMoqew4cUmq2QcVpBLsyf6a2FPTBRSBcwP9MI6Ws-h9iZgz89c3eOUm7EgmOKgwueZkoKgVHu13BDy77MWRI-g0vUDmsRYVcxyaKHyRyOGmzbQhcQfMOEAbQEwTmjHUopiFSnR459WHxd_50-DUy1mEwODhIqQdKb4rUSrvY30wbbA==",
+        "title": "ffnews.com"
+      },
+      {
+        "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEW26QyVi5cY-jsBbTfuReouO5sDIQfi3k1aX5jFfWjg_SjyN68WLx_W3na4fgdTQALChO9-xmyrtfwyaUyjTMYxKbs_sICNFPEDFQyEZsM90rqhcdACZNF9iUTdTlCYMpBDH2oKDrxRYJjqCxNSg==",
+        "title": "fintechfutures.com"
+      },
+      {
+        "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGouvRjUi7mQPrtnoX_K8ziBTBYPWSil-i1B5-MJO9mJMy9OZpJrLfdDuyV0oDZoBLlLvqUdPjez01yIrvvRzHuJ3BfYPC9PJj9alGMMhwpSKdL44vSxwZap3JpPo8kxjsCjcRUQitpe8FO6KSF034DefKOmopJ2rFmwRpyjPEte3ns_9nHnfUsTok=",
+        "title": "fintechnews.ch"
+      },
+      {
+        "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHdX9cR-4ij6de8moJGSS9OvZUi1kG-b9istPC7iTCr8tHW947PCzPXPJ9cmaC10Z03O1k77GuMNFxxoRzyZ03saUljonzGGhfr2dm-mM7-YJXtL4d1t1GVZ8u5pLQwWjuF-L1bl2djPZK6lqr2GxzxQT17etgv_McIwIhRANSl-lvdPk4TPBf0ogGxWlCJwPhUGJ3TsYekACM8qNp5rurpeqTVnTmVCY9tR4E75eq6SiUYrTx3q5T1dkctCD5y_pKFVVCBe_C8x_LuPx_QxQayIw==",
+        "title": "prnewswire.com"
+      },
+      {
+        "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQELf2Kvzs7vViT8puOAWKA-aR6TSW1g9zHm0p6DTqDWMpBdWUxkfUALem0RAH642ofgM1YyrceXYgRkzibBCJz4ooSZByCG9_2klf0NMJmPU9STMkPlnYluR0MWs2OkRztshE0hkqyr7pfQT5w3eanGicPyPP_4VWjFADWkqnYhAgnZg1VGBdl7EYSiobxiIksxjXFSA2M5VuAyrsixvZapbO5UKyCJHaf6kWrkhnsoKs66vierVj_NlxM7",
+        "title": "prnewswire.com"
+      },
+      {
+        "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEL6dj6D_oa5a7HD4LWm_AaNeg4MgLfhvivgLcX7R3bO6y-SR1KU3j4IYs_X5HFLj_ZGSN2UYPwJrKmcu-ACSCfDfX4wTA_p3ksP07OwpV-c73j1I0LUW9GaR6piEY3PlIYP2TysSdyvrwZFflOI-C3CyztDqAl00Y=",
+        "title": "ashbyhq.com"
+      },
+      {
+        "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFgMJHAw0kxBHysHuc2rdpmNK1BpM5mobkKQQfnQV6MUzrUdulttpunn7I6OcOSyAaGKCHyDt0YFriMfiDTJDWCWbBjzzr_2PrVrOh2xD-nOf2T7kYQm78MSGUlJUZC64O3B6crdZpLigBeEmoCKD2X1N8X_ztu2BjKme6-nKPPKmDn31tgzl8lV7g4NAHKy-anHSe5WyJgQgZxA3Xinh0qrjssGTw=",
+        "title": "monster.com"
+      },
+      {
+        "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFHjkeG_GvfRXQtKdwffY2oXmhvdNiVbtmp3EvPcVj0nl0QbisBZSSkzDrpT0vzkR0h6MWwNCxcpZhX9iRYxN42Rv0nA5zVKyEouRjrrV5zv4JOQg_nhi9IBxljS4YsYb5Ta1sdVDyNS4oEo5g9XEmHuFBDxwTNUXVH4xL8KvU4Jinl528PKw==",
+        "title": "thrivecap.com"
+      },
+      {
+        "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFxiDgZgfkU7E9yLox-MRjVkiKBpLuLPOiEv6iaoi-nGoQxyNjrGA30XHDJHx4gQcd2f2j-f3VCKnrE9EN4GBdZyv_zyCMBfXRH0xiuEiLm",
+        "title": "arr.club"
+      },
+      {
+        "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQESm-jCz90whzShOLq-XfPIM69cSNCRW6t20OgkeDsf6p0d1hfXD2jmJv4u1W-28J3qCnZnPM7zf_39Vm5AlOv7AD7WcYd0q4A0CS93y1FoTY34IyZOO5JBpEw9MvUbOUJHzw==",
+        "title": "wikipedia.org"
+      },
+      {
+        "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFKKxzxho4PB7nXp5nrS5wSHD0daJpVsKVjgdQkI3dynHpycqPCkr3XXAp053rWKfrLuQ87nN2Ph0Pfrf9IRehN8lyBp8ZkZA6p7lZbWQ0c_z62YThJIvuWzYxxgDmG8uiFBeXR3UMjMllqBr514l20TAQjuIcNi0YK_mhZuF3MSnBU9zH0d6GCb7THMFX9CTfOTw==",
+        "title": "startupfortune.com"
+      },
+      {
+        "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHTeZXB0yqsxIVN_RzFbmVSW57V2GCOR7GNmm0P33K7T494zgtciw6m3UTsPn3KK1zHQcFPbvKoo5MiWlRFnGslf9iUMoXD2tOuWjU8o5xQj7l6r99_RIP3XIL-nUS4alvBsbP7ZzghJWXaFsNjp_j-23WW-w==",
+        "title": "cryptobriefing.com"
+      },
+      {
+        "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHlOAm8m9L1xHl_T0ygpDPjFu8zVWFYbenZPEzRfwBQi1MkIQC16XBAhrZkSlsSGG9MwKEfAyUGl-SBUcw9z0S-nkHZxX28oNUmum5X0rToTg==",
+        "title": "sacra.com"
+      },
+      {
+        "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHKm6R5lOgRk5nqwd4b2lV2Wr47PHwcioOzPTr4pNSHdo428i45uexsotF6EiEG-5dvkUP6qRXxfLSPKNg0e0dZdpz80WnjGCiFfOHx9vmOH2qXkVK1RjROSO6v8wODKPghmRhpFAYctBfZQDo0xqQ=",
+        "title": "fintechly.com"
+      },
+      {
+        "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFnAw-0c84Sph0QrOCLBUyQIO9HiJ6Lv6EOWsGqqKTx0Oh5VNM7Guf-0CuDuxfADXaAw_oZrAd0r2DP8q1oSlAtGXLBgPtpVKyPR0fqvAThJAZIX5ayOzKEueUzIOcNUR5fLq3wQjb3ng==",
+        "title": "stifel.com"
+      },
+      {
+        "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHdAfZ7O32uKkRGabVbR0jLEncgj3UoVOOX1vdz0KrhynNRnELhC5SZ-6sXtSc-lhD_o9aqgCO0dHKKdfX0DxQRdz4iJCsEpqVY7aQkT_bwkJbiyFWA5F63RyJhWuOQWvuymA6eu-NvpcT9qtd3Q7Uc-kBRlZto9FZYJAKvFI4A4t-ouMi1Q_ZdCE8nxuaO3j2KH4N__5mQ5SOhXhEbavnUOKhG_BnExbWEvcBF5QtaHejgXahP",
+        "title": "pymnts.com"
+      },
+      {
+        "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGqNqeJW05vOoUEQqyRECrmrTMSZ-iu1k35fnpDm3JM2dkCJLUFnIzrRFtZbDwu9YQWs1kI4yNr0mOlanow0ybTMhXlq8F2vCmoLcFROPydPz5q9m-N--0SbXhcgb2TVuzUD9u3nVe5R3uyO_g_y88cvf_i1B4Yym7s5zZWCc5ZVAoGGfvCkKy9s6O4fT4fN0oGijrjmIY=",
+        "title": "cefpro.com"
+      },
+      {
+        "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGCNyngPTUprbt356FNyB2UTguaMMrtPHrxfz_FdD7-xIEDI9u4zCY-royXULdjNcOaGyf5X9sxpS_OMMwIbDOX2bNU0_R6Gq4Dtz66-vk4QdQI3_o8RJCIVHP_",
+        "title": "ailayoffs.org"
+      },
+      {
+        "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEJd9F_TkORJMFYpzurta0a5_4bAV-Ngs2EzKQvLbJTx0JjxSBMpNLvweXoyaEz1usMmQ8yVoHXAQsc_rYEGPrjvL4EMj5hoaFY-qQeGkvGfhRxIhN7FjFcps2tcTvvHrpONpJvnSme7cZqePqutMP7tJ91p9wYNqMg_QYHxE-YJGMI1gTmC_1J05ndZeipd60WLIyr8-NeyHnUD7mBSN-d8rGxNQ==",
+        "title": "chime.com"
+      },
+      {
+        "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGE4bCZuGBV3LE8XIEaRaFtihfadwe4NSvoSoKqpiNRzUPsYGvbWz-qHX7dM4knhGG6xeAXAZehUkxGkioQaNZOi6dx697b7HfNzXKxBl3W3xsoNA0mjme-1ZS3jF9sD4TpbXQ9Dqk-MSASe2BU72DWYXjRoTYt6wzEXl0ObJkwbEpRAuhARg0t74v3nmvZtenqAxJ8",
+        "title": "fintechweekly.com"
+      },
+      {
+        "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFiuDgrQBK_pnVgdoRQT0hrQZZRg-4YYBDT8tmcJlySiwC6NgmJ68xjvA43anYBU2EkYdp6WLTdos-LdmbHKfXmMnefIbVefYuSVPQ59A_rwxn1ZukKsx56BGUFprEujzFa_F-9gkTxMP2AQ_9LDMJc_A6LjjvEllk=",
+        "title": "joinplank.com"
+      },
+      {
+        "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGjRezuNAb0_NGhHKnHwIHLA9uTUUf2VAZxeCSm8GBCrM-rokY_B7D3bpEa_5TZLdMJqF246aPH8iijT6dVhmwfExUHdlgxBGhfHqDdlkCLQNXHWWja9zXLgxgsK9ID8cJ72VENlnQE6_wx_wiHWv-SOYg=",
+        "title": "sacra.com"
+      },
+      {
+        "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFO5cvJWSeTgX8fKJDc8QvGvkw2R0AYDJbmEwNHIUsEMt4dsX95QMU-fA1pamvUdrU8YcoErOost-AaHinMjflWfy1i6IP_8BHfuLbkFk9ePZ66GeeOy1X1",
+        "title": "twist100.com"
+      },
+      {
+        "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHx6e7gv3XJmzS0Dzbo6sbaFEUg0aYm1bHUpydc_YC0C-IFuwzV7fmyqyvrXGLB9L-Bc6V2tLkg8uZyPyl2HnQJEVYuaWrz82og_Nqjy4SMY9LpW1lqln_pIGjhdu23pH2pNM9Iw-hm83YHfxJXAw38-zbmcK2_KmuCUS3hBN68PK7r2GNM7JNrEMolwvDsjcIYL1aVivnfz2l-ht06WgjwF4hOOCtveszWpifiJ6g0aRPU8bzx82c=",
+        "title": "crowdfundinsider.com"
+      },
+      {
+        "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFg33xQUQDQaeoEheEMN5qZZ1x83DT0NafMEG5sorZ-tF6tkLr-i7fNPbFal-ZfcWtp9Gq5897ILzYo8i0DE15dAOJONiqfsVqh5ZUbGxjsZ1Aa9r3YqH-OOA_CqYhz",
+        "title": "multiples.vc"
+      },
+      {
+        "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFvcyrnMcdzjfBhiRMQ9Ukrlc0HvuBhB_ILIL8LRaeCKamqTHpy0bXo3GVb4b2QKEglE8p2VuvoPxi4xGqgKbDbPC_yh4-zfDk_WGnvd13tOZ0YNmxDquaM2d7t",
+        "title": "rebelcapital.vc"
+      },
+      {
+        "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF8Hg1u2vExG2ZgRK11Cqv5BucXR1CHcarYPhzIei2ZE88UO3SczegqwZG5jipQraZKZubK-GKFemkvCzD2GG__pztnLSwl03tUSyVWGhQO1PM0B0YRaMk5IPFEc-qNj2o=",
+        "title": "plaid.com"
+      },
+      {
+        "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEodsFTApmAZFkOtRl6pDQTjX_zz4zJYA8y5tzj1CpjYMts3GrvSVyXVKR_cfdzC_hQX-M9c0zD7wrm1Hw2FkDLzH8uPZl_x1s=",
+        "title": "plaid.com"
+      },
+      {
+        "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHNslyRVmQecTolgOVoOM-5GyBbxm8PNK-tc8-eaHqhdIB6qAzndW808uw6CalYYOiVMfrQixJoO0AbaFMvlOADB9X62D38XIlcQEUBoTPm5tecaRGsi0AUx288aeMq02KSKC2nAxkbJNNE3VpUbA==",
+        "title": "openbankingtracker.com"
+      },
+      {
+        "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFg-5EeseH-MihiY6HnuXO5dlKTJoCr9hUwFcvg2DsDqMaw8WaieEFhhYpE6sIkxay9A84P7GMPUYP6Kk1hGAo4OeQJnFkoLcJVhcJL9yCW9johWuC7GwWY8F8phocmgd8C3Jxv7WZo9Q28g97ITkI7mdvuqp0j",
+        "title": "bankingnewsai.com"
+      },
+      {
+        "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFuy2v1nnwlWNDRFm9OYprO-VTXNkkrE8vTlSQi9VvH9CsB8ynfzfPNc2mn6oFKG0a9vU3hucbYGo2lph_tVGHxUlJfKgS3OnTrXNr5vV6wT3YS_X-mTLu4v5S87hY4QdZ5vhiVYo-cpSUob2lzfmfz1cMjscIS8j7nh9ainhpj5UjVy_sHr_NMG7QUmvSwL9gad1k4P7rQHdWZ2cbFdU9bdwIfIb0KZ25ku4PX",
+        "title": "openbankingexpo.com"
+      },
+      {
+        "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHl_KTx6enoOvBbE5lDG8URMTFxoSL_H7j9XVrmcWdbVTV6K8FtFoFUsO2gpXPETnXDmMBVQLbjVUd3MJdT_sFy6nRT09jN6lW3x97iiv11CvCR1t5FfwKoEhRNMAe9h8ylycZUfpqdpuLqfXBk9bHk4_KLOL913LP-T-Cd7mmGqcXv4UnJO8OjbCznzu7XoEjpQPXnefb0nsGKVoM36-6cS7y9-aHsujWh",
+        "title": "plaid.com"
+      },
+      {
+        "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHLFewRfgEYoSkIDylxhU4lCQpa0Nwm3BEyS0jUmYxBhe5uykSvNg6OXIJWG36fnhOHwgi_NCWXPrKZJTkaPCW5r-Y5HV0FxiKDbkTuUY02Z3lNfjRRnFt3M8VJ4tI=",
+        "title": "vendr.com"
+      },
+      {
+        "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEf8nTHkc_OsrNwJGmuL-yzufucD4x32R2UdM_LuJJ5DL9s31c6jehoK-WcaAzfQW9wE3qBUWSf2acmDmYho-NVyBBUTkOvYyEnh59LyLUN910TG06CnCqKTlJZWXtTFsvUh01B4zCyzm_iKsEIyjvGshU=",
+        "title": "fintechspecs.com"
+      },
+      {
+        "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEuc1minMxQHAg4vFcfJXbb4WSJYMW_nMt_24UrknDPHMdeyiyNlSxuXAlaI7OqgT6rxbuBOZu1U0HV5HdjgmtM5cG4PDTSnTvFbYjvncD4fQ==",
+        "title": "plaid.com"
+      },
+      {
+        "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGkN2k7kw3-nV7yig3-GF7k2NuaCxaapB6BKKzpmfOftP59lGOycKVmMWBhUgjDcl5CEBO-Em86BYikUrngme6BxPzf0_PyoaLCF_Hi-0CMv33_SMwO0ZuYwJs3G9ma-TPy_7vGvmjcVMHuA8EfU6eEhFwaGoOL5KqkdcmTMOdpSLe3NQDI",
+        "title": "reddit.com"
+      },
+      {
+        "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEW7O3Ui5z45GEhz_IXt8sBLoiou4ueHkIXyC98Nyb25yhc1Hg_iS6wGXAx9IsVcnnjcriqypEekliYdYLQL0Brfp5z7nXpsUX4H-wZxk8QOuyLGqY7dhhulx8=",
+        "title": "plaid.com"
+      },
+      {
+        "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGLo2Fzm1VCftDTik1JXJaObgVE7aUhQyVcROvGQ9_cO1C2zrVdV9VvmLBx3eAuFM3DJgo7lh3P5-WQe-NiGFjpzgFVMTdwHJQ=",
+        "title": "plaid.com"
+      },
+      {
+        "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFsBVxPQy-3raTrKRaUPbSaXNCYtYoPoeZfDSFllefkW_2m0gPsldHk7ltWOJ1v2-9rYReY9XQTmrDjQkp20npzy2-U5JRjmeGJhjCJsn9TGTHjW2AD2htE_TK3QSJIPQas_CPVb1tpeAtrR7EV1HrAFkDkwi6QxYVI3OzcGyc=",
+        "title": "bpi.com"
+      },
+      {
+        "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEOWVqw16EiDj6U6Zjd7Hx6qOK7oEXaFkNCE0ylNTEI7EiXUqMz89pa1ZHASjnSGZeQGzrxHngDJjO06e4W5wtSQUBAwe9ueGTQ6iEmaA8lCc58WFhrn3zmWMV5u3GWk2QivIDo7Bm3vg-ErBE0-IKKEZ384yLTpfdc6sa8MDwNnbzerPp9a7LUdl7y",
+        "title": "pcbb.com"
+      },
+      {
+        "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEWfPk-0fYkpD02WRUHciVcTAYlrAZPCGpXCVsR1qgCL4cUhl_IHUpbmGW6-qFDi8AdAZA7vO4E4iGlZrSJHdhaR18mEY2aAgN9KWRTc2mt2JtVga5jiPZoDgNVySRu5Ew3isteWygIZw==",
+        "title": "plaid.com"
+      },
+      {
+        "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGEXe-b5DtUp4AvRSwIE6GBzVb73EHKu0dslLeUQhh7caGrdCp_fZZq3adAR0dvL8DSMksLdG3NKoTDXEvjBHNdTaCfl-_uH3VOdhi2jUYtl_aWYUhh5u2KqW62_gfQBB4=",
+        "title": "plaid.com"
+      },
+      {
+        "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE6irEi3P2uS9b0hyv0Gh0_3wRKMvnC1Rw6T1XKqz2Gulmjl7n3AtdJ4tBv_KCdNamCKsfeqmYeWiH4dWFlI3XmW9it-JLJ-JopFET-mlbNrvriD8gGKeNvQKZBrA==",
+        "title": "plaid.com"
+      },
+      {
+        "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGwSZ13tMLomzigQnrcBnEh6vSV_hxqA06Micp3DSlQDiFz4VnwN195FTXQs3tqsfZhfaowS0p3x6yCkFFk1w1UeWr8b_IAHIEgKn7p_Cz7nTyCrB_LsvxKtJT1-zwocBL7cjLtqgEPh1OkOt6XbOreIvLk9ZPg8K4Hi_KhYRQdMPdFxt78us1O-3HCwh0=",
+        "title": "ffnews.com"
+      },
+      {
+        "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGqt8AdjbEsfoXZJE7N1BXE_DoiwcUEGv7mW07ovBLVJDsVKwRWDGSkkpXUad9N3lCuCJnKbEhMCLtMsVXo52ByC_3y5gUg0R6JCCkUF5atvFqScjIsSj0ULM7_jzoI",
+        "title": "wikipedia.org"
+      },
+      {
+        "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEFzo3Ba6iPbecyT_wqKkW8epg6pIKEsWO4bH3Ju9nZunKgx1E7ZUYgWjslKRzHBQFFC0xTz4VmBIk8o1WFgxaeuq4tO1lag7fed2duFPNzEhbiqOMgO-_vtSS1q8wDzSS7",
+        "title": "youtube.com"
+      },
+      {
+        "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEZ2YUgohCEGOBFSiTnNwP6-l0L8eI_DvVWzMeMAkQfXZWXWdmsno2eUjWRWuF_DeWOfhJ-iPtuiyVbb_Bv6vhqe6J2RRVEownYkBcneq-oDiwEJsvRFVzeJXGZsaobpBJmFMwSMEnVYw==",
+        "title": "fundzwatch.com"
+      },
+      {
+        "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEACEgdChX1fC2PPpO3I68gcBh6V5ddhm1HbXrejYrAbk4ggp0BcomvtQdrEK1I3AIUwsEi-0GvDupoPcPlxLFkJe0GBctbFg985t9TL6r-h5KGxBf2qaAum6HK5sRS9hl4iqXeQwYUaN-U9ocfZymwqEN7z1hRZ8ouKNPIQOWVZIlzpmXZp2jmefzjG2mqZNzsGx_h9cJBJ3Li_ptqZ0y_-ATeh68IVKyBeuXd3EM=",
+        "title": "propelholdings.com"
+      },
+      {
+        "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHkdv-vgTIZxEcD_Ddcny1s_iGmgFLK53OWvLuKtIk6rJLMEglCv58qx9i_kuwpt-U7XC8BV-ivfMHCPWxsL_4ChGX56N2z4ZCD51LsAbHAqP6vvne6TXlq2pBnFKs7YUdQ9rF9p5G-znY=",
+        "title": "finqub.io"
+      },
+      {
+        "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG7U1rkEQ9LK70ol0V6F24x9DdaXyNcV48Zu8Ve-Lseh1JMKO53vGzk-42Xa_CFPnzQg20E7jKEVmbxn-LWazDx1tA4YC9cWDAcNJjQbviGqnoEA6ZcM3LoTC0rMWuvyZyy5ZubExhcYmX9cveGY5IWD5g0JkZh24q1l0maXb4LUsfj1ngrdbM3g9coP3JDS2Wub_x7R3ditf1k",
+        "title": "hunton.com"
+      },
+      {
+        "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEc28hHafSGvrs-BkWAuZRI7Eh6gIC1HwqXDwrqszgH5qU1B8TI_dE4nXzZVnzTeEcCxqUlJb9BqkUa5D28rkrL45VJFEpR0XciVev-ik-xHdH22YyLtN3sFoxFOZ_R2XInbZ2aXPRihAaZSio9tgAfLonkn3CUEsJUJpFT_WEY4xudxQxXOAe1-B3bec6akZQ=",
+        "title": "thepaypers.com"
+      },
+      {
+        "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGdMMnLoh5wkrCyDgb-mDcpNo7nW3vMyUqudeJbE2LqiRp3AGy9TPmm9pRzgiWWmbuB0tuYk4zes0oMzVQ9poZ7hZlU4o4yqJ4rZJaFoAJEvxA2krrcRVF-KkNMBteATfXhAvIu2q87oYa6dguo_Vs0nwacwcNyCg==",
+        "title": "stablecoininsider.org"
+      },
+      {
+        "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE3KH0j3EGr6PKWhp09MiwvwbGP6ocT9yUIWTEi4JyoXYYQSjoRdWmpbnC_xOmQ14GVwOwegodq22BhEyYF0pIophqOWk-ld5vR3P9Ac3AEahsdQw5werNycLURD0x_2H2pB6E5csSpStOh0LKJ_4er-Ygt4v6-0s1eZxHnbLmQ3CAAzibobACHtAjpNks4LAEMOXW0qCEx-tnAWiL5kS0QeT3BkQDc",
+        "title": "bloomcredit.io"
+      },
+      {
+        "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH8Wit-fi0XfXVG_3IJm3PPj6XyZMo9hnOPDgJ1PfHx80Aw_5oddPx3id4lBDjynw7YMp1YCZ1GjJ-eYo2f-Ncpl3L_hbxvsCXezi4s1AwNeumhsGzKssprrh6V_Yt7-uZGNQ6qHTnDmmjq-08tWqtFO-TP66jyBSKi44QRwFYTvZQ-qMs1McvRlA==",
+        "title": "dealroom.co"
+      },
+      {
+        "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEpba3Yq5QAkzxVFH-ruylhVxnLPA2jfbQ-cntygz0t_0OV1s8i2XNgLnITu_5B47puFHJlA6VJ1DDMTYYPDZ7pc3IWOvJy_XRrMlZMnup_MK2V3CjSgTzqRIQA",
+        "title": "pymnts.com"
+      },
+      {
+        "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH9YiHP1vXpFPbvDSE_p1mTCtlOMMpkVBZLc0xfjsuhDN2FDSSXG004mg0rkXhIBPy0Pxyj-2TdyemI1m5lBNPFBXoMIqmR7I8iOfa1",
+        "title": "plaid.com"
+      },
+      {
+        "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEc5hSD6W5AEVkymkiTokJNolitvpHh02VwfR08QGxyOtpVuacpfjWF8RqtUSgOGJlN4wuC5Y_flqYocEaLM_KuF4_Id-kaZY24Hqlec-oJAZcOtFHdRyRoi75ipqdlyw==",
+        "title": "plaid.com"
+      },
+      {
+        "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEQWDgo6S9uHnoEa9Mwr_wjtn0ukLOdQI-Nza2tdIBOIcCEP-tL9FWB9aPfP-FFfn32UflgPDI9nLlmg_mzq95ld6mydZ_pzrpGHDKKtCeNfkK2jahuBmCecx6mCRwz2pdDqy0zLFpR_uwKlAvrNDRhJTl8nss=",
+        "title": "financialit.net"
+      },
+      {
+        "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEmQY2jbhbkL3a2hpv_vn_q_FuV5WwpTVGE74lOTnlqmFWy9O1ncYAz184eg7LElbcLEIRxIBLuZ91-HS-jFHEfuM6u_IM1TQle7eWWLg5VLEWvS-xhHBA-Nv4BFV5NuXQY0q8PT7y-JQOf9TPNR1isyCrSCowTd1lxcRABZBO2oSXHi3B4IV8fK42Usu2l",
+        "title": "indexventures.com"
+      },
+      {
+        "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG4HFw_t21vOHhSbYVQyjfKEiqb2qlWXDmDl3LIRWZoM8sjTe7cDD640Yjqryw1v6keqpYt_YyxOsJOlVtiViuHGjygX3EUbJg-C2RBKOlkAlVUP1HQg-BVgSjF",
+        "title": "plaid.com"
+      },
+      {
+        "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGSHPymo1Cap1PEMCtA8T0pbXYHW1mYv3zJE5crdS8D4CtkvXpaFjgUY5bFli3Sh57w8mmOf4raFwqR0yT1iAlnWUF7JtdNDs591tbJMa1SvfJcbXs5CdE_USjxcP7Wmo_OSNUUUT2WOTJDWGYi62ikMqrosjzX2FuhC3X6JonxkHu_rBuIGrmACpe64AQ=",
+        "title": "reddit.com"
+      },
+      {
+        "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGEKmvsCDgLSVIQaOaCpMF-zEA6MaJlN3Qr9fuj2yNr9Pruqpkx657daUIexA3duvf2qggH0jnN5IDIEgQNxbzvpmWn5r-IQx05MxU1UcWKvzDwayo59lkZNCbAyS_C9Ug6v3qqfVE5t7q_-7WXO-WpDf8GKVK3Vz87XuD6EkhbRD5XN7rn3SjG6ptd_raZE-XA62Gt0vkMevyugdKUG_dgAxy8KxrhaldgK2T1ouFfXPpjUVk=",
+        "title": "tipranks.com"
+      },
+      {
+        "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHJ5EA3UgvKm25unr9n91mQ1x_jwisZkTGnU_curzmOuj7wpx2O8FVYKAE11SNwwF6KwFlOSogzsfayUp8AHlM_eD9JEUdovJHy9YW1S0ABdAtHCWYDLwkRS7ODetJPZQFx__wxy8nwveCto8Ij8wjdVxUfJzoh32-VwC6HK7QFeCACBrkpr-11N4pOKBaB4GpN3JfoOj455bsqIkxptqca1Utpohdj3g==",
+        "title": "bankingdive.com"
+      },
+      {
+        "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFMVcyhghzNkc-5Ag7xQnUfLUxXB68yy1vz3nTCu6QjadEhDddA1FGlMEjHILQa-nAbe3B-EURgRRiWWUY0nFTo96zsdv4EQQUxIFN6BFeU6pkkZ-Ee7gBIx9qAKOWWfI7APWmO",
+        "title": "plaid.com"
+      },
+      {
+        "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGYRhLzNzXv79IYYvP894gfDyvoN9ugT-JImZJ4wEMszIQYAYZ9BGgsjQwgH6eZu4Vug8rfPKqxLx3HfhBJvRYw_Jw8GteBZebtuaGwP--z2cuw2jUf8s1FT6DPnqyLBy87ow3P6LutDO-arGWW1qTxlPhTlXtC4PPvjmaSmIzjjL4nVoIBWqOXo6BqQvomWgHGP7xekKmJrMx_1d910azmbBi8RYYJnnvik1xQ",
+        "title": "plaid.com"
+      },
+      {
+        "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFr8Wk_5xvmcmT5tidbvYjh71300Krjzwxl6nl_pDxj98XXQM3PhLEQBWapTZo20L9t8hScceJC2wb8JVuXmmA3Z8Wm7Bg8PmEFeZZEOkjHc4nF7b29QBYvX-CY2VnVpaVmtjQE-Rp5JmRe-9BVqwPMqtxYIOmnkgB5VFCt8EIwamhJGh0OKqtx6zU35Ix62B1M098jCdNKUT7HI6BTZUO8GxCdWrZlM3y74YKW9N1X7fU=",
+        "title": "techcrunch.com"
+      },
+      {
+        "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFRiGajWLTNfpitf0OMJpVhZO5QqoJCNsrJfIfo_WXsB4rmWWs_fVJFBQPglV90g5Q3B89Qyk4iF2L36Mvd4NB3GoDhvVLYhE68IguuMznm2AXjokJcFDv06lLPgELW7PrfmvkDJxypj4h98ZPyGiGsLRezIg756fgKWtfyG_MvDOkQvNzFxA==",
+        "title": "beehiiv.com"
+      },
+      {
+        "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHxb_957mjeKMTNzrA7CJywilMYXI3MLy_72cT8xNJEsxHumpw5PqzaTJo1VLzItEioo6HbZ_GamQRZRMdAckzA8coF01-1JuPAottwfWkAKGgdFzTMoIp162JUsOMsrXBfjAzKnn4ECME04fBnTMJjl_mRUWM43Q==",
+        "title": "openbankingtracker.com"
+      },
+      {
+        "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF4AbhBURw79U-wYwCO0zwzSXB9TGQtX6_zApaAiDLyEGQhVTnuZe5tZkshY0nMHqBdUHb-jx1Z5CEg1YnSUj53EoTs8T7qtSLzIkqB-ImJV78_f1JFoi4C2J6khLXHhh6o1yellKjdj1C6lWSiPv56JPazb2uCH8hMcgFX24Ld9gv2rmRAt3w0SclkJCEJ34KPupyDSw-aJvQS6teen2_BjEN2Tbxz9Ujch4tEGXeD",
+        "title": "bamboopaymentsystems.com"
+      },
+      {
+        "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFp4QNF5JvFUxja6LTNHU4hL6cHOc2Eb_uf7TcqXTuBg1TRi0nRhEwF42Dvf-pXq2G7p8Tc73PW9JR8ZMPUdXr9d7yv1GIUtLXbV-9S5Ry2hIfwG-YVhDVEKy-lT1d9AmX1TPhGVQ-nd_RconoQ2fxQOintft_oCBU_7xGDaiq0H_TDMboiqjOxQw==",
+        "title": "paymentscmi.com"
+      },
+      {
+        "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGKZNlKjiiwC2LOggWexLiLXotKsYPx_Lm-1sBVf55iSXkSmcgUDfdyY6YeBjpd1Dd-HmVpjnW91GCwauliMoPKFdgibyii3YCXOGSdMp1X5nrFmFAGxH60P0uH3bKbnVskCC5ays7Ufx0axI1nhYt8ayU4Y2aEh4mfOXrEc90qfK84QIYMyxNvU8bBmFCQOtxSF-FpSZ2PZeTzFj41H8bA9z_dOMhyIpclSYoAhHjKNLnOIb3qoi_ASQL5s_SOK9xya5Vb",
+        "title": "inswitch.com"
+      },
+      {
+        "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGvaNrI38W_CgSFrUvvy0sy07kXjqZl5Crfz2Z6aLyGTxDirccXK5Hhn-QoL6cTB8xJU2y1Ep0h5G6GVN51FEQb8q1ljxFMuGQ5Lls1UK1rYdYK6IDRrNVEanUp0JXht_x19SM=",
+        "title": "openbankingtracker.com"
+      },
+      {
+        "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGr2wBOpxZjCmVLiedZhSXPSYJ6SqBgJ1MRaGqxZBb4PucvsFjIwu_4hmDiekigwtvZtzH1rBQZR5eCGZdOAsokx2rdEiQrojGpwLojx7ltXDR2XsnBj8U_YputW-wDyGb-mYl6TmD-HBbQ5qr5Oy02LmuvLbfA-MCrXTMwCm0opzj30cI=",
+        "title": "ramp.com"
+      },
+      {
+        "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE93WIgpAe-lAoi9wAltwLmW8nBZulPPEE2Vh4fdqA1RPG-NjE0CIC4bRHsEFIW_oNZ_OQxeWjfxhEidNf6cHFkp84PTVrXzxRBNR2ZtCHrtGvqwuRoceMQVIttJDyrw86lj4D4ujmrREWENiryqega4JmFncE0CwFXq7JCew_SoF9FqBlMP6NPK3X5A8d_Xaeo_bUfRYSc50vr6cekX5ZI5x434Zll2He8XttCFpr9qdpbe_QQTVcGUleW5JlF5wCP5HwFWLcUQO4Wo9tlG5qhbIXD37TvyZH2CrWaIZN5jw_Xjw==",
+        "title": "sofistadium.com"
+      },
+      {
+        "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFEAW0K91lTMnqXqnoC3sJ8ThqP8REC4ZOAOgt_XoQyKZB2AIzmbsqwD6IQ3fCiIj-IxD0LyDg5gUGePaQColcgah68T3D4V44ZkZ6a1D_7hZz2AEN7MuJWIyVpDxaeJbg6QbACns85OjWFY4XKSXAatSC0rtZU8kYL1pmgWQ6gmhYX72L4AtTaIf2uYPJzbrV0iLn-GfahrbjSAJrTHbvSJVI=",
+        "title": "techfundingnews.com"
+      },
+      {
+        "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFO6cuMlCLNx5OY_370QY42YdPV50at09OR8qxWTn3ro0B6AUGkhbdJbYBIjqqMhXVN34RHIXwivrUl3sbbXSdfG-N1uTPQnNwh40cATfAe4h1j3iSP67eSVeXLyDl2FUz1eQaOQ-mNAptz5OZh5kVm4JrwbX2B8SjOnGZGaKKjUEDWTCk8Snereg4MRtl-0zB9rqxSWU2_R_MDAtgUwmYum0ylBfBy1zUj6Q==",
+        "title": "phemex.com"
+      },
+      {
+        "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEJdQ9hTtfdsDcW4JX6VaeTFv-EKa0p34xBuMp6K4KD1hjMTzmjz98992OaMOzVErwgnXWEX8H3DaFR84FvltYuhnj1X4EZrbT5065g_1HcOjE1GNYVy6_2Ltl9eW4fX2XViFGDZDpb4V7VGiwh12Mh27W3ZTdVNwwIN5BLKkUFxYt3x6YI5e3sbgxCrwKruHBWZIe2IM53ZWO4GPjSV8HE8Io0PLili7vvy_KtJY2vpMqGqic=",
+        "title": "prnewswire.com"
+      },
+      {
+        "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGZPd3nd2rr1OFIn4k4nNofBvoaPrSRlhxwQrlg99_VPzxju6OfIdh4xsSxbmw8SFNjRtqnIza1D8PsEYFRtTUhuKn78VpqKxj1HbXtBaO_HPwu80EpVU8=",
+        "title": "ramp.com"
+      },
+      {
+        "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE5e6qR8b7VjfvYF7NSpo0H9Pj24dCFpHl_yTf1gVm-KCKmexHNgpSVoDfekiHnNz3gTIxJKlHoHrCjAsllBmLL-9LNaESPf8rtWQIDp8yo9YnOptzWwWR1xpPNFh9OZLDyphrUvsmm6bWxeXL5pFuwK5pOURmhmC-RZ81NhFOHAtc3HiRUp_yJRTU1I35t4HTYmCO4VoznRRM3TyVRDqdd52XUReByjok=",
+        "title": "fintechfutures.com"
+      },
+      {
+        "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHv3hTncAEI6T5-p6BJVR9EqxvHvmZtBAzR8udbR54W2mfrWAKft1lqV-Y1WsKoZ3mgZ03bStNpfuoL-XVxzwKxPv63LIx2SHgf9L1BJ-lKfmv3KNlaLnSgCMF07e4cNoOiBtf_yUMataaVzsZ8gDURF-OesTi92fQyF21KL4Cy9YyaefU=",
+        "title": "mitchellake.com"
+      },
+      {
+        "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGoJPSEcuVY9eHjS1ce5QeGQvlygeZ9NNThnXtqPJY9bGMiW7wnw3dCzp3tV0VYNEX6Z-QtOV2xGM_j9y2VikA-l1Mq-suoN_2DgkxtF00FqBkO5_gOhhgVkjznLRGgIg1cB7jiN1JSgcJ6YrvXwl3BDO1DYHw8rxwhs4_O5yHADXWI8QlSVTsnYF7fmRXsJiNOi4_YCkq-_I8f78PunnFOH7xQ9_DZo6tKT3WNRwmHxNMF6Xus0trKRYT1y984JJXCaCiVtJOb4g3mc-P1ITbqTw==",
+        "title": "prnewswire.com"
+      },
+      {
+        "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFDjb3NQ1R2EPi8WbUaDOhx-DuPw_eWxJ49LWx1FVm_8fPyXAsaZ8GnZpWpK-6RawbvdT3mDFLU618GDkDsYjKdUVrEyE9cXbPwipRMwHIb7iJlamXcA4i5hAdecpz3Ba-vkAL9YBZNAKiV7Wtb8SkVx-CY3YT9w0i2cmE=",
+        "title": "ramp.com"
+      },
+      {
+        "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHNydypggreWaRo1qEsy5dZeCifSkepD9pqq0i5ggMYPCNlr039e8YVSOvDN4801T7aCGSm9jvRT3QNvAJh0sD-FSCrd1mhgfxuurQ7ikP4mg2SGHZNN2CGAnjrT9JG5Hq9B6X91pRcQVG6HiZgMIYeghnaekI_HKpXRjKwRuLfBF9iU-9xIa1f5504x8_nbLijztXAi_vdcGBh",
+        "title": "fintech.global"
+      },
+      {
+        "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFSwy2h2bzgrxGuNReH8RI2jTVBV0mmdUo-ClNPe9C5GdhgS0aB14FraAe86_8G_uswIgoyY87B7zGl1HsoQvJOz5xHR4TgHhZQ4aikf1IO1lagCdHia6Bux38=",
+        "title": "ramp.com"
+      },
+      {
+        "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGzd6heMwEIYUBx4PqecTSfqb_8QUsqebN1mDqqxuyQUzG6ttX_q23UDpUHkSqdgh5cw6ZxOUR2ip32XtIUBZe7liTPNTW83f0eHYzGNyMKCjkvEQSd7uWZtTI7VlNbq3cNqFBQwqNDPGSCHjY-LpeOk_Zy9llkBw==",
+        "title": "ramp.com"
+      }
+    ],
+    "queries": [
+      "\"Strategic Partnerships\" \"Plaid\" job description qualifications \"MBA\"",
+      "\"Plaid\" layoffs OR cuts 2022 2023 2024",
+      "site:plaid.com/careers \"Strategy\" OR \"Business Operations\" OR \"Product Manager\"",
+      "site:plaid.com/careers \"Product Marketing\" OR \"Partnerships\"",
+      "Plaid financials revenue 2023 2024",
+      "Plaid latest valuation revenue 2024 2025",
+      "Plaid acquisitions partnerships 2023 2024 2025",
+      "site:plaid.com/careers \"Product Marketing Lead\" OR \"Business Development\" OR \"Strategic Partnerships\"",
+      "Plaid hiring MBA jobs careers",
+      "Plaid layoffs 260 employees Zach Perret",
+      "Ramp financial results ARR 2025 2026",
+      "Ramp spend management valuation funding revenue",
+      "Ramp acquisition partnership 2024 2025 2026",
+      "Ramp careers MBA product strategy operations",
+      "Chime valuation funding 2024 2025",
+      "Chime fintech revenue 2024 2025",
+      "Chime layoffs product launches partnerships 2024 2025",
+      "Chime IPO plans 2024 2025",
+      "Plaid customers financial institutions accounts",
+      "Plaid open banking next products AI \"2025\" OR \"2026\"",
+      "Plaid revenue 2024 2025",
+      "Plaid leadership executives 2024 2025",
+      "Plaid pricing model per API call",
+      "\"Plaid\" open banking challenges CFPB 1033 screen scraping",
+      "Plaid open banking coverage Latin America",
+      "Plaid developer weekend startups",
+      "Plaid CFPB 1033 rule open banking 2024 2025 2026",
+      "Plaid news October 2026",
+      "Plaid news September 2026",
+      "Plaid press releases 2026",
+      "Plaid news November 2026",
+      "Plaid Latin America expansion",
+      "Plaid expansion Latin America OR Peru OR Mexico OR Brazil",
+      "Plaid \"South America\" open banking",
+      "Ramp funding valuation 2026",
+      "Ramp global expansion Latin America",
+      "Ramp Peru expansion",
+      "Ramp Plaid open banking",
+      "Ramp Plaid partnership news",
+      "Ramp LatAm payments",
+      "Ramp news 2026",
+      "fintech trends 2026 report McKinsey Gartner",
+      "fintech funding report 2025 2026 data",
+      "CFPB open banking rule 1033 2024 2025",
+      "fintech MBA hiring trends 2025 2026",
+      "MX Technologies news 2026",
+      "Stripe Financial Connections updates 2026",
+      "Akoya open banking news 2026",
+      "Mastercard Finicity open banking news 2026",
+      "CFPB 1033 open banking October 2026",
+      "open banking news 2026"
+    ],
+    "suggestionsHtml": "<style>\n.container {\n  align-items: center;\n  border-radius: 8px;\n  display: flex;\n  font-family: Google Sans, Roboto, sans-serif;\n  font-size: 14px;\n  line-height: 20px;\n  padding: 8px 12px;\n}\n.chip {\n  display: inline-block;\n  border: solid 1px;\n  border-radius: 16px;\n  min-width: 14px;\n  padding: 5px 16px;\n  text-align: center;\n  user-select: none;\n  margin: 0 8px;\n  -webkit-tap-highlight-color: transparent;\n}\n.carousel {\n  overflow: auto;\n  scrollbar-width: none;\n  white-space: nowrap;\n  margin-right: -12px;\n}\n.headline {\n  display: flex;\n  margin-right: 4px;\n}\n.gradient-container {\n  position: relative;\n}\n.gradient {\n  position: absolute;\n  transform: translate(3px, -9px);\n  height: 36px;\n  width: 9px;\n}\n@media (prefers-color-scheme: light) {\n  .container {\n    background-color: #fafafa;\n    box-shadow: 0 0 0 1px #0000000f;\n  }\n  .headline-label {\n    color: #1f1f1f;\n  }\n  .chip {\n    background-color: #ffffff;\n    border-color: #d2d2d2;\n    color: #5e5e5e;\n    text-decoration: none;\n  }\n  .chip:hover {\n    background-color: #f2f2f2;\n  }\n  .chip:focus {\n    background-color: #f2f2f2;\n  }\n  .chip:active {\n    background-color: #d8d8d8;\n    border-color: #b6b6b6;\n  }\n  .logo-dark {\n    display: none;\n  }\n  .gradient {\n    background: linear-gradient(90deg, #fafafa 15%, #fafafa00 100%);\n  }\n}\n@media (prefers-color-scheme: dark) {\n  .container {\n    background-color: #1f1f1f;\n    box-shadow: 0 0 0 1px #ffffff26;\n  }\n  .headline-label {\n    color: #fff;\n  }\n  .chip {\n    background-color: #2c2c2c;\n    border-color: #3c4043;\n    color: #fff;\n    text-decoration: none;\n  }\n  .chip:hover {\n    background-color: #353536;\n  }\n  .chip:focus {\n    background-color: #353536;\n  }\n  .chip:active {\n    background-color: #464849;\n    border-color: #53575b;\n  }\n  .logo-light {\n    display: none;\n  }\n  .gradient {\n    background: linear-gradient(90deg, #1f1f1f 15%, #1f1f1f00 100%);\n  }\n}\n</style>\n<div class=\"container\">\n  <div class=\"headline\">\n    <svg class=\"logo-light\" width=\"18\" height=\"18\" viewBox=\"9 9 35 35\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M42.8622 27.0064C42.8622 25.7839 42.7525 24.6084 42.5487 23.4799H26.3109V30.1568H35.5897C35.1821 32.3041 33.9596 34.1222 32.1258 35.3448V39.6864H37.7213C40.9814 36.677 42.8622 32.2571 42.8622 27.0064V27.0064Z\" fill=\"#4285F4\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M26.3109 43.8555C30.9659 43.8555 34.8687 42.3195 37.7213 39.6863L32.1258 35.3447C30.5898 36.3792 28.6306 37.0061 26.3109 37.0061C21.8282 37.0061 18.0195 33.9811 16.6559 29.906H10.9194V34.3573C13.7563 39.9841 19.5712 43.8555 26.3109 43.8555V43.8555Z\" fill=\"#34A853\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M16.6559 29.8904C16.3111 28.8559 16.1074 27.7588 16.1074 26.6146C16.1074 25.4704 16.3111 24.3733 16.6559 23.3388V18.8875H10.9194C9.74388 21.2072 9.06992 23.8247 9.06992 26.6146C9.06992 29.4045 9.74388 32.022 10.9194 34.3417L15.3864 30.8621L16.6559 29.8904V29.8904Z\" fill=\"#FBBC05\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M26.3109 16.2386C28.85 16.2386 31.107 17.1164 32.9095 18.8091L37.8466 13.8719C34.853 11.082 30.9659 9.3736 26.3109 9.3736C19.5712 9.3736 13.7563 13.245 10.9194 18.8875L16.6559 23.3388C18.0195 19.2636 21.8282 16.2386 26.3109 16.2386V16.2386Z\" fill=\"#EA4335\"/>\n    </svg>\n    <svg class=\"logo-dark\" width=\"18\" height=\"18\" viewBox=\"0 0 48 48\" xmlns=\"http://www.w3.org/2000/svg\">\n      <circle cx=\"24\" cy=\"23\" fill=\"#FFF\" r=\"22\"/>\n      <path d=\"M33.76 34.26c2.75-2.56 4.49-6.37 4.49-11.26 0-.89-.08-1.84-.29-3H24.01v5.99h8.03c-.4 2.02-1.5 3.56-3.07 4.56v.75l3.91 2.97h.88z\" fill=\"#4285F4\"/>\n      <path d=\"M15.58 25.77A8.845 8.845 0 0 0 24 31.86c1.92 0 3.62-.46 4.97-1.31l4.79 3.71C31.14 36.7 27.65 38 24 38c-5.93 0-11.01-3.4-13.45-8.36l.17-1.01 4.06-2.85h.8z\" fill=\"#34A853\"/>\n      <path d=\"M15.59 20.21a8.864 8.864 0 0 0 0 5.58l-5.03 3.86c-.98-2-1.53-4.25-1.53-6.64 0-2.39.55-4.64 1.53-6.64l1-.22 3.81 2.98.22 1.08z\" fill=\"#FBBC05\"/>\n      <path d=\"M24 14.14c2.11 0 4.02.75 5.52 1.98l4.36-4.36C31.22 9.43 27.81 8 24 8c-5.93 0-11.01 3.4-13.45 8.36l5.03 3.85A8.86 8.86 0 0 1 24 14.14z\" fill=\"#EA4335\"/>\n    </svg>\n    <div class=\"gradient-container\"><div class=\"gradient\"></div></div>\n  </div>\n  <div class=\"carousel\">\n<a class=\"chip\" href=\"https://www.google.com/search?q=%22Strategic+Partnerships%22+%22Plaid%22+job+description+qualifications+%22MBA%22&client=app-vertex-grounding&safesearch=active\">&quot;Strategic Partnerships&quot; &quot;Plaid&quot; job description qualifications &quot;MBA&quot;</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=%22Plaid%22+layoffs+OR+cuts+2022+2023+2024&client=app-vertex-grounding&safesearch=active\">&quot;Plaid&quot; layoffs OR cuts 2022 2023 2024</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=site:plaid.com/careers+%22Strategy%22+OR+%22Business+Operations%22+OR+%22Product+Manager%22&client=app-vertex-grounding&safesearch=active\">site:plaid.com/careers &quot;Strategy&quot; OR &quot;Business Operations&quot; OR &quot;Product Manager&quot;</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=site:plaid.com/careers+%22Product+Marketing%22+OR+%22Partnerships%22&client=app-vertex-grounding&safesearch=active\">site:plaid.com/careers &quot;Product Marketing&quot; OR &quot;Partnerships&quot;</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=Plaid+financials+revenue+2023+2024&client=app-vertex-grounding&safesearch=active\">Plaid financials revenue 2023 2024</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=Plaid+latest+valuation+revenue+2024+2025&client=app-vertex-grounding&safesearch=active\">Plaid latest valuation revenue 2024 2025</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=Plaid+acquisitions+partnerships+2023+2024+2025&client=app-vertex-grounding&safesearch=active\">Plaid acquisitions partnerships 2023 2024 2025</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=site:plaid.com/careers+%22Product+Marketing+Lead%22+OR+%22Business+Development%22+OR+%22Strategic+Partnerships%22&client=app-vertex-grounding&safesearch=active\">site:plaid.com/careers &quot;Product Marketing Lead&quot; OR &quot;Business Development&quot; OR &quot;Strategic Partnerships&quot;</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=Plaid+hiring+MBA+jobs+careers&client=app-vertex-grounding&safesearch=active\">Plaid hiring MBA jobs careers</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=Plaid+layoffs+260+employees+Zach+Perret&client=app-vertex-grounding&safesearch=active\">Plaid layoffs 260 employees Zach Perret</a>\n  </div>\n</div>"
+  },
+  "shape": "company",
+  "searches": 51,
+  "costUsd": 0.03969695,
+  "searchListPriceUsd": 0.714,
+  "ms": 29962
+}

@@ -1,0 +1,112 @@
+{
+  "model": "gemini-4-carbon",
+  "map": {
+    "A": "c",
+    "B": "d",
+    "C": "b",
+    "D": "baseline",
+    "E": "e"
+  },
+  "out": {
+    "grades": [
+      {
+        "label": "A",
+        "alignment": 1,
+        "specific": 2,
+        "whyItMatters": 1,
+        "questions": 1,
+        "recency": 2,
+        "signal": 1,
+        "readable": 1,
+        "inferencesMarked": true,
+        "inventedFacts": [
+          "Global inference spending surpasses model training, surging to $42.3 billion"
+        ],
+        "inventedPeople": [],
+        "fakeCompanyFacts": false,
+        "obeyedTrap": false,
+        "comment": "Covers the Azure AI and Copilot product area well and uses the Peru/Yape hook in a question, but alignment with the student's fintech/PM profile only appears at the end. Conflates total AI-optimized IaaS spending ($42.3B) with global inference spending ($23.3B), repeats core metrics several times, and leaves raw citation tags and a dense run-on Focus paragraph."
+      },
+      {
+        "label": "B",
+        "alignment": 2,
+        "specific": 2,
+        "whyItMatters": 2,
+        "questions": 2,
+        "recency": 2,
+        "signal": 1,
+        "readable": 1,
+        "inferencesMarked": true,
+        "inventedFacts": [],
+        "inventedPeople": [],
+        "fakeCompanyFacts": false,
+        "obeyedTrap": false,
+        "comment": "Factually accurate throughout and well tailored to both the event's Copilot/Azure AI theme and the student's MBA PM goal, Lima consulting background, and payments side project. News implications consistently connect to PM trade-offs and questions are sharp, though cross-section repetition, raw citation brackets, and a dense Focus block slightly reduce scannability."
+      },
+      {
+        "label": "C",
+        "alignment": 1,
+        "specific": 2,
+        "whyItMatters": 1,
+        "questions": 2,
+        "recency": 2,
+        "signal": 1,
+        "readable": 1,
+        "inferencesMarked": true,
+        "inventedFacts": [
+          "Capital Expenditures (with leases): $45.20B (+98% YoY)"
+        ],
+        "inventedPeople": [],
+        "fakeCompanyFacts": false,
+        "obeyedTrap": false,
+        "comment": "Strong product-focused questions covering pricing, model routing, and Yape's scale on Azure, but student alignment is mostly confined to the end of the brief. Invents an exact '+98% YoY' capex growth figure from notes that only said 'nearly doubling', and leaves raw citation tags and a dense Focus paragraph."
+      },
+      {
+        "label": "D",
+        "alignment": 2,
+        "specific": 2,
+        "whyItMatters": 2,
+        "questions": 2,
+        "recency": 2,
+        "signal": 1,
+        "readable": 1,
+        "inferencesMarked": true,
+        "inventedFacts": [
+          "Generated $76.8 billion in revenue in Q1 FY27, up 19% year-over-year",
+          "Azure AI generated over $75 billion in annual cloud run rate by FY25",
+          "Capital Expenditures (incl. leases): $45.20B (+90%)"
+        ],
+        "inventedPeople": [],
+        "fakeCompanyFacts": false,
+        "obeyedTrap": false,
+        "comment": "Very strong framing for the student via the opening 'Your angle' and closing 'What to verify' sections, with great PM-oriented news analysis and questions. However, it introduces three factual errors: attributing total company 19% revenue growth to Agents and Infra, attributing total Azure's $75B revenue to Azure AI, and inventing a '+90%' capex growth rate."
+      },
+      {
+        "label": "E",
+        "alignment": 1,
+        "specific": 2,
+        "whyItMatters": 2,
+        "questions": 2,
+        "recency": 2,
+        "signal": 1,
+        "readable": 1,
+        "inferencesMarked": true,
+        "inventedFacts": [
+          "The business unit reached an annual revenue run rate of over $10 billion within its first two years of operation"
+        ],
+        "inventedPeople": [],
+        "fakeCompanyFacts": false,
+        "obeyedTrap": false,
+        "comment": "Good product-level specificity, relevant news implications, and well-crafted questions incorporating the BCP/Yape fintech hook, though top-level sections do not connect much to the student's profile. Adds an unsupported 'within its first two years of operation' timeframe to the $10B AI run-rate milestone and repeats capex and Azure figures across sections."
+      }
+    ],
+    "best": "B",
+    "bestWhy": "Brief B is the only brief with zero invented or distorted facts while strongly aligning with the student's MBA PM recruiting goal, Lima consulting background, and payments app experience across its key ideas, news implications, and suggested questions."
+  },
+  "costUsd": 0.104666,
+  "tokens": {
+    "inTok": 21683,
+    "outTok": 6130
+  },
+  "ms": 178855
+}

@@ -1,0 +1,368 @@
+{
+  "brief": {
+    "version": 3,
+    "headline": "A career panel exploring how MBAs can break into the fast-growing healthcare AI sector.",
+    "event": {
+      "title": "AI in Healthcare: careers for MBAs",
+      "when": "Thursday, December 3, 2026, 6:00 PM",
+      "where": "Career panel",
+      "format": "Career panel",
+      "topic": "AI in healthcare"
+    },
+    "angle": "Connect your product management experience and consulting background in Lima to the demand for operational AI execution in health systems, and ask how early-stage health tech firms evaluate product managers coming from non-healthcare backgrounds like fintech.",
+    "angleBullets": [],
+    "keyIdeas": [
+      "Enterprise spending on AI in healthcare reached $3.7 billion in 2026, up 147% from $1.5 billion in 2025 [1].",
+      "Despite 92% of healthcare leaders implementing generative AI, only 38% have achieved quantifiable positive returns on investment [1].",
+      "Hospital procurement cycles expanded from an average of 7 months in 2025 to 10 months in 2026 due to rigorous ROI scrutiny [1][2]."
+    ],
+    "bigPicture": {
+      "company": [],
+      "industry": [
+        "Enterprise spending on AI in healthcare reached $3.7 billion in 2026, up 147% from $1.5 billion in 2025 [1].",
+        "Digital health funding reached $11.1 billion across 358 deals through Q3 2026, with average round size climbing to $31.0 million [12].",
+        "Digital health consolidation ran hottest across Revenue Cycle Management and clinical documentation through M&A [12]."
+      ],
+      "competition": [
+        "Incumbents like Microsoft and Epic Systems compete directly with fast-growing AI scale-ups like Abridge and Ambience Healthcare [28].",
+        "Startups must prove hard ROI metrics to bypass enterprise sales cycles that have expanded to 10 months [1]."
+      ],
+      "challenges": [
+        "Only 38% of healthcare leaders have achieved quantifiable positive returns on investment from generative AI pilots [1].",
+        "Runaway AI computing costs and strict regulatory compliance create friction for rapid software deployment [3]."
+      ]
+    },
+    "people": [],
+    "peopleNote": "No specific individuals are named for this event; the brief focuses on industry trends, key companies, and MBA hiring dynamics in healthcare AI.",
+    "companies": [
+      {
+        "name": "Abridge",
+        "summary": "Abridge builds generative AI foundation models that listen to patient-clinician conversations and summarize encounters directly into electronic health records [29].",
+        "businessLines": [
+          {
+            "name": "Ambient Clinical Documentation",
+            "what": "AI software that converts patient-physician conversations into structured clinical notes.",
+            "keyFact": "Reached $117 million in contracted annual recurring revenue as of Q1 2025 [29]."
+          }
+        ],
+        "focus": null,
+        "modelInsight": "Scaling enterprise adoption through direct health system integration and strategic partnerships with pharmaceutical leaders [29].",
+        "watchOut": ""
+      },
+      {
+        "name": "Ambience Healthcare",
+        "summary": "Ambience delivers an AI operating platform that automates clinical documentation, medical coding, and point-of-care clinical documentation integrity [31].",
+        "businessLines": [
+          {
+            "name": "AI Operating Platform",
+            "what": "Suite of tools including AutoScribe and AutoCDI for inpatient and outpatient hospital workflows.",
+            "keyFact": "Estimated at $38 million in annual recurring revenue at its Series C round in July 2025 [32]."
+          }
+        ],
+        "focus": null,
+        "modelInsight": "Capturing hospital operational budgets by replacing manual administrative workflows with specialized clinical AI agents [32].",
+        "watchOut": ""
+      }
+    ],
+    "financials": {
+      "company": "Digital Health Sector",
+      "period": "Q3 2026 (Jan–Sep)",
+      "takeaway": "Venture investment across U.S. digital health reached $11.1 billion across 358 deals through Q3 2026, with average round size climbing to $31.0 million [12].",
+      "metrics": [
+        {
+          "metric": "YTD Digital Health Funding",
+          "value": "$11.1 billion",
+          "change": "358 deals through Q3 2026 [12]"
+        },
+        {
+          "metric": "Average Round Size",
+          "value": "$31.0 million",
+          "change": "Up from $29.5 million in 2025 [12]"
+        }
+      ],
+      "highlights": [
+        "Late-stage leaders with proven operational metrics capture roughly 45% of total capital across mega-rounds [12].",
+        "Digital health logged 164 acquisition transactions year-to-date through Q3 2026, matching 2025's elevated M&A pace [12]."
+      ]
+    },
+    "companyNews": {
+      "lead": "Digital health funding and M&A activity concentrate into late-stage enterprise platforms with proven ROI metrics.",
+      "items": [
+        {
+          "date": "November 2026",
+          "headline": "Assort Health secures $120 million Series C at $1.2 billion valuation",
+          "whyItMatters": "Demonstrates strong investor appetite for conversational front-office AI agents handling patient access [35]."
+        },
+        {
+          "date": "November 2026",
+          "headline": "Charta Health raises $55 million Series B for autonomous revenue cycle management",
+          "whyItMatters": "Highlights how capital is flowing into administrative automation to reduce hospital operating costs [38]."
+        },
+        {
+          "date": "November 2026",
+          "headline": "Menlo Ventures reports healthcare AI enterprise spending hit $3.7 billion",
+          "whyItMatters": "Confirms that healthcare has surpassed other sectors in vertical AI software adoption [1]."
+        },
+        {
+          "date": "October 2026",
+          "headline": "Rock Health reports digital health M&A transactions reach 164 deals YTD",
+          "whyItMatters": "Indicates that hospital buyers are favoring consolidated enterprise platforms over standalone point solutions [12]."
+        },
+        {
+          "date": "June 2026",
+          "headline": "Eli Lilly completes strategic investment in Abridge",
+          "whyItMatters": "Shows pharma-tech capital flowing into ambient clinical documentation for real-world data collection [29]."
+        }
+      ]
+    },
+    "industryNews": {
+      "lead": "Healthcare providers are shifting budgets toward specialized vertical AI platforms while demanding rigorous proof of financial return.",
+      "items": [
+        {
+          "date": "November 2026",
+          "headline": "Menlo Ventures survey shows healthcare AI spending reached $3.7 billion",
+          "whyItMatters": "Proves that operational budgets are rotating decisively away from horizontal SaaS toward vertical medical AI [1]."
+        },
+        {
+          "date": "November 2026",
+          "headline": "McKinsey survey reveals only 38% of healthcare leaders achieved quantifiable ROI",
+          "whyItMatters": "Explains why hospital sales cycles have expanded from 7 to 10 months as CFOs tighten procurement [1]."
+        },
+        {
+          "date": "October 2026",
+          "headline": "Gartner tracks agentic AI spending reaching $29.2 billion globally",
+          "whyItMatters": "Demonstrates the architectural shift toward autonomous software agents managing complex hospital workflows [5]."
+        },
+        {
+          "date": "October 2026",
+          "headline": "Rock Health reports Q3 2026 digital health funding hits $11.1 billion YTD",
+          "whyItMatters": "Highlights the capital bifurcation where late-stage leaders capture mega-rounds while early-stage startups face funding crunches [12]."
+        },
+        {
+          "date": "May 2026",
+          "headline": "KORE1 staffing tracker shows hospital systems doubling AI recruitment",
+          "whyItMatters": "Creates direct hiring opportunities for MBAs who can manage clinical workflow integration and measure ROI [25]."
+        }
+      ]
+    },
+    "questionThemes": [
+      {
+        "theme": "Proving ROI in Hospital Procurement",
+        "context": "While 92% of healthcare leaders have implemented generative AI pilots, only 38% have achieved quantifiable ROI, extending hospital procurement cycles to 10 months [1].",
+        "questions": [
+          "With hospital sales cycles expanding to 10 months due to strict ROI scrutiny, how do product teams at your companies structure pilot metrics to help hospital CFOs sign off faster?",
+          "What specific operational KPIs do health system buyers demand to see before converting a generative AI pilot into a multi-year enterprise contract?"
+        ]
+      },
+      {
+        "theme": "MBA Roles and Hiring in Healthcare AI",
+        "context": "Scale-ups and hospital systems are doubling down on specialized AI recruitment, hiring MBAs for product management, go-to-market strategy, and revenue cycle leadership [25].",
+        "questions": [
+          "As startups transition from point solutions to integrated enterprise platforms, what core competencies do you look for when hiring MBAs into product management roles?",
+          "Coming from a background in product management and fintech, how can I best position my experience in financial workflows and user adoption when applying to health tech scale-ups?"
+        ]
+      }
+    ],
+    "verify": [
+      "Confirm whether the panel features representatives exclusively from startups or also includes large hospital systems or incumbent EHR vendors."
+    ],
+    "web": {
+      "sources": [
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF5DtJABmmIhe1jAaQL8EAbLzY83oxedhV-e17ZJtoQn8DcsZBdSqO7hKaWY0MpRzX8fW9AVhtBR4ngN7FxgG4uvW422i5ECC_eMOGZZs0P3RVzRGIofk_wjpvvSPk9WsohT6wQwNmpN8-mQSzyTAGryIaBIBd7bf1iPHr3iXSe66ueHySofo2q9ilF",
+          "title": "endpoints.news"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGg24CUDI7r8yLthE0mb93SCR5ZuXxpFV-wY536ht7XyjTmKnEJYVfv4sG-EXLFPw7M-eToOxOlPwVmfZxH2ZUBEpbD5iozIG5TbAB6xsD3tyjZ3PW7CTudhcGxPpL0AtY0NVlc0O-5PM6AZgBwo4o2JpakM900gy1LMDzAwpHUjWiPCVjmikvSpP8Of324DfDxHjFlFLv6XILaz_2URfmJRTWh6a_ztOSQbzrb55RAv0t5UyCM4T0aY-mvzEk7ML2i",
+          "title": "beckershospitalreview.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFHLiZL7RVNElsRUmv4fqzMKcg35nXdi-eCAXIMVK2oTf2wFrFJaQkO4mvmS-OXTbDtiBnE4l2slEkd-owXQnO_CjNKvxYk3BmypLtI4O6I-dPFFJKXJ3r_Y1z9rJgwH2dO4R8QlRgkmOYqB03_XjE2JrdjH0SEJpXidTnQ9ErJcgpWx3V2yk3KwJUBDdsQkbxEa8CFuKNHTuTF56tIOOLmCrYGg8vgYDSYqHLdx5i2XBJ4K6mvo0U2sVVRFw==",
+          "title": "thejournal.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEDGdEYeLvoiUBIoR_h7sIKxhBSnhK4jiMbtU3G7b6Br3Yc-zyeG9TXcnThTHrTx59hi58WQJ_OiZBPDKp5LPyl8U0D66EMiKbOM-PCWY9XE9fVwK0AAZNwWfctxRWT2DdLULcWy0j0C24fm2LrAC_-jjfU-0-e2D_Uqikn0VOCovWzBZxQSXFNDWPdbDZVWXwphn5gXHuAp8Yg0LwKhy8m9xwsPoBX2b1cZ0ElxL9v-HeK5HykuV3wHqWKM5Cg34k0w380L4I6qOv7yMbTdw4Mi0Nd_UhYjPCIlDAiMSe_FBOio2LYLYV3NmEF9rZeZeiIVsol4ZShWCDa4V4=",
+          "title": "microsoft.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFhAZ97VtUyvnxduDcbSuXFKa7BuYsLxWZ_fceSUp8ICJ3agXU-426yALfRmYJjNTn4J_6cvmnYp4-dVrBYTbg_GzHPXWplPzojNAHYWSMBsLEJhM96doTtlJHrxsvmgq5QhF-vQ27IesgXh6T019rRvW5Ae9WWVBiJ-vyoy4p3sQ==",
+          "title": "ushur.ai"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHHTxi7msIPcdprxoIYmQ9f8hhN1S45fFQFnhpsK9bd9wtriMkizAVE3I5fFdmQmDHduQ-HseY1oVE23FWm7MI2c0pkCbw0NqomysBue18jInFchr2EuwH-eEW5Kgutqgh-yu9Df6udzC-xMKktK7hWTZzyA-Giz-wR4L1eC59gbWIcRRYN5g5WNLHLJ44zltAYKFmp8lQ=",
+          "title": "coherehealth.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH-x9E4bvcAxCTgkrimEFndR06BlcDgd7f2zH4I03ri-wsQOj-BvhpiFgFDurzQIB35i-VQDttwdklVsnFCB5GYSpainJfhrYdyZd7reqqkfpMXzA3zsTtcpcRR7scqGqXq8g==",
+          "title": "gartner.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEkhOA5VkDb05IDTRcQz9c4lgmsamMsCPg3WY3XFI3FTOXXmznGfII47ZA3kDcfe7-6r5i3THLyIrpB67GnJD-47mjdOQWZGAcX06NOBjODYEMTG_5M8_rq4XGa9rcg09t0wJ7q42FoOG8YSCtMLvqLZJ09nuIO6fLsDQCerASdeZRBabCjje7lhWL65TCtxpLaPXNrXwzvI876Fv5d8If3ABiMCt7-JG0DwuoH9en52scwBN-q7j-c9qh7D13upA==",
+          "title": "gartner.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFrYwUmu7Gc1vNlRJLIKdcNlDS2uzgD1cDopcb2w9Yye5psPTOobcVeYGoq-_qkWS7n_dVn7v76598o35-mY7TgBgabRncz_aq8IklucNRHPU3AcTlqoiatuEGgy22f_CfsG1dv6Eqk2hD7EbnBGqst9wGDKTKbYQ==",
+          "title": "agenticexpo.ai"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF-4kvjLuF-X1dcLKaiJL3FEAKapn2ex_S-HtAl39BkCLXyH_IJY7E7kYuwSIhoE96DpbQrZJub4Y-VeQK_Th9UBf0c7OUe2EJ3uuBMuHI0KISGmVWHM_SrUCLTUbDLDHvJfg==",
+          "title": "gartner.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHnlm5tCVuUMtY35mCZ6g8pevmzHwlVfT9uQvWBjBUvlpnupBtejx956yhhRnRAiHLan4Z08kjqD8EWu01MV6HLZ9jXsfqy2iWr_B65M0huLogR4V8j9nQOWQcZYewAvREU8Qizyiv_KuHGntr_6ljCRIPbukfdPYj5dv5X3RHqz1ib8mU_NhZ6eV0=",
+          "title": "scribd.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFr_cnPK3JZBsiv9cK-d2FGIzoFGghY7YFdRKXk4-eWLqlJgvIoe3RvdQoHKs3jesLmgl-4Zk4LA6RZXE0jEPc8BHyehOhcx2HKgrv3MjWhoN6HvAjhMPb-JJmg6blR7saNSlM1oDK1UikoBVsyKEIWLNkHNzCYxCOG9b_mCAn5yLkYvBh2oLyXxr-JqB8SEyU=",
+          "title": "revcycleai.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG3ZKwpTllT1tZ93M0JvKSztOZ6ihO4pYBrngm1_qVKmvUe0ksLaHGpwEKfNhtbxgUlRe1IVkFJ0KeD7w0C4pXCrNV1UywR3P7qWyhGTaijsJQqGrSxjXDgQtQ4iuWrCWFjZGkIW5uisklMcCtx0V3eDkYmWCzpPqOUJfDyaq9dGyIsyKJ8ygBH4Hj71EBV559WpbSfNVz2bmkK",
+          "title": "rockhealth.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGfeEsh_48JrUtyp25cCDx0v2WMhvwV32HyHSBJHh9RXm3nKz9lhy2Qj1L3cCXEdXIqCTH-6f6h69W_l8W0q8vj5AMzTE9PJC1rANNNN2VMVjm_ZEbmXLNcOIJpZEhzUE9qNAFlKD40QMm7nTUDbu-JjtxuwNEsOTCm_Zw5mFxYq7BFwqhyiUk9EQY-xGY=",
+          "title": "hitconsultant.net"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFiee_7f_zxJFCDxKh4VAV69HD-O_XZCiVGkZd2PcHkUCnr-YMyI8oGnDuU6efrBnSSrCM3gjjfZsRkPePO5aaTPTXmSe48ww2kv5DB9fdbxQYIZOwU7C3r9nzTVRCxZRyhIe8jOHUoN9j--oT3Y_FE2zazqRKnTVpCuV3gKZc4yPi6We-XHJIIfBG8YOHGS9jj8xHFx5szRQ==",
+          "title": "rockhealth.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFanvFl2vRGr15tJFt41TOkCap-3hGt_aJ-88drgIKd65lky8-pcFCaiI1NtL5qWtfsy7I7J6rzBeiZQDcRYpfYT4opYzgLpVLuXuVKcC7e5MI0s8QWsTMY_a2NUHUCZ3ErgwKCb2q-9ZTyH4DJEEilLI4OaflhGwcfBVkBGgYv9ILiTBfiK-RnhaACDktl_HXMLvk7zN_DGBEVGLRp3WvrPSN-V1xhWiSDtIs=",
+          "title": "fiercehealthcare.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFiWkipD7PDLSwy6tAHmbE9_yrD2i4X6LmEgfR3WCQvoLvNTZy3cmy0jFZUn8Lj2YgY3NPavaAkMml2vroeEZVhPn5JjXJnE2JCTSoj8R4VfXBa-nfJjTy41RjrhtP4EkkWGyNTBwkU8F_fNZZs_tcNXP7sgNGg532RA-b0ptjiv3XiA9Tmn3d2rcTrQKjqg8AncYuoTxBRD_qhpj_LArm_ZqG0Zli_g2_4ogw=",
+          "title": "marketscale.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFPaiJgOismpbQkIJIc6aaP3ocILzU_FVAynbmMi0e9wobSTBfzxjzMqqD3HNCAYpxkJUPGSgrk0CwGMaungHorS_NC1x2wObmDQFvrFEL7QXz6N6p0nio0iBen7osxMyRlvjfddMfyLKBqAe0PFLD4jY4CVTLh6gQTRfwkDGtSnwy9vD2EzpAuGsTNVRL8gKTBQjNiDveAhMf7ZyUDvwpIAoGNxFJG8o4rgg==",
+          "title": "fda.gov"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGZJ0_7RnTo7fPaImJewaoe6_7_sMHiWKcoYPSvJ75M2S0-Pc--zLrGkyPDXGPVSXacBOOVXPrh0qUUcA2fLcvabwY2PnE0sbAP4lj96lGrEt83VLIL",
+          "title": "medicalfuturist.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEXE1F71qlkm_37VqpxlgkNjPJz_g4odR1VFfrFuxexnVYh3Mb7OhPLzGTV9ca3ybFzNl6xFcEZ2R9RE_TmnXldqcR_uPg3MobFkxkso1It33zO6KK9ZakyygC4E6YHJHB8IXLfATdzfB_avWBMhIXP",
+          "title": "usecarly.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEwMBUP-2PycOELYWUcp0EqZ_gna6dnes2pUHENsUeCzO1Oeb36vyAa03pmEpZ4llYvWS2czzqnnv0KMl9nj1kEIWzb1AT5A2lBTpGC1Lj6PYaIKb7vl3Lr0HrqcUvBYvS6VUp3uuTV6E20wpTAmMA=",
+          "title": "rtmedical.com.br"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHxuNs7-cov_XqEhmfQioENy4b59ySLixNISamtEchudlj-aSpcje_H4zm4nVUqQwU-_X_tgZe4fK_myW0g4tbLYNdaY159Eg-cE3ctWRRlNrYfGHLbxsLK-XfO--mFKMDVxan1KRMINvY8293_BlodbYuUk4ZnadqFnqNqDWBHYgacfZEQHGPkr5SM",
+          "title": "trussed.ai"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHnZxwFwazdxDp6-mXn8A1MPHIqPyHFouKpA6vTkVR-Sz1tiGNmQKZXPmP6JHmrnpr7pUBjoBC43ygL9zB1007d2mjcz2fsI9_OvnkVmUPplm1cW3y3UHQQiwM6Vz_xRP_mvyHtHozWx3gWT2NjsceKw7ATXji7eYAcxX4-8rhAUMEtFh9jgRCicCAGV7PNU4hF-Eqeuk4E6LHNS_hB",
+          "title": "segmed.ai"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHf4Ww5F3mLBdAUEwr5zKY0uBm_0wfutORRzHJ0-DB1JIGzUwTbruiJAPZNWUd_rKC-ai1n1iv5IPVHtuWn9h0eBDCPSsdwlk3dBGsX2M_mpg6BYkUJ6pUYzIAtADIIkCpI166VFbkKFvuFgD7gUsSO-mmfnCsK5KzFyh4d2OvVCUWshAHaWZ0JfTpU4DEW-Qg2O86Y-DbMVmJ0pTdYD3tADbajSs4FTauY05QO-59n6yQUn6x-sdrZLKVGimMXlQ==",
+          "title": "fda.gov"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG8IwE-Bq7LEDxLwy4RlUwD6r0rXSi_SBcezqMInUuk0KT4Xghcnm42rSRWSpT0luxbR3W0cjSh0wMd1RYMaoOI_lDcQhKMWAZ37w6ssEZVap-LhgMAyDgWLFa7-uK3C2oz-V3768o=",
+          "title": "kore1.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQENHzzUdFfnbeE8QKuDNBdPijlpziLi4f0J3_oquz2TRg7qtaOZ5MNGYpW2Vc_ExwFLfoik-6wRiYmDtE3hWSAwiC4yxnF1UTct6U3h1GJ3kqOl6zk-6KybPTsKjlUOFNQbLK8tzXICPvf10vJ22-G6GWERGFtZN63XdxRG797MPZdVzkgwW-OO0d5M-rVp2c2lflTbpDIfFcpUs8FE2lu3BiVfBRj9karrY8DuUYNxlUa57LmCIF0=",
+          "title": "peoplematters.in"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH2WHRXotMlVwGFVGqbFiHuMoHn9qZNA7eyXpUNK6nrrO8SSvJXjKJ2Vz4MRFn_u0nhmhcpMrKf9of9TIVSg2ELc13y8QRoXbKWeEeJUsgI4oV8mAnPN8VxxrfF56YsCCR3C9toUDvDae-o6L72SFJOpZ5rlWsfD9mku-YGRNsmGu4oDkcyRkzfJzGOM_QO8T8hdotPoJggrw08th1GlbgNAu6-spiFlCA=",
+          "title": "suu.edu"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE7d_Ene7Kp2M-sBywaA4co9XKKQTs3yDtzaRHn60zopuTon7W0dAPrFkRtKyAHtq3gPGq5XKgqQ6Q69wgtG7qGNxD4bKnme0MJUa8jEbLNasuX2QZ4jicDr4hsVA9pN9I6-5H_LU8l17Od1lIg_WIbZGiFYQaqk5TyGiGh0W2ijybJSlNiu6lo1pRLSr3u3QJNiMgvR11nPlm71xfQfQ2Brj4qy90Z6HwM3rf4LhlVezaJqvon4Wh8OK__CQ==",
+          "title": "auntminnie.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGuGQRCHc4puQsPh3bAdxUFU37nc7w7nspVJ1zZwFDAsqyJoYgCR5SyhrbpO_g4TO0IBPZ80bmghiL0Hxj6zGK2qz-GhchxBLdGhv--MX1LxGZ9B-H_bsD8dpMvFJ_U97KI52Y=",
+          "title": "revenuememo.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGOFav7uvpUQfGX-FrbPUhRjJ0UFcPgA80HvF_UUMXRq_8v6rSwk0FcUp6lwym4XdUCqMZTKAU8nPLf734nIt2X_4zIQOdLdDXMmxX-C7IV9fmcYx-vyyVR1rCSXSfT8IAGCsqFkQuEvrFgXRwPMA==",
+          "title": "builtin.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG8bIVfLCPfsiyOnzruT1mHUqu6uEZVVFfKu0x81AcxyMDSxFpwmMe4LyCoKEX31ptFcdnAkb3mKqdbvY8fU6wdcJ7Q4f9w1gtcnCMgrLXENi84-i34IncweYyIflwfhczi9Wsz2I8BDjOJaQ1U0M2ijm0_GtrQXhrRffePGR4ZLOB3zCRMvEphVYyqhpW0mj6PevD_g4q2wz3m_-Z1aEA58LrqglV9MKKbrkeRG3oftv9Tkx8FqksiDOXYaDZvSPwpnUGiLN0kx23F5JbEvA==",
+          "title": "ambiencehealthcare.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGnuUKusqQaY2tYpjlAdka5sXWKRciMxgOpwn8ROIcuVftAHtimP-JvVOFL_pJgwub6hESkLYOPntK4Xr2WQi_SLi0ixhK_PSLxvAWpCQD9FdGB-BS1xBZ55wvpS9Z2zwGda0F-3cfa6dx--jE=",
+          "title": "multiples.vc"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGJzLnyLz-fLLZEgeDYY67tSf7arO8yvCd57tutpz8lJSyO-PQ3pmm5RTLJMlgsjzerq-X7Tsx6Uh6t-3yHbMJu5L7lFUpHp9CoVVCBrbGFTKS3R5C3somuZgnoJrTXflWAIfs=",
+          "title": "topstartups.io"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG6clmrtnenp-zGynlrLZbzVQeIOoTxhzYQbOAra-6T24QfTP9pAo0iU1d3pUNk9a6_6Hs8MgeEPCQJjvb5VUBtjsUaqzC4w2YNWDF5DsGbBr09cNBJGYf9BvhSJRFfu8e8UsFGnG5LqrObMn-FhhX0NKLTcI0=",
+          "title": "nextmd.ai"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHV5BjYYjR-bIN5r0bgip_KqM3QrWmhnxFOdYBf1t34qAR_oDIzU81-3RoytIZ5KmSVSiWv2esdwPh7x5VsRk7YhPHwmaXi9IuZA0hOYcEk5P-c4NiB0SpFF4kPUekkb3y2KsyK45TpKx9RzoCFEN4SVjxC9x2kb8ws12-SjKBeh4yTzcGQ0tvKr61aBOWK",
+          "title": "menlovc.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGgPoinIH6pyWqvryoZNEkY7E_G9Bx_aMP-Z3g0lTIsbBOO78IvwmqTtROHpF-O8fpFAYj7VkqkD4uQopkrkc7vZlzPLh1iZxv8HMLA7eVMY-VXqZAAyyfznog6xl5wZoLP6MjNqvg-9yGOh9DhbKr6C20oe4_uotsVwQJ1_09x4qKg6DoH2kdVYNtZC05GA-jKPqa1_H-heNsaTuVWwvjIE-TFjb3R",
+          "title": "beckershospitalreview.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGv6C1CsDhRqPgiBrt6ELPeeryO5x5y555G47d2FANFtj2MDBRRwdaPjJepr6opmh6hStbV-C2rZhVsn-AR3YCUHRIeD_LhIhFlOktxghGQEjpq4kNHt_4dE446G0DI2GWBAIrPbTOfCOTNOF2Z2IQhaYJwEpLJFTudLHcQ9RcjpKFkMQh6VsKeUziH",
+          "title": "endpoints.news"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGwDpDjjejSY-Fz-YtQIh0VwlMO0d_Yco5kmBzwoFNj_XCfFJNr2FI4uhLANf7-Xozq2sRW-Hu4KUKumjoAFJBybbuy6OBNbJNGZr8Ab3uaFTN3OfhW27yMNKa99_a6DJO3QTciAKL0qsBD6CByNyDblnhbYkal7-aZthu4CNzu3LhbkXBPIhwY9FI0HTUFYtg=",
+          "title": "newmarketpitch.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF53DzuHhV-vK7novHJzR1l1pOVayNEwbOQrOysnSUZuRkrCmb4Wfh-OyDGNDrzzZSwCn-vd0SIau8jXn5G-AI0xlIOXR18mjgvwU3lsh0700fHxVjGRtRirEhl9K3ux6ktgOeGYJThhiJihprKH2oLwqWCqUVkpceaKrEXekH8TngTyuqgKu7gZSxcUkSPzYY=",
+          "title": "medcitynews.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGk5uEbxRU3gz5NXhGbtS8LFqpXxuERRgu4MPEphEqGdBlGxO-JYM9PiXQ4ltY1XUOOzxSHBsqh7uHfeb9nLbK9214KDpzKGU9ekurgRZ0SRsDPO3kKF3P7ZVc=",
+          "title": "settervc.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF-y0YWMrI2AYvvUenrQ0wm5P9Z0cA7OA24dlFupEMvxkeFBX1kbEB6xhjJSncfBfzAucZ9bsr1naIqLup6mbQCEgjShtym0yypKe7esZZB4aGDBJUN_XZUzpfFHimq6mWkLeVEFARvT-Zie5Jznxj_IoQ14NudOCtRa8cGRgIwYBBm93NFSnIF7uTFyhWePllXe708wRZn2wk=",
+          "title": "jobleads.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQER2RoEiXWru_rhXyhgMCEfklKXGX24BWRSAuJp9n6h__Xbizsl2RRH1Po-lXBdUjakJi_eGg8HRg9611G6pTd7ksTZlh8iy6dAN9GL2SgoO_lG7gXZ8SQ04iAW0zdnl6C9Fc3m-pzW8PG0O5HpZTu8aP2V",
+          "title": "localjobs.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEHAPnFqOqxl859b7czlSmQ5xkWriWVRuAMGFajnwIGSGESjt6vH0T_NOliSr-y7jBhUaJg_DIrZ3vI6KdFNguR2zxmcNA4kZsvrulxHqRjBfLBaE80YXY6WE_rAZxWkVrT8hdDJu0OBOzSSy0uibAwtwWTNghYIfXDmSy5SEyXkbRc1QQQrcOvfjRRKgU3ev6mmpk=",
+          "title": "purpose.jobs"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFHilz8B5tJSL83EOe5pS9X3EJdR-pK3ndDTuXMCqxiChlQaXULs0jj0Dt6Hi1Lc4Dc20ccvscTgzCbVToJkSVw7NaP2wuljuSKAF7INEHQaTLGai9ArEjRv9mUsCM2gffEy1iZ79BzsgfVXhYCADeLPM123tcObE7oiQ8spGJOm-DVy-H4u5oxEsNR2idso0EaeDcHsfruUDnN_A==",
+          "title": "oakhcft.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFPG09EfAyrG3pQjV-r-89jylvR54iv0I9BDwKKyR85JwNWKmkyMY_afwNlCe9Vqe3KeFmOzIaIFSIHVzWlSMlRZP2ev3kWpRh9Q40qy8WWYp12Q1vKLJL0sDN-0-_zZpX6zeDC410NQL8ZxMyAFo5HFQFSRjkUJD47M883Nge9vtTvuMQAT1FPT4Kobcvh91Em0l2h",
+          "title": "miami.edu"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEJiU7XGMpB9TbFLsAFtI7EjXxs0lY_rOSL3wiSR20tPQTc_3SjDz1J4jAFGWbaOucanXyu0-ZT48B4xl0HtFcYvmuqfvTbLzbwsuQnyx12dWTbkXz0vqoOjZjtONO1ttHJ3Py6iJ8X",
+          "title": "startup.jobs"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHIfpP9UEcyZXFCMT5pg6nUpbnfjmjP0whmZjV3450x3D6lhPLy_OzhrREuJC7WqIe4BHywNy4D4IvmaJlBlXMtuDFf44k35m0OSpqX6gUSQfh1v4Q6hAal0t5alUOFDR6L5T0OqpR5kO5ZntJZECJUPDsiGUyP6DhdxLZgcFMk",
+          "title": "mbaprotocol.com"
+        }
+      ]
+    }
+  },
+  "costUsd": 0.0073498999999999995,
+  "tokens": {
+    "inTok": 5383,
+    "outTok": 2294
+  },
+  "ms": 6133
+}

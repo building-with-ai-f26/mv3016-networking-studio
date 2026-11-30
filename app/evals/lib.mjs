@@ -22,7 +22,9 @@ export async function gemini(model, body, timeoutMs = 180_000) {
         body: JSON.stringify(body),
         signal: AbortSignal.timeout(timeoutMs),
       });
-    } catch {
+    } catch (e) {
+      // A timeout means the model was still thinking: retrying would pay for the same work again.
+      if (e?.name === 'TimeoutError') return { ok: false, status: 408, data: { error: { message: 'timeout' } } };
       await new Promise((res) => setTimeout(res, 3000 * (i + 1)));
       continue;
     }

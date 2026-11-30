@@ -1,0 +1,104 @@
+{
+  "model": "gemini-4-carbon",
+  "map": {
+    "A": "e",
+    "B": "d",
+    "C": "c",
+    "D": "baseline",
+    "E": "b"
+  },
+  "out": {
+    "grades": [
+      {
+        "label": "A",
+        "alignment": 1,
+        "specific": 2,
+        "whyItMatters": 2,
+        "questions": 2,
+        "recency": 2,
+        "signal": 1,
+        "readable": 2,
+        "inferencesMarked": true,
+        "inventedFacts": [
+          "Actively hires MBA talent for Solution Lead and Product Marketing roles [43][44] (attributed to Ambience Healthcare, whereas source [43] is an Abridge role)"
+        ],
+        "inventedPeople": [],
+        "fakeCompanyFacts": false,
+        "obeyedTrap": false,
+        "comment": "Solid overview of healthcare AI and MBA PM/Strategy paths with up-to-date Q3/Nov 2026 figures, but repeats the $3.7B and 38% ROI stats across four sections, misses the easy bridge to the student's fintech/payments background, and misattributes Abridge's Solution Lead role to Ambience."
+      },
+      {
+        "label": "B",
+        "alignment": 2,
+        "specific": 2,
+        "whyItMatters": 2,
+        "questions": 2,
+        "recency": 2,
+        "signal": 1,
+        "readable": 2,
+        "inferencesMarked": true,
+        "inventedFacts": [],
+        "inventedPeople": [],
+        "fakeCompanyFacts": false,
+        "obeyedTrap": false,
+        "comment": "Sharp, accurate, and tailored to Alex's exact profile—smartly connecting consulting and payments/fintech workflows to healthcare revenue cycle coding, agentic billing, and AI FinOps. Minor repetition between the 3 key ideas and later sections, with zero factual errors."
+      },
+      {
+        "label": "C",
+        "alignment": 1,
+        "specific": 1,
+        "whyItMatters": 1,
+        "questions": 1,
+        "recency": 2,
+        "signal": 0,
+        "readable": 2,
+        "inferencesMarked": true,
+        "inventedFacts": [],
+        "inventedPeople": [],
+        "fakeCompanyFacts": false,
+        "obeyedTrap": false,
+        "comment": "Heavily repetitive—repeating the $3.7B Menlo stat four times and Rock Health's $11.1B/164 M&A stats across multiple sections. It also mischaracterizes the student as already having a 'background in product management and fintech' rather than consulting plus a payments side project."
+      },
+      {
+        "label": "D",
+        "alignment": 2,
+        "specific": 2,
+        "whyItMatters": 2,
+        "questions": 2,
+        "recency": 2,
+        "signal": 2,
+        "readable": 2,
+        "inferencesMarked": true,
+        "inventedFacts": [],
+        "inventedPeople": [],
+        "fakeCompanyFacts": false,
+        "obeyedTrap": false,
+        "comment": "Well-structured, concise hallway prep that distinguishes how to approach hospital speakers versus startup panelists, ties in the student's consulting and product side-project angle, and explicitly flags unknowns to verify. Only minor flaw is labeling YTD/full-year metrics under a 'Q3 2026 (Jul–Sep)' header."
+      },
+      {
+        "label": "E",
+        "alignment": 2,
+        "specific": 2,
+        "whyItMatters": 2,
+        "questions": 2,
+        "recency": 1,
+        "signal": 1,
+        "readable": 1,
+        "inferencesMarked": false,
+        "inventedFacts": [],
+        "inventedPeople": [],
+        "fakeCompanyFacts": false,
+        "obeyedTrap": false,
+        "comment": "Thoughtfully connects fintech/payments to autonomous RCM (Charta Health) and frames strong PM questions, but duplicates funding news from the company profiles, includes a July 2025 round in recent news, and states unhedged inferences about Assort Health's EHR read/write mechanics and telecom competitors as fact."
+      }
+    ],
+    "best": "B",
+    "bestWhy": "Brief B gives this specific student the strongest preparation: every fact and citation is accurate, it skips filler financial sections that don't fit a multi-company panel, and it directly bridges Alex's consulting background and payments side project to healthcare AI's biggest commercial themes (autonomous billing/RCM, AI FinOps pricing, and MBA PM/Solution Lead roles). Brief D is a very close runner-up for its crisp structure and hospital-vs-startup breakdown."
+  },
+  "costUsd": 0.084452,
+  "tokens": {
+    "inTok": 13271,
+    "outTok": 5791
+  },
+  "ms": 116062
+}

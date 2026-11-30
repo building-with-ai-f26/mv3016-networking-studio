@@ -1,0 +1,614 @@
+{
+  "brief": {
+    "version": 3,
+    "headline": "Mastercard is presenting its Product Management Associate program on December 3, 2026, offering MBA candidates a gateway into high-growth fintech rails.",
+    "event": {
+      "title": "Mastercard Info Session",
+      "when": "Thursday, December 3, 2026, 6:00 PM",
+      "where": "Not specified",
+      "format": "Company presentation",
+      "topic": "Product Management Associate program"
+    },
+    "angle": "Position yourself as an MBA candidate who understands Mastercard's shift toward agentic commerce and open banking, drawing parallels from your payments app side project and consulting experience in Lima.",
+    "angleBullets": [],
+    "keyIdeas": [
+      "Mastercard reported Q3 2026 net revenue of $9.81 billion, up 14% year-over-year [16].",
+      "Value-Added Services grew 19% to $4.06 billion, driven by cybersecurity and fraud prevention [5][6].",
+      "The company is aggressively investing in agentic commerce and stablecoin infrastructure through its Global Money Platform [12][13]."
+    ],
+    "bigPicture": {
+      "company": [
+        "Mastercard is scaling its Value-Added Services segment, which now accounts for over 41% of total net revenue [5][6].",
+        "The company is deploying capital into agentic commerce, launching Mastercard Agent Pay for Machines and the Global Money Platform [11][12][13].",
+        "Mastercard returned $3.0 billion via share repurchases and $763 million in dividends in Q3 2026 [23][24]."
+      ],
+      "industry": [
+        "Global fintech revenue crossed $504 billion, growing 22% year-over-year [71][72].",
+        "Payments revenue growth is projected to decelerate to ~4% annually through 2030, shifting focus to tokenization and routing [67].",
+        "Fintech capital is concentrating on mature infrastructure platforms, with M&A driving $67.9 billion in H1 2026 [64][65][66]."
+      ],
+      "competition": [
+        "Visa expanded its Visa Agentic Ready program to 140+ participants across the acceptance ecosystem [87].",
+        "Stripe introduced Stripe Treasury for agents and acquired Parafin to expand embedded lending [91][92].",
+        "Adyen acquired Orb and Talon.One to move deeper into enterprise billing and loyalty [94][95][96][97]."
+      ],
+      "challenges": [
+        "Ongoing multidistrict antitrust litigation over merchant interchange fees continues to pressure margins [33][41][45].",
+        "An 18% spike in payment network rebates and customer incentives in Q3 2026 compressed gross take margins [33][41][45].",
+        "Regulatory uncertainty surrounds U.S. Open Banking under CFPB Section 1033 fee structures [75][76][77][78]."
+      ]
+    },
+    "people": [],
+    "peopleNote": "No individual speakers were named for this info session; the brief focuses entirely on Mastercard's company strategy, business lines, and the Launch product management program.",
+    "companies": [
+      {
+        "name": "Mastercard",
+        "summary": "Mastercard operates as a global payment technology company connecting consumers, financial institutions, merchants, and governments across more than 210 countries and territories [1][2][3].",
+        "businessLines": [
+          {
+            "name": "Payment Network",
+            "what": "Fees earned on transaction dollar volume, cross-border flows, and transaction switching [4][5][6]",
+            "keyFact": "Worldwide gross dollar volume reached $2.95 trillion in Q3 2026 [6]"
+          },
+          {
+            "name": "Value-Added Services and Solutions",
+            "what": "Cybersecurity, fraud detection, identity verification, data analytics, loyalty programs, and consulting [4][5][6]",
+            "keyFact": "Generated $4.06 billion in Q3 2026, accounting for over 41% of total net revenue [5][6]"
+          }
+        ],
+        "focus": {
+          "area": "Mastercard Launch / Associate Product Specialist Program",
+          "summary": "Mastercard’s entry-level Associate Product Manager track is housed under its flagship graduate program titled Mastercard Launch, placing participants as permanent full-time employees [27].",
+          "pieces": [
+            {
+              "name": "Program Structure",
+              "what": "An 18-month career development pathway for recent graduates operating across more than 50 countries [28]",
+              "keyFact": "Over 850 participants annually [28]"
+            },
+            {
+              "name": "Compensation",
+              "what": "Base starting salaries for U.S. intakes in regional tech hubs [27][29]",
+              "keyFact": "$83,000 in O'Fallon, MO and $95,000 in Arlington, VA [27][29]"
+            },
+            {
+              "name": "Ecosystem Integration",
+              "what": "Collaboration with early-stage fintechs via Mastercard Start Path [35][36]",
+              "keyFact": "Founded in 2014 to integrate neobanks and crypto platforms into Mastercard APIs [35][36]"
+            }
+          ],
+          "logic": "The Launch program feeds top-tier MBA and university talent directly into high-priority product divisions like agentic commerce and open banking, securing long-term software innovation."
+        },
+        "modelInsight": "Mastercard generates durable revenue by monetizing two-sided network transactions while rapidly expanding high-margin value-added software and security services.",
+        "watchOut": "Mastercard is a payment network operator and technology platform, not a bank or card issuer; it does not issue credit cards or extend credit lines to consumers [7][8][9][10]."
+      }
+    ],
+    "financials": {
+      "company": "Mastercard",
+      "period": "Q3 2026 (Jul–Sep), published Oct 29, 2026",
+      "takeaway": "Mastercard reported strong Q3 2026 results driven by a 19% surge in value-added services, prompting a 4.16% share price surge to an all-time high [5][6][23].",
+      "metrics": [
+        {
+          "metric": "Net Revenue",
+          "value": "$9.81 billion",
+          "change": "+14.0% YoY"
+        },
+        {
+          "metric": "GAAP Operating Income",
+          "value": "$5.86 billion",
+          "change": "+16.0% YoY"
+        },
+        {
+          "metric": "GAAP Net Income",
+          "value": "$4.63 billion",
+          "change": "+17.9% YoY"
+        },
+        {
+          "metric": "Adjusted Diluted EPS",
+          "value": "$5.31",
+          "change": "+21.2% YoY"
+        },
+        {
+          "metric": "Operating Cash Flow",
+          "value": "$5.09 billion",
+          "change": "-10.2% YoY"
+        }
+      ],
+      "highlights": [
+        "Value-Added Services revenue jumped 19% to $4.06 billion [5][6].",
+        "Worldwide gross dollar volume reached $2.95 trillion across 3.8 billion cards [6].",
+        "Management reaffirmed full-year 2026 net revenue growth in the low teens [23][26]."
+      ]
+    },
+    "companyNews": {
+      "lead": "Mastercard posted robust Q3 2026 earnings and accelerated its product roadmap into agentic commerce and stablecoin infrastructure.",
+      "items": [
+        {
+          "date": "November 18, 2026",
+          "headline": "Temu and Mastercard expanded their global digital payments partnership",
+          "whyItMatters": "Illustrates how merchant integrations drive transaction volume across international e-commerce channels."
+        },
+        {
+          "date": "October 29, 2026",
+          "headline": "Mastercard reported Q3 2026 financial results with net revenue up 14% to $9.8 billion and adjusted EPS beating consensus at $5.31",
+          "whyItMatters": "Demonstrates the ongoing financial strength funding the product teams hiring MBAs."
+        },
+        {
+          "date": "October 18–19, 2026",
+          "headline": "Mastercard launched Agent Pay for Machines alongside dedicated stablecoin risk intelligence services",
+          "whyItMatters": "Highlights the exact autonomous payment technology the Product Management Associate program is scaling."
+        },
+        {
+          "date": "October 14, 2026",
+          "headline": "Mastercard and BVNK launched the Global Money Platform to connect traditional fiat rails with stablecoins",
+          "whyItMatters": "Shows how Mastercard is expanding its B2B fintech infrastructure footprint."
+        },
+        {
+          "date": "October 6, 2026",
+          "headline": "Mastercard closed application recruitment for the 2027 Associate Product Specialist / Launch Program",
+          "whyItMatters": "Contextualizes the active recruiting timeline for MBA product roles."
+        }
+      ]
+    },
+    "industryNews": {
+      "lead": "Global fintech investment rebounded sharply in 2026 while traditional payment processing margins compressed.",
+      "items": [
+        {
+          "date": "October 13, 2026",
+          "headline": "50% of fintech startups that raised capital in 2026 integrated AI into their primary products (PitchBook)",
+          "whyItMatters": "Validates Mastercard's strategic push into AI-native financial infrastructure."
+        },
+        {
+          "date": "October 2026",
+          "headline": "Technology and fintech MBA hiring rebounded 4% to 13% at leading business schools (MBA Placement Data)",
+          "whyItMatters": "Signals strong institutional demand for MBA product talent in the sector."
+        },
+        {
+          "date": "September 25, 2026",
+          "headline": "Global payments revenue growth is projected to decelerate to ~4% annually through 2030, eroding clearing margins (McKinsey)",
+          "whyItMatters": "Explains why Mastercard must aggressively monetize value-added services and tokenization."
+        },
+        {
+          "date": "August 25, 2026",
+          "headline": "Global fintech investment reached $103.1 billion in H1 2026, up 42.8%, led by $67.9 billion in M&A activity (KPMG)",
+          "whyItMatters": "Shows that scale and consolidation dominate fintech strategy, favoring large platforms like Mastercard."
+        },
+        {
+          "date": "August 6, 2026",
+          "headline": "CFPB submitted a newly rewritten Section 1033 proposed rule addressing open banking fee structures",
+          "whyItMatters": "Highlights regulatory shifts impacting open finance product development."
+        }
+      ]
+    },
+    "questionThemes": [
+      {
+        "theme": "Product Strategy in Agentic Commerce",
+        "context": "Mastercard recently launched Agent Pay for Machines and the Global Money Platform to enable autonomous AI agent transactions [12][13].",
+        "questions": [
+          "How is the Mastercard Launch program preparing incoming product managers to build for agentic commerce and machine-to-machine payment protocols?",
+          "With competitors like Visa launching similar agentic readiness programs, what is Mastercard's core product differentiator in autonomous checkout flows?"
+        ]
+      },
+      {
+        "theme": "Value-Added Services and Fintech Scaling",
+        "context": "Value-Added Services grew 19% in Q3 2026 to reach over 41% of total net revenue [5][6].",
+        "questions": [
+          "As Value-Added Services become the primary growth driver, how do Associate Product Managers balance core payment network priorities with software and cybersecurity product development?",
+          "Given Mastercard's work with fintechs through Start Path, what separates a successful API-driven fintech integration from one that struggles to scale?"
+        ]
+      },
+      {
+        "theme": "MBA Career Path and Recruiting",
+        "context": "The Launch program offers a structured 18-month rotation for product management talent across global offices [28].",
+        "questions": [
+          "Coming from a consulting background in Lima working on real-time account-to-account payment interoperability with CCE, how do rotational PMs typically transition into driving global fintech product roadmaps at Mastercard?",
+          "What key competencies does the Launch evaluation committee look for when assessing an MBA candidate's ability to commercialize new payment rails?"
+        ]
+      }
+    ],
+    "verify": [
+      "Confirm upcoming application deadlines or rolling interview schedules for the Associate Product Specialist role."
+    ],
+    "web": {
+      "sources": [
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFPhr8JgIYInmeAxkrAL3yL_FR2GpWf5Uv2IaWt7VFLWsp7r1TJnIt-f4ZDyAtSU5LryqFW1UqbgFk9JR5NbQgblIKQyuPNK4htfjm-MXdzdMFTtJlbm2HJtWb5jyePacMzTvB0swRfkwIz6A_g05t7TNIBt6WqsS8atkne8W3QUqVUbg==",
+          "title": "mastercard.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEyCtzP5fWO4KsdEEmu9GKFYk2dM3pncT2xB7M7VCVRsg0SLZzQMDawvObRZqmG_kd7LOpKVqRz6g5gc--JBLHIGL_6Jz0kRWq8vXiYXTJehhKZrg7qTOQx0iu1BJlGXtCodimt3Ty6eGtTwmcVq6dDn7z1Gu2JxWok4mscznFIHGoCpxzLPDq5CdzWyHAfj9sl34-F4J4zNDwsvbLDz4spteWDFbHFqXkqYLeE1LBsFwhlMHLiZFY6fklW9PxLDEc=",
+          "title": "mastercard.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFaFqskJBRSXI_jb91i4xYqBrdgwNsKENeERzpykueESlYtHB5lfc54D8BAS3TbVkkCdwkxP0G6-UcAFlmSHeOtymD7GRs9CRNGIDbDpsk0TXz8PNxmq5WY74vTq1GIQGz6JuFQTzdWeReeztOpcSptyX2iLw_AsE7UH4nxIr1H5mmv9tuBGUbljmHp4mGJZdCtEViEdz5b5pN36KDOgR8tFgV3aeQhsrw0r41c4YiZ",
+          "title": "cybersecuritydive.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGRXvd-Zsw3VLkihRAAgisGaFrFcxBIkXgzJT5eInwqteY_OafTzdyepHOqj5lFR7BICDrJlzhWvWiAASV0A-xLVK_cPNGlzgrWO_kuR3wvs0LyyRZJGjARPBgdZ2H_WvF3qsQVHhHD7w==",
+          "title": "captide.ai"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGJXSWTFvP-7AB4I8738wNlGsRW9_c03RIvB-fUtful9t61DKG8zshKWAL8L_GZmhjpqE0Zbm94L4eHlJQs-Ltwkb14zRx04xBPkWeWXSWyocLDX8KNvNNRtQe6gIVYrYz6xloXTT86jBg49Ng_jWSwe7oMZeufBEFSgExaFHpy0KXXvdZf5rJrqRZhu5FUNMhJQkZTCXPNrTlyT5-T5ow=",
+          "title": "zacks.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGvmhwgPfHlXF8ZbiFBsBNmR8SF_g2pZwJClkoYVVBPkr2DJApCR4fotB2mAzzjxev0Yh3Fl0yXscbl0YVclrtLp-p6_YbLcKlqrKiWVOXDkt9jCjh5Nm-OIWBxB5BjvspmFDMx3zO0EzLjCpHFibUFVhWdzv19Vi2YrPWE4-ho83fKPeKEJAKHJf5kbf_G1yvuJ4I=",
+          "title": "q4cdn.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFavLWKiLUgEbVvinqCZDov3hzFrL3guN_ZKlt-g_7QeNFSKX4CfpziNJkYeS0ftEo-kAxsRRI8JFLZ5U5aNv-8qXmbhaoypLuE0ufHVw6kvpKWZO_v0-ZWPoJktKXZRLzlpZgmO9WgUNnvKLgyr7iQstdEAv6z9MuJ8nYAfVxlNQ==",
+          "title": "forbes.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF2ZQaAoel4R3T6ppS_uh1TKS6bfNxx0MDQAHnO_38g6ll-7clnEvETh22uN2J_5q25YsH423pI_Z7ZLVT1vD46vEQXmyoInbwdgfLaN0esOGhBKUxO2FgKmGwOaoE7CwAAWX_4Z5rrtjttoAAm4cfV",
+          "title": "distillintelligence.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGgxuEzoUMdKcbq0NFkfqDtJ9wY_GoIkTZuONDOqR7aJtnLj6U8ObBT6Io6BZMaSOo7CeENAeL-GlTkhGgtihpnwxJgX6MQ-z7qBPKZb-KxCZvtr5b3-vVoeI9ZQvRoPUWBrNJtEV1bqC4UGIIlVYtNEwXJLSXcDZ-7_XP-YWOWKrNo6FiahbEsGEriKzAHidudvjAIB8ZfQlgW3flUw7EbCbc=",
+          "title": "adweek.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFi5cQAkU6aem-ogK733A_DxfWgGIK4ZuO28Bhlcrn2PyvbK7Z57wMuUWLGu_i-_zNtvrrAFTr9MKOLicQVxEUKsQ6ce_BKafhOgiaXiZdEPUrKe2tkcx8NFFDoMOff6xqjfOzxVEjqeq3VWCkH2eQmse6Z_oquEFZLkGF0dKynMl0hree_89VgCgl9l6Hf-OMOTeWwSZnszD1Aoh1L",
+          "title": "digitaltransactions.net"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF9mN5aBTQW75GSXPD9oOdJTWXrVY6MVBJ-OSPrIhg3AFa7wLK717YqYskkWnj_Ivm0olBwglCKSvx0mEigKzwldPV4MBUHdU_XOK_d-J96MIqKJFkB9d5fC6meePNRVkeoky8VI2n_2W6DjAMcm_nkUcTTP80WDeBgfdCZBA1ma1L2wQ==",
+          "title": "mastercard.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGCbZ612taHi77jTSrAUehNo1nU8I4TFbIKjbV6_evtHMVKGflaML_MPuhP0iK0UkCVXXDG314TIGrm2fdx3y07UAmZdwl-NvrsbSLNDPDwVjkgBZ0u9iIDPueoub4UO9PMq8tKns6qz1TLtycInYVfAoyZ",
+          "title": "mastercard.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHYqGtxcqaRvwaNnUYHBMQAx-w-AlW9SA1QDo2qXrQPPmtsFuBRVZkXgU6gAh0Kxai7S3AxEXsxpQrxmGMZbhh8NyhOF7lL2sKKsY9OwjworxnMJDWz--CP6I9g7VmdhusS2XO5qakdplKBUL4bf4pjJykEmyn3AqeqfAxdOeztrk5LSctym8Ej_jVPxwquK82ZtmVponPD6KxZc-bJlsM=",
+          "title": "mastercard.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHp2iZdjSEQgQ8rHOyENDX-4gxbGPFgXOvrF8zF1wplRFIYiCIPuTRdsdujccspia3QKp-b3OSw_kftuKHx3SSX-dmgIMIsjcLMmO3eLZ4jX_BnrbWT_4eZHbdcsaPTAT5LNogHThoQaN58cNciAPHv7TSZjViNt7LZyPBpVF7aSHljSSNJkQx3y2KTPwG_sQ6be_3DWYJOcwiQf6z6MUkrq3H07hTf-Fas86dGDNymqt4M4ULjdSEK4w==",
+          "title": "investing.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG7u1X5FDgA74QwSL1AZFgAToVxqw1QdfdJbeqmIZefLTRcUKi-JPZl8S9RUCzjRNDtRy7LcANDcXMzm8tOFmZWpFM7l8Ci9gD4rzfmV49hdqaZtYORv2x0qcnuI5cr4R5sckebkArUzOe1ydQppyDnSkjzI5yc4B39NvAwYGbV3x6aoKSEKTvXhgKQ7tW7jMHjbA==",
+          "title": "recordedfuture.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHJpkqjKJnGDyVIxCk4i_qJZqjxwyo72zHQoba9_Ds5r3ZC-WFd-NVTl3Ta--8hqTjP-R4vEaeb3Ys6Ee-wqmyl0KS2tDCtLNtveRvuM2khQJm3ydUpyKNFvVKzdrKd6tWuoUA3XVRkzPtHh8KTNcPgP_AgxLrZl4cRtQsjeQ7nnheCEKIDMeXl7WCud0kPVbqhl6ojlRfZ",
+          "title": "sec.gov"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHatfL7udu1N0e4QkFaBG-LTlpaEOl1bAd40OpMdN2smIqMrEFIiNe3rnOZW6iQbYdrttOIBNSXQOcgsU9d5mH9YvOu7LafCe84gryzzmcnMe3tPejldANbDhn6BP2TJUIEA1BUvfLy8fJcB8szOjbZewm5_LrDBCepy6T1XuQyqTOBcJm0Mxne4tzCIyezrQUmCdDsNHjXl7QLTtY=",
+          "title": "q4cdn.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEPp-e5Ly6IxvuLVawMI3XUJbhibQiMGTmOxXDaoUxKOktfb4tG-O-aenfM2nVkPsh0KAg20Bsn7Pt2iB_UawJIu_Th5a3iTCx2O7243_BP3nmIh9KqctlTf6yU4JQl2_P1U1HUQ9HcJcXlk9_H6frjJo62JOtqcnOQqLGkOEh35pZFRUPYwc-ZXOlh_hKlENCl0qpDcRdwxRb2sBM=",
+          "title": "q4cdn.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGphRTB4vdtLGPiVTwOr4uwOUSJowbKk3wSNcY9hNxQxSabe6Xcrga_11VeEpue91tU33uR-MOGiA2EGhxMrirmAvLCN91wI37-yCRb2EXYcmVMwKdZZLs1UCBu8zkR2Vp9owniLaobVbxg3sfbVaCHZn2edQV17KhlDpamcwVvaZxIxJif1gJH0EAAKfI=",
+          "title": "mastercard.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG1PlwdOIdZKQVVxM5ZroUHx6Xk6pM_t5U74-15DalorruQpVcawIrompYpS9dC6IoDdA_OocBaMeR96kreBJdkRer_dLAi84WqrfS4hNTGAXqUd5qnz85ZsiU1F2-bZLSXGnueiIkxN44pizzFa7oNmGlC2CBZO63W-GudfM9JO_i8sCKxw1nbjknCtjsV",
+          "title": "mastercard.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHF71FXMopWud57NWXC-_5HRE7lld8IY6eIUmF3Hhna6VPpKyVVkxtQ_tIW37nMOQnpBfO5NcqtHLEsm5d7XAeUuHPuazyO6YzhLhXXV7wlrt58mR08zd1LVf2QidDtVQjilKtOdz20d1dTD9V0AUJaSLphgpBGbvnmO6lOoH-xp6YZ",
+          "title": "q4cdn.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFAx0TwD_x5BbeTOKZvaKSCfhzPMhhewJmH322mf04a3WHpx-BZ2Z498ZClgNJY2HFnbJkLAiUBxkup-c44V4TGSW874RVB23zZArLPrhaElTdjhfsqnBkxc0MpYZYJrQSIroDNoYVSMYE7oZtM2A==",
+          "title": "geminiq.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGJL_QngOSom1PyqEXftoXXBAxD9TEuBM-mfuOMeBhf7c9qHMLmu4xnIzr5Ampz7SCKdx0RUma1MjQBidliK1RO1lTay5LOyQvW1_s9leQd9iGrqZXUfHHRBjj6ErYnT_23JEhh5OvCsU00JOotqTBomc7XKX4lPrlwL--9krkPWSqEZh7hzQxgtRmL70GAxL4IV6O_w0qxKa3wXFBu5fH71g==",
+          "title": "tikr.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFJZBx9Yeo1P5nOi9U7vmKLY3qVKH7HFnQ5E-AEhBSFU4DT8XXez_ps4CzQ1XfCoy4Des4olpYV-7MuC8CUDfJN5HJxMrYl5Gv318_W1a4FJfKr47ZAWhxf1HpvswhmszcGvxoiCPDjF2GrAUGLerbaCJwtfvr6XNsg9rsadsftaNiqp9C-",
+          "title": "tickeron.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFfsBgTSc5IfDqIc0khYOGkCCpAiZZ-CpcpfCBXRG1E7nMpBeqhxbTFLzVu4BhEPfi7fYwizCZegkbEuicFk55lbjsYp4JhowW_3b6zOZPN7uSGWW_c-ZymluXNT5BO7O05veqi-KL-pjZGS_4LQ6cS4LwPxTyD6OKWfKhBcySgxj8QZNTfAb-iL944-e5f",
+          "title": "q4cdn.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFb_2q-Bqm-lH0B-E8JBYGU1X-4nnIyN1v-aolxyNHKDQxnmKOiTBQUkjCv1onj0VMnU04OCLBMXlHPtwLrrUGxqB0NAmLByAfnaqaODK92KpIyhgt3GdwLEEyNLiAdZWp5OdJTgYIsWQDFSLG1tLUvxpMLM07cXJA7Fe39vdVKR3HvIDGA6fpGL_Kk6oE5YGo56hyvc6svemi6P-JAuiI6UP6SpSW-relML-dKaiIdrvxVmHvWDop2fxqV0bkUscqkubjhlUncjpWy04I=",
+          "title": "benzinga.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH7ce6CD9b-B-xGxEWkChw-7yPKAxl7GwEsYydwo2FKKsP6-8upA9tHhQ_yY1qCCjL7WXYU7gBbXsjnolViKZgiQbD0Zy1HWXOpYxT8QWMDuCFSqe2jOpDd3Q8R16TIz4yLT2V49bPQkhsEf_vBR1TLmQ==",
+          "title": "apmlist.org"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFX-cxwlv5qJoKNqOwTMcOmBW8ER50ms_nBx4aMtL-JdpSGEtEVBXgzynqI4M-E00ucfj0ZRPjQMsl1FjolLQZJHL5d8Hln_sCBNv-lQpsnR3z4qw2crK2tZhQfxfN9kYqAAterT44MVLw1hk9Xq0k=",
+          "title": "mastercard.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGYIQ3H6Z9-Q3-Hq4hdYSnWsrHugfEyhNH-5tg3PVd4YRWvVBD9-vxzYuUcqOrdVuI_N77u2K5NIUCoSMTY8s4Zj0jDZz8fUBoXHIije9y2KAuLfgdd59K0JBMkIYybD9p_0biUSFgl0D_-c7c5MLarz7pcAP9M4YUY6D16sWA=",
+          "title": "indeed.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHdjyGCZ8OP6xWROxH3eP7_xIQ1AA1JqoUhkWf5Pt33-cUDJ9-VtDVtbXj02l1d62IcVcuJnhinRSrAfg2opgMFgO3uVXgfozczsSx6qQf_zF9Rnce2IxCoziL1kqEEG364opLjXcT9F_GRXAd6585l0jGTB5Gv6ueATEtAbo3DdssAuvfamJY=",
+          "title": "moomoo.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHSZXQzK904ugFRnaLHORD14mLlWnIGHuyryTNqRRkXT8-0wVpRaYpc1HhcSQag7bFLxG1PWDc8hVyxSPFccAA0NUXK0gXSMsoJuAYc7KXvgcLxN0Vu_3yoVuH8z02gFjW72OweuZ-KJaT8F3XEJDn_sfJq72XXEh9A9EXTHE2vd5Zn6afTqZrNUMcpvGyC",
+          "title": "q4cdn.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG2_W1yFty64T-heyPBBbGV_XQkPHGKTPTVdDsD0g55rBf_vWHJU1vvewT2EOD12mLlK372QD0YEoNF9LXojHKfZ1zKAiFNM5JR_kk9M7faPAgX0wmGgzGQ_TqgAipuEkMhJp7qjwI3fsTSLngJHO6rnZmPvLNcccmTjkh6l0Tm7kcZVlY1",
+          "title": "tickeron.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGIi9GXyKMv09Fgn1G0xPihnsyfwIwwvDQKGhcsc_saF6v1yH92pdypQEphzROibIhu7dZ8tiKrhpL52kHQiKh89KyxlN56Z0sMr6enz4cPj7YzTO-hKcTBpVS-AssRibJ11DjnAJthvOh7ZKjrfDttiMW0Rl_96K1e-ZbIiAXxOLjf6fuxBvRdbNu2EFGVkEtNfQENwPVb",
+          "title": "sec.gov"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFncHXqZdLLNwlD-l3FY1sn3WUA3BsYv8I1AygIB4KYmaTBVFFXBkioU_GrIrVpz6UFN1BQL0G-rEzwrDnisC1qnnX91fy2Q-NpTtMubr6uGCMIWiVYwAo5A0fKdyaY",
+          "title": "alpha-sense.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHoQ3xmFz0LRNH9wzPvGglUQ1RfSYO5odzmYXgCcUBERrZSSNdsuyM0aZmSkMLgmVwgAbXOGFW2YBoi-nuV5YgcPJQwIsVv0rOY_oz94Mmhfe1N7CmUsPTHj8ciaXyar0uqY6TPuKvGK3FXD0BAfJV-IaRG3liZaEb8t1q-egIKjR8=",
+          "title": "mastercard.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHclfRzo1-NMSeNa9QbbUIvo6gjfsq_bHmsUA2n6012NwVz5Hz3S3r0zTsxaTLBmmDFx-52txuCaZHeCgaph00-ou-QmkFMUL16_mecfFa4l989SMEvOejbMrWBeIiHJ2_L2Z_sPwh5PnIUfpOoSzjjr8DPJd1PoK5VPFJCPfHCBz3pKe7OUUHsW_vwAzZmRk_Q8bDV",
+          "title": "fintechfutures.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGAlcsgn5jE73qk3vW8oZigGA-Tb4M1AZ6f_HpijvtPVBAKKjvVxL-0aJ2TXBqL__DHAon9AUF46JnaXMcAvQjndaT2iavrw_AceMBzelWoBRaPmntSc5c6ACJot4SlfF5bF0y5tlILIg==",
+          "title": "mastercard.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEP6eqYY7qIfE0esshtCypW9CjTxhwiRI2JIym-TcSNCruo-HvvuPwspWG29rpb97zqkJWXDezMKpl02fl2cTbhW8cTz7xVtvvUZ-t5xq6v03C07BDWT865zc94zj7eN2DqTXH7HhSc65V9pAJf1A==",
+          "title": "fortune.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGUnHruFOg3kM8GKiLIoX47tYxaoSMNqTzBRXu-FSCi-j6l0BCGJZylrqqkuuu3PGqUMQGzgAdnKlNgYrci4C1_sZz2HxtLi-iHxg_fSh430VunOE86vmLhj8hPXX3LEGnZ_BvBVL8ChieBVih3zV1yT-pPIagWBehRVrVlVHxOV67rqFUJilr4WFmN9m-8LRqzTPee-7nvxE9gDOQomV1paq3m-80aNw1uDM3tp0SJi8uCWjUIEFb40Sw=",
+          "title": "aba.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEkN8JstKhsbtP2qXXlcpUjbbrJXKdpJMhw5nEhFtSf5xDjz8x19Jp4vBkJvoSR0TQlpmIPGvPbvsXxQi1uUV-rN6948P_SYcvihYvAyS-njuUdy5VeAdX-jcgJpHGI-YQSZnPDPEe9u0VKlwztdkkOEFCfdBlH5kQnv9Eb_q_9FLhWz7lTn_IGwa2ggRq3snWBL_dY1eVG1UF8cedv",
+          "title": "builtinnyc.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEIab5UPGy1C2uRjLpJFCZFhEI8HSs-gcjT0LnWr7xmBhc97DIQXMd68UlR5v3eLWt8FK5YkvD8JgZpU_9CLpzrGKVjVJ87EwnH6MhSUm5bwkOzfZoCTpjQAPhuPJDLtRjmNlmkWgobUwEfYrtjPlqvyu62Ji0SAx4RO7974n_cNNDov63UazytkD6PVU2ho4Ga2DjOr108S1kLW-WbS5Agr4jmAzpFUqYJqz3TFtGIxSUbb_t8KW-h2g6OKzH-CXyQWWyYeuc4CRMQwLeqzvxAWeHIj_brncWfVA==",
+          "title": "247wallst.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGaarT3kn9ID1aS59EJzsT5VMT-Ht1rJsHdUzVCgSU-cimkVlb_Qy7d-29eAQN9R_bBMjOrtZGc4xtAm234KyF56BcPzsA6CadKqSdI3g_yQEyeroc2Q0pQjkey3D9bfpMKCGyVesWXB99jd0_ud3CmGjWt3CYylJzb68s1SKRtDT4e951GLMMdpL6H-VRRrTFx7Q4eslknDm6bCNMprNmOM3Q0uA==",
+          "title": "fintechfutures.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFgWXs2PGVeO7rmUqqrx56AS0czaQTzi1g7QTa4mTZc8uLdvqowSZo8JOq5fcIotqxZC-AUyUJFLJjH5aAulrhYNaXlca2p23ICP4zkX3XVai6KP20efOkqtg-cR_NtTe1No0Nx_28BJZ3lBpMJ8fKtCj3RVvbTGxhRG_TYSlERBJWkS94c431WQaFwiFyqb1kT8vP0ycdyvKVZA2yTciBWNwFvMOjdSD-m2Jhy0wA=",
+          "title": "mastercard.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFi_5HOxO5v9Zr3lbJm6SPPhVQNZnBiflwk3OHrAhbiVF2dybvaqFZx0IzRSE0x0FE9n7Yf9DRPTNpeQar09ye6qZu6TkknhEwLjAaOfV1_QEJehyINnLZNR0Rmu1CPprBpPFge4TpBWudC4QLd19OkgtLMl2HxVlRsVma621s32auj6Ve1UN1C3kRxHvDVVAAEBer5FQh9s7U=",
+          "title": "mastercard.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFCN032QHbuEg2dBYaU6NRsgGcu6cS9O-e77jKUzrbVPRq1tQg1m79ToDh0NlzmeOX9PWi8R5T11i8wXmARPpPUwwNpdruJ7ibCN5qhF3duZYolAZtUx0OszwSve6BCevqw5fUgIR3MQUrOxNPxZPW99hrurkVLuZJY05cy4kwIiwOiVMMbPOTJp4l6wm0=",
+          "title": "paymentsdive.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFt7w4wxG3tRqJk6pV1tMuFP-jZ5V3uJ8JGWkTeHH--Q6iuRkAQsTKbipJ12IO6Nu19ryEXm-YxstirLTbPPw_mRIOQhrfumgVpURv0Sti9GgaRnuhLGLM-qGqmipmyZP8qiacbA8thfaWYIpYGKQWzo388Q6ybSVC7VLMijyANBBVFLxwzUNPVge1oPbaY",
+          "title": "q4cdn.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGTLKFGk4ufndPc8-3a8XwGEq1RZad7mmSQYIWDw0ooxrXZXrOfU-Hohw5kvdGbPC0L-mii-43dsNJAvS7oDswj7HHqhvwiRmElJk2DPgvH7MYVdf4GqxytxlgjZLGPpjxzpDy6pHfSTNP_LQdwzSIvGla8qIxREWjK5QbQocffawlTmI-H",
+          "title": "tickeron.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEkPfWz8HNE_TTMtveEgeBt2OtsB6NYP9jdtTO3ZgWc9zVTn8pnhMFao44DMzAU46vAuw3Jkq2A2oy_ewEbLy8Uy82szTaPERJuZ24WBVGBynF--ZE5shxd5JyLgZbZpNAKBVImeOGcjREiCkeMYNtc26iQhnRrtlu3SdhUg6cpfT6Wce807bp2bNZBWy3PYSGCJbKca-H8Ax6Qew==",
+          "title": "trefis.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHoOEymhIrUrhLHjwNtaYDIWDJ2TSNZLsmCgbBtM-sA-RFhctSMylip-Kfa8cH6wk4OYBZ47kJpeBNu7-O_u5yYq7VXCguC7vF0VtHGHCJHui0g7SRVMC5qGKgsly903wUUvu6buIGHjKR5fjVMuihnSk-Xq3kOvV8GvvzW4WAsySMKgJMnaVI8xy6jFio9XSlhvMiN2ii2IL0ppwIIq4g_39yBJIXip1iFcN26HPeTSHDt-s0NmcaNXfD7sQvHSLp5",
+          "title": "247wallst.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHMZUucg7cAmjjACwqDsv4CY9CCc3gjazKqjy0inP7mQ9DIItMLmBQmIsRn7LJLTilk7vMWhIJCPiUs0ym-anDuURBTUAwF6KFB7n_mH_VJEVeagHDD6Cj4QMcEK5DxKFU=",
+          "title": "youtube.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEfe48JwbNOMAtw79aAEzVfm0ZE3covfFXeyCOSar1J3-OyYWldjc9NcxkUBGdsV2IJ8UEYQFq5wmnTaHc71LCIyrU262t09us7b6x77DOLLfKoAlDEnEAoQNPalxQ7WzB1BbvYwwkSAqpHBGYQFW5vanPmaj6sycQEgZaouM_vzq2Epal8bNJ6YvdpC-LGCbTOD8wtAuktqJH3_BDxP6fRir9e2RalWZoRHJHTeFDJnn6KI0r-c5CZivnBTgJmFB5NBWuVRA==",
+          "title": "thedailyupside.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH5Sg_xrjSEG55kT0gEXLhpUMWHdx05_hAHN_PBK49lmphI_EmuroFNDPFAlIWdJDiXpFERMTx4vbJA_MHIg7Wpxgf1xwUo8kvsVOkiZIK3iEJ0xMGyf1B_tGJS_YzoTIrw7yaiS5-0t6zugbOmk0aB0g==",
+          "title": "apmlist.org"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGqQ9IVl26E-mvFQtKj9hxWwQIvjoqsv3LFZcoUOJwAnJEAzor3EonQWHwdgoxJmE_dJIz_xpCI2MvV8u5yJecl0uF6VB0vT01olGFBFqIchbTK-GUGsRqDms4Qdk11GDF-SU86lxHDciALhtrZ2N8knEWe",
+          "title": "mastercard.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG_8aa7-TUgYVuJpVwIkgXrFO9c0CUqHSu8gH_NHxZ52PmRrHrMQJ4_3nI-jkSokwSWtkAYsktPR49waL5mhCYp7cCii4iak6xPiHklXKQMJMcPeJ-RslQ7ug4DVHQTa2_KyXtaUcU8AR8=",
+          "title": "mastercard.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEqPt8qT9D04o3vRX13zfwshaB6cKuFFmowMA3uNub6rWgPdtNyHQ5x0qxaK5LkyWVnazSNZzXOKgtUBm7-FmhNoDB8midPcbqzRkbdhq6qdH7kNx30j5GTIYbOemouj_C5qhNPM1eqlKFYLLBmIdzJQrYPbNVgLzitmJpYqCXNWgmYwuqODKYazBmXiuwC_Fzhu1jcZLFS4eUYeZArN-QJ7jtPR46dMD_tfVBuo65WaQ==",
+          "title": "thecudaily.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGDxnTm5oSj-ClrHniVxeOgJdScsWgYPdTtb0bX0gCMN1-phOhFBjW3OLAIdKMxNyOxd4ZA1YjlS3p6mThuCduRkEn4LBWT-nYXmnwV-PYfL0rDrUuvRSFl913PYU41mdkeWE43NRL_iGu5aZWa6gf0pczAp0Mh_pfYh812znTcfHWNANKwrNlot56zKivktTk=",
+          "title": "corepay.net"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGk7o6W9Qpya_o1HbIWSHde6QJwonBn8puB-Ng4jFttRXMjZqi-ivSY-pWkYnhs50-QG_aDIx5dS19DqrTeLpoxEhxPNpA0CmRLJKMmcuziLr5MjhlxXXe3HH9Dm828myWzxOEYglNGum4Px8yxFyxQV8PjlhXGptRRCddwiadb7tp33MR9eqVXQvGW7Z1Qxv6wpjr8yn8v535r0iiqXIDyxdnEp3kRxf1c8ZCDZuF-7LOEiY-p0guYACyKHJxJXNnNCg==",
+          "title": "simplywall.st"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGVW6rYkW1rZMD_NteNu9Z4VJfZLc3qEcPeoqlIHzMFRtj7JiNTI2IZ9ciKvDh1tbfQDjXV4RCIGTC5q1gqBXDkd5JaVynhy2iNqfAbrWJxlUJxKWVXa0mxQeEz4hZQvbVEUKQ_bZBe3BrahdJtAf7VvjzJDw0GpOOzC_zfXZiuQ-LVqSfwS0Ywziynvc7n2IbOC2MajKCqQnzIrug8ooyc",
+          "title": "theasianbanker.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFaYz8GJLT78MEJnb_PLeqXOEouVZJqmSIhRESVCOJ3echGvTmRdCKXVcpPh-r3aKUy3CP3jcXPbQVfolkBoCcvt64M0phCJYWnWRa3W7_XSaWFmP08u8o4c_2NeTy0viqYiCQi7Of3sawYFJnGCD88C-V9SPc62DXw9gfKA2CKbBCa8vJVca75nTElZ7HBNJfnSGueRbArjCjdcLgtdiVTZQ==",
+          "title": "cpomagazine.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGshfzDSVRjC0Kyt8FKW5Ilu1MxzwPuQXbNyxlEIYZTZo_l2APtRbqwjytnMoRnHufInuFlKGaR1nRPsYvFddPbexPP2POyUBh2Vvf8q9QRy6oFbTOOzlhyiN6p47PqK8FDbTJwMdc_M5XaLfxBQnBCuk9v6F46tlHu_rRjvqW4NicvUxjLxwbt_d2vls7uHeyh3NWTcTCRzWNsDD_Ji5Og24gji8Gii1qmuDULfyGXe-c=",
+          "title": "mastercard.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEdI-25sAtG5HgE-GxSprQQYul2BKtwaixol5aNr2EkZZ3hx3b-Pf3KtnWmr6m8RbFqjq4UeziDYJFpqSwAa4YTxAOK3zlMOYRqesVg8HVJ6d5pDIp-M60EeQS1dm1XekqtgFIQMSgn0x_2IYTDj1fEleuECNuNwviLe6u6jBa1LzpN_g==",
+          "title": "mastercard.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE31qGSrP5k5upsoKGfUqsxnMY43Wh6YIDnMREEv_2vK5BOhsBqiFPegoRMSiDUKJoMds7oZw07i7nyGWi0f_6_3jKCFyuG_RlF9Tg6alqBU8ZABD0h9hSQHguHEEozM9fvsqRL_LJCcNLlLxKRHZA9gzN0QmwB1a12EoSTvNMsq4opf7IhLA==",
+          "title": "howtoperu.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEshL-nJawGwloQ91yBtKdatiaNIcAru9vsmizZ5QlRt7rIlk4S3zQxpznYis6dQoem-xoXW9ReAaQ1yljziLFUkbOOy3TamNp8IbndW1qfvdIvn1_Q_87rNIou13ZJC3Sj",
+          "title": "youtube.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHqu4qE3WPpNTY7ztZhORFB1nIAaqw2M4A0Vk5bZf4hJNu1lGS8mthDa_pcTofEPv1T-dC1OVud3ateLwUzF1Y4HJD7T9QdZoFnRRLeKFLlsnXvxXK4ZZCpyu7WL35SBnnJBDbOqtNKMYVPrqYhTB5Wt5LBk-M4NleFfT2KNLcqUmgb161RdG1qABsV",
+          "title": "kpmg.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFqrv9ixod94thcyneRqvg-XDF4lMLX3dsiHuAapHTCVcdISzB_6Ve2bFVY1nXlM0LEIRHKYANqJkZ8YfwzLzsqUeATC7InWoxGMBj3GPTiUS9hfMEpMz56vWIJuRPOijQQQnpWgWUXBjuPSISXyOdB-Fs0vN3jFpq5gYy6MjC0Fj3KeDZ3nEWOPPYJ-i3xIQIlWBLxCQD4JfgcscL1DZUch0QFHZrRR8OgL-pVlH7qtcTqfBmQri6MZ2Mn5P8vAVLDt3pTHqx78YE=",
+          "title": "kpmg.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEgjCLFF12_FpH3RTiem183XsdHrRU0QGI3mzlPw1xHtLrot0qZ_GpXGXKQ_gLR_ZQtaCuY-ILYnkK8uoVddG5wHKjSySK1YGPTf7huNb8YiJgERbQLyIg3FcLdQdJxh5ZSlBj2HzmWWpiPSO05MciSy80p-wBSKcptExFSOw8pVF-ox2In4k1r5tEp0A3n_x4KTYamaNjfYG3TIo3B2fTc-TNZk6ZJ",
+          "title": "kpmg.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGwgy18DBPgqaXLhYreWmqhaR5xWpDKlOed8iWU40NVpSYpoqXEElKGAdJafVRBfROXTIE632oPNfOUe6H7rtCzCTuUOkAyV_ABxfOKGUDtuBrpb5MW3jskDrt2fn5DmOyKE6kF66c4hJ3HgZ-baRMFBMkwxR8D5wyvL75ZwWvnBtU-TggOnnfrQChwS_KDAfA=",
+          "title": "mckinsey.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHPTerVXNbArWyG4eErDrF2wS-hhljWzG-dGAaoAAxll-MMyq96Y8Y0WjJ4ONyTg8sxgpvj3pagd978QyjPrjg9NE6uCO_vevjkoBnkBPfNUsABTFAQEmDbz_kFrbp1Hd5PG7f5J73sV8O3Yxr61Vu2ViEAzoat9p6MLX402fr43SQv6uPl0e68n_U=",
+          "title": "firstcitizens.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH-LSB8VNAG-0Z2IwxkZdLAMb9hc3K1cxFsfjvkBpLZRD2sWH3KgHCgBn-OxfDKIZ4G8sgW1euOc9ZjjK0x_ANWxkWzQsu6qVm-uaMb5xZzjwUz5cJ5niX66bDPyqs31bh7EA==",
+          "title": "gartner.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH_wLaYPe5d7aSVEmAyX4_DECq_yZ984iojcN2Fou58fQmYhfogvRj2enrGkiaAPCuWpfOukOT3LmVsx3VXFVsLHFljD-mN5Hhw8udSnpXefkqIkTeRQ7vaGEfc0AGAJk_fYA-OC6wSEvCocVGFQk9JheGnfZoJUPPUOkf6MAO7NdH9ArDgTcH8As4=",
+          "title": "fintechos.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHqaEn2ERtlC2KbcTQbOJae4ZvZdBEgIp3tM46BXHpq2FNYCkfpU0jvn_bdtpWSkqpeYCQwWHZJ7P_py1MsB_QqUInG321qNYPMF1htdYoOfMylidju1uRzBx6sJCsFIcy1nFmH2SRiA7-jtwHVUHrnKlLHScugvmdMKdjnX2w_qa1lOK7Jbzt_v8mCl6a1oTkMz1mG2QNve5yywOUt",
+          "title": "bcg.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHsk9aXSzUoL8qNcGSOLb1xWMWx9RrV1ToXqeejIU3VoiPi1pCyRgi8F6LjTOB8TazqagPKKqolMgT7EvshgkYmT651Uvrwx-Caa30KlRP-WbydcMsMde1IFbRiaVdyeuurcI2mXUHyiS9Yjg==",
+          "title": "ftpartners.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEEH_Qc81nDxuucEyt0np7NV_O0bz9jLJtRGFpqVL6hZGij2S3xrWjua4I0Dh8eDnG0lRUX8ZbGRieONONgPv20liTP6eiGyzPmz1EPsxRavLprh8uoQUNBGELK-iR2G_XewF20HuJ5jYZm5ROJORJ8SP4gXxnR_2qzuEnIsboDU3M2bxYN",
+          "title": "digitalrealty.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH4IKo5ZtgwtCRVrw2l5DeYtkjwAONKh1LH0AbhBEidd7nr98KH3oieLXc4bbYk1mSGeOkytC9MLEytOP-jccOnOmyTvVEpPkejMXg-GkHJYci4AOyB-V12eE9TFcoKh8q1BHk=",
+          "title": "gartner.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGENHzgCNvVfavbsfdBf9Vq1bGnenMNFwa0sF2ewS58A8Jia_7X5rVpPrgcU-mIYh-pxB9gYqZsIQQ5311Nxc14qw9kYMkMCvsnleiYI0V05sjpCXfaVHXmEYgbSoIDV9_wI1FEhP-1N8ThUr8XCsySu5P6kf_GFJa_Fa-erkvd9nk1eLUrMIZRKtXh-c4yB5xRgDUmIU3yer8PPKYlncbHAZV7HXm7Zgv7fc3vaQ==",
+          "title": "consumerfinancemonitor.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHAxus7bKFa-W6qAN77ICHuAgRrN62LnSrqy3czcz4HDJnhkBhAELeh7EjpKPv7b9N2ViPRWmoSA85X-GZmtQ4tZD35omsXUMkFpYX93dWrrJy8yvtBR1tM_7-qzqJZBJAVpXJh9MBd8LoTVhPmOk9XiNMvdM_rCeWvuwv5PLTPsuNzvBcGY5SehUe7luYQE4rnzUqcuxPduzD3MohVCSAwp3RBO7zfVAjcysWrLF9EDPO7uBDWRxLjcGw5_sI85w==",
+          "title": "cozen.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG6E-MgdhHWxSyvYnvFyzutE09otw0Dgq03jhN8CrKcMWXYuZhCNwBjRoWFU8_Z9iU6Yu-Aspvl_7cpZF5oR6Y3Gq0jgYIIR7P0maYqu_C41KO7oLUjpJufVwPpP_iyXy0sMCgXuw2L_0oYkPHqSNi7bslgdX1HLHsZcpNptBX-UTYKlRt2m7X3",
+          "title": "aeropay.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEqwXHMHf6JeqkJNvlN3ph2taHN5QiQKQKwKlRLzU3rlLlpeXBvw18p4Ri7lsvz7l4T-j7tYS9_beTEa57llgAdfaPZOuQHzJMqE4CzHpe4FnY1MBYSAFC_D4aV6Rk3-9QFjzvPAzrAEq2A-yVepVNXXdLBF3k=",
+          "title": "consumerfinance.gov"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG8_CCoWwFTJ2AG1nx1k9ilLx1yxwMtmIlIXdhSCS1fu1gvjbWTschQXuJOyRNYcx4Jrw2B7W1UtyA0HMujDEzrxDdOWd4MJEsq8LFlcmiZWggpneZ-nMRQFi3CvmvgPTTg1mFJMRuyW_kGcU5y1lVCnoTAZ16n-4Y=",
+          "title": "stablecoininsider.org"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGQI0HiC8ys2jQsew9lX5UY_bdpfItZMChdFunRYcnLERO1zJT8Jenu-O59LgCOK7dJ_UC1zLFqvpyin21OypaCDVMyqP6qsxiipN07Bg9qF-Zee_MhSRbdt5BVr0G1AXgLmlAqN_Mn4ctRbRCFvklFwux7znZ9s9hlWpgfv9SmU1iZwzk_Sn4=",
+          "title": "mbacrystalball.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF0FObbZlUUvzx82RCrdy9OaR-X3YXHUkRK-jeTsQmhSYnXKnbtaBpnS-55mD7yhnHEb9IS6bGo1HBRLry4fQWmtVq2AFha6weoxF-GkE69afl_rrVt0gddHYd8RY64cVQ8bJy_6a7jJmoYbz2Rmr63iccfTyNPFM4u552-91cp26nqG1AP_KSYR-LGB3315teo-vWokg==",
+          "title": "gmac.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFwOk_2hPIkpi6WqTqpSKhOkhCtETosTqsi-6p0zrXHslqa0FVzMLhPQEppg3G5lHtwndwN8RdQumo_CcDRwJotdcHrYKyS2kackejgAWcxcgs_OPFH0leMVUiZbBeRZO3_PIp5w9-OVd4UkomWwN_rONHCZ9IuwdKZkfrzf5fYglclJw==",
+          "title": "mbapathfinders.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEM27_EhLR-g487B23uN5ipFYnqFiklJnGvynpgctoKAhBXXph298Fn2ICIrqGhexOzBfDKH_Ox99-uj-w-6cIfdkY4f54TnD2-QTcZQSfPFdH_dsZ_lQA_oy6upTVtWaPyec5Y3mhCfdv6yAYGfNPXxTrybVKH7d9Rc-mF6JtkjEMp",
+          "title": "mastercard.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH4h7LyoR-WFYILQgz-KaGBTm3hOPq5f1q0dVHaA6xfAPvluA-pbco02YXS6KR0aw6OQtYXKtM9TSBWADSyO6j1g9tr2alJ7ovMGeKfQIV9Zyh6JE3qrKc1hxTbSJpXX03nhdriArkjfOtmlJtNnniXJx03BToDPWufMuAp211NxpVoX3-UVlXnw43L1jiWHgw=",
+          "title": "mastercard.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHBvUnCNFJPFTHW_J4bHpBQaXd-zT-vSYYnkC_lhvPrVYzyckPbReWNpz38XqRv5r8fwmS0S4AqkmJMlSoWDToajnzG-aNZxfbS6hgWpzS3eSTecoU2CHOu9no_k56TGkvmntWrbN2R87ucevlH-cueTwaDTf6c",
+          "title": "haystackapp.io"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHPc_RD0REhjjaNmWS8oJKBM0gtH_exSnQklhaELIH3nP-UqMHvj1m_uUhj8DsIPwwwDXD13sOp_PwR82Zfb5HsegV1MfWK6sZFOiDuMIpF8vl8jAQXFj2qmf8GYlzyxV4dl62_VEp5tjk=",
+          "title": "pin.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGpxZuYyZq_j-7tg337iC0viBFxKYgZajPgpHoBr9OcNxfijOl6PezmOiCEAwsM1ZhLQxhqol1Ld8_vZMPYERkjBvUXyH33lefCiAH2tXPZClbjX1DIEupVwk33WKWI9cwOM9XuwMarhRe-lFpFKhvGO3DLXfFxl1NowwvZJ-bqiIqH_F7xbEb3kWcoinnDCb9MmyE2JSA0Er85l9CL6-5zUBI4AyhC9H8nX6D_74zuPwjvETH7rO_6IqkGBKjQO8DUipeG4iaWIQ4bm4pTgKm5akU=",
+          "title": "visa.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEvFK_VG9sTtDQYjJb5kYEztzF7YSqAv-6uVhhTUJRZTkBa8G6uQEW0Nd7tsRldImvCfreYewwfXFQW_5JsfZFsWTPfRFKfNV9OYZKdt3dnF-wUx8csrIde9ohrgnEz_563",
+          "title": "paypal-corp.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFDDkCPONatAF_kL7JSA6PxlLw9yBaloGiCUC9K_h6n1Rsyh5naaGnEYtHbxSiDsdbErTdTmq4ALj6xeE4Jjvca22iS1ct2E5iVM4vK1mmDh0pWTDGVvI6Rd_Amm7uGmzCTt5_1LRK6_VvL8jqqZUBCKuZl-4UhOOQ-UcGXfVjam06YbJXCgheBMIvz54A=",
+          "title": "q4cdn.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEK_6S-f-_3RzJsg9uLjl4ww7PvqHepIJFNPxq9QQWPmgzgKLRDYwUVDCqI-LG2A2Na_Dgp-IkWKiOPrv0vNmMARpgQ4RzBB7rwm1qxiiYVxJOXximkxUZjI-sbgB08LqNgwbllg5Eo4pcLZ5zpEIX3sMD7vxEt78mSS3Ydi1ETB2bVQ5m8Teia3mCLxjrN8ifN8VRZTX4=",
+          "title": "q4cdn.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG-5lYHF_l04KBOMw4TiRAx_-DTeQsQdZN-KROPK79w4f8aJt4X7umnj6axltyCn2kU_Tv-NNmTR5q6slsfhkDUCxCTiEPUJ_xd1fIx4pNa2v6J2LQv",
+          "title": "stripe.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHoBAwMmiI6MEoE3mPKEioUOdvpjTzn4sPfmSDnS6TuuYVAizKVGTf34Sm95_Q_M1uM8xKAHp2q7h-x-0_F6QF7qJk-iPTrwbNuRXjM2N8BiwVI0oc-0-YppIGei5ZmBM9iMwQ=",
+          "title": "stripe.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHbbY00Iy0vp521Jvt6X0EfG51upIdQzWakWTvi7boJYcYM8AA_wm3Xb-FZMPeMB2Gx9dfSE3-IqTx6SafCIMUak40_r78SC0skQQNFo52k6wPixmSfszuYw2nohLiQrHVpXcmzzjOV2rNMHAlt9gVrtndb-3pqtlzq",
+          "title": "visa.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHgbJmni4iyeNMgXmeK5DMS6y50aW5eIaMxGs74iULpNtL3SKSTSDA61LjJyq9bEvqTX4OwobWYIqUGrmdsf2f9ugDMP9VCy8ccDHt2ZettVy8y8v1i9pPRuYkVYSW8b_3mfpyo058pRyqAcg==",
+          "title": "binance.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHdcNEB8lbqSYLOFwD13xaInaAyOjJR_XL0K7hGhn2SJIngsI1lzbtJ1Or6SoVY790XDV8VNFclinqzLUbqaqhBkmnu1N_dLx4dWCBqMoF-wfaH6tIox_44DTYqX751bdg7bFrPOwuD9RpArZ5duGWJyQzOLZggas5tsauzgBovxZPWK5CJUy3tEhjuDrH-bCCHzdQmS9oWHm7XBTPq-pQOWj8=",
+          "title": "adyen.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHn2ZIyH-6kFD-YNC1yoHDRNwYK-tPUUG2CoSiLHXSMQqTqWBGZhG7-rAl3MqsqjOkbpMUCcWf2O1wO6kR2TuiFrrRjt4w1kXJJd7uC0as8l-DAw-VFXPsCfQY4SnZdpl5mRpHR5OnnqQhZ-pfsobpCvhPd1a6FzppYOhz0MKtKi33gIDH6EKiDIeW3UXye5PiNy57czY7CgvmU-lIck4sbCGl8dtCBVmLVBLc=",
+          "title": "electronicpaymentsinternational.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEBLnmzBcJbEKA2CDqLOcONFeMB6gf3lxeZYQhbjH0ExX8baquZujRjn6CTK0nopicUfWwnYEE88pNfcoO6puN7zDoeHlSjKHoeXpxE5SiAJUpbZiXv3zRNxVBpvyhlxbWEHm07ze5pamHjshE2UPV5TByFacA=",
+          "title": "fintechfutures.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF0O42clexNqOV_oMLKsoiabJF1ur9-iGXtmOBN4CPwCYC0hjGqLO5fqRg6FTzA8tBLcRiFO9wyXFNnpehpVnv3RYjobKAC_50ArhKzxAZpEW7-Dgn2tdhh9KFjBi38mUgZHqjzXNoTdGS6WfPmTEUXl4kxYkQNIF28ueblakLXyeWVdSY3xZwcYow3MbCaAsQSdotdbWlgUpf3NF9FcyIOYY7BMW3r",
+          "title": "saasrise.com"
+        }
+      ]
+    }
+  },
+  "costUsd": 0.0103193,
+  "tokens": {
+    "inTok": 8756,
+    "outTok": 3077
+  },
+  "ms": 7806
+}

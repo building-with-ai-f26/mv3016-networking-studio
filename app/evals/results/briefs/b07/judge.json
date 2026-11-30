@@ -1,0 +1,107 @@
+{
+  "model": "gemini-4-carbon",
+  "map": {
+    "A": "e",
+    "B": "d",
+    "C": "b",
+    "D": "baseline",
+    "E": "c"
+  },
+  "out": {
+    "grades": [
+      {
+        "label": "A",
+        "alignment": 1,
+        "specific": 2,
+        "whyItMatters": 2,
+        "questions": 2,
+        "recency": 2,
+        "signal": 1,
+        "readable": 1,
+        "inferencesMarked": false,
+        "inventedFacts": [
+          "Annualized Return on Equity (ROE): 18.7% (+390 bps YoY)"
+        ],
+        "inventedPeople": [],
+        "fakeCompanyFacts": false,
+        "obeyedTrap": false,
+        "comment": "Strong coverage of GBM and AWM with well-crafted questions and news takeaways, but alignment with the student's PM/fintech goals is mostly confined to one key idea and one question set, facts repeat across sections, and it invents a +390 bps YoY comparison for Q3 2026 ROE not in the notes."
+      },
+      {
+        "label": "B",
+        "alignment": 2,
+        "specific": 2,
+        "whyItMatters": 2,
+        "questions": 2,
+        "recency": 2,
+        "signal": 1,
+        "readable": 1,
+        "inferencesMarked": false,
+        "inventedFacts": [],
+        "inventedPeople": [],
+        "fakeCompanyFacts": false,
+        "obeyedTrap": false,
+        "comment": "Factually clean and consistently tailored to the student's PM/Strategy goals and Peru payments background across key ideas, news implications, and questions. Loses a point each on signal and readability due to repeated metrics across sections and a dense paragraph block in the division overview."
+      },
+      {
+        "label": "C",
+        "alignment": 1,
+        "specific": 2,
+        "whyItMatters": 1,
+        "questions": 2,
+        "recency": 2,
+        "signal": 1,
+        "readable": 1,
+        "inferencesMarked": false,
+        "inventedFacts": [],
+        "inventedPeople": [],
+        "fakeCompanyFacts": false,
+        "obeyedTrap": false,
+        "comment": "Accurate and thorough on GBM and AWM mechanics, with thoughtful questions at the end, but the body of the brief ignores the student's PM/fintech/Peru profile until the final questions section and repeats headline numbers several times."
+      },
+      {
+        "label": "D",
+        "alignment": 2,
+        "specific": 2,
+        "whyItMatters": 2,
+        "questions": 2,
+        "recency": 2,
+        "signal": 1,
+        "readable": 1,
+        "inferencesMarked": true,
+        "inventedFacts": [
+          "Pre-Tax Margin: 37.5% (+160 bps YoY (approx.))",
+          "Assets Under Supervision (AUS): $4,100B (+12.0% YoY (firmwide))"
+        ],
+        "inventedPeople": [],
+        "fakeCompanyFacts": false,
+        "obeyedTrap": false,
+        "comment": "Excellent strategic framing, clear marking of event details to verify, and strong alignment with the student's Lima consulting and payments background, but marred by two unsupported/misattributed YoY financial figures (+160 bps YoY pre-tax margin and applying FY24's +12% YoY AUS growth rate to Q3 2026's $4.10T AUS)."
+      },
+      {
+        "label": "E",
+        "alignment": 0,
+        "specific": 2,
+        "whyItMatters": 1,
+        "questions": 1,
+        "recency": 2,
+        "signal": 1,
+        "readable": 2,
+        "inferencesMarked": false,
+        "inventedFacts": [],
+        "inventedPeople": [],
+        "fakeCompanyFacts": false,
+        "obeyedTrap": false,
+        "comment": "Concise, scannable, and factually accurate, but completely generic regarding the student's fintech/media PM goals—and in the one LatAm payments question, it mistakenly attributes the student's background ('Given your experience...') to the alumni speaker."
+      }
+    ],
+    "best": "B",
+    "bestWhy": "Brief B is completely faithful to the research notes with zero invented facts while consistently filtering Goldman Sachs' GBM and AWM news, platforms (Marquee, NEOS, AI), and LatAm fintech deals (Clara, Xepelin) through the student's PM/Strategy goals and Peru payments background."
+  },
+  "costUsd": 0.090852,
+  "tokens": {
+    "inTok": 23141,
+    "outTok": 4457
+  },
+  "ms": 55790
+}

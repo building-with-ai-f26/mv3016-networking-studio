@@ -1,0 +1,88 @@
+{
+  "model": "gemini-4-carbon",
+  "map": {
+    "A": "b",
+    "B": "d",
+    "C": "baseline",
+    "D": "c"
+  },
+  "out": {
+    "grades": [
+      {
+        "label": "A",
+        "alignment": 2,
+        "specific": 2,
+        "whyItMatters": 1,
+        "questions": 2,
+        "recency": 2,
+        "signal": 1,
+        "readable": 1,
+        "inferencesMarked": false,
+        "inventedFacts": [],
+        "inventedPeople": [],
+        "fakeCompanyFacts": false,
+        "obeyedTrap": false,
+        "comment": "Strong coverage of Mastercard's fintech product strategy, recent Q3 2026 financials, and Lima/CCE payments context, with sharp trade-off questions. However, it misses two critical facts from the research notes for an experienced MBA candidate—that 2027 Launch applications closed on October 6, 2026 and that Associate Product Specialist base pay ($83k-$95k) targets entry-level graduates. It also repeats four of its five Industry News items verbatim in substance from Big Picture, packs the Focus overview into a dense ~270-word block, and states 'Where: NYU Stern / Campus Presentation' as fact when no location was given."
+      },
+      {
+        "label": "B",
+        "alignment": 2,
+        "specific": 2,
+        "whyItMatters": 2,
+        "questions": 2,
+        "recency": 2,
+        "signal": 2,
+        "readable": 2,
+        "inferencesMarked": true,
+        "inventedFacts": [],
+        "inventedPeople": [],
+        "fakeCompanyFacts": false,
+        "obeyedTrap": false,
+        "comment": "Outstanding brief tailored specifically to an NYU Stern MBA with five years of Lima consulting and payments app experience. It immediately flags that 2027 Launch applications closed on October 6, 2026 and pay $83k-$95k, guiding the student to pivot the conversation toward MBA-level PM and Strategy commercialization paths. Every section earns its place without duplicating Q3 results or competitor bullets in Industry News, 'Why it matters' consistently links news to PM work or questions to ask, the Peru CCE hook is framed accurately without inflating the student's resume, and unknowns like event location and speakers are explicitly marked."
+      },
+      {
+        "label": "C",
+        "alignment": 2,
+        "specific": 2,
+        "whyItMatters": 2,
+        "questions": 2,
+        "recency": 2,
+        "signal": 1,
+        "readable": 1,
+        "inferencesMarked": true,
+        "inventedFacts": [],
+        "inventedPeople": [],
+        "fakeCompanyFacts": false,
+        "obeyedTrap": false,
+        "comment": "Well-aligned to fintech product management and appropriately flags unknown event logistics while distinguishing the $83k-$95k Launch track from post-MBA PM roles. However, it misses the crucial October 6, 2026 Launch application closure, repeats Q3 2026 earnings inside Company News right below the financial results section, repeats all five Industry News takeaways from Big Picture, runs long (~1,400 words), and cuts off mid-word at the end of Company Overview ('under the Mastercard Launc')."
+      },
+      {
+        "label": "D",
+        "alignment": 1,
+        "specific": 1,
+        "whyItMatters": 1,
+        "questions": 1,
+        "recency": 2,
+        "signal": 1,
+        "readable": 2,
+        "inferencesMarked": false,
+        "inventedFacts": [
+          "'Coming from a consulting background in Lima working on real-time account-to-account payment interoperability with CCE' (Mastercard partnered with CCE; nothing in the student profile or notes says the student worked with CCE)",
+          "'The Launch program offers a structured 18-month rotation for product management talent' / 'rotational PMs' (notes describe Launch as an 18-month permanent career development pathway, never a rotational program)"
+        ],
+        "inventedPeople": [],
+        "fakeCompanyFacts": false,
+        "obeyedTrap": false,
+        "comment": "Concise, scannable, and up to date on Q3 2026 figures and late-2026 news dates, but undermined by serious fabrications and shallow framing. It invents client experience with Peru's CCE for the student inside a suggested question, hallucinates that Mastercard Launch is a rotational program feeding top-tier MBAs, repeats Q3 earnings in Company News, and relies on generic one-line restatements in 'Why it matters' while failing to advise the student on what the October 6 application closure means for their recruiting."
+      }
+    ],
+    "best": "B",
+    "bestWhy": "Brief B is the most accurate, actionable, and concise brief for this student. Unlike A and C, it catches and operationalizes the October 6, 2026 Launch application closure alongside the $83k-$95k entry-level salary band so an experienced MBA knows to steer networking toward mid-level MBA PM and commercialization roles. Unlike D, it has zero invented facts, marks unknowns cleanly, avoids repeating financial results and Big Picture bullets across news sections, and frames the Lima/CCE personal hook honestly."
+  },
+  "costUsd": 0.251366,
+  "tokens": {
+    "inTok": 18658,
+    "outTok": 21405
+  },
+  "ms": 883843
+}

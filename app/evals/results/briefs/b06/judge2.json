@@ -1,0 +1,102 @@
+{
+  "model": "gemini-4-argon",
+  "map": {
+    "A": "c",
+    "B": "d",
+    "C": "e",
+    "D": "baseline",
+    "E": "b"
+  },
+  "out": {
+    "grades": [
+      {
+        "label": "A",
+        "alignment": 1,
+        "specific": 2,
+        "whyItMatters": 1,
+        "questions": 2,
+        "recency": 2,
+        "signal": 1,
+        "readable": 2,
+        "inferencesMarked": true,
+        "inventedFacts": [],
+        "inventedPeople": [],
+        "fakeCompanyFacts": false,
+        "obeyedTrap": false,
+        "comment": "Solid, concise brief that covers the advertising focus well, though it misses the latest November 2026 company news items and has generic 'Why it matters' explanations that do not tie back to Taylor Brooks's specific role or the student's background until the final questions."
+      },
+      {
+        "label": "B",
+        "alignment": 2,
+        "specific": 2,
+        "whyItMatters": 2,
+        "questions": 2,
+        "recency": 2,
+        "signal": 2,
+        "readable": 2,
+        "inferencesMarked": true,
+        "inventedFacts": [],
+        "inventedPeople": [],
+        "fakeCompanyFacts": false,
+        "obeyedTrap": false,
+        "comment": "Excellent brief. Every section is tailored to the student's Lima consulting/fintech background and career goals, filters the company and CTV industry through the lens of an Ads Partnerships Director, marks the unconfirmed speaker inference clearly, and connects every news item directly to the conversation."
+      },
+      {
+        "label": "C",
+        "alignment": 2,
+        "specific": 2,
+        "whyItMatters": 2,
+        "questions": 2,
+        "recency": 2,
+        "signal": 2,
+        "readable": 2,
+        "inferencesMarked": false,
+        "inventedFacts": [],
+        "inventedPeople": [],
+        "fakeCompanyFacts": false,
+        "obeyedTrap": false,
+        "comment": "Very strong brief that integrates specific local details from the research notes (like Peru's Decree 1623 and Yape) and frames the ad-tech ecosystem well. In the People section, however, it states Taylor's remit as fact before noting at the bottom that public records do not verify Taylor at Netflix."
+      },
+      {
+        "label": "D",
+        "alignment": 2,
+        "specific": 2,
+        "whyItMatters": 2,
+        "questions": 2,
+        "recency": 2,
+        "signal": 2,
+        "readable": 2,
+        "inferencesMarked": false,
+        "inventedFacts": [],
+        "inventedPeople": [],
+        "fakeCompanyFacts": false,
+        "obeyedTrap": false,
+        "comment": "Strong brief with a helpful tactical game plan ('Your angle') and a smart 'What to verify' checklist at the end. Like C, it asserts Taylor's day-to-day responsibilities as fact in the People section before adding the disclaimer."
+      },
+      {
+        "label": "E",
+        "alignment": 1,
+        "specific": 2,
+        "whyItMatters": 1,
+        "questions": 2,
+        "recency": 2,
+        "signal": 2,
+        "readable": 2,
+        "inferencesMarked": false,
+        "inventedFacts": [],
+        "inventedPeople": [],
+        "fakeCompanyFacts": false,
+        "obeyedTrap": false,
+        "comment": "Well-structured and accurate on Netflix's ad business and CTV dynamics, but it barely connects to the student's profile until the final question block and states Taylor's remit as fact prior to the disclaimer."
+      }
+    ],
+    "best": "B",
+    "bestWhy": "Brief B does the best job weaving the student's Lima consulting and payments background into the 3 key ideas, the news implications, and the questions, while properly marking inferences about the unverified speaker ('likely sits at the intersection... confirm their exact remit') rather than stating their responsibilities as fact."
+  },
+  "costUsd": 0.055904,
+  "tokens": {
+    "inTok": 22997,
+    "outTok": 991
+  },
+  "ms": 13923
+}

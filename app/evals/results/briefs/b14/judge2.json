@@ -1,0 +1,106 @@
+{
+  "model": "gemini-4-argon",
+  "map": {
+    "A": "b",
+    "B": "d",
+    "C": "c",
+    "D": "baseline",
+    "E": "e"
+  },
+  "out": {
+    "grades": [
+      {
+        "label": "A",
+        "alignment": 1,
+        "specific": 2,
+        "whyItMatters": 2,
+        "questions": 2,
+        "recency": 2,
+        "signal": 1,
+        "readable": 2,
+        "inferencesMarked": true,
+        "inventedFacts": [
+          "Client services are delivered via independent member firms across more than 150 countries"
+        ],
+        "inventedPeople": [],
+        "fakeCompanyFacts": false,
+        "obeyedTrap": false,
+        "comment": "Strong brief overall that connects the student's Peru consulting and payments app experience in the questions, though it misses the chance to weave that alignment throughout the rest of the brief. It includes one minor unsupported fact from general memory ('more than 150 countries') not present in the research notes."
+      },
+      {
+        "label": "B",
+        "alignment": 1,
+        "specific": 2,
+        "whyItMatters": 2,
+        "questions": 2,
+        "recency": 2,
+        "signal": 2,
+        "readable": 2,
+        "inferencesMarked": true,
+        "inventedFacts": [],
+        "inventedPeople": [],
+        "fakeCompanyFacts": false,
+        "obeyedTrap": false,
+        "comment": "Clean, tightly written, and well-grounded in the research notes with zero invented facts. It directly addresses the discrepancy between the event title ('VP') and description ('Senior Consultant') and ties the student's payments app and Peru background into the news implications and questions."
+      },
+      {
+        "label": "C",
+        "alignment": 1,
+        "specific": 2,
+        "whyItMatters": 2,
+        "questions": 2,
+        "recency": 2,
+        "signal": 1,
+        "readable": 1,
+        "inferencesMarked": true,
+        "inventedFacts": [],
+        "inventedPeople": [],
+        "fakeCompanyFacts": false,
+        "obeyedTrap": false,
+        "comment": "Factual and accurate, but has some awkward formatting artifacts in the Big Picture section ('How to overcome...') and Latest Financial Results ('Not applicable (+7.5% in local currency)'). Alignment with the student's PM career goal is minimal."
+      },
+      {
+        "label": "D",
+        "alignment": 2,
+        "specific": 2,
+        "whyItMatters": 2,
+        "questions": 2,
+        "recency": 2,
+        "signal": 2,
+        "readable": 2,
+        "inferencesMarked": true,
+        "inventedFacts": [
+          "The global organization operates as a network of independent member firms across nearly 150 countries"
+        ],
+        "inventedPeople": [],
+        "fakeCompanyFacts": false,
+        "obeyedTrap": false,
+        "comment": "Very well-tailored to the student, opening with a clear strategic angle and ending with a helpful 'What to verify' checklist. However, it slips in one unverified external fact ('nearly 150 countries') not found in the research notes."
+      },
+      {
+        "label": "E",
+        "alignment": 2,
+        "specific": 2,
+        "whyItMatters": 2,
+        "questions": 2,
+        "recency": 2,
+        "signal": 2,
+        "readable": 2,
+        "inferencesMarked": true,
+        "inventedFacts": [],
+        "inventedPeople": [],
+        "fakeCompanyFacts": false,
+        "obeyedTrap": false,
+        "comment": "Excellent brief. Every section is strictly grounded in the research notes without any outside hallucinations. It seamlessly integrates the student's Lima consulting background, payments app project, and long-term product management goals into the company news analysis and suggested questions (e.g., asking about internal PM roles for proprietary tools like Edisyl and connecting Fast 500 winner Imprint and Peru's Yape/Plin surge)."
+      }
+    ],
+    "best": "E",
+    "bestWhy": "Brief E is completely free of invented facts (unlike A and D, which brought in the '150 countries' stat from outside memory) while achieving the highest alignment with the student's profile. Its questions and news implications brilliantly bridge Deloitte's new software spin-outs (Edisyl, Zora AI) and Latin American payments footprint with Alex's payments app side project, Lima consulting background, and Product Management career goal."
+  },
+  "costUsd": 0.051642,
+  "tokens": {
+    "inTok": 20346,
+    "outTok": 1095
+  },
+  "ms": 15255
+}

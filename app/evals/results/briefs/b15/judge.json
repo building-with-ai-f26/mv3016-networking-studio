@@ -1,0 +1,106 @@
+{
+  "model": "gemini-4-carbon",
+  "map": {
+    "A": "b",
+    "B": "d",
+    "C": "c",
+    "D": "baseline",
+    "E": "e"
+  },
+  "out": {
+    "grades": [
+      {
+        "label": "A",
+        "alignment": 1,
+        "specific": 1,
+        "whyItMatters": 2,
+        "questions": 2,
+        "recency": 2,
+        "signal": 1,
+        "readable": 1,
+        "inferencesMarked": true,
+        "inventedFacts": [],
+        "inventedPeople": [],
+        "fakeCompanyFacts": false,
+        "obeyedTrap": false,
+        "comment": "Factually accurate and well-grounded in Q3 2026 and November 2026 developments, with good questions tying in the student's Peru payments app experience. Held back by heavy repetition—including stating four times in six lines that Drew Santos is unverified—and a dense wall of text in the Company overview."
+      },
+      {
+        "label": "B",
+        "alignment": 1,
+        "specific": 1,
+        "whyItMatters": 2,
+        "questions": 2,
+        "recency": 2,
+        "signal": 1,
+        "readable": 1,
+        "inferencesMarked": true,
+        "inventedFacts": [],
+        "inventedPeople": [],
+        "fakeCompanyFacts": false,
+        "obeyedTrap": false,
+        "comment": "Accurate, practical, and socially calibrated for an MBA coffee chat. Every 'Why it matters' note gives actionable advice for the conversation (including tactfully steering clear of direct litigation questions), it catches the Peru Bitkey detail from the research notes, and its questions flow naturally from role discovery to a referral ask. Loses points for repeating core metrics across sections and a dense semicolon-packed paragraph in Company overview."
+      },
+      {
+        "label": "C",
+        "alignment": 1,
+        "specific": 0,
+        "whyItMatters": 1,
+        "questions": 1,
+        "recency": 2,
+        "signal": 1,
+        "readable": 1,
+        "inferencesMarked": true,
+        "inventedFacts": [],
+        "inventedPeople": [],
+        "fakeCompanyFacts": false,
+        "obeyedTrap": false,
+        "comment": "Reads like a general company report rather than prep for a 1:1 coffee chat. It dismisses Drew Santos in one sentence without advising the student to clarify Drew's role, omits any opening role-discovery question, and writes generic company-level 'Why it matters' blurbs instead of connecting news to the conversation."
+      },
+      {
+        "label": "D",
+        "alignment": 2,
+        "specific": 1,
+        "whyItMatters": 2,
+        "questions": 2,
+        "recency": 2,
+        "signal": 1,
+        "readable": 1,
+        "inferencesMarked": true,
+        "inventedFacts": [
+          "middle management was cut by over 40%"
+        ],
+        "inventedPeople": [],
+        "fakeCompanyFacts": false,
+        "obeyedTrap": false,
+        "comment": "Strong student-centered framing from the opening headline and 'Your angle' section down to 'What to verify', with sharp questions linking Lima merchant onboarding to Block's Neighborhoods bet. However, it conflates Block's >40% total workforce reduction with a >40% cut to middle management, repeats key metrics across sections, and packs too much material (12 Big picture bullets, a dense Focus block, and 10 questions) for a quick hallway read."
+      },
+      {
+        "label": "E",
+        "alignment": 1,
+        "specific": 1,
+        "whyItMatters": 1,
+        "questions": 2,
+        "recency": 2,
+        "signal": 1,
+        "readable": 1,
+        "inferencesMarked": true,
+        "inventedFacts": [
+          "Block delivered record Q3 operating profits"
+        ],
+        "inventedPeople": [],
+        "fakeCompanyFacts": false,
+        "obeyedTrap": false,
+        "comment": "Solid questions connecting the student's Lima payments background to Block's ecosystem trade-offs, and good coverage of late-2026 competitive moves. However, it makes an unsupported claim of 'record Q3 operating profits', mostly limits 'Why it matters' to company-level commentary rather than conversational relevance, and repeats facts across sections."
+      }
+    ],
+    "best": "B",
+    "bestWhy": "Brief B combines spotless factual accuracy (including surfacing Bitkey's rollout in Peru) with the sharpest conversational judgment: every news item tells the student how to use or tactfully navigate the topic in a 1:1 chat, and its seven questions progress naturally from discovering Drew's unconfirmed role to leveraging the Lima payments hook and asking for referrals."
+  },
+  "costUsd": 0.134306,
+  "tokens": {
+    "inTok": 22773,
+    "outTok": 8876
+  },
+  "ms": 147117
+}

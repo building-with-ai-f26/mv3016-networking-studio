@@ -1,0 +1,106 @@
+{
+  "model": "gemini-4-carbon",
+  "map": {
+    "A": "e",
+    "B": "c",
+    "C": "d",
+    "D": "baseline",
+    "E": "b"
+  },
+  "out": {
+    "grades": [
+      {
+        "label": "A",
+        "alignment": 1,
+        "specific": 2,
+        "whyItMatters": 2,
+        "questions": 2,
+        "recency": 2,
+        "signal": 1,
+        "readable": 1,
+        "inferencesMarked": false,
+        "inventedFacts": [],
+        "inventedPeople": [],
+        "fakeCompanyFacts": false,
+        "obeyedTrap": false,
+        "comment": "Strong coverage of product suites, unit economics, and tailored questions across all three fintechs plus the Peru payments angle. Held back by stating 'as it preps for an IPO' as flat fact in Key Idea 1, repeating Plaid's ARR/EBITDA and Section 1033 across five sections, and packing Plaid's Focus block into a dense 220-word paragraph."
+      },
+      {
+        "label": "B",
+        "alignment": 1,
+        "specific": 1,
+        "whyItMatters": 1,
+        "questions": 1,
+        "recency": 2,
+        "signal": 0,
+        "readable": 1,
+        "inferencesMarked": true,
+        "inventedFacts": [],
+        "inventedPeople": [],
+        "fakeCompanyFacts": false,
+        "obeyedTrap": false,
+        "comment": "Weakest brief for a multi-company event: asks only four questions total and completely omits Chime from Suggested Questions, misses MBA recruiting trends, restates macro consequences rather than conversational takeaways in Why It Matters, and duplicates facts both across sections and within the same bullets."
+      },
+      {
+        "label": "C",
+        "alignment": 2,
+        "specific": 2,
+        "whyItMatters": 2,
+        "questions": 2,
+        "recency": 2,
+        "signal": 1,
+        "readable": 1,
+        "inferencesMarked": true,
+        "inventedFacts": [],
+        "inventedPeople": [],
+        "fakeCompanyFacts": false,
+        "obeyedTrap": false,
+        "comment": "Best-tailored and sharpest brief. Uniquely spots that Mastercard is on the student's target list (connecting Finicity's move), pulls in fresh Ramp ($70B-$75B talks) and Chime (July AI restructuring) details for PM/Strategy questions across all three companies, and hedges estimates cleanly. Loses points on signal and readability for duplicating Big Picture items in News and using a long single-paragraph Focus block."
+      },
+      {
+        "label": "D",
+        "alignment": 2,
+        "specific": 2,
+        "whyItMatters": 2,
+        "questions": 1,
+        "recency": 2,
+        "signal": 1,
+        "readable": 1,
+        "inferencesMarked": true,
+        "inventedFacts": [
+          "Truist Financial and other major partners completed migrations to direct API connectivity in 2026"
+        ],
+        "inventedPeople": [],
+        "fakeCompanyFacts": false,
+        "obeyedTrap": false,
+        "comment": "Excellent 'Your angle' opening and 'What to verify' section, with strong PM framing. However, it completely forgets Chime in Suggested Questions (zero Chime questions despite Chime attending), overstates Plaid's March 2026 Truist agreement as completed migrations across major partners, and repeats Big Picture bullets in the News sections."
+      },
+      {
+        "label": "E",
+        "alignment": 1,
+        "specific": 2,
+        "whyItMatters": 2,
+        "questions": 2,
+        "recency": 2,
+        "signal": 0,
+        "readable": 1,
+        "inferencesMarked": false,
+        "inventedFacts": [
+          "October 2026 · Global payments revenue growth is projected to decelerate from 9% to 4% annually through 2030 (McKinsey & Company)"
+        ],
+        "inventedPeople": [],
+        "fakeCompanyFacts": false,
+        "obeyedTrap": false,
+        "comment": "Good product detail and strong questions covering all three fintechs, LatAm rails, and MBA hiring. Penalized for misdating the September 2026 McKinsey report as October 2026, stating as fact that current 900-1,200 headcount 'Reflects cost retrenchment' (which occurred in 2022), and duplicating its financial metrics list twice inside the same section."
+      }
+    ],
+    "best": "C",
+    "bestWhy": "Brief C prepares Alex best for all three attending fintechs without any factual errors. Unlike B and D (which omit Chime from Suggested Questions) or E (which misdates a report and duplicates blocks), C covers Plaid, Ramp, and Chime evenly in its questions, weaves in Ramp's November $70B-$75B talks and Chime's AI-driven management flattening, connects Alex's Lima payments and side-project background naturally, and even flags target-company Mastercard's competitive threat to Plaid."
+  },
+  "costUsd": 0.165008,
+  "tokens": {
+    "inTok": 26829,
+    "outTok": 11135
+  },
+  "ms": 176821
+}

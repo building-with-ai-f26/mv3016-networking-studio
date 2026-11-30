@@ -1,0 +1,107 @@
+{
+  "model": "gemini-4-carbon",
+  "map": {
+    "A": "b",
+    "B": "e",
+    "C": "c",
+    "D": "baseline",
+    "E": "d"
+  },
+  "out": {
+    "grades": [
+      {
+        "label": "A",
+        "alignment": 1,
+        "specific": 1,
+        "whyItMatters": 1,
+        "questions": 2,
+        "recency": 2,
+        "signal": 1,
+        "readable": 1,
+        "inferencesMarked": true,
+        "inventedFacts": [
+          "across 482M free MAUs in Q3 2026",
+          "Operating Margin: 13.5% (Flat vs 13.5% in Q3 2025)"
+        ],
+        "inventedPeople": [],
+        "fakeCompanyFacts": false,
+        "obeyedTrap": false,
+        "comment": "Strong questions and good linkage to the student's Lima consulting and payments app background, but invents two unsupported figures (confusing €482M ad revenue or subtracting subscribers from MAUs to claim 482M free MAUs, and claiming Q3 2025 operating margin was 13.5%), misapplies Corporate Development hiring notes to PM hiring, and repeats core metrics across multiple sections with a dense Company Overview block."
+      },
+      {
+        "label": "B",
+        "alignment": 1,
+        "specific": 2,
+        "whyItMatters": 1,
+        "questions": 2,
+        "recency": 1,
+        "signal": 1,
+        "readable": 1,
+        "inferencesMarked": true,
+        "inventedFacts": [],
+        "inventedPeople": [],
+        "fakeCompanyFacts": false,
+        "obeyedTrap": false,
+        "comment": "Filters Spotify well through a product management lens and offers strong, informed questions tied to Peru and payment rails, but makes a glaring temporal error for a December 2026 event by calling Gustav Söderström and Alex Norström 'Incoming Co-CEOs' who 'take the helm in January 2026,' slightly misstates the Q3 net income drop driver, and repeats key numbers across dense sections."
+      },
+      {
+        "label": "C",
+        "alignment": 1,
+        "specific": 1,
+        "whyItMatters": 1,
+        "questions": 1,
+        "recency": 2,
+        "signal": 0,
+        "readable": 1,
+        "inferencesMarked": true,
+        "inventedFacts": [
+          "Spotify achieved record profitability and a 33.0% gross margin in Q3 2026"
+        ],
+        "inventedPeople": [],
+        "fakeCompanyFacts": false,
+        "obeyedTrap": false,
+        "comment": "Too thin and generic: copies bare topic headers from the research notes into Industry News without numbers or specifics, falsely claims 'record profitability' in Q3 2026 when net income fell 42% YoY (confusing it with record Q3 gross margin), omits the student's Stern MBA and Lima consulting angle, and provides generic 'Why it matters' lines."
+      },
+      {
+        "label": "D",
+        "alignment": 2,
+        "specific": 2,
+        "whyItMatters": 1,
+        "questions": 2,
+        "recency": 2,
+        "signal": 1,
+        "readable": 1,
+        "inferencesMarked": true,
+        "inventedFacts": [],
+        "inventedPeople": [],
+        "fakeCompanyFacts": false,
+        "obeyedTrap": false,
+        "comment": "Very strong, accurate brief with an actionable 'Your angle' game plan and 'What to verify' checklist tailored to an unverified 1:1 coffee chat. Connects Peru local payment rails (dLocal, PagoEfectivo) and PM trade-offs effectively, held back only by metric repetition across sections, a dense Focus paragraph, and a couple of generic company-level 'Why it matters' bullets."
+      },
+      {
+        "label": "E",
+        "alignment": 2,
+        "specific": 2,
+        "whyItMatters": 1,
+        "questions": 2,
+        "recency": 2,
+        "signal": 1,
+        "readable": 1,
+        "inferencesMarked": true,
+        "inventedFacts": [],
+        "inventedPeople": [],
+        "fakeCompanyFacts": false,
+        "obeyedTrap": false,
+        "comment": "Accurate, well-targeted brief that curates the most relevant PM and MBA-hiring facts—including Spotify's matrix JD requirements, the MBA hiring shift toward technical builders, and Peru's PagoEfectivo/Partner Program hooks—while giving the student a natural opening question to uncover Jordan's unverified team. Loses a point on signal/readability for repeating Q3 stats across sections and a dense Company Overview paragraph, plus two general 'Why it matters' items."
+      }
+    ],
+    "best": "E",
+    "bestWhy": "Brief E has zero factual or temporal errors, filters out low-relevance corporate news like share buybacks in favor of PM-relevant litigation and the MBA hiring pivot toward hands-on builders, and gives the best 1:1 coffee-chat questions—starting by uncovering Jordan's unverified team and seamlessly weaving in the student's Lima consulting, PagoEfectivo/payments app, and Stern MBA hooks (narrowly edging out Brief D)."
+  },
+  "costUsd": 0.139936,
+  "tokens": {
+    "inTok": 21573,
+    "outTok": 9679
+  },
+  "ms": 187441
+}

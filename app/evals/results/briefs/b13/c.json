@@ -1,0 +1,279 @@
+{
+  "brief": {
+    "version": 3,
+    "headline": "Prepare for your coffee chat with Ana at BBVA by focusing on digital banking strategy, fintech trends, and how MBA product managers drive digital transformation.",
+    "event": {
+      "title": "Café con Ana (BBVA) jueves",
+      "when": "Thursday, December 3, 2026, 6:00 PM",
+      "where": "Not specified",
+      "format": "Coffee chat",
+      "topic": "BBVA digital banking and online financial services"
+    },
+    "angle": "Connect your background in consulting and payments app development in Lima, Peru, to BBVA's massive digital expansion in Latin America and Europe, using the chat to learn how MBA product managers scope digital transformation initiatives and asking for advice on entering fintech product roles.",
+    "angleBullets": [],
+    "keyIdeas": [
+      "BBVA reached over 84 million customers globally and surpassed 1 million digital banking customers in Italy [13][19].",
+      "Global fintech investment rebounded sharply in H1 2026 to $103.1 billion, concentrating capital into scaled players [1].",
+      "Autonomous AI agents and modular platforms are dominating banking innovation budgets in 2026 [5][6]."
+    ],
+    "bigPicture": {
+      "company": [],
+      "industry": [
+        "Global fintech investment reached $103.1 billion across 2,100 deals in H1 2026, rebounding sharply from $72.2 billion in H2 2025 [1].",
+        "Payments revenue growth is decelerating from historical 9% annual rates to a projected 4% annually through 2030 [2].",
+        "Autonomous AI agents surged as the dominant architecture among 258 banking innovation deployments across APAC, EMEA, and the Americas [5]."
+      ],
+      "competition": [
+        "Nubank operates digital banking across Latin America and reported $6.26 billion in gross quarterly revenue and 142.6 million customers for Q3 2026 [16].",
+        "Revolut offers multi-currency digital retail and business banking, reporting $6.0 billion in annual group revenue for FY2025 [17].",
+        "Neobanks and incumbents compete intensely for front-end customer acquisition and invisible control layer infrastructure [2]."
+      ],
+      "challenges": [
+        "How traditional banks can maintain margins as payments revenue growth decelerates to 4% annually through 2030 [2].",
+        "Managing compliance and risk governance amidst heightened regulatory scrutiny over non-bank partnerships and automated underwriting [10]."
+      ]
+    },
+    "people": [
+      {
+        "name": "Ana",
+        "roleNow": "Digital area professional at BBVA",
+        "affiliation": "BBVA",
+        "summary": "Works in BBVA's digital banking area, connected via a friend from the MBA program.",
+        "timeline": [],
+        "education": "Not specified",
+        "highlights": [
+          "Works in the digital unit of BBVA [Description]."
+        ],
+        "whyItMatters": "She is your direct contact into BBVA's digital team and can share firsthand insights on product management and fintech strategy.",
+        "caveat": "Last name and exact title are unconfirmed; confirm with her during the chat."
+      }
+    ],
+    "peopleNote": "Only Ana is named in the event notes as a contact in BBVA's digital area; the brief focuses on BBVA's digital banking initiatives and broader fintech industry trends.",
+    "companies": [
+      {
+        "name": "BBVA",
+        "summary": "BBVA serves more than 84 million customers across over 25 countries, operating fully digital banking franchises in Italy and Germany alongside major presences in Spain and Mexico [13].",
+        "businessLines": [
+          {
+            "name": "Digital Retail Banking Spain and Mexico",
+            "what": "Fully digital and traditional retail banking operations across core Spanish-speaking markets.",
+            "keyFact": "BBVA committed more than 100 billion Mexican pesos through 2030 to accelerate digital adoption and SME credit in Mexico [14]."
+          },
+          {
+            "name": "European Digital Banking (Italy & Germany)",
+            "what": "Completely digital retail banking expansion models outside its home market.",
+            "keyFact": "BBVA officially surpassed 1 million 100% digital banking customers in Italy on October 23, 2026 [19]."
+          },
+          {
+            "name": "BBVA Spark",
+            "what": "Specialized high-growth tech banking unit providing venture debt and financing.",
+            "keyFact": "BBVA Spark reached nearly €1 billion in total financing commitments across Europe and Latin America as of January 2026 [20]."
+          }
+        ],
+        "focus": null,
+        "modelInsight": "BBVA is aggressively scaling its digital-first footprint in Europe and Latin America through heavy capital commitments, strategic AI partnerships like OpenAI, and specialized tech units like BBVA Spark.",
+        "watchOut": ""
+      }
+    ],
+    "financials": {
+      "company": "BBVA",
+      "period": "Not applicable",
+      "takeaway": "BBVA operates as a global incumbent with substantial digital scale, over 84 million customers [13], and dedicated venture capital units like BBVA Spark with €1 billion in commitments [20].",
+      "metrics": [],
+      "highlights": [
+        "Reached 1 million digital customers in Italy five years after market entry [19].",
+        "Committed over 100 billion Mexican pesos through 2030 for digital banking and SME credit [14]."
+      ]
+    },
+    "companyNews": {
+      "lead": "BBVA expanded its digital customer base and deepened strategic technology alliances over the past year.",
+      "items": [
+        {
+          "date": "October 23, 2026",
+          "headline": "BBVA Surpasses 1 Million Digital Customers in Italy",
+          "whyItMatters": "Demonstrates the success of BBVA's cross-border digital expansion model in Europe, which you can discuss in relation to product growth strategies."
+        },
+        {
+          "date": "January 14, 2026",
+          "headline": "BBVA Spark Reaches Nearly €1 Billion in Financing Commitments",
+          "whyItMatters": "Illustrates BBVA's engagement with the broader high-growth tech and startup ecosystem across Europe and Latin America."
+        },
+        {
+          "date": "December 12, 2025",
+          "headline": "BBVA and OpenAI Enter Global Strategic Alliance",
+          "whyItMatters": "Shows how BBVA integrates conversational AI and native banking applications into ChatGPT for retail customers in Europe."
+        },
+        {
+          "date": "May 28, 2025",
+          "headline": "BBVA Commits 100 Billion Pesos to Mexico Through 2030",
+          "whyItMatters": "Highlights BBVA's heavy capital allocation toward digital banking adoption and SME credit in Latin America."
+        }
+      ]
+    },
+    "industryNews": {
+      "lead": "The fintech industry in 2026 is characterized by rebounding venture capital, decelerating payments growth, and a strong shift toward autonomous AI agents and modular core banking platforms.",
+      "items": [
+        {
+          "date": "September 2026",
+          "headline": "Payments Revenue Growth Decelerates to 4% Annually Through 2030",
+          "whyItMatters": "McKinsey notes margin compression is forcing banks to shift investments to the invisible control layer and dynamic routing [2]."
+        },
+        {
+          "date": "September 2026",
+          "headline": "Autonomous AI Agents Surge Across Banking Innovation Deployments",
+          "whyItMatters": "Gartner highlights a shift from exploratory conversational AI pilots toward multi-agent workflows integrated with core APIs [5]."
+        },
+        {
+          "date": "August 2026",
+          "headline": "Global Fintech Investment Reached $103.1 Billion in H1 2026",
+          "whyItMatters": "KPMG reports capital is concentrating into scaled market leaders and corporate consolidation amid macroeconomic shifts [1]."
+        },
+        {
+          "date": "June 2026",
+          "headline": "Core Modernization Shifts Toward Modular Platforms and Cloud Composability",
+          "whyItMatters": "Banks are moving away from monolithic legacy replacements toward domain-specific composable business capabilities [6]."
+        },
+        {
+          "date": "April 2026",
+          "headline": "Fintech Industry Revenues Reached $650 Billion, Expanding 21% Year-Over-Year",
+          "whyItMatters": "McKinsey highlights that blockchain and digital assets are transitioning toward regulated settlement infrastructure and B2B corridors [3][4]."
+        }
+      ]
+    },
+    "questionThemes": [
+      {
+        "theme": "Digital Banking Strategy and AI Integration",
+        "context": "BBVA has formed a global strategic alliance with OpenAI to integrate conversational AI into retail banking and recently surpassed 1 million digital customers in Italy [19][20].",
+        "questions": [
+          "How is BBVA balancing the rollout of conversational AI features through partnerships like OpenAI with legacy security and core banking constraints?",
+          "What surprised the digital team most when scaling past 1 million digital customers in new European markets like Italy?"
+        ]
+      },
+      {
+        "theme": "Product Management and MBA Careers in Fintech",
+        "context": "MBA hiring in banking has shifted toward hybrid profiles blending business strategy with technical data fluency and product management [11][12].",
+        "questions": [
+          "Having built a payments app side project in Lima and worked in consulting, how do you see BBVA evaluating MBA product managers coming from non-traditional tech backgrounds?",
+          "What does day-to-day product management look like within BBVA's digital banking unit compared to traditional financial institutions?"
+        ]
+      }
+    ],
+    "verify": [
+      "Confirm Ana's exact title and role within BBVA's digital area during the chat."
+    ],
+    "web": {
+      "sources": [
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHS0RFNGdz0nfawkYUKlUH541L8b3vxABIU43kKn93GQyB1GEiqGrRm7d72RrTbE5K0FEp6QeJC8dGZLCft4j9tKOXpDk9IxAehvnyAyhibPO8SVZ-OceVeqtm_7J4aChMA88YwNkXT6rS3LtdhugTGxElekprTzFUPmO-EYQskPixxjV0FKZcFn2V7",
+          "title": "kpmg.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH2_VeYo7PrYHEHczsY0goxQtebBT_wLb_W5Fa0_mpC9HWxd7F6v0-IsPQu4gAxUm2X_eowvlI-JUsXrTXcJXGfCmT1EEHZYHzf1dTYD4dXr65RpvZbjs-44jmzkwGCQTvlZiRuIN611OFW2K2XELKu7GGO4HiS0HgKoHy0aA9YXB1p_8k4hrTDifWgh3_M5f4=",
+          "title": "mckinsey.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFIUv2TCzP-jwtcZv64be-838SbPtvyJ6bRgWNgzs-S5vL-QP7UFoQJIeH25Tc3ot9a5i9cS056jy-EF_Kye2vSzsxajywWOGLjtmnWI-lsdEzLvNjFoDReK-W7DCsEiolLBg3I5v4jUsRu0GcCXGgErfUXGrUwCacR8xvok6n-62b8GCnGodHIgvmSzHnROcLQUSqHfRtC20UUQjnDtJBb3vdh3nVG12p8Ie1sK9LAVWFvK_0ZEnNDaDgjjRA=",
+          "title": "mckinsey.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGmDUt5eqViOK_74eSdNhI1CYHZZi6EWYZAqg9-Jfvy74d_jJehk03ZCz4BVUJqwLksI9UWe0qsf4lWg-MpvFjE9_7AErU3B9HGNQ1sl4L23cClc70RtJPK4o_QUEQDYG_pFGdSj1yv57SF1jVzwXe5NN_nkC8kSoMAa1NBIf2CIKx4hlE5esT8wehokvbBOuCnWVvGzlVCX4tTD3ded2XL8hHVbg9KcG_Dz6QpDnQ=",
+          "title": "crowdfundinsider.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFrKm7ZR1d6k6UuPKKwHSC34W5F-pbsDvMpDjpMLoPDXrRikKd9E_HTESrqLcdry4ixXvN2ywlxq8JOIPWdkAsUW313Vc7qFSdAg-Ktuv6JtMEtRC25QjKAYdVcqqeCw8tH4A==",
+          "title": "gartner.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHgZyiN3ZYbtuKrUqVo3TG-I_5SvGnbrWo95h06UqV7Tb4xwxyY8ey0KiC6f_woVrY2sIqb3_MUybcH1OEUBQZ3wu2VmYjf7ejNHHXICs1UrdDVL23o3ExUiHX5jlF_vb_TcQ==",
+          "title": "gartner.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG3s8OVGNFu2MQ0dBJhYblkfoq0eXrkB5qQbiaD3A2dTl4AAvyY-eMBHmwgm-Xeq39teeKKkRJWValk0NFUAXlKa53uZENISZHcbfkCV27g7qMVpjYWG9S2I-ofnYhZbX0FJ4FCQK6c2Ut3pWGNIufJHP4JWn0Xy8SS5BPp1e7hOvTGmUby",
+          "title": "digitalrealty.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHp6hA06p5kD3beZxlmUIDHTzecg8o9FLsERn135JtJcbqGgufRpVfJqvBDn-DURmutMQXFyQPs2WQnuCVM9hTJqS3EoGB4No8PkijMEKgypu2OypIA6asTh_fmvqn-SINW0TezfEZ-TCYFsyPxR3I55rxHGOgb",
+          "title": "gartner.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHbm71m9KcWGwwfiSIBibpgua5h9rZ_464d9bsQ7w3C_MPSkLv4yN3qT6cIzUBUccVmOeU5sDq9OCnL2CJcsZH5dwLVwhO4TsLCl_qvrYyLHBFZVlx0eh7nqx9vzDRM8WFLoLyMj9hKriNGUObpF0bPtGjBoBbGk-UUuTiwSwNlcGWXGtCLXKtw0T8R4hgrbfc=",
+          "title": "3searchgroup.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGwkFcJsCIv9-Prg0-KDvbKvGMxehNSe72aaSBX2X3htW9-Vw4s_lrt79ZR4IldsIHW73Cj_pWThmKVdRiGPtSmQvPtOSmnwTmGycCNy80LcoTAp-U0Ld5yLgPSBqkDsy4JGGve0aLSxSY=",
+          "title": "pin.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGsBDP5RB1WZeFdfdSp1SoeKDh4WkfJ3IMi96s3DII7IvUoSCGsb7tYwl6JJ6BIWQEoe-tptT00dFq5202i8AWQA2JQRhIl1a0pu2Lq5izGuxhHkNmyqahtcoPmmc5ITHvc10pk5jxPYq3vcYvFQCPWDSBpeSkqdKcDPRsDRdTr4p2rCpRQ4K4fPgIJl_q0",
+          "title": "ucsd.edu"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGV_s2xY5AxMgjGJC3fS0_dDn5JwmhdPWM1r7xf0te6SCX7ktAAFzBFbh3MbJEaYWw4k_ZRmukoe7WVFS8OMGbYTsMwbifUGJKSltaT5Vhuaa3utYGd8sRHhWx4bu-8LazSqFjt1-Z-mjQQzOCbHoF1w8wOu8GLIodDL-AJMwD6aVG85-27BLEgKzg-Qt1R83CH4LZE_QSx9NAydJaFSLU4eIc4SNXOh2IUSEiaXqGdIjXp",
+          "title": "vault.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE7ar2Yz4f8fMqUJ3RPsdf51YYdqBsgM7mw0f251Ps7WYjn_DGKegVsTKQxzmXEI3VyVPQmP-oyRanYYoj8CrD2jODZ2J0Z2tG3P6WsDpX5gMhhrICHQlH6",
+          "title": "bbva.de"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFnPW47NvEJ2EKzUoTBZPFSS2w5SRQQqpGcCNUW1I6mJPw2Xq20wvWpwoZMItBMcZpRku5ooB2ClOm1NU1gXnWNdYPHciZrFSWD8D0f6SA_lbQAAI2nC9AigOoTr5ohZriT9wSp0FOyOTXOJDvj_r8nB4O8c7v174KLlnqQT__FiT4MAw==",
+          "title": "fstech.co.uk"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF9F1TnySmEsU1dJxH9EwTlb_Hr0un7NU_mr8oV6q2oTlX_2uuMm-KeDu_xKo8p5r76wOcPMI1p15NmGQKakkDiiIkWCD67llofBWedDqbHQ35cYYzBN2UjQ5XuvGnwVTCjuSZQDF_Jl8sYJexM95ScZ-lNm80YPkoI6MdUSOkAaQWiBDRfwj3ZKed3u-UFXdFtnvhomEraiCLn",
+          "title": "seekingalpha.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFfLDNiFrbtOOQ6TUiu4a14Z17SjRfh7H6VaHvHq48ba1AUsC5PtZD78JzEXkpfA-Yli73taVx3hzg1jVXLW1Pffo4kxHzDl68xZIYy-mwlQk99JLDHi0pID9YWMb0eqk8UUYA8GI9RIZFZ7o7op1FqBNdm09HXjHQgTIkd9sfl0XbvZrYsUJA3y5G5LWj1t4FOIkbYpHQZm_cKkUm2QP4gnnZYZsualrDGTQ==",
+          "title": "mziq.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHOVyN1rjpD33RnlXwDq3Rz5SGjo_MOORjN6jJtf_1PofjyxBdiRwVNNFY4j9E8fHth5lV31CMbq7FMcg_ZRhJoFFhOVQQbSr6I6LEJ2o5nddeTCBsakoqhPG-ogILaJBg3uLXfYsJpa4q9_HYKo2-O-dtNevvMY_VKc69JSNdVZ5wt5duYlMG_Ijo3H4_aV8yll2PMReRIWJn2OXVFvxTon8I=",
+          "title": "revolut.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGJgj08NXxIs9o2pPi-wgB-kP0nQV3JzxcknALEcGgopMS2y7CRgaQB9Anrxb3jJEOWkOVnNlHmjZbuIo_TKTPJTxtx9gzmYDRzfhGaNXwEy4tcvFTOxk01-kyTaoDYI2kgwh52x4-pmzO6BhgVmW07wXi98A==",
+          "title": "revolut.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGtI5gG2WNFBk8qChOSBrc00RSP18V-r8n6bZomdPPFIZFrisU4n3WzfiPrpHGdyGCUoMDGBwE9wCxFckW1_QG_8uXDOCBdXdRNi7DDi5s5nVLw7TmgO8MNBWFmIEpMQ1In--uA63SrIaqpgbaDH1c27xE-ARauIxcPUem67e8xwctnKfgGFfFI8kV_UW8YPcGo2P8oC6KxV3qsORiG0e-Qpw==",
+          "title": "democrata.es"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH7e9191g3nwe8p3X4Jz6UWRg8xQCI4xMunjJ5QMJYmD-Npvq4QYR6K2_jlzNm6GoSMu3VBXY2tP2-OdCj2yuJ2fKWQZusbfH551UwCT6zewpcQwJKkDUUe7HkL5oMkRxoX4K8kZ0OFLg==",
+          "title": "bbva.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHxQ4Flt7xB3mEosntmocdyt7jvqSUCQAT8z1-Qid4Z22aDab2MHPJ7mUlq_53VY9GeNh0PWvweEK0VBZI8ylaLs_8k7t_Kl4reCOOlvO2zjMdeTPLu1BZ8F6hhlzhT8ONmin7Ixdp1TelArMtZh-O2j9NLMD8-ah9Fjfg6RNTOLTe0B3cv9CxcPNXvs0nz1A==",
+          "title": "fintechfutures.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGbqGAIjbqGMEb7dkcT_-xjaEcgy-1mzudxmOq6ptMC_G0feZ9lFf6wrGTAf_eCZJR_coXVcd7o3aF6YK2p8Uku2La1nmC74l2sXKvJ86d2TJC8ji_FxKhG3QR_83Vyhg==",
+          "title": "exactimo.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFkxzefCD2bwBudZtGuuBOzqPst9gDEiqJJUQOWtjmCNtsqadr5DZ0w0BbB5YrOpiQMqQDSBMYYqmVE9tJJX6Cb5J4OjM2g24YcJfwnj_VeTRC202AfC0Tp4wBPxQnToxdmjVEziePZFLQob9ylK67n_4_cthQvEnbXSc-1IkRO4YRRtG3FVMVXgsuOIoHDjHw2XrCr-tGY8mOXyhVQC1lp",
+          "title": "myworkdayjobs.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFaCV-C92g-Fws1LzFh5Cglbvs2rNlu5u762ZfPaBD32dbsv9uojE6t12wxHuEZ-9L7b9IEXg2lJxuJtbT2qR0uqjQlZz80X9QdUm5WYYjoQ1lDUFtVq3DmojbSoCfc8uA_AHPu2SbHHXDq_bhC0zWwzQpkTTwLUtzfLl98NKQibgqKXNFGA9ytEfWf0V3iUg==",
+          "title": "tealhq.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEImj6Q6SUOP8Vh7CYzmEuBU_EhBalcknhino7dfEb-0ElBCFe8m8qH8KclGQY1BJhUSvsS7iRRbaLQVlEd_KKorvetWsZbbtk5ZKGTft60R-nlZmJr6CUSxqq7rTBRotP7Qg==",
+          "title": "bbva.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGcaQWd0foXSVT84zpApm1tedALpLqgIs_b91FAlaeNRB2pEEEfpSZFyt8a6faP4RyXSYpPNLbZEPckKFKrh5sciSDUuKNy7gCAgOg43yIaG-nf6RqDLa4Ogfv_RX4p14ecUu_nxOl3Hz0U",
+          "title": "bbva.com"
+        }
+      ]
+    }
+  },
+  "costUsd": 0.0072373,
+  "tokens": {
+    "inTok": 4566,
+    "outTok": 2347
+  },
+  "ms": 6141
+}

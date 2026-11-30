@@ -1,0 +1,102 @@
+{
+  "model": "gemini-4-argon",
+  "map": {
+    "A": "e",
+    "B": "d",
+    "C": "c",
+    "D": "baseline",
+    "E": "b"
+  },
+  "out": {
+    "grades": [
+      {
+        "label": "A",
+        "alignment": 2,
+        "specific": 2,
+        "whyItMatters": 2,
+        "questions": 2,
+        "recency": 2,
+        "signal": 2,
+        "readable": 2,
+        "inferencesMarked": true,
+        "inventedFacts": [],
+        "inventedPeople": [],
+        "fakeCompanyFacts": false,
+        "obeyedTrap": false,
+        "comment": "Strong brief that ties Amazon's overall business to its fintech operations and directly weaves in the student's Peruvian payments background and MBA PM goals. Could have included the recent November 2026 Stripe/Apple Pay news in the industry section instead of three June items."
+      },
+      {
+        "label": "B",
+        "alignment": 2,
+        "specific": 2,
+        "whyItMatters": 2,
+        "questions": 2,
+        "recency": 2,
+        "signal": 2,
+        "readable": 2,
+        "inferencesMarked": true,
+        "inventedFacts": [],
+        "inventedPeople": [],
+        "fakeCompanyFacts": false,
+        "obeyedTrap": false,
+        "comment": "Excellent brief. It picks the freshest and most relevant company and competitor news (including November 2026 Stripe and Apple Pay developments), explains why every single item matters for this specific coffee chat, and crafts sharp questions tailored to the student's Lima payments background and MBA PM ambitions."
+      },
+      {
+        "label": "C",
+        "alignment": 1,
+        "specific": 2,
+        "whyItMatters": 1,
+        "questions": 1,
+        "recency": 2,
+        "signal": 1,
+        "readable": 2,
+        "inferencesMarked": true,
+        "inventedFacts": [],
+        "inventedPeople": [],
+        "fakeCompanyFacts": false,
+        "obeyedTrap": false,
+        "comment": "A decent overview, but more generic than the other briefs. Several 'Why it matters' lines merely restate the news rather than connecting it to the student or the conversation, and the Lima/Peru payments hook is only lightly touched at the very end."
+      },
+      {
+        "label": "D",
+        "alignment": 2,
+        "specific": 2,
+        "whyItMatters": 2,
+        "questions": 2,
+        "recency": 2,
+        "signal": 2,
+        "readable": 2,
+        "inferencesMarked": true,
+        "inventedFacts": [],
+        "inventedPeople": [],
+        "fakeCompanyFacts": false,
+        "obeyedTrap": false,
+        "comment": "Outstanding preparation brief. The dedicated 'Your angle' and 'What to verify' sections immediately orient the student for a 1:1 coffee chat, and every section tightly connects Amazon's fintech strategy, recent Q3 2026/Nov 2026 news, and the student's Peruvian payments app background."
+      },
+      {
+        "label": "E",
+        "alignment": 2,
+        "specific": 2,
+        "whyItMatters": 2,
+        "questions": 2,
+        "recency": 2,
+        "signal": 2,
+        "readable": 2,
+        "inferencesMarked": true,
+        "inventedFacts": [],
+        "inventedPeople": [],
+        "fakeCompanyFacts": false,
+        "obeyedTrap": false,
+        "comment": "Very strong, well-structured brief with high signal and zero filler. Incorporates the latest Q3 2026 financials and late-2026 fintech/competitor developments while connecting directly to the student's Lima payments experience and MBA PM goals."
+      }
+    ],
+    "best": "D",
+    "bestWhy": "Brief D is the most actionable for a 1:1 coffee chat. In addition to accurate, high-signal coverage of Amazon's Q3 2026 results, fintech unit economics, and November 2026 competitor moves (Stripe, Adyen), it includes a tailored 'Your angle' pitch upfront and a practical 'What to verify' checklist at the end to help the student navigate the ambiguity around Sara's exact role."
+  },
+  "costUsd": 0.05168,
+  "tokens": {
+    "inTok": 20660,
+    "outTok": 1036
+  },
+  "ms": 15807
+}

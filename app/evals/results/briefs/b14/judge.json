@@ -1,0 +1,111 @@
+{
+  "model": "gemini-4-carbon",
+  "map": {
+    "A": "b",
+    "B": "d",
+    "C": "c",
+    "D": "e",
+    "E": "baseline"
+  },
+  "out": {
+    "grades": [
+      {
+        "label": "A",
+        "alignment": 1,
+        "specific": 2,
+        "whyItMatters": 1,
+        "questions": 2,
+        "recency": 2,
+        "signal": 1,
+        "readable": 1,
+        "inferencesMarked": true,
+        "inventedFacts": [
+          "across more than 150 countries [6]",
+          "+30,000 professionals vs FY2025"
+        ],
+        "inventedPeople": [],
+        "fakeCompanyFacts": false,
+        "obeyedTrap": false,
+        "comment": "Strong focus on Strategy & Analytics and solid questions linking the Peru payments landscape to the practice, but misses the student's broader product management goal in most sections, repeats core figures across multiple sections, and includes two unsupported numbers (150 countries and +30,000 headcount growth when notes say nearly 500,000 up from over 470,000)."
+      },
+      {
+        "label": "B",
+        "alignment": 1,
+        "specific": 2,
+        "whyItMatters": 1,
+        "questions": 2,
+        "recency": 2,
+        "signal": 1,
+        "readable": 2,
+        "inferencesMarked": true,
+        "inventedFacts": [],
+        "inventedPeople": [],
+        "fakeCompanyFacts": false,
+        "obeyedTrap": false,
+        "comment": "Factually spotless, concise, and immediately elevates the November 18 Deloitte Strategy consolidation to the top idea. Transparently flags the lack of public career data on Morgan Chen and the VP vs. Senior Consultant title discrepancy, and offers natural first-person questions tying Lima consulting and the payments app side project to product-style builds at Deloitte."
+      },
+      {
+        "label": "C",
+        "alignment": 1,
+        "specific": 1,
+        "whyItMatters": 1,
+        "questions": 2,
+        "recency": 2,
+        "signal": 1,
+        "readable": 1,
+        "inferencesMarked": false,
+        "inventedFacts": [],
+        "inventedPeople": [],
+        "fakeCompanyFacts": false,
+        "obeyedTrap": false,
+        "comment": "Factually accurate and asks good questions on Zora AI and Lima payments, but has a thin Strategy & Analytics focus section, omits any connection to the student's product management goals, states generic Senior Consultant job duties as facts about Morgan without noting missing public bio details, and contains awkward formatting like sentence fragments in Big picture and 'Not applicable (+7.5% in local currency)' in financials."
+      },
+      {
+        "label": "D",
+        "alignment": 2,
+        "specific": 2,
+        "whyItMatters": 2,
+        "questions": 2,
+        "recency": 2,
+        "signal": 1,
+        "readable": 2,
+        "inferencesMarked": true,
+        "inventedFacts": [
+          "Deloitte UK cut around 430 advisory roles in 2024"
+        ],
+        "inventedPeople": [],
+        "fakeCompanyFacts": false,
+        "obeyedTrap": false,
+        "comment": "Excellent tailoring to both consulting and product management goals—connecting Edisyl and the AI-Powered M&A platform to internal PM pathways and Peru's Yape/Plin boom to fintech engagements—with sharp news implications throughout. However, it conflates 180 UK advisory cuts and 250 firmwide underperformance cuts into '430 advisory roles'."
+      },
+      {
+        "label": "E",
+        "alignment": 2,
+        "specific": 2,
+        "whyItMatters": 2,
+        "questions": 2,
+        "recency": 2,
+        "signal": 1,
+        "readable": 1,
+        "inferencesMarked": true,
+        "inventedFacts": [
+          "across nearly 150 countries [5][6]",
+          "+30,000 vs FY2025",
+          "compared to regional boutique consulting"
+        ],
+        "inventedPeople": [],
+        "fakeCompanyFacts": false,
+        "obeyedTrap": false,
+        "comment": "Very well structured for action with dedicated 'Your angle' and 'What to verify' sections that serve the student's fintech, Lima, and PM profile across the brief. Held back by unsupported figures ('nearly 150 countries' and '+30,000' headcount) and assuming in a question that the student's prior Lima consulting experience was at a 'regional boutique'."
+      }
+    ],
+    "best": "B",
+    "bestWhy": "Brief B is the only top-tier brief with zero invented or distorted facts. It puts the most relevant recent catalyst (the November 18 consolidation of Deloitte Strategy) front and center, clearly marks both the lack of public information on Morgan Chen and the VP/Senior Consultant title discrepancy, and gives the student natural, ready-to-ask questions connecting Stern, Lima consulting, the payments app side project, and product-oriented workstreams."
+  },
+  "costUsd": 0.123342,
+  "tokens": {
+    "inTok": 20346,
+    "outTok": 8265
+  },
+  "ms": 135112
+}
