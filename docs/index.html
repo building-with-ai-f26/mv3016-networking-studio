@@ -467,13 +467,31 @@
         <li>Screenshots of the new brief and the scorecard are in the Product Showcase above.</li>
       </ul>
 
+      <h4>Outside review (target user)</h4>
+      <p>An NYU Stern MBA classmate reviewed two improved briefs (Mastercard info session and Netflix Ads lunch &amp; learn, Gemini 4 Hydrogen) as the fictional student, with the same 1–3 scale:</p>
+      <div class="table-wrap"><table class="eval-table">
+        <tr><th>Criterion</th><th>Mastercard</th><th>Netflix Ads</th></tr>
+        <tr><td>Aligned with the student's goals</td><td class="n">3</td><td class="n">2</td></tr>
+        <tr><td>Specific to the person's area and the event</td><td class="n">2</td><td class="n">3</td></tr>
+        <tr><td>“Why it matters” tells you what to do or ask</td><td class="n">2</td><td class="n">2</td></tr>
+        <tr><td>Questions are informed and smart</td><td class="n">3</td><td class="n">3</td></tr>
+        <tr><td>Readable in 5 minutes</td><td class="n">1</td><td class="n">1</td></tr>
+      </table></div>
+      <ul>
+        <li><strong>Accuracy:</strong> “Nothing jumped out as odd on a quick read.”</li>
+        <li><strong>Would use it:</strong> “Yes… I could see myself asking a few of the suggested questions.”</li>
+        <li><strong>Too long:</strong> “Some sections went into more detail than I'd need before a chat. I'd prefer a shorter brief with optional sections I could open if I had more time.” They read the PDF export, which opens every section; in the app, the career path and the deep dive start closed.</li>
+        <li><strong>Suggestions:</strong> two questions at the top (one for a recruiter, one for someone on the team); skim past stock prices; move the most personal question (Peru, for Netflix) up.</li>
+      </ul>
+      <p>The human review matches the judge on questions (the strongest part) and on length (the weakest): the judge also scored “readable” lowest after recency. Next build: more sections closed by default, two top questions first, and financials behind a click.</p>
+
       <h4>What changed in the product because of the evals</h4>
       <ul>
         <li><strong>Calendar:</strong> safe filters first, then the AI for every other event (cheap model kept); data guardrails against hidden instructions and invented people or companies.</li>
         <li><strong>Briefs:</strong> research with Gemini 3.8 Flash + Google Search (unchanged), writing with <strong>Gemini 4 Hydrogen</strong>. About $0.09 per brief instead of $0.05; the $5 monthly cap still covers ~55 briefs.</li>
         <li><strong>Shorter brief</strong> (feedback: “too long”): no Event or What to verify sections; 3 key ideas at the top of Big picture; career path and the focus-area deep dive open with a click; warnings stay inside each section.</li>
         <li><strong>Real news, updated daily:</strong> real Google News headlines (last 7 days) for the student's industries, target companies and next events; the AI only picks them and writes how to use each one, from the headline alone.</li>
-        <li><strong>Next:</strong> tell the writer to tie each section to the student's goals (the “Your angle” effect, without the section); test whether a cheaper research model can work for single-company events; LinkedIn and Otter/Granola integrations; a daily background calendar sync.</li>
+        <li><strong>Next:</strong> from the outside review, a shorter first view (two top questions first, financials and other details behind a click); tell the writer to tie each section to the student's goals (the “Your angle” effect, without the section); test whether a cheaper research model can work for single-company events; LinkedIn and Otter/Granola integrations; a daily background calendar sync.</li>
       </ul>
 
       <h3>6. Unit Economics & Analytics Snapshot (Updated Weekly)</h3>
@@ -589,7 +607,7 @@
               <li><strong>The $20 prepaid Gemini credit ran out during the evals.</strong> The cap worked as designed; I topped it up for the live app.</li>
             </ul>
           </li>
-          <li><strong>What I learned:</strong> evals beat vibes: a model upgrade looked like the answer for the calendar, but the scorecard showed the problem was the rules. The research and the writing are separate steps, so models can be compared fairly with the same research notes. “Thinking more” doesn't mean fewer invented facts (3.8 Flash at medium invented more). Removing a section can lower quality somewhere else (“Your angle” carried the link to my goals). A judge model needs its own check: two judges agreed on scores but not always on the single best brief.</li>
+          <li><strong>What I learned:</strong> evals beat vibes: a model upgrade looked like the answer for the calendar, but the scorecard showed the problem was the rules. The research and the writing are separate steps, so models can be compared fairly with the same research notes. “Thinking more” doesn't mean fewer invented facts (3.8 Flash at medium invented more). Removing a section can lower quality somewhere else (“Your angle” carried the link to my goals). A judge model needs its own check: two judges agreed on scores but not always on the single best brief. A classmate's review confirmed the AI judge: the questions are the strongest part and the length is still the weakest (readable in 5 minutes: 1 of 3).</li>
           <li><strong>Cost & time this week:</strong> ≈ $19 of Gemini (mostly the evals: 140 briefs, 2 judges) · 5 hours</li>
         </ul>
       </div>
