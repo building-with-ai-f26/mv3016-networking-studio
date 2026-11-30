@@ -1,0 +1,788 @@
+{
+  "case": {
+    "id": "b06",
+    "kind": "messy",
+    "note": "Shorthand title with a typo in the company",
+    "event": {
+      "title": "coffee w/ sara - amzon",
+      "datetime": "Thursday, December 3, 2026, 6:00 PM",
+      "eventType": "Coffee chat",
+      "person": "Sara",
+      "company": "amzon"
+    }
+  },
+  "brief": {
+    "version": 3,
+    "headline": "Coffee chat with Amazon professional Sara to explore product management and strategy careers within Amazon's payments and fintech ecosystem.",
+    "event": {
+      "title": "coffee w/ sara - amzon",
+      "when": "Thursday, December 3, 2026, 6:00 PM",
+      "where": "Location not specified; confirm whether virtual or in-person",
+      "format": "Coffee chat",
+      "topic": "Amazon Fintech, Payments Infrastructure, and Product Management Recruiting"
+    },
+    "angle": "Use your five-year consulting background in Lima and hands-on payments app project to establish immediate credibility around payment rails and checkout friction. Probe how Amazon approaches Senior Product Manager (SPM) hiring in payments, how the team navigates agentic commerce, and ask for guidance or a referral into the MBA Leadership Development Program (MLDP) or Payments SPM pipeline.",
+    "angleBullets": [],
+    "bigPicture": {
+      "company": [
+        "Amazon is driving record operating margins while allocating full-year 2026 capex to $220 billion for AI data centers and custom Trainium silicon [7][8][14].",
+        "The firm continues post-pandemic corporate delayering, cutting over 30,000 corporate positions across 2025 and 2026 to flatten hierarchy [8][17][85].",
+        "AWS growth re-accelerated to 39.3% year-over-year, supported by massive commercial partnerships with AI developers like Anthropic [10][14]."
+      ],
+      "industry": [
+        "Global payments revenues are shifting from pure volume growth toward operational routing optimization, balance-sheet monetization, and treasury automation [97][98].",
+        "Digital wallets now command 56% of global e-commerce spend, while account-to-account instant rails expand at 15% to 18% annually [99][100].",
+        "Autonomous agentic commerce and composable API frameworks are displacing legacy card checkout forms across merchant platforms [101]."
+      ],
+      "competition": [
+        "Stripe is establishing the default infrastructure for machine-to-machine checkout via 'Stripe Treasury for agents' and low-cost stablecoin payouts [107][118].",
+        "PayPal is undercutting standard merchant pricing by offering crypto checkout at 0.99% and embedding 30+ domestic payment rails globally [112][119].",
+        "Apple Pay is capturing high-value shoppers off Amazon through native card-rewards redemption and localized expansion into emerging markets like India [109][110]."
+      ],
+      "challenges": [
+        "Amazon Pay remains largely confined to Amazon-owned checkout surfaces and struggles to win merchant share against Apple Pay and PayPal [66][67].",
+        "Physical retail biometric checkouts stalled following the complete discontinuation of Amazon One palm scanners across retail stores in June 2026 [50][51].",
+        "The business relies heavily on external partners like JPMorgan Chase and Affirm to underwrite consumer credit and installment lending risks [31]."
+      ]
+    },
+    "people": [],
+    "peopleNote": "Sara's last name, job title, and team are not specified in the invitation details. This brief centers on Amazon's corporate trajectory, fintech and payments business, and product management hiring.",
+    "companies": [
+      {
+        "name": "Amazon.com, Inc.",
+        "summary": "Amazon is an enterprise e-commerce, cloud infrastructure, and digital services company that generated $638.0 billion in FY2024 revenue [1][3]. It operates dominant global retail marketplaces, third-party logistics fulfillment, streaming media, and the AWS cloud platform [1][2]. Its business strategy relies on flywheel effects that convert retail and merchant traffic into high-margin advertising and cloud compute consumption [4][6].",
+        "businessLines": [
+          {
+            "name": "North America Retail",
+            "what": "Consumer marketplace retail, subscription services, and physical store operations in the US, Canada, and Mexico.",
+            "keyFact": "Generated $387.0 billion in net sales during FY2024 [3]."
+          },
+          {
+            "name": "AWS (Amazon Web Services)",
+            "what": "Public cloud infrastructure, storage, compute silicon (Trainium), databases, and generative AI services.",
+            "keyFact": "Delivered $39.8 billion in FY2024 operating profit, accounting for 57% of Amazon's total corporate profit [3][4]."
+          },
+          {
+            "name": "International Retail",
+            "what": "E-commerce marketplaces, export programs, and localized fulfillment infrastructure across Europe, Asia, and Latin America.",
+            "keyFact": "Generated $143.0 billion in net sales during FY2024 [3]."
+          },
+          {
+            "name": "Third-Party Seller Services",
+            "what": "Commissions, fulfillment by Amazon (FBA), and shipping solutions provided to independent marketplace merchants.",
+            "keyFact": "Generated $156.2 billion in revenue in FY2024 [6]."
+          },
+          {
+            "name": "Digital Advertising Services",
+            "what": "Sponsored product search listings, video streaming ads, and display advertising across Amazon platforms.",
+            "keyFact": "Generated $56.2 billion in service revenue in FY2024 [6]."
+          }
+        ],
+        "focus": {
+          "area": "Fintech and Payment Services",
+          "summary": "Amazon Payments operates as an embedded infrastructure unit powering checkout across Amazon.com, Buy with Prime, and third-party merchant sites [31][42]. Amazon does not disclose standalone payments revenue in SEC filings, though industry analysts estimate Amazon Pay's standalone run rate at $1B+ [31][33]. It serves tens of millions of users globally, including over 80 million UPI users in India [36].",
+          "pieces": [
+            {
+              "name": "Core Merchant Processing",
+              "what": "Online and mobile checkout gateway provided to independent external websites and e-commerce platforms.",
+              "keyFact": "Priced at 2.9% plus a $0.30 fee per domestic transaction (2.4% + $0.30 for Buy with Prime) [39][42]."
+            },
+            {
+              "name": "Agentic Commerce Infrastructure",
+              "what": "Bedrock AgentCore Payments enabling generative AI shopping agents to execute purchases within conversational interfaces.",
+              "keyFact": "Launched in November 2026 under Vice President Sandeep Gupta [53][54]."
+            },
+            {
+              "name": "Credit & Installment Financing",
+              "what": "Off-balance-sheet consumer lending, co-branded credit cards, and Buy Now Pay Later installments.",
+              "keyFact": "Financed in partnership with Affirm (baskets from $50 to $20,000) and JPMorgan Chase [31][37][38]."
+            },
+            {
+              "name": "Emerging Market Wallets & Gateways",
+              "what": "Domestic digital wallets, UPI rail processing, and central bank aggregator operations led by India and MENA.",
+              "keyFact": "Secured RBI Payment Aggregator licenses in 2024 and processes over 57M monthly UPI transactions [35][36]."
+            },
+            {
+              "name": "B2B Enterprise Cloud Billing",
+              "what": "Corporate invoicing and accounts receivable reconciliation software for enterprise cloud clients.",
+              "keyFact": "AWS Billing launched native ACH direct debit and AWS Payments Manager in late 2026 [72][80]."
+            }
+          ],
+          "logic": "Amazon Payments monetizes merchant processing fees and co-branded credit interchange while driving consumer checkout conversion [39][45]. The operational tension lies in trading proprietary biometric convenience (abandoning Amazon One) for open agentic software integrations [50][53]. The open question is whether external merchants will ever widely adopt Amazon Pay when Amazon is also their direct retail competitor [66]."
+        },
+        "modelInsight": "Amazon reinvests high-margin cash flow generated by AWS and digital advertising into long-term infrastructure, including a $220 billion 2026 capex push into AI data centers [7][8]. Concurrently, management is aggressively cutting organizational layers and trimming non-core retail initiatives to defend free cash flow [8][12]. The strategic question is whether Amazon can prevent third-party conversational AI shopping interfaces from disintermediating its lucrative retail search and ads flywheel [73][118].",
+        "watchOut": "Avoid confusing Amazon.com, Inc. with regional entities or the Amazon River geographical basin; Amazon operates its payments entities internally without standalone publicly traded equity."
+      }
+    ],
+    "financials": {
+      "company": "Amazon.com, Inc.",
+      "period": "Q3 2026 (Jul–Sep), published Oct 29, 2026",
+      "takeaway": "Amazon reported record operating income of $28.08 billion, but heavy AI infrastructure spending caused trailing free cash flow to drop to negative $42.4 billion, triggering an immediate 7% stock decline [12][14][28].",
+      "metrics": [
+        {
+          "metric": "Net Sales",
+          "value": "$201.94 billion",
+          "change": "+12.1% YoY"
+        },
+        {
+          "metric": "Operating Income",
+          "value": "$28.08 billion",
+          "change": "+61.2% YoY"
+        },
+        {
+          "metric": "Operating Margin",
+          "value": "13.9%",
+          "change": "+420 bps YoY"
+        },
+        {
+          "metric": "AWS Net Sales",
+          "value": "$46.00 billion",
+          "change": "+39.3% YoY"
+        },
+        {
+          "metric": "Net Income",
+          "value": "$20.69 billion",
+          "change": "-2.4% YoY"
+        },
+        {
+          "metric": "Diluted Earnings Per Share",
+          "value": "$1.89",
+          "change": "-3.1% YoY"
+        },
+        {
+          "metric": "TTM Free Cash Flow",
+          "value": "-$42.40 billion",
+          "change": "-$57.20B YoY"
+        }
+      ],
+      "highlights": [
+        "Operating margin reached 13.9%, marking the highest quarterly operating margin in Amazon's corporate history [14][22].",
+        "AWS net sales expanded 39.3% year-over-year, reaching a $184 billion annualized run rate backed by a $578 billion backlog [1][14][16].",
+        "Quarterly capital expenditure reached $75.9 billion as Amazon raised full-year 2026 capex guidance to ~$220 billion for data centers and silicon [7][12][14]."
+      ]
+    },
+    "companyNews": {
+      "lead": "Over the past three months, Amazon accelerated its enterprise billing and agentic payment tools while continuing targeted organizational delayering.",
+      "items": [
+        {
+          "date": "November 30, 2026",
+          "headline": "AWS launched AWS Payments Manager inside Microsoft Teams, integrating ERP systems like SAP Ariba and Coupa directly with cloud billing [72].",
+          "whyItMatters": "Demonstrates how Amazon is expanding fintech products into high-margin B2B enterprise software workflows [72]."
+        },
+        {
+          "date": "November 26, 2026",
+          "headline": "Amazon and Meta entered talks to connect Meta's 'Muse' AI shopping agent directly into Amazon's marketplace checkout [73].",
+          "whyItMatters": "Directly impacts agentic commerce strategy and shows how Amazon handles third-party AI assistants initiating transactions [73]."
+        },
+        {
+          "date": "November 23, 2026",
+          "headline": "Amazon agreed to acquire AI optimization startup Decart for an estimated $7.5 billion, boosting custom Trainium chip performance [74][76].",
+          "whyItMatters": "Highlights Amazon's willingness to deploy massive capital to reduce internal compute costs across AWS and fintech machine learning models [74][76]."
+        },
+        {
+          "date": "October 27, 2026",
+          "headline": "Amazon Business unveiled an AI-powered conversational procurement suite featuring an agentic Payment Assistant and automated spend analytics [79].",
+          "whyItMatters": "Provides a great discussion topic on how conversational AI is being embedded directly into corporate payment approvals [79]."
+        },
+        {
+          "date": "October 7, 2026",
+          "headline": "Amazon executed corporate job cuts affecting fewer than 1,000 employees across Stores and Devices, following 30,000 layoffs across late 2025 and early 2026 [85][86][88].",
+          "whyItMatters": "Brings up organizational flattening; frame questions around how product management teams operate with leaner headcounts today [85]."
+        }
+      ]
+    },
+    "industryNews": {
+      "lead": "Global payments are moving rapidly toward autonomous AI-driven checkout, real-time settlement rails, and cost-optimized merchant routing.",
+      "items": [
+        {
+          "date": "November 24, 2026",
+          "headline": "Stripe rolled out contractor payout cards powered by stablecoins following its acquisition of stablecoin platform Bridge [107][108].",
+          "whyItMatters": "Exposes competitive pressure on Amazon's cross-border marketplace seller payouts, which still rely on legacy currency conversion rails [107]."
+        },
+        {
+          "date": "November 23, 2026",
+          "headline": "Apple updated iOS checkout to enable native American Express points redemption and browser-based QR-code installment payments [109][111].",
+          "whyItMatters": "Directly threatens Amazon's 'Shop with Points' advantage by giving consumers rewards-redemption flexibility across external sites [109]."
+        },
+        {
+          "date": "November 4, 2026",
+          "headline": "PayPal extended its 0.99% merchant processing rate for crypto checkout through July 2027, undercutting standard interchange [112].",
+          "whyItMatters": "Pressures Amazon Pay's 2.9% + $0.30 take-rate as competitors use low-cost alternative payment rails to attract merchants [39][112]."
+        },
+        {
+          "date": "October 21, 2026",
+          "headline": "Stripe introduced 'Stripe Treasury for agents' and partnered with Anthropic to enable Claude AI agents to execute autonomous purchases [118].",
+          "whyItMatters": "Validates the industry-wide race toward agentic commerce where autonomous AI models bypass traditional web shopping carts [118]."
+        },
+        {
+          "date": "September 25, 2026",
+          "headline": "McKinsey projected global payment revenues to reach $3.2 trillion by 2030, with growth driven by routing optimization rather than raw volume [97][98].",
+          "whyItMatters": "Shows why merchant platforms must build high-value software features instead of relying solely on transaction volume expansion [97]."
+        }
+      ]
+    },
+    "questionThemes": [
+      {
+        "theme": "Career and Product Management at Amazon",
+        "context": "Amazon actively recruits MBAs for Senior Product Manager (SPM) and MBA Leadership Development Program roles to lead cross-functional roadmaps and P&Ls [19][20]. The company emphasizes data-driven execution and the ability to influence senior leadership through ambiguity [20][21].",
+        "questions": [
+          "What specific traits or execution capabilities differentiate MBAs who succeed as Senior Product Managers in Amazon's payments and fintech teams?",
+          "Given Amazon's recent organizational delayering and emphasis on lean structures, how has the scope of ownership for an SPM evolved day to day?"
+        ]
+      },
+      {
+        "theme": "Agentic Commerce and the Future of Checkout",
+        "context": "In late 2026, Amazon launched Bedrock AgentCore Payments to allow AI shopping agents to execute purchases natively in chat, while Stripe rolled out Treasury for agents [53][118]. At the same time, Amazon is negotiating with Meta regarding Muse AI shopping access [73].",
+        "questions": [
+          "With conversational AI shopping agents gaining ground, how is Amazon Pay balancing open agent integrations against keeping checkout securely anchored within Amazon's ecosystem?",
+          "When shifting from traditional web checkout forms to agentic, autonomous transactions, what is the biggest trade-off between user friction and fraud risk?"
+        ]
+      },
+      {
+        "theme": "Offline Checkout Strategy after Amazon One",
+        "context": "Amazon discontinued its Amazon One contactless palm-scanning checkout across Whole Foods and physical retail stores in June 2026, refocusing biometric technology on enterprise identity access [50][51]. Meanwhile, digital wallets are projected to capture 46% of all global point-of-sale spending by 2030 [99].",
+        "questions": [
+          "Following the sunset of Amazon One in physical stores, where is Amazon prioritizing its efforts to connect in-store physical payments with its digital wallet ecosystem?",
+          "What key product lessons emerged from deploying hardware biometrics at scale that are now informing Amazon Pay's software roadmap?"
+        ]
+      },
+      {
+        "theme": "Emerging Market Payments and Localization",
+        "context": "Amazon rolled out free shipping to Peru with localized PEN pricing, installment options, and cash-based PayCode settlement, while AWS added a 100 Gbps Direct Connect site in Lima [92][94]. Concurrently, Peru's domestic clearing house achieved real-time wallet interoperability across Yape and Plin [93][95].",
+        "questions": [
+          "Having seen how local wallet interoperability transformed payments in Peru, how does Amazon prioritize building native local payment rails versus relying on global card networks when scaling into emerging markets?",
+          "What are the biggest product hurdles when integrating offline-to-online cash options like PayCode into seamless digital checkout flows?"
+        ]
+      }
+    ],
+    "verify": [
+      "Confirm Sara's last name, current job title, and specific organization within Amazon (e.g., Amazon Pay, AWS, Marketplace).",
+      "Confirm whether the coffee chat is scheduled as an in-person meeting or virtual call, and clarify the meeting link or venue.",
+      "Verify whether Sara participates directly in MBA recruiting or candidate referrals for the Senior Product Manager pipeline."
+    ],
+    "language": "en",
+    "web": {
+      "sources": [
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF2TtRjSP7qgfnnBgvdcc5IYjkXQJsHT5nWD-6CZr8lTf9V6kPj_54maa3uirykc4w743yXZCkQgIDC_MQqk1EN294Yrp0aUXpxI6PAc4fY7HI4723sCiXyIClZ-dV8pcs=",
+          "title": "alpha-sense.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGUS8xFbR9XMDBGsWbhXJpMdA-5GrWnK9ByG0A25haG7yXNlOo_VHNotJyce4q94cs0t6eWQkMDOrKkKWUBKl_hgnbi9o2CV5BoyOo36_jZO4Zm7hhqiC6aFY8ow-RKu6Rp",
+          "title": "youtube.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQERq_SJwKuepNM9ozotvjHxQCIJbpwGKTRTAy0Jrb-lBzJ6-XcwcSMuL69idTKLPReiOYwOGtCKIit0KrfcMIY0o6kQ9m2m6WzLIpsTPWKh0VEZbB9lcoh3E9ryXJfoElRrpEE4_b5D2y_VImJdJz_9lXWrVOnzKmBOsRDi669Lz5Nh2Cyy0uFLaqbyckfnIenBYwSzIoDl3sEIJ2DB6iV8OnrL9Q==",
+          "title": "aboutamazon.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHsHmeLeOC4m32q7QO50yphTDqX-NzP7X0l3HQ9fGpKtgnigwvgD2_kCd1Lb5FIt5JAUz54hT-TaR9-33L8WNQzs3OGzAr8rkUkVNrGNWpxi1--tLD2cS7h3LeuFb_gXWN5EBsu0nLKPuAK92Ta2SNFixTug-4xhS2GLavKtbG92Jp7IrdrA8WB6ZHiKzLeNQ==",
+          "title": "q4cdn.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH5Jhm4kEy93Syrw9nyufMaQRuZLboXbcP38UYCX6B2fuE4Wqxk00CNLCI-30h7NQ8TSM6uJ_iyB_n69C1Yo7uZ7a7EIX908tNOyDNmwTX0UqMGzXGOgzdIeB2GfHo8BiHbWoyhZP1HT4m20ovi58ne5Fd49WSroQdsXPEA82-rb0JrthsMXkHfUNdqgHwcR5Q=",
+          "title": "sec.gov"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFRbOTHbTIxpDBCzDGkf2rRc5Co_lUly6l8zS1iErrLyxT1Gnde-qE_pJPVqYAk0hVWAIKiJaK9uLJR9dCNhFpkpnk4zP2fdrxDF6ycyrqe7BoaaN_D0bz8uw1HJFo5d7cwVKYkv6UzvlCxxAw3vPLZ5yYDBmlfqA==",
+          "title": "stockanalysis.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHXyTENxxM0gQF_5mIbk4XjLRxyKRIqF8nsxEyNAqQqk3VaIUzsbNIUPhm2UP4k9pciWP0hRYLz7UCpZj-li1eDRJPuRoO2aDHsCBMahO1aE79unNJmsL1hIKdTN71gw6VkRaAtFf_bXFAkN7TqdnABVu4giUDOd9akLiuSxJitP1q4IX3yvA1nkEnv8zHx",
+          "title": "startupfortune.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEX80IEffwPylJXPWi_8btuGFcSIgHqhGi5uRqIH3fp5DT6p-LHgy_pNWMUzuhdG8vAYC-yNx2I8LVdwJ5SW0dij0oRdCtSP-twh7GfiASxKB7t-WLONnaJ7zL4ch79",
+          "title": "ailayofftracker.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHjtW72zNduHMTxAR46Ssmd4Cmi4Y1MLP4yqHpjlHFyXhwlbgzBSrxIXrHQfiAjIT3Ptw4r0WYAuOK7VAgLIzGQSChEPBORY1YR7z__bEhTeV_rSfHS1gbFEOE8cXMKhPM=",
+          "title": "youtube.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGywYALXfOIilyL3N6nXLvK1pIYy6m0FjzG8It1tvsqakZ7CuBtGKHwn95w4Qnul9c507uIuz-npJ23c_wumadPN0rA-tTwR3yx8nYhO3LNFLS8kyjO-v7G72fkCidcDHxmNkT-XyZepwylC3lY2Xrc6fxxrPy2kD1tiYg1VpO4fUDduAByvTFfol0qMSIf0ds=",
+          "title": "sec.gov"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH6NJzpo-hx_LIaIgUFRIhuJYh2LYm-JdhcxRLg5AL2-AZAVdbs0Xn8jPaxhB03PcKvB0FKG6v3bRmIORX4-UFw5neRQxPRZuD4mjcpUUZt2PkEG22EOuoefVC4mc8R7qrYMqE-mioB7eIX9DAXEqlWWVYS3wwQql1R-cASxOb8hz8MGusT2X771e7MMC8Yecaud_Q963SScpQ=",
+          "title": "businesswire.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFm-POkf6WAo19iquKhLg88T9CW1n51h-tEUksGzo6SMM6CWBVxO7epNo4Yd9MFdSZhYbyHYc0y28zyB7vT2YxkRpLJVYcF9HC_uor_l3tMrmttZJspDqsYbRNcXHtjnEyTdQpTAx1JImCagiGI8qtAJBEB6bwGCiWIVSIYZJ1wivu5",
+          "title": "sec-api.io"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFXRwt9lsNiTIaXgKAJRK4JDLqMOhtIfnpn_GsXojSOCLJEoiJ5ExDmZ-8IVnJcXnL5238J__PZfoYxIbPGQjSUmLiWoCKqVzumiy2VVot1yxo1j236ZP4I4BwjQWJFuebvMqimg3hDNDZHM6GAZvnlAI9n79e2ZEZI_eGaomtnzXzSQ4hLEduxc240307BAtsnYZF9oFlAwCFvs1Uy",
+          "title": "reddit.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG2cEo0yH0o1o9z15UyhvDy1TklFOMU-6UIpOy3aZ_OhfMGUP22XHHbZlhRZ-07sp9rETfYlpIZcgh4k2eh7qhiyk1WsR-YHkrsYjoshsT34RmEhl2CpV9uvMUKMrDC6-r1NJZ73ZhIeWyWG2Hrj3GBcTt9kyrKDHBHrY8SkCdMjoHlvK6MffBqPFRoEovBXyE=",
+          "title": "sec.gov"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGquf18zFrNyHX3dY3aHMn0rnZRN-X5INXixB_n_RW_xVrzbwThLD9ZIetCAcOUyjxH0u-XhyCeDc8ZfmEVFBXbNJfb3MIDJKo5I5mSU2eA47zuWkPSyHH9Rgtp9JiDm-rvGDTdytQ9WZqVJbV9k-ZZAGsJKsLUHyBEXWEJCqKwH6LtyQ==",
+          "title": "aboutamazon.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFMbGcL393DKI-U88W7cZhlSy06LvAOacCDQQOMCehtfAk3gOlXme-WCgqXuTh4rYqURccJLBMLoPD13CIS0YV2s22o4ge0SWt5l9J-HBykH44n--X0MLOHk2RkTvftikyOWagVmiuwJfIfiMtdVK3FHbeQd-e3sQT-wImtqgTcoR585ymhyUXB3QBp_2q6Ad7sqoZdMjrYPz_x6fzOD5NfG9b4NgFW0V6bmZqBBzefV9gLBkt6338BbopEhlT4K2VAa8-bp8PRKvDOoJ63CrMnu60QfrTs",
+          "title": "chroniclejournal.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHvjR5QS9aifycukKCO0AV9Sw_iwCiVqIizvW4Knx_huA7EOIfeQeEATaH8SQ_vKGU5Jfe4jEWVshr-Jg5RzLRmklT20tMM65dXVamhGCPwwjSCIn349hviVFVrKemykYZz",
+          "title": "youtube.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFx4g1e0a-Ije17i7txAcnboE0uZZ_Zkwp_p_e1Qbrv7Tu0VLArYV2UUmIZo6bplJxjCcX4fUYkvui2-7Z5oiQd2V54oxyrCeQJ2MpBZ5KhwSsfJsDWJHi15c1ByPRmWbBAVd93405Z4gKGrAmff_thZdhjExU8R4pUvvarGJbD-eLmV6V1PRPARCJy",
+          "title": "podcaststudiosatx.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG1JFKouilUumgUHfQOA_WssJmWd40kh3iwJJ9Kl1EkIY857Qlqyf509fEmGqlsJEKifCsymg-fNYKpP13kAbngN7Y89W8-6wKwdzL65E8gtjX1nggX1Pf8F4r0",
+          "title": "amazon.jobs"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH00vOOGgOYqgl5VIBuYK8YTocnnr50GDq6XG_oMAn95p30qQe77LbD5ETupXem_MWF6dfayhL-qAPtAYTvbMxYozGk2AcObS6HJuywjFMpe9LW1HYhOmBaXW6af3vJtc1_M6cpgh_OwRO_7CoMhHt040YERzP63cpTqTuvDpuFP1LPw6xO-ojAVz6QpA==",
+          "title": "yale.edu"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHV4iqKUAsooPDZPDh1LTsNy8no1EYTmYX5JV-Gb7bfwMDsuAQycZu7zMMc4zuxgMQ8QdkYaWkEylWFkok4bmDDXRKjLycURlTLm9V3t5mFeh6C091RT4OHjIhIQBt8IL7NlOLG2LQ8rOx0XlYGXlvBWB4x",
+          "title": "amazon.jobs"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHDB4aSsBxHxupArUr4Q3SdRa3NSUbQzVX2RqeYR1lZRZW2tUAk6z3uefh61oUSvkww5zgXzR29qEbWPOaP3rMtDdnOb6Imk9Oa-DcaMkVVQJehXH8cQ92NU5PvXXMBRZQ4-k_Vr6-i0tofCO0dt04gEvcFjCgLYTTIc40=",
+          "title": "biggo.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHCg9toupqEWD-4M4OnblAgc-1EnaJ6Vx69Ec3Elh4PWL6D9mGKLCMa8k3PHMD16A1rd703cFYgY9QlonWpLr7o3WizV-XYoo2Y9eskfoggmdM5E-1C5iwLNkzBHUVbumanPqM4j0khCLqs",
+          "title": "geminiq.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG0ASGc5zcQrfvmteCeGuyVBDk64cicizgaOemf4qXlFzrRp-SJwsmzrGTQCFYOnKYlrHRS-jJbe1DnvkvFuDnpwWu3Q1otg5V6fI0yUGeSYLyrZ4z27cvUOmXJoXdPfLVl2qnqye7WfbfuAYyfW4DCMuN41g0FZA==",
+          "title": "coindcx.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGxeGAlN1840MY8AFrJjIx2ny9EKElElTwRQaRTGbSo7c2ZXEKnZxzGeGg47x1i4ppotLAYwjpwgGPl5tB0GHTJobXFCwFEbZHA4A--FmyQtatQbr7bZQHZv-i4ga11Li5zVLVnFz2oc--4dJ7RHnUOy7cQmPFXXeGNTSBTpyR26NU=",
+          "title": "marketbeat.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE__y3F3Ryemo8gqM6c2bDJqP0hX617m6hr2DaVN1S66PDyQ-ufSvRQAbuVw1Qf9-0aQ7cKwW0WRNcP4Vut8ypOELWlhkERTomE9j_CBVWymuX-PTAed9dw71gcS_bCtC4PSz3z6PaNhV3urFqo5goVYQl8CkX9rtlbsdc-ZTV-cKvuvq6G8MKcOn-WB30-EqfQXR08zxzQoC2ZlRXE7Pgz-7kGqmXGbxkP2rqqyL9CkD6lCJchko00iQ-6nv08qGjsgHgt",
+          "title": "streetinsider.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQErPNCP1JsDgc3WVHLiBHNAhGClepbGCA3P5xmdRmP5LPCsbsUVyZgHf8RgEtCbsiSKinEt9vUvgOiSCny4Xe-p9JruUq1apxXq31Afp4vdllQKlhWUZ3DF3pCId6qvvIUxTHx3sJq8rx9Is7_YKiNex5rPRgP2pE58tP_ylxWhUvF5",
+          "title": "aboutamazon.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQElIDr326D48G5ViE-qc2bNsR6-Uhyl6X1g23ts5o_WXVZ5a5Naslkw3iSCkmhVfyq4L3jJ42DpwJNylm84IFMKg5eNRfFzuCyW2yE1THIw3LcuowR1s2J3cZCbaMkcpy1jNTTlqugTz-6awk_PocvSvByILlxcqL11l9a3vCTlToAz",
+          "title": "mexc.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGBIB-I77XggnIECq2EWBeKNjRwdiwVUrvXbPxwhFbmtwQUDr7F--qDvfk1ASa9-9JB3RwQn_uyb1w02d91_2Ft-aDHxh3UEpAvMklmHo08SsGJ3pDTC-y0bgRAYt2jVoH470wCXy8FcMBSvoQkOB-SMRtIHNn9hFiuP_aRxyE=",
+          "title": "alphio.ai"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHQJ574iDYZdu-dM0AooOr3j55WC6yt3zWVPqeKFmYjIjJeBRySRzsYbpyKUCWyPPa_vNmG7GQeSVYrcuvQbLzzfs-W8m1xInn8wBQytvJzMhkmPsrUVr9kudI38m-k9Dze",
+          "title": "youtube.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHSljMS5mKbiyXLbYzPOXtzhve8_th8IDCDrTyujhhjmpIcS3An5N1CsIH1eZnTj3S7KhrARUblRpw8LnsiXnLW1-xkd-QavRLzXF87RHwJGcbWJXe2KT7i49dtyoCZXWaUQS4rhHEO9FkXeeK0AHqo3dKIimVrIHPJoD_BMPKJ4XdzzelGpH2yp91s",
+          "title": "sec.gov"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEphWz5sNzijcv2DFr06Ss7-B7o6KrU44gZF3QLTuPSOARYiXtzc1xirG16N2m29fbrjCqZ9LOXJHjEMG3Fgc0sPeqPy88RwE5HSTCtt8gpPyosuNsnOKQDiqh2DRDTJmPv_WyJtOnnMcO6570rIkX2uM0xg5CBfUzZpuhrbgv31onhFJc4ud9XtEA=",
+          "title": "sec.gov"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEvWHNqnHp26tuwWE0y-LwgnwtMeEk5xEB_t_Z52u9NClnY2oc6OndyrNEyTtUYZQJdiLLWze5ZMcfOH3KgrnSXB58WAyU4GO7xSOD53Zi1Om0ZHBJZ1fPQFP81WDGjAsE=",
+          "title": "seamless.ai"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHNkXsS2XJLHGZwE2nCWXFz1cbImFY4dVayYCl4hHdUKcUd5rjqwuaeiAMVx-vBG7En55xSSX2_C1OOwA5j4Vyhxvg-RjA-l-eTylVj6W3Q7zNnX2AlsAxXgCLa4iDZHv0=",
+          "title": "seamless.ai"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHWc_vWNim6KVpAQfP9PbcG9BaUdSbNM1SFBtyZP9rEJNkZgboMb4KRYlHmkN3yCL9Ta1YyncGBM1mpDOZ0hCCzme_SOQMGqzzS8LBGC16oCTJbMxsqcJdyB497IkC-AyztAzxpU5XFsJ4bj_wOXcCAEc-a7M_UOA5NXavToE6BB3ImDwb4OX7fnvTpaze4ZVzZ1D4ENnFqWweOSmwAssWWglkdZn8gmeHyTTI91fWSQJlpCMCXpiscCnU6onTJkFYYLrzOJXpxM5RC_6h9tep1kexa8kU91s7e7FdKzWxri6bzcx_XK7o=",
+          "title": "indiatimes.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFyIDHYfPbkFF5oqua7lTHRZFCur430f_-4cSanOvK95OynFpU9q56nd6ns0q3biDdEJ6PvtGNHShcgleylNu0A7xPshciFt3Bl11KlYEWprLuHt4VsgnpBDtwiJCvPCdhUWBawJ_kf7Kls7KTPYJEj331R7r5RfATfCuOzZXMJGzUxTzgfK8QXJAS7ZJheq2uhWS665hqo9j8JfemRUE08nVazwq_FngIfnzKXWTYAQVGDNNVMHjiHOnf7VeMF",
+          "title": "business-standard.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHzyQTi9IFVB4k6PtR_gjo6UsvTNyNg7U-oHOHk9NA_NIEI5_cbDMirRZ1cXWAHQGmib-DPLcWeknU4F4wEDSM_X_F11e3baNQm-4ABnp_Qf8z6WcuDNUcHIJ9ptDStFvV-OTixcIdXTSMeBxcAPVZtmyCZgUQhZIpSbVS-66ggXJeC_Fp9dWZtgHz76fe4pncauoFynTIFxlKSbWJDU0bjpHZwxpEXiU3WaduqK2KW0Opf5A2hfkNbwDYCiwPVSZDAqA==",
+          "title": "24storycle.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE21r5S_FD1R6jI7LB436-2Gk73IC2Jd-tjrYifjfCERdk9foMoL-JizZQmlVTOxhGUfd-tD9Spqau4oGWLuiXv331GcesgWJ_ziyOtyZj2bFXJnLGBVodK6YnZhAcKASLrGrX9qfWKzw8byl11uCt2lF9AXcGTYdTq93yMslOn7QdjkcX8clMc9BV6rfHstfKliV0yDug-bK9l",
+          "title": "reddit.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFSoMa8Gr2a0dl7cl29ggo9hlQIrMyBZ6DMwQLLJC_SxjrLgulVuRrF06JyYGS3DSV8mrLMaMIT-fkgohkIei0670weIKCLacvLGNWyli4w7sh4LM-aax4zL55k_UQJfbw2cL6u6lLYt-QF3yMNfX8fBi8Q3EJr6UZrCVp5vHEjA0ssmHEosq5sDcQF6bLkQYbQWA1j2eYGbAykL3SJbth59DOx6nLUI1pFEmR9TWId9Mpx_8BnYr3Z60KuI-MgaSzaCfrFFmDQZl0o_-hn",
+          "title": "nerdwallet.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEKh4qmE0c5WfC7Ailk8Idkxzqxdfnv8VjXfUqAm4WOaPfZ9ntSLRRCaEXedA0CKHKP6IXLIS0K9BGkSRPy_ROGicm1NiNfw0fRKLSvTi9NQSz0Ynzm2jUgsGRPE1dlGZh6lIlyqXN6QjqFuv_eF1KuY4IiITVgPhs=",
+          "title": "gocardless.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGu3eKK9Nar7wQKWEeDQZeLOC6T_z9tKU62Ty2XHOn7O5XKOn0ezDAU8-kSABzF11ieCyI3uZXDzsle1OkwHC2AJbGSPXzR7XWqHRrG7O5wOobWZsb92ytMqOdGlkxyib0q",
+          "title": "amazon.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGhktClTdz6hElPAv4e-kkYKZCTGOS9pdzc9Wp8JpQZnimWG_Qp6Zs3Jnsd0lnLT_IQgQEVfiaFdQDyL4Krvx2-YLf8DSim-XgPoRzWTNF8gObBaYx1mJr94t5qCrtIS8xlBl0vSMKXdk1D7S3knw==",
+          "title": "amazon.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFmpjOxnIb2wm_fJSAkIeAzmHVWjIuzhYRYL0JNStL93DvrooWSIcPUhHxsn7E-7B3wyoJAxZ3INcIODEIExZ2QDmD2gD_AzA2Lgs0JIkYNYpxAVxbhEK5FKH6HT9hemoWIwTc=",
+          "title": "paymentreview.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFxGyHlGIF5TkqHmk8wPxv2Gi7tnprJBiJ7V9MIZnLQR-m30EAWA2KCZHL4nP9cob-HXwj17cIgtwzkkQkXUBGKn-6xSj6NYzno0MXf1g9duKHtMeuMF2mhvufzydrzqw1O7ocG-gp_AbVl87Au-UJaXOzjT6xuA76TNjn15ggJvAc=",
+          "title": "amazon.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEM28rK-n0-cHCOELD4A4tFQ4vORuI9TYtqkxtnfD3XHKNBLLyxHjsgJ2SZUPkIIKN_7Mh4pOaIM3ZPeyX0Mp4VZjDdKzhLCkAwEFCNWMnPRCkZujbedyfK9cZEYftikmd0F63JsTllsvY=",
+          "title": "biggo.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEjhAYqfYxaTknyv9dN2mPqi8_R7kHNqcrBuaPj3UeaAYTb361l6ZI_5f2VvJhmOrgrrPfqJzEIDWJLoiQxb2QQriZhATxPu8ywMQz35rtgoLITq3Xh8Lt1SOr9apwa9PztHpvK95iZmjRQLDFFpGb_WI8ePm-WBp2PrI3BnorzFPodGEi0DU_yO6oD-2NDGL8=",
+          "title": "pymnts.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFVFL6jCYJH0bvQAMG0122OCZ3pZ12sBczxDDe1OMTQYXO7EyHbfl_Q3KvypHXvINRbzqdEdSbVW5gVMn1HPhpT8_T9N5JHYXFrxjvOl2SL_o6gnWfaBoWAZplZlIETcC_rFRjXNJHM51Vz6M5H65xhiNjr8cOM-eo3H1hO8EixBAptuYLmP4I=",
+          "title": "aboutamazon.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEOAjVwC6_jiksN_S-QcPT8lrRmP0giCkFpn9nqJthZ6eIctzgXkUP_qISe6Yd50wO7Vyff1SUq-GqRnxwX1Vq9_N7Fi6nUUULfej296jAaBvpZScZCAlRDUyM_exkcPKWl5kCYSxHIdQ==",
+          "title": "transferfees.io"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGuQHFgMARgnIuPd_gYk8ArYItw78ffGmXK6HXwQp10HvE3bqzbT4EQTYAGIDlINu_ui1RV5WYy0NC9nwB4Iu7gFOT3-Sxuso7qS780kFJ6cWjF_fhzafwF1j4zv2WBkl_5TgSBQ-WBC9FqGKKu4zyrEdTpTqwpHyq4E1-zEIQi3v2CUUa4-BFF5QcyX4EsfQcOQHpYtQ==",
+          "title": "amazon.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFO7d_nairARUTZGQPbXLjkRT6_5UkFLVHG8ter2IV4VFvwGIaQBqnrbk_Jv9iV3w1samusE0kfOkrLpVA7rPG5PvfAwdPK6RKO7ulbqU4kB6QfGWI6UkqP5Be1vH_YKSenZJgQ_XU3vsVTm8gNV4YetqtDqV5TwmGh1CsLyjUTZwHAnItYAjYZIiZgUeKhL6fnkxt68_-B96sk9KeCjWp01ihzS7L7Iw==",
+          "title": "biometricupdate.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEopu23l889l1klZ2sUiPS6F-9QsffVBzptzIp7IaG6haqnuZlQCuV93uVkY81IJE-S1Bu0MgdmUst60lLzlJixIi162KcI9ePHU_6D2ai44lQ9uTVhg84H_nHq5SRC6YQvYOFpHPmu75hUmV3ZkJkMgmVvBCuh",
+          "title": "szzcs.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFSpaAZk8Lu4VmbzkH0211qOfbx3NfBlkJ1sSJmDmYzfMCGMQoWE34s94oMT6iRRqqCs33HjQIb4ADiSgivf4IJtBEkjRxruIzvehlv4HKfzNjd5suudE4zoFz8j6vM",
+          "title": "wikipedia.org"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHIebWA5_bnic330BzHAU02SqrucotRScqKZ17VSeNNdkx8id9Eyv02MgsyxjqM_aqGCmzgdvSk1sPy9_0PJi9owiuZ45__UvC_ABwtZIqzaOBWu2xM-TEbf6h-KIw1GHmN06jZJ1DBDvuS8c8bTruNkpSB6jjRjJLYjnCcfkWsiKwaGsNKE0QfEED1l0N3aDt3eFyXkH68_2wtbDN9XnVGcfVRvs3M6GZiLWhdrIc9j3z52I8uZg7E7vzVOYXtul7e",
+          "title": "amazon.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHoKaWLDFpcTt-JidV2eiPqCUKDjr0g67Z8QAX_DQM7FFoq7nwR-5VG5V6tK9RiLSFQMDRbUAZGxP10qsPUimEl-LTn84PGnBry5pc0cdIo021plHuAAvxTK3pww2vSz5u3okPHCcUMYMqiDbJ_DJyXDTHvzdHSu1d5lLQXZzNnJSk3Efl5ymgRzcEnP3kD0fwGQdrKs8xllYGRGIwC3jpgfPtcuAaeJhUBrXfNi3NfWDmFC73LK1guzIHUx2bqnEs=",
+          "title": "amazon.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHuUUq8Dqb1-ATgzXaFQt58my88VIH21G-oSfgunGnMJyugLd1f8xOSjc025aspR4DVorBCDKzjcYK6eNZrAqHai3I0cx-EZSblG6492gNgSoXW0YFr4rNN04li4S9YchYvOnWfzvN0gwfqyB-cFvuHhNSESCTUd-n620QuQoP2zHFsWEEZy-AZnqoeZTp-mCMoSB-Nxy0iXwFKmPzOjyOcVW_-X3iQ7kHwnm82upHhTNtQTBWNPodUk4sfwBxX_dvS-UM=",
+          "title": "economictimes.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG7I58RPfvKVWZfipmw-CinTP62aRorMonqf-At_uGvO7jMuOOUk9PiS7tFZgyEwHtTh--PTmiLE2VJJTGGOunvztz-yV3H_FJf4Mwq3demE1dVSL2s1uikn1fFMlk=",
+          "title": "amazon.co.jp"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE0beO3_2WoMx2Yy4vOatakwmHaTYsY6kXa4DlWNOdCKttBAZhOmLQDAl3Jjcv-pGPCrPuNM21fD_OoR04qF6jGOU92-A6RrPbYOfCk_LrtEJkYax8e6WrTNO8PrUNu7X5E",
+          "title": "commercepick.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG2JpZOL9smSpg7bpVqlnjYMRrOl_8QYMHJNUrGTchVxXrg9ubcvRSB5fBavbJy1BscolKAzHNc3BjBiEL3EtNTRu8uIz9lcEQa9eeDHbYfcqiKB7O4YLMDo5eu7sASe7hypa0bse9zLCVnU5_3WBl7bALqRlOcdMu0llU=",
+          "title": "humantic.ai"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGz2D3Z-B_nxFZMyLOLgjeCJje4c9OlJzZ43mTbungFDAKig92Kv-GmEXUhwloAx8uTNbBnpYef3SNLZl719iofOEuYW_efSR51jsjNHsP-VBqYjUTsHgQqfCJ2b9bmcnLR",
+          "title": "youtube.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFwkFbeRYv_17niwqqRHHs4D1wBgAxHpWRyg1ThsAUUOt7JMCku5WQZtkvCQD4Tz6KV09tc8qz89d3kBaAnGe1uWjUy8wqfsPsjN2t0F20Dn1CDX_gYB6pUmMsn2tw=",
+          "title": "d2cindia.in"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEZ066BQPQ7GfQQFX9ElGUkYSD8EWsoweWukPA0X21fXdZGq-E2-TVPN85Ylqci3A-OkbgK8U62FvoW8G0ABuHQY_lwGQ9xla8j3-x59HbLhBCpd0Fpmi5OqlVoun7siFRT_k1hiINxuiyUU0i5eEbZ_FI=",
+          "title": "amazon.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGWHplvyHvtSSPlQK-rOon7Fny5p9R-Ga-1G7H3wzIQ9gSRkC-BOl6Nn3dWlIQa4JmXGhin82An_ku78J4BFkqT0Gddt5yi2FIuOrD14LalljJTHzWA6C7Emw34ROage-INcmojDP1NL2fO1qLR-k86r-QmoNkVbtdIn5EspDZdXNc42Jc=",
+          "title": "fintechnews.ae"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE--CXsnOTqfLD23LD9cw-qF6eYwluiZP9bw3zBPlvSWzV1wJJ5JVr1cpO_qz7NNUfe2PdLOUhDpI46WAm2qGnY7kdzH3Eh6HMf6WiR_sWlCfUbIBaTLjKcrT54hfPOEG6ovzi79-WYa9a7uojO6XdmRBSA6lQQudn7Piebh_jIn8jPuZ1gpLcHvM2FWPrO7GmN2_2Ebw==",
+          "title": "paymentexpert.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF59S9fhr69nkCTSH1rNEesYNQpXkU7spUpKITutBRRLfE6YQzBzFGW0K_w23OaNzKXiyr2e1oxzCFsxqUvCf4KSse-xDzXu_2mpEgqV_LAnjvTDiEKcAdHixsrDnUCnrZvHjQKVUCe93PHQo62HVQ=",
+          "title": "bizprofile.net"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHmahGS59_6dEjz8mKg19KRPwI88K0pJE4qnWCdW587s2cTatDtK49KEeqXCi3W2ulxHxiyDsxo40r7kzMX-rWP9njHRD6FtOpu6TOt5aHxoMpJLlVNLgSuKDfU4PnYKOLWVbr1uir8yxnxQJBHeAcY4FVCRhIhxRC45hq_1rm1ovz2slLS2LJj2aF3iSSM_VCg0gHkQDYP3GY_PXrzbJvtkJNUNDxxIw==",
+          "title": "forbes.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFVuh4sNCV_W4TdQZF4BrKwti4INlrBX0gT9rGpkfxp6CLXdrCDy2rL8VUKAwG-nWlnAyBHupCWIURGb5fLd1HabK0PGLBxDJOkrwhwswztOkqPpFJyoXjw7huOI3oKiHxG5k71_DWEIr-88tEVDd6NhvJvGLHRG-LQSWRMFg==",
+          "title": "rfp.wiki"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEKAMtgygIkcT3KcDDK8BjOCNufgSY-sxFXDgzBNzYcz3p5o-REEJZyzLxbrBAgDlVXhFrf42Jor--M3lzC2TmN6qYRpmZpcru4WDhR-EM-uGF6jCTlB8vLP-a8QBE4B0sk__XFhdZIoC_I14MUTsXLqfNOSlCrPs281UjfGLU1_cJOE2bnJfMDhwEAU0_eP2aOFD0x6Q==",
+          "title": "forbes.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHLbns7qqvWswOm6qrWOioTcQ52hJuHMOmoFdRVXtC-_S9d2TLxrAxA37F6I_OjfdBg-ympX3Cuurz7rbA7fKGmBpWLS11PDhh9Xgf8xeAFKDlSFFJ-NXePcFrRjuo2m9txUsPZ5UuiVwvLz_uK4lOZ7OANO4nbHqDLO7Sz4UtZmphRXLFwmfJfywhPY_ly0Tz6KVZFIxEZdXFkltFImN8uliBl",
+          "title": "aboutamazon.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHHulUnc-HH3lA6x6Yq74mF5dmRsHEvvC8APFTOuRu-dYKCp1dc0GIrquZ0aDw63TMQZsuJYokX6kCdgOHPu-AUoaBgOfdKa0r3Mvp5anpIkeqTku51J7WSyP9yvG1UQrcVNzyYZQxNW-Kef132p_vAnu46r1G-Ne0zgGapkcu7TIMM",
+          "title": "aboutamazon.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH7Wekxu7uFWDkrS7Uu2CZOOzBk3qJuddRnNb22kGQ1a_bYFHxGwCT4pU8Uql998QZNwESBLqsjagK5nWJ06yVG6mGBVlQHyNwCgM_qUX15EdsXrVcv2gpBRKYnyMMjUEEHeHgkKg3Lqc_R8C-QuBI7nCEB5Q1GTsXsvFtOhySkSTA=",
+          "title": "marketbeat.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEBZ16Mi_pPgIdb6YTfJy0ryfmRFebp5il52_xLL2AHCd4NkKlS9jrI0ecw3-CN4pIuntTokKBuc7jlyLiMPqtYRLnLF0xHQk0ijLAOiuSDRKPpMMaLMIonIPVTSaDNXI3WfaVYPV0bLUB6Z0mo8v9cV579Vba9cVfKfHW4iHsywSicwettkjymTJZGfSvfpcwTKemN_vdG_iRrh5VFoQRdh07qDrFjQ9g3YrlrcQ2RebjKUhxng8KBYQ==",
+          "title": "vestedfinance.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHBy_pUHnDaMnFUxI8z5c62RpExuibZL9FjcvaKSDMPPfAAyo_KJrO7oS8c3WNRvvIgTA3wynB6R_Vz3_kAmsSp8He9wCyztnbitd_zh4beZY-i78xYB3lojc1s0eQ_P9CAaz_qlK1YMTE1mG4jTVxfGXhLwxpnxfWi2nU2_Yc=",
+          "title": "amazon.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHrRkHWifY44Y_eoqx96lxRqTHv__WNMk7kt_XEgsXfPdOdrN-xFEunsRKPCGVFDNIWZP_tnuR8dpbgCiBJQTKJfYZdDL71RbqnaPgf-g_LJlzITHuMrXDqcv_gaFyuhhUO8aEB86_jjsG35FTSYehhONhsZbRvfmWEvC9KUOUJlGxC7T0n7Zcwx8xGt69REFm3N02SQpa3fQ==",
+          "title": "thepaypers.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFoUKRKQwCeuJRcW5YGTK6mKT9uiRhh3WBFvC1k03C-LyGy3Df6W9pg8-1KIbf2eQZguAeuVMtm3bsMm5QvaJtOBahKVVBvtdtOfwQanqADdI1qRgIsOFEr1zOZ3MadEdLk-rqnHcxiaquTTstkEIEePCPvzWTdDK94v5tq4Fgfg_6dnyV5NTFOMEK0zmazfEhb5JQY4vtd",
+          "title": "pymnts.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQESyOhNE6tYdswz_a3pmg5iwiZMYIxhAYfvfdNzRmkWRIZOE-BobSVQA-0UCZARQ7MLtQRoAyh9gala28fA9k7SU-HRU9uCaevWaCbMJILa5cmVb4FR-jvsgLRhJKSvfzyhkRv7bSwz8TfHYr1yWc-68lIB3ChQK6zvgQt5CA5BiJeG9v5KMZHz2DhqBmFFcHzj7_TODYg5VolQKOChtn_NsTO-kvo4eRN4p3eNwcKZX0ku4A==",
+          "title": "techcrunch.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHJtkaj1gA9UbSsl6G1BvbPKbimhfH1aGLfreRA2-3JniW6FwO5jF4jYfsDse963OD7UAsVCH9kLMVpeIJbo_UfQnl3k7Jwk6wJejWDz57kkDJq2qPSXVaT6cpf3oFrp0j3gn8MNNCf051Py4tC8uf2hwAV99BLQyTCfDvO6sUFHAuY1-_PZNIQXJ-Hing6qg==",
+          "title": "fool.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFrhGtKCvZ2B-N2IQrFVrG2wwZFdEJadKGbj8mNx3CtZLUXLVQq9RjdXN8S50yJ6kdI7r_BC5VA8ywpAW061hMNAzT2CzPm7SmGPA1d9CsMd-1LfvSHlqKWsrbSHWhQDA81moNf2X4ew9MLe2BfvLDBH1k62Xud-rtNFRfwR1qBqroNHPS_T9SLq-_92yGOmvbg51oTA07c",
+          "title": "shattered.io"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGOT2CiWgEHogXLHxIGPYdFUB0OICtnsSIMzUHd9E7FQhX0APeFs6D5JQJBIr9ciGtutXdsVWmLDxF53Dvfxirpt553sBpVmI1_iuibSxhzCy6SZ1AgeqWJdyjCzaYolXAgX5-1gOEDF-HVw46ibvG4I0w44x0tmbo66xM5q8O8CJtbRMoZ_DiDrUU=",
+          "title": "futurumgroup.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF7mcot8kaQLthiAHmOIkdULDstOoWusmV9jiHWV5qsWPZ-srm0SC9dMQcaDZXexb_VrO93aW7VtCTqNOYW3ymVve7-YHyJMt0mEv_kvBGS5AA6V_n16BzTNgwd-6Cf1HZWUPrG5kI49d8pJ1JjJ33MzBAMSg==",
+          "title": "amazon.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHPwrKDy9Ohv-hofssXRxKBdnM7h28wgYYunewh-Vag1N91tIewEdYigmx_5cEZcm_cib5dSH492eCyv6TC8RxTeWr7Lehe6hfaYp9nHkM4icODFRfMx7SWV-ObStqUmeOQ-hSpXOuxpxoWqWu7r9Yrms_tQxrtH6EmypEj6x1lQoee35wZrAIpXj4uTdEMs8B-uj1gIll_8w==",
+          "title": "cloudreleases.io"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHAAOMhuu_sOMyFGXMmCcJd5JM3sWxSK9b4Y8cLi--9fJzjMhPbZGAfkDn6Qy3rIagid9kYEORWNK6q-GsrlCc1yc4bCsJAQTEWpszLdhcX7mosPkASlyh90cnzHmgwns4MCOxkXF3La-0cQSquw-VJOAtr5USU0mjRRjqfYe_I_1ojfTqcOjj94aEVc4cvoY8g9mW47XGbJpeT-N-9KEnKJG4T",
+          "title": "aws.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQENepLNiVj1JN8SbeZ7kE192YkCEtezzyhIP-82Mn1VFaL85EVvOJo-ZMtXV1H0ynsWbgo7ZoMePNXypZZ0eKlwtHpyNHZ1uYeLzAZ0HBjZk-iOEykkBJHLBtq-4E4Hz00zZCUjiFCpdN4OsjhBNwCyjodLhbodQ6HN-QFu1Kt5i6t_1Xuww3tDSbr1SzbWJW3VKSEuCKLMGwgJF001Qvm3BdRaWrbgZQ7_f6MYQQdX5MkY",
+          "title": "gurufocus.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEP6URYh1hGIXhx1vLCULmNi18gIGZ-6qy9Xd3Ea5V26FC2gUwtGYRcjhVip8OKnrn-7RQykZeosoEwoAwtf3C6GLY_JjvksC36qvneqF4xKAnUSCVKqVODV9rRr2ZX02Hj5wErgY95LHtLG7T4NzgkUSejYNaRQKjBaMI19DRwRgQsaYgXm7D8qMSJzDekD8TjqTwdDLWXc5KM5uiZwvRuWiWUfR7o7ICpYzav8A==",
+          "title": "thestar.com.my"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHNXaWNpXJ3SOLyKDAZfIPWllXfO_eb2IdWZ08O6Ceza4wmLsNDuXBs6HOJb3t18W7kUijIu7KLo0Z_E4ffZsGRaZ3o_vJmj_KqFurDxtuznmI5SpM0Wqt4pGQZtpbax0CgKOOZxqBmJXUNGPHSvbHWAoqar5gaCuCXOg==",
+          "title": "emergent.sh"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGLuuKoFbdTXwPHoo6uk9ypja4PKjgcQ6EhHYYc0LJecMxQfJD_B9njGHLpr82NKTr0erQ08hDPa2qY9Gd5_WrUwP_gOz5548wLQUTK_VwJIHAMqCnMT5kc83XXzVxCpQ3p_JEf2KMAkSNYCz26n9LvchhsLTmwlJZXsRKa7p4gUNB2HdSRU2dJYV6z_nXoZvpVkg6yOO4CXaHGMgg=",
+          "title": "pymnts.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHvzkEUUPlA_4-SMFslCIeOMHgKUUTPM02eQvN1f4bNHQiOXxp3PC12o2MfPLeqWs27WOrfYcU2riBZc4UwnAReR-ZEJ85jJo0pZ4jPbANz-U1G7g5r7JmhSxCZ0TXeur3QvGezpJasW86P7SWXH23il1F54azGp7dUFKrDK72N0mFV-SVPF7AWtDPn3lJKpDMr8X8=",
+          "title": "fastcompany.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE5c_gFyx-XHLqPW4zjrTavqso1vLrvS2C-F6ywsGqE1NzYVEAX7Omy1m4bzLI4vMCznEFTyRJ1jk5G2k449n37pFA1kcbsuFISFkj5W6lNI5ZxbcN1whZpGSpccsPvR6E4",
+          "title": "youtube.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGh2xbopeEMJvr5iel0h5eV4_DTw6alMglgO4av3s3Cger2gowCdUchn8PaBWWv8_DPhxs4A3GyxbczsNCancWJuG0bWXHElLtloedIbRUr6zs1D6zHZjfkkmMVCBt9AfYQihEk_sCGCtUhEw-dHQGp_uuPZNS8cP4f-nsN-LBZ9VDCMT8YiRRd3Eg=",
+          "title": "substack.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEx4wt2VlSKq36zh8Ld08jMlN8D9g1X5AICBIfeGw3yVos4WBmXNT11lC0_EVn81Zj5mtv5oG6x-nwXRjjKEKqQoYCfLTmSYza1520TYsUvNCQfx35d08hZd2yp99Y2PiYi7s52OfNTrdiRFwBLrnquTWSHsi-A6Aw7krAeDcvypvOFFGaFnIZLfKcMztmLSnX5RdIfUlmusHUfwaSMueCHdZ-SgKbmPR9KhnbsyKIM",
+          "title": "wgrz.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEbWcMAdKPp7iemOCEYRWFKsqwHIb5IhOzRAU9sjjVf_FmU7p6G5yxrSVZqq7pZ5rluwNTNNcTeVySBa7ymv0QX5Oe8RuU8WsyvrHDHX6icR0Tu-SfULIj7kqDDu1Q1MFU62xADvfTfLM3JOS6yXF80gRuaL4qEckTyglKgRqxVxBuTsmft3MgasWSF0c_6rqDO8UBmq2LW7nbHSzhNxSJdcFsiKd_ydLfklTKq20zXSqYEH1PWvrf5mf7xUE4UVVXbTQF5NToB5lVZp0XRvQLCFV3g4ziQV973JM3zyCzuTAr0NBCAPm0MB2Xtcn7C",
+          "title": "economictimes.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH0zpJB4iSiQzidN8TOQt2tOcgDaFJPW317_iGeWjYMyfn4W_ib44p3Lu5W7aujbLcBwMsAcTGf6KlFp-yp6iXzO1VYNgoitQ2V5NMFmoDJwLvBHaLsAjgr0jQj9uIR8H1qgaCf_A==",
+          "title": "aboutamazon.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFIQsctcZxXXlExKGvNumppezG50SOUygsDDh3DXci3rkboy2lL6PG01rmft7utKMgpJI_qbdgTACcUOT7egSzFw6OB7U_iEqYnzG61V5Ek2p8LYJEESZtQQcivnfQHrSu14ah_KhGB6990mxCmvZ2zDbvtgxGmtclAkh6yO95fMkFSXRZF3QOmf0035N2NF12ChAM=",
+          "title": "mercadonegro.pe"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGvGVgQNBCEMa_LAyUvqtSxx0lg_KYxcw1uYb_Lyws95rG3Szb1whfCWHt6oN5XqKQJy13i6Wtty6q6EY3PZOhjXYIe3xcuPxbzx_JYsRmtP8vqP_5A_EuHpf2blgv_XaWWDReS8UjuVx490OGUkG1IUcakcvur7OhckX0MiMrK0vXqSRJOi3oiN5lBal1iLYHG-nZe1hfbO9euU53kTkxUr8WFS-D67USlAALieo0=",
+          "title": "mastercard.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEKyPiAHgwrsPel4UMFpRmFoLCZ3kK0CyS0rggNj4AVDPia7q19EXPLKy8llHGnMlr9i_RTmnNCjQoWCcmAv31pvHVrmKGUBDJzNxjTN4BTjSN08tPCMURXfdPWWQKKxtlrjWuL4vv5KBj0sZRQJkD7NUY94-_FjoNMCHh2D6KAVlVrQ3-H1A==",
+          "title": "amazon.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHL7zLjQw0KcRH8ipBZzqIPX1xQK5BBVLUbRiHc716mjg63NKAYHtAlXMNmp1r-gZx75e5PUuKkIfW1O7D-djyh1FI43UQHLA0vFYlGg9TmwDBRqz656FWu5BB4Ax2ccWnb-S4QsyBAGaznB01xlMVNP9OdwNKfX-4vI97Xga0Je5idJIxvyGeht6c7",
+          "title": "thefintechtimes.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHLwjv1sWNk1kNKQykd31wpFbLq-XcoJnEpcQQ9FTFLPpy10-0dW6gucu-mGNkWof82UYp3Y-RxQIY-eKKdYNNWOUso2OACiti4X2sHokSI7USrUaSYDgC3U52L2PiP0vV6Yn036o-NaC0IOikB16THje1HZBtUQa7LvkY=",
+          "title": "paymentscmi.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGFY8g_bu6AqXL_4QnLNAfnO-thEO-HH6RYppQ3l6HCFoVNrkzaRsHqhlwZYMwjkG4H2Uh2fOjnGTeQ4gbdz2Xn00XleQ6ABfjumX8ZSixHAHE8iTO0JUmgHxtnJPM6ACol7k57g6Z0006mfRBmPnbHUJ_-yr3Rthx8SZ_VTRqMBhaXFsy2RBgmX-1Dfq0Npz4=",
+          "title": "mckinsey.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHXEWrhM1aq-u-ipqZmUlZOjL3KxEXXBlkQlNCQOgUXPtrxKVQLvEozQnqV4Wk_5gCHa2Fbaunvog7Ak4FJxDRdLvgkdpb7A6x3pCfS5o4DZdhe6XrbC_UyiosdscDqfEy1_gQkk5BZE-YW9mPY238bJ9L1N6UpWC5WAXoJq1kad-Xm",
+          "title": "mckinsey.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFOnr28Nul74ZrBXXgnVnTI2t7RvC0M_an3tdPw0k714atGSiIHdr_00l81-FsbfYf0G2rs3rYfT23c2B5H6hdhqudoJNnQAmH7vR_TTJPRZpYY4O4cKFo_pnA5Ivv24ocd",
+          "title": "globalpayments.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFRVZqC_VDTuwWUvcVNvGpkgp50qzEUSPrFdPDLA6XglkC9kEa1DGH0gduEFrmxkwg9xeMXoZJrHqC8ulZIv9Uh_Fzhex2hw47vRPP39slAtBlKrGRoA6karerwU5xhL4ey4E5UN7FGw2GLhDm_APIRddsDS6rBamHD5KhrJgEigeJbsZpNDGxx1_M660Ldl9gbHDdSs1bmtVeCaqBtE00RfadI-UogAn5USe3VbGnEelIBq8vg6rqV",
+          "title": "mckinsey.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEAMMA36YfOoo7jStLjqsQuKhQdWyhZmNti1ufRoXAaWOTQ3OqhDbsK8jp4zJKQe4ou-wymckfsWv9NJLaXSHpd2-cWlHiN0lDHBZ1i6r4p_nXq9dn9Emulbv8UoyAxgA-7VN-MvClZw8TWZWbuTVsgWZM0C9EWD7RDXMQt24pQ4D-vMVGM",
+          "title": "digitalrealty.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG_qLBr6TUHlDjRtxas-S8PkgFc5rmbJorf8exXDRN9Em852QnH862UNhK9IOhUmT9bL7mlmjw-oKJ4RFpxpTBHVvgHq4JqOMokCEWrHdeaxMyn9h0tDaiOg8OA38U_BGC69P4gHYzYQbTndiiPZdzruyo-wfRwncY=",
+          "title": "decta.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE90ZhsOlsKy7WO5GT1QyzbmCIUXqDGxMRieROR63ktgtK4xoega95aSpB74MNvG19yKDOFXgMHzq5CVmEzPXpD957rrAvQyQJva168CeqRqtm84NOORs0S8dwgS9qdFM4oSKy3IZa80Sm9OTM6_vmJmg9M",
+          "title": "ftpartners.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFjwgCytIEPcud00snjOnSOyYHOfvwJHEdC9wz5cVWpYZq27OsSxFUzIxAZy8qPlJs14XzMrBNtj5nhmz8V2gzFWtG7KAPwBzM09n5AsffAqn6MDEafimVEsB4-cFaTpiEDO4sH0ciUoHuR_Q==",
+          "title": "hl.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF-VDh60jOPem9M66cpxBefeefZO84cq6W9W-ATncsvqvaiBMk-D62u4P3iWCHLtDANOM-FnHRU4gdSw46VdUYXB4JQS08XAfCEiMFwqCJnMr1spUTACpUSWAk-4gdjYFNXkAd1cNJhqS3uhvaHSYaFAzJNbe89tT0adDowOEUmB-5KJrt5c_s=",
+          "title": "mbacrystalball.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFsd5RtBfYEy1OhJzlTNVkZLG7gERGxmqtZkTpqQdrHVbuneobqB4Rog94EbZW8qQyQbDvEDPsF--9hDzD7x5lJLsl7Q123ptUb9gg7a_quY1glDGd4xYK2i0_D6F36mDjeNYcHPeFHy6wRI4uFTfrRyovZ8937FRz2KUP-q9yW_wQk4pB9R-kFJcznPgs-BxdBJyDbeA==",
+          "title": "gmac.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHNHoRzXlGg0YsPeUT8fjw9YIrXEYg8EEgEmh0VkHD435uveCBfyPIHdZe_WBNHSiQMhVl-qWL3JThDRHZfQkIULjDaGZFPjbUw4aX-o9THGh5pTFmy0A==",
+          "title": "stripe.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG2b3RSQqPeRCSm1rJM-aSFhLdS_2zpAUB0gXdB3Y-Te_BUMDCOycO8Lv06PGHlS6eq0Lke72bjdbILIMw8n0NvDOmK-3GHt8Dbo8HfSscLj54_-1DQa4cVjkj-bQWQvGOR3xzreiuALPowtlJ6CizEWBFAH0H1xUP9z9SepZ-3W8yU-nfh_zllPem_HmzseKfz3gh76KiSdv7guYlTmVbUfiN20NVomuw=",
+          "title": "blockeden.xyz"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGDlzBTDMKfQx-u_xBsMa8VY725tpmGnTsZHPqz87PNaUaLEwsGTb2Y3wYTeKd52-tPd74sGUcuT9Ifr62D_wLJKxPG5qViqJaONVZgw91tBhRjJ0SA7ebVGdAA0SUTbsc9HXht6tsMi9otAljo5eT0_RF2Zu2_kU5QjfoU3kFzJZHXVR13IPI1IhmAhoI=",
+          "title": "9to5mac.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGSmIgKXVZdEkmI5fufqK9DlkNDYDA_xid6TqQAjA7cxJ6ASqY0M7wkqEVimNA1BbSa1X5cPYjIQeoiYIVwRROTKJxxQOnJEWeWrzRnwOkU3U-gOolrspCihE9GDHk-41hWAoIOYViHkbU=",
+          "title": "apple.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGZaEyN42bL-nBm0J-zfaejnjWC0XHgu5xdsEqq_VPfaFCBLWk8Mc4_kZ7-By9pqOP1yMMgphANCO57uf4PXJTfmTpTcRTeEGgDrdWDTulBf5l3zTSDU6P1xYUo85-cU4mhyPhKq9BCNf_R0mYn-_aD2osrnucII5ctelzLt0TRk11jVy770a-wUYRGtKs46WmG3iE=",
+          "title": "digitalcitizen.life"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGMbgpVMa3tQ7rQypHozNRyMbAHEGKHhEAiHTWn1o6Do6oYSuvyhh8bHlXENIm2AarMGaOqT2IdWO9TYrBu0bGuuiXNjfIGDngoadj9ejbAhfS2gS_WYtu8I0E1Ss4afT7C1lGndzHaJ3ys5GbIBBT9Imhi7Gxq",
+          "title": "paypal.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE6Lc6Qv5TN37gcncnaI0Rkelk9ne66toyhsPjd128oakm8LXKNfYSHXG7aYQhKmlfITAWVGAeAOVNTTbzGcv7AVcwv7bUPGeka1Brqmm8JOz_mxoW7hBVxhHK8mCpM82HLPP8iskmRn4UtADzVQ-rzmbaujkEfalVuXVR2GLqtbkPtyY_zbUoXXt0k",
+          "title": "theblock.co"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFiZEMzgmkQHhytcWsY5GkDEFqQZDriYS8paZdJ7FVHImCTjO1qf4VednAqAsQSeUWImBgwfTo1FyU7joY7Nihs_z6n4i1UtA_oxIJ4VbAJzFfP9T2J52uvHbK_J1Eedl9hM_x4aPCmG9HnMkGM3UNYyMG6vSaDYeHVC91GZA0cPl3l73HsDqmrhC46mXYq2WT67gUCmro1mWJMbfTdoDi4FqviOR59MXGh",
+          "title": "block.xyz"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGelQ2QO-laokYijBOeXrAemdmWOVBCmQK-13wnVMxACwiueOfoaYg4LLVi8ntuyZDBfViqCKyGz9NwXXBtRAicFidDdIX5k2drN6bnXNq3jintOHd-RI0TO5kmDhyfp-Yr2YgNTGvcW8kYa6Mh0p7PL4mZhaVagJ8wauQfBpxx9xFIeAdnqybxOEo=",
+          "title": "adyen.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEp72AJkbz9RjY4FzXqMU092z9a_5nBSNt_w7cRdv0gkNGzjHYu2KKg5VWm-sZuJtnwIVhW3DpW1umpRWokCFgezewCSzbeeDhv8j91i_0d6C-VjQhwV4u010gK34crSUb4zz1LZ33I7EVl76U=",
+          "title": "quartr.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHGror7yab7f2Uj7M-s8XQGxQB6eJ57tW2_3Iw5x3Uuifl-IIAjkDyh8gKEYukoonEKIVwdxE245eIfoscDExQ6lIQMU5zIi6x6j_BwCi_NDAO0jhcvTGDVeUlk5wVqov7ozuFpx7ex7BXKvJUqCqyM5AojbOwVuMsEoEVYtwc0hOWkHKwj29E0pba8BFWpwQ8Jho3Y_3NdJUiY1sfKECpixfhsE-uoGYhqtJbwPd6M41ff5DuNj75Cr7DePntHxUd_rB62wSaiMw==",
+          "title": "publicnow.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFQ3P-F96UCl_EJkvyc8Wf0hCPd56gv31XWDwOXrI5o472pq3PxxGm2eoC279if4djWJSbihBMMZd-bIHilOU-Qce4LDKMPqmEo7-fcCQX-0qiqfSWR_TK8Y_VK52TUg270GcfHD6N_1lrumrWux4s9vBQyUk8glGZbfJKwCpB2Z-SI_1zKf-jJAMrfPA2a-3IyD7eVH8PWNh4bBjRoZOyKgNA=",
+          "title": "demandteq.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEpxWe5GfWMpoqJAwQquh2SH56B7ihGR2Gjro9OE-GFPAGsGUsP0h4ctXnSfeFPFC0CbwL96TVPVITTc2ocy1gRGYPmHl5iv78-TVSd2N2uy70YVj0yMyCdY2tH04TC7iUlQvDwv8ToJYAwiHf1jAyE5uIppeQ6m1na2PSHEPkqJsQyU-xGlCmOOy_kKQ==",
+          "title": "ppro.com"
+        }
+      ],
+      "queries": [
+        "Amazon Q3 2026 earnings release",
+        "Amazon business segments revenue 2024",
+        "Amazon Q3 2024 earnings release",
+        "\"Amazon\" \"Q3 2026\" \"October 29, 2026\" consensus EPS stock",
+        "Amazon MBA hiring job description responsibilities qualifications",
+        "\"Amazon\" \"jobs\" \"MBA\" \"Senior Product Manager\"",
+        "Amazon AI Anthropic capex cuts layoffs 2024",
+        "\"Amazon\" \"October 29, 2026\" diluted share EPS free cash flow",
+        "\"Amazon.com Announces Third Quarter Results\" \"October 29, 2026\"",
+        "\"vice president\" \"amazon pay\" \"amazon payments\" 2025 OR 2026",
+        "Amazon fintech \"Buy Now, Pay Later\" Affirm partnership",
+        "head of Amazon Pay",
+        "Amazon Pay Amazon annual report revenue",
+        "who leads \"Amazon Pay\" globally",
+        "\"Amazon Pay\" pricing \"transaction fee\"",
+        "\"VP of Amazon Pay\" OR \"VP, Amazon Pay\"",
+        "Amazon Pay India Reserve Bank of India licence",
+        "Amazon One palm recognition updates",
+        "\"Sandeep Gupta\" \"VP, Amazon Pay\" OR \"Amazon Pay\"",
+        "\"Vice President\" \"Amazon Payments\" linkedin",
+        "\"Amazon Payments, Inc.\" officers director",
+        "\"Amazon\" Buy with Prime \"Amazon Pay\"",
+        "\"Decart\" \"Amazon\" November 2026",
+        "Amazon press releases fintech payments 2026",
+        "Amazon earnings Q3 2026",
+        "Amazon AWS Payments Manager launch",
+        "\"Amazon\" \"direct debit\" \"ACH\" October 2026",
+        "Amazon leadership changes September October November 2026",
+        "Amazon layoff restructuring September October November 2026",
+        "Amazon Peru payments expansion",
+        "Amazon free shipping Peru",
+        "fintech M&A volume report 2025 2026",
+        "McKinsey global payments report 2025 2026",
+        "Gartner fintech payments trends 2025 2026",
+        "fintech MBA hiring trends 2025 2026",
+        "PayPal new partnerships announcements 2026",
+        "Stripe product launches 2026 press release",
+        "Apple Pay news 2026 updates",
+        "Adyen earnings press release 2026",
+        "Block Square earnings press release 2026"
+      ],
+      "suggestionsHtml": "<style>\n.container {\n  align-items: center;\n  border-radius: 8px;\n  display: flex;\n  font-family: Google Sans, Roboto, sans-serif;\n  font-size: 14px;\n  line-height: 20px;\n  padding: 8px 12px;\n}\n.chip {\n  display: inline-block;\n  border: solid 1px;\n  border-radius: 16px;\n  min-width: 14px;\n  padding: 5px 16px;\n  text-align: center;\n  user-select: none;\n  margin: 0 8px;\n  -webkit-tap-highlight-color: transparent;\n}\n.carousel {\n  overflow: auto;\n  scrollbar-width: none;\n  white-space: nowrap;\n  margin-right: -12px;\n}\n.headline {\n  display: flex;\n  margin-right: 4px;\n}\n.gradient-container {\n  position: relative;\n}\n.gradient {\n  position: absolute;\n  transform: translate(3px, -9px);\n  height: 36px;\n  width: 9px;\n}\n@media (prefers-color-scheme: light) {\n  .container {\n    background-color: #fafafa;\n    box-shadow: 0 0 0 1px #0000000f;\n  }\n  .headline-label {\n    color: #1f1f1f;\n  }\n  .chip {\n    background-color: #ffffff;\n    border-color: #d2d2d2;\n    color: #5e5e5e;\n    text-decoration: none;\n  }\n  .chip:hover {\n    background-color: #f2f2f2;\n  }\n  .chip:focus {\n    background-color: #f2f2f2;\n  }\n  .chip:active {\n    background-color: #d8d8d8;\n    border-color: #b6b6b6;\n  }\n  .logo-dark {\n    display: none;\n  }\n  .gradient {\n    background: linear-gradient(90deg, #fafafa 15%, #fafafa00 100%);\n  }\n}\n@media (prefers-color-scheme: dark) {\n  .container {\n    background-color: #1f1f1f;\n    box-shadow: 0 0 0 1px #ffffff26;\n  }\n  .headline-label {\n    color: #fff;\n  }\n  .chip {\n    background-color: #2c2c2c;\n    border-color: #3c4043;\n    color: #fff;\n    text-decoration: none;\n  }\n  .chip:hover {\n    background-color: #353536;\n  }\n  .chip:focus {\n    background-color: #353536;\n  }\n  .chip:active {\n    background-color: #464849;\n    border-color: #53575b;\n  }\n  .logo-light {\n    display: none;\n  }\n  .gradient {\n    background: linear-gradient(90deg, #1f1f1f 15%, #1f1f1f00 100%);\n  }\n}\n</style>\n<div class=\"container\">\n  <div class=\"headline\">\n    <svg class=\"logo-light\" width=\"18\" height=\"18\" viewBox=\"9 9 35 35\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M42.8622 27.0064C42.8622 25.7839 42.7525 24.6084 42.5487 23.4799H26.3109V30.1568H35.5897C35.1821 32.3041 33.9596 34.1222 32.1258 35.3448V39.6864H37.7213C40.9814 36.677 42.8622 32.2571 42.8622 27.0064V27.0064Z\" fill=\"#4285F4\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M26.3109 43.8555C30.9659 43.8555 34.8687 42.3195 37.7213 39.6863L32.1258 35.3447C30.5898 36.3792 28.6306 37.0061 26.3109 37.0061C21.8282 37.0061 18.0195 33.9811 16.6559 29.906H10.9194V34.3573C13.7563 39.9841 19.5712 43.8555 26.3109 43.8555V43.8555Z\" fill=\"#34A853\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M16.6559 29.8904C16.3111 28.8559 16.1074 27.7588 16.1074 26.6146C16.1074 25.4704 16.3111 24.3733 16.6559 23.3388V18.8875H10.9194C9.74388 21.2072 9.06992 23.8247 9.06992 26.6146C9.06992 29.4045 9.74388 32.022 10.9194 34.3417L15.3864 30.8621L16.6559 29.8904V29.8904Z\" fill=\"#FBBC05\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M26.3109 16.2386C28.85 16.2386 31.107 17.1164 32.9095 18.8091L37.8466 13.8719C34.853 11.082 30.9659 9.3736 26.3109 9.3736C19.5712 9.3736 13.7563 13.245 10.9194 18.8875L16.6559 23.3388C18.0195 19.2636 21.8282 16.2386 26.3109 16.2386V16.2386Z\" fill=\"#EA4335\"/>\n    </svg>\n    <svg class=\"logo-dark\" width=\"18\" height=\"18\" viewBox=\"0 0 48 48\" xmlns=\"http://www.w3.org/2000/svg\">\n      <circle cx=\"24\" cy=\"23\" fill=\"#FFF\" r=\"22\"/>\n      <path d=\"M33.76 34.26c2.75-2.56 4.49-6.37 4.49-11.26 0-.89-.08-1.84-.29-3H24.01v5.99h8.03c-.4 2.02-1.5 3.56-3.07 4.56v.75l3.91 2.97h.88z\" fill=\"#4285F4\"/>\n      <path d=\"M15.58 25.77A8.845 8.845 0 0 0 24 31.86c1.92 0 3.62-.46 4.97-1.31l4.79 3.71C31.14 36.7 27.65 38 24 38c-5.93 0-11.01-3.4-13.45-8.36l.17-1.01 4.06-2.85h.8z\" fill=\"#34A853\"/>\n      <path d=\"M15.59 20.21a8.864 8.864 0 0 0 0 5.58l-5.03 3.86c-.98-2-1.53-4.25-1.53-6.64 0-2.39.55-4.64 1.53-6.64l1-.22 3.81 2.98.22 1.08z\" fill=\"#FBBC05\"/>\n      <path d=\"M24 14.14c2.11 0 4.02.75 5.52 1.98l4.36-4.36C31.22 9.43 27.81 8 24 8c-5.93 0-11.01 3.4-13.45 8.36l5.03 3.85A8.86 8.86 0 0 1 24 14.14z\" fill=\"#EA4335\"/>\n    </svg>\n    <div class=\"gradient-container\"><div class=\"gradient\"></div></div>\n  </div>\n  <div class=\"carousel\">\n<a class=\"chip\" href=\"https://www.google.com/search?q=Amazon+Q3+2026+earnings+release&client=app-vertex-grounding&safesearch=active\">Amazon Q3 2026 earnings release</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=Amazon+business+segments+revenue+2024&client=app-vertex-grounding&safesearch=active\">Amazon business segments revenue 2024</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=Amazon+Q3+2024+earnings+release&client=app-vertex-grounding&safesearch=active\">Amazon Q3 2024 earnings release</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=%22Amazon%22+%22Q3+2026%22+%22October+29,+2026%22+consensus+EPS+stock&client=app-vertex-grounding&safesearch=active\">&quot;Amazon&quot; &quot;Q3 2026&quot; &quot;October 29, 2026&quot; consensus EPS stock</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=Amazon+MBA+hiring+job+description+responsibilities+qualifications&client=app-vertex-grounding&safesearch=active\">Amazon MBA hiring job description responsibilities qualifications</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=%22Amazon%22+%22jobs%22+%22MBA%22+%22Senior+Product+Manager%22&client=app-vertex-grounding&safesearch=active\">&quot;Amazon&quot; &quot;jobs&quot; &quot;MBA&quot; &quot;Senior Product Manager&quot;</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=Amazon+AI+Anthropic+capex+cuts+layoffs+2024&client=app-vertex-grounding&safesearch=active\">Amazon AI Anthropic capex cuts layoffs 2024</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=%22Amazon%22+%22October+29,+2026%22+diluted+share+EPS+free+cash+flow&client=app-vertex-grounding&safesearch=active\">&quot;Amazon&quot; &quot;October 29, 2026&quot; diluted share EPS free cash flow</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=%22Amazon.com+Announces+Third+Quarter+Results%22+%22October+29,+2026%22&client=app-vertex-grounding&safesearch=active\">&quot;Amazon.com Announces Third Quarter Results&quot; &quot;October 29, 2026&quot;</a>\n  </div>\n</div>"
+    }
+  }
+}

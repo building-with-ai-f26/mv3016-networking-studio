@@ -5,3 +5,5 @@ export const EXTRACT_SCHEMA: Record<string, unknown>;
 export function validateExtractInput(body: unknown): { input: ExtractInput; error?: undefined } | { error: string; input?: undefined };
 export function buildExtractRequest(input: ExtractInput, opts: { model: string }): { contents: Array<{ parts: Array<{ text: string }> }>; systemInstruction: { parts: Array<{ text: string }> }; generationConfig: Record<string, unknown> };
 export function parseExtractResponse(data: unknown, input?: ExtractInput): { result: Extracted; usage: { inputTokens: number; outputTokens: number } };
+export const KNOWN_CASING: Record<string, string>;
+export function companyName(name: string): string;

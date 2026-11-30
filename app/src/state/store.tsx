@@ -13,7 +13,7 @@ import { trackOverride, useClassifications, type ClassifiedEvent } from './class
 import { extractionFingerprint, useExtractions } from './extraction';
 import { DEMO_GOOGLE_EVENTS } from '../data/demoCalendar';
 import { fetchAccount, fetchAccountState, fetchCalendarEvents, postAuth, saveAccountState, SIGNED_OUT, toUserEvent } from '../services/google';
-import type { AiBriefRun, AiEventInput, ChatMessage, ClassCacheEntry, Contact, DiscoverState, EventDetails, EventExtraction, GoogleAccount, LabNodePosition, PersistedState, Profile, QuestionState, UserEvent } from '../types';
+import type { AiBriefRun, Article, AiEventInput, ChatMessage, ClassCacheEntry, Contact, DiscoverState, EventDetails, EventExtraction, GoogleAccount, LabNodePosition, PersistedState, Profile, QuestionState, UserEvent } from '../types';
 
 export type PersistStatus = StorageHealth | 'write-failed';
 
@@ -31,7 +31,7 @@ interface StoreValue {
   updateDiscover: (fn: (d: DiscoverState) => DiscoverState) => void;
   /** Hide a person suggested from a past event (key "eventId|name"). */
   dismissSuggestion: (key: string) => void;
-  toggleSaveArticle: (id: string) => void;
+  toggleSaveArticle: (id: string, article?: Article) => void;
   setLabPosition: (articleId: string, x: number, y: number) => void;
   resetLabPositions: (articleIds: string[]) => void;
   updateProfile: (p: Profile) => void;
@@ -441,18 +441,20 @@ export function StoreProvider({ children }: { children: ReactNode }) {
     setState((s) => ({ ...s, contacts: s.contacts.filter((c) => c.id !== id) }));
   }, []);
 
-  const toggleSaveArticle = useCallback((id: string) => {
+  const toggleSaveArticle = useCallback((id: string, given?: Article) => {
     if (!stateRef.current.savedArticleIds.includes(id)) track('article_saved', { article_id: id });
     setState((s) => {
       if (s.savedArticleIds.includes(id)) {
         const labPositions = { ...s.labPositions };
         delete labPositions[id];
-        return { ...s, savedArticleIds: s.savedArticleIds.filter((x) => x !== id), labPositions };
+        return { ...s, savedArticleIds: s.savedArticleIds.filter((x) => x !== id), labPositions, savedArticles: (s.savedArticles ?? []).filter((a) => a.id !== id) };
       }
-      const article = SEED_ARTICLES.find((a) => a.id === id);
+      const known = [...SEED_ARTICLES, ...(s.savedArticles ?? [])];
+      const article = known.find((a) => a.id === id) ?? (given?.id === id ? given : undefined);
       if (!article) return s;
+      const savedArticles = article.illustrative ? s.savedArticles : [...(s.savedArticles ?? []).filter((a) => a.id !== id), article];
       // Freeze the current cluster layout, then place the new article in a free slot.
-      const clusterIds = SEED_ARTICLES.filter((a) => a.industry === article.industry && s.savedArticleIds.includes(a.id))
+      const clusterIds = known.filter((a) => a.industry === article.industry && s.savedArticleIds.includes(a.id))
         .sort((a, b) => b.date.localeCompare(a.date))
         .map((a) => a.id);
       const current = layoutCluster(clusterIds, s.labPositions);
@@ -460,7 +462,7 @@ export function StoreProvider({ children }: { children: ReactNode }) {
       const labPositions: Record<string, LabNodePosition> = { ...s.labPositions };
       for (const [aid, off] of Object.entries(current)) labPositions[aid] = { articleId: aid, x: off.x, y: off.y };
       labPositions[id] = { articleId: id, x: slot.x, y: slot.y };
-      return { ...s, savedArticleIds: [...s.savedArticleIds, id], labPositions };
+      return { ...s, savedArticleIds: [...s.savedArticleIds, id], labPositions, savedArticles };
     });
   }, []);
 

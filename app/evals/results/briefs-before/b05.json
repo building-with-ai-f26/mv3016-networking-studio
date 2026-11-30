@@ -1,0 +1,750 @@
+{
+  "case": {
+    "id": "b05",
+    "kind": "normal",
+    "note": "Mock interview",
+    "event": {
+      "title": "McKinsey mock case interview",
+      "datetime": "Thursday, December 3, 2026, 6:00 PM",
+      "eventType": "Mock interview",
+      "company": "McKinsey & Company"
+    }
+  },
+  "brief": {
+    "version": 3,
+    "headline": "A mock case interview with McKinsey & Company to test problem-solving, structured thinking, and product strategy acumen ahead of full-time MBA recruiting.",
+    "event": {
+      "title": "McKinsey mock case interview",
+      "when": "Thursday, December 3, 2026, 6:00 PM",
+      "where": "NYU Stern / Virtual (confirm location)",
+      "format": "Mock interview",
+      "topic": "McKinsey management consulting case interview and Associate role preparation"
+    },
+    "angle": "Treat this mock interview as a dual audition: demonstrate MECE (mutually exclusive, collectively exhaustive) case-structuring discipline while highlighting your five years of Lima consulting and payments product background. Anchor your questions in McKinsey's shift toward value-contingent pricing and agentic AI tools like Lilli, and ask for tactical feedback on how the firm evaluates post-MBA Associates who bridge strategy and digital implementation.",
+    "angleBullets": [
+      "Pitch: Deliver a 30-second introduction highlighting your 5 years advising corporate clients in Peru and building an independent mobile payments app.",
+      "Objective: Secure targeted tactical feedback on hypothesis-driven case structuring and seek an informal follow-up conversation with the interviewer.",
+      "Focus: Connect your background to McKinsey Lima's flagship digital work, such as building BCP's Yape payment ecosystem."
+    ],
+    "bigPicture": {
+      "company": [
+        "McKinsey is prioritizing proprietary artificial intelligence via QuantumBlack and its firmwide platform Lilli, which now powers over 75% of staff workflows [3][56].",
+        "The firm is trimming non-client-facing support roles by up to 10% under Project Magnolia to protect partner margins amid slowing corporate dealmaking [8][41][43].",
+        "Client pricing is increasingly shifting from traditional time-and-materials hourly billing toward value-contingent and outcome-based fee structures [49][106]."
+      ],
+      "industry": [
+        "Enterprise clients are demanding measurable implementation outcomes and data sovereignty rather than broad conceptual advisory slide decks [103][107].",
+        "Internal generative AI tools are eliminating up to 43% of junior analyst work, flattening the classic consulting pyramid [109].",
+        "MBB firms have kept post-MBA base salaries flat at $190,000–$200,000 while raising technical and operational candidate screening standards [111][112]."
+      ],
+      "competition": [
+        "BCG is aggressively scaling Microsoft-backed agentic AI solutions, with 75% of its major AI engagements tied to performance-contingent fees [106][114].",
+        "Bain has allied globally with Google Cloud to embed Gemini-powered agentic architecture directly into client product engineering [120].",
+        "Big Four competitors (Deloitte, PwC, EY) are bundling strategic advisory with massive implementation and offshore engineering scale [117][120]."
+      ],
+      "challenges": [
+        "GenAI efficiency threatens the traditional billable hour by automating foundational analysis that historically justified large junior project teams [49][64].",
+        "The firm faces ongoing reputational and legal fallout, including a $650 million federal settlement regarding historical opioid consulting work [65][66].",
+        "Senior leadership must prevent the atrophy of foundational problem-solving skills among junior consultants relying heavily on automated research engines [54]."
+      ]
+    },
+    "people": [],
+    "peopleNote": "No individual interviewer was specified in the event notice; the brief focuses on McKinsey & Company's business model, technology initiatives, hiring standards, and interview preparation.",
+    "companies": [
+      {
+        "name": "McKinsey & Company",
+        "summary": "McKinsey & Company is an employee-owned global management consulting partnership advising corporate, government, and non-profit leaders across more than 65 countries [1][2]. The firm combines classical strategic advisory with advanced analytics, digital transformation, and restructuring capabilities [1][35]. Post-MBA hires enter at the Associate level, leading full project workstreams and collaborating directly with client executives [10][11].",
+        "businessLines": [
+          {
+            "name": "Strategy & Corporate Finance",
+            "what": "C-suite strategic counsel on mergers, turnarounds, capital allocation, and commercial operations.",
+            "keyFact": "Engages on over 4,000 active projects annually, serving ~90 of the world's 100 largest corporations [35][38]."
+          },
+          {
+            "name": "McKinsey Digital & QuantumBlack",
+            "what": "Advanced artificial intelligence, machine learning production, agentic software, and core digital product engineering.",
+            "keyFact": "Generates approximately 40% of McKinsey's firmwide revenues and supports thousands of technical specialists [1][3][51]."
+          },
+          {
+            "name": "Implementation & Operations",
+            "what": "Hands-on organizational execution, manufacturing footprint redesign, supply chain restructuring, and procurement.",
+            "keyFact": "Operates alongside client P&Ls to realize multi-year operational savings and efficiency benchmarks [49][50]."
+          }
+        ],
+        "focus": {
+          "area": "Management Consulting Services",
+          "summary": "Management consulting services represent McKinsey's core client offering, generating an estimated $16 billion to $16.5 billion in annual fees across global markets [1][35][37]. The practice deploys multi-disciplinary teams across 8-to-12-week diagnostic studies and multi-year corporate transformation programs [35][46]. Growth has moderated from pandemic highs, prompting leadership to streamline global headcounts to roughly 40,000 professionals [37][39][41].",
+          "pieces": [
+            {
+              "name": "Engagement Formats",
+              "what": "Diagnostic studies and multi-year transformations run by small client-service teams.",
+              "keyFact": "Studies range from $500,000 diagnostics to enterprise projects exceeding $5 million, often billing $1 million weekly [35][46]."
+            },
+            {
+              "name": "Billing & Fee Structures",
+              "what": "Tiered billable hourly schedules transitioning into performance-contingent outcome models.",
+              "keyFact": "Senior partner rates run $1,100 to $1,194 per hour, with 25% of global fees tied to outcome-based pricing [47][106]."
+            },
+            {
+              "name": "Lilli Knowledge Platform",
+              "what": "Proprietary internal generative AI engine that synthesizes firm IP and drafts deliverables.",
+              "keyFact": "Used actively by over 75% of global staff monthly to structure client proposals and research [56]."
+            },
+            {
+              "name": "Associate Role Structure",
+              "what": "The foundational post-MBA role responsible for client workstream ownership and model design.",
+              "keyFact": "Associates lead end-to-end analytical modules, mentor analysts, and direct workstream problem-solving [10][11][12]."
+            },
+            {
+              "name": "QuantumBlack AI Arm",
+              "what": "Specialized AI division embedding proprietary algorithms and open-source tooling like Kedro into client systems.",
+              "keyFact": "Directly supports over 40% of McKinsey's client engagements worldwide [51][58]."
+            }
+          ],
+          "logic": "The practice generates high margins by selling high-stakes strategic advice and execution directly to C-suites through partner networks [44][45]. Its central trade-off lies in automating client research via tools like Lilli while attempting to preserve high hourly billing rates [49][54]. The open question is whether enterprise buyers will continue paying premium retainers once autonomous agentic AI commoditizes traditional analytical frameworks [64][74]."
+        },
+        "modelInsight": "McKinsey monetizes executive problem-solving via partner relationships, shifting from hourly retainers to value-contingent pricing while building proprietary AI assets like Lilli [44][49][54]. It is investing heavily in agentic software partnerships and analytics while cutting mid-level support roles to defend partner profit pools [8][41][74]. The critical open question is how the firm will preserve engagement margins as AI automates junior workstreams [49][64].",
+        "watchOut": "Do not confuse McKinsey & Company with A.T. Kearney (now Kearney), which split away in 1939, or confuse its post-MBA 'Associate' title with peer firms like Bain and BCG where 'Associate' denotes an undergraduate entry-level hire [2][4][10]."
+      }
+    ],
+    "financials": {
+      "company": "McKinsey & Company",
+      "period": "FY2023 / FY2024 (Announced Feb 2024 / Industry Estimates)",
+      "takeaway": "McKinsey operates as an employee-owned private partnership with no public SEC 10-Q filings or public shares; annual revenues are estimated between $16B and $16.5B [1][16][37].",
+      "metrics": [],
+      "highlights": [
+        "Generated an officially acknowledged record revenue of approximately $16 billion in FY2023 [16][17].",
+        "Third-party intelligence sources estimated FY2024 revenues at approximately $16.5 billion, marking ~3% annual growth [1].",
+        "Global headcount was managed down from a peak of 45,100 to approximately 40,000 professionals across 65+ countries [2][40][41].",
+        "McKinsey Digital and QuantumBlack account for approximately 40% of overall firmwide revenues [1][3]."
+      ]
+    },
+    "companyNews": {
+      "lead": "Recent company updates highlight McKinsey's focus on enterprise AI profitability, agentic computing frameworks, and regional leadership transitions.",
+      "items": [
+        {
+          "date": "November 25, 2026",
+          "headline": "McKinsey released its 2026 State of AI Global Survey covering 1,719 executives across 97 countries [68].",
+          "whyItMatters": "It underscores client struggle with AI monetization, where 89% deploy AI but only 37% see EBIT gains [68][69]; use this to discuss business-case rigor."
+        },
+        {
+          "date": "November 6, 2026",
+          "headline": "McKinsey projected that AI could generate over $450 billion in economic value across Latin America by 2030 [67].",
+          "whyItMatters": "Connects directly to your regional background in Latin America and highlights digital expansion priorities in the region [67]."
+        },
+        {
+          "date": "October 30, 2026",
+          "headline": "Workforce restructuring reporting showed McKinsey targeting a 12% to 20% hiring lift in AI-fluent frontline roles while trimming mid-level staff [86][87].",
+          "whyItMatters": "Shows that recruitment is prioritizing candidates who can combine analytical problem-solving with technical AI workflow execution [86][87]."
+        },
+        {
+          "date": "September 25, 2026",
+          "headline": "McKinsey published its 2026 Global Payments Report forecasting payments revenue growth to moderate to 4% annually to reach $3.2 trillion by 2030 [73].",
+          "whyItMatters": "Directly touches your payments app side project and illustrates how instant payment rails like Pix and Bre-B compress legacy margins [73]."
+        },
+        {
+          "date": "September 15, 2026",
+          "headline": "McKinsey Digital published its Technology Trends Outlook 2026, introducing agentic software development and scientific AI [74].",
+          "whyItMatters": "Demonstrates the firm's strategic focus on autonomous multi-agent workflows, an area highly relevant for aspiring product managers [74][76]."
+        }
+      ]
+    },
+    "industryNews": {
+      "lead": "Consulting firms are pivoting toward outcome-based risk sharing and AI-augmented project delivery to protect advisory margins.",
+      "items": [
+        {
+          "date": "November 28, 2026",
+          "headline": "BCG tied 75% of major AI mandates to variable fee structures, while McKinsey derived roughly 25% of global revenue from outcome-based pricing [104][106].",
+          "whyItMatters": "Dismantles traditional hourly billing models and forces consulting firms to take on operational delivery risk [104][105]."
+        },
+        {
+          "date": "November 24, 2026",
+          "headline": "Full-time U.S. MBA applications fell 27% (GMAC survey) while MBB post-MBA base salaries stayed flat at $190,000–$200,000 [111][112].",
+          "whyItMatters": "Confirms more selective post-MBA hiring criteria, putting a premium on differentiated operational and product capabilities [111][112]."
+        },
+        {
+          "date": "November 18, 2026",
+          "headline": "BCG deepened its strategic partnership with Microsoft to deploy enterprise generative and agentic AI platforms [114].",
+          "whyItMatters": "Directly challenges McKinsey's QuantumBlack by linking management consulting to deep hyperscaler engineering [114][115]."
+        },
+        {
+          "date": "October 12, 2026",
+          "headline": "Source Global Research found generative AI tools reduce junior analyst hours by 43% on engagements, lifting fixed-fee gross margins by 21% [109].",
+          "whyItMatters": "Alters the engagement team leverage model, increasing the ownership and critical thinking expected of incoming Associates [109]."
+        },
+        {
+          "date": "September 28, 2026",
+          "headline": "Source Global Research reported enterprise tech consulting will cross $400B as clients pivot toward agentic AI architecture and EU AI Act compliance [107].",
+          "whyItMatters": "Illustrates why consulting firms are recruiting talent with software and regulatory product sense rather than pure generalists [107][108]."
+        }
+      ]
+    },
+    "questionThemes": [
+      {
+        "theme": "Prepare for the Mock Interview",
+        "context": "McKinsey case interviews evaluate hypothesis-driven structuring, quantitative problem-solving, and synthesis. Post-MBA Associates are expected to lead client workstreams from day one [10][11].",
+        "questions": [
+          "In your experience on client engagements, what distinguishes an Associate who merely completes the analysis from one who truly drives the problem-solving dynamic?",
+          "When you evaluate a candidate's case-structuring today, how do you assess whether their framework is tailored to the specific business model versus a memorized structure?"
+        ]
+      },
+      {
+        "theme": "The Associate Role & AI Augmentation",
+        "context": "With McKinsey's proprietary tool Lilli actively used by over 75% of the firm, routine research and initial slide creation are increasingly automated [55][56]. Junior project hours have dropped substantially across the industry [109].",
+        "questions": [
+          "With tools like Lilli automating baseline research and deck structuring, how has the day-to-day role and expectations for a first-year Associate evolved?",
+          "How is McKinsey balancing the efficiency gains of automated research with the need to build foundational, first-principles problem-solving skills in new Associates?"
+        ]
+      },
+      {
+        "theme": "Fintech, Payments, and Digital Transformation",
+        "context": "McKinsey's 2026 Global Payments Report projects growth decelerating to 4% as alternative and instant payment networks compress interchange margins [73]. In Peru, McKinsey Digital co-built BCP's Yape mobile payments wallet [77][78].",
+        "questions": [
+          "Given how instant payment rails like Pix and Bre-B are compressing transaction fee margins in Latin America, where is McKinsey finding the most traction when advising incumbent banks on payments strategy?",
+          "Having worked in consulting in Lima where McKinsey helped build Yape, I saw digital wallets redefine banking; how often do client teams cross-pollinate emerging market payment models into North American engagements?"
+        ]
+      },
+      {
+        "theme": "Outcome Pricing & Product Thinking in Consulting",
+        "context": "Consulting contracts are shifting rapidly toward outcome-based and performance-contingent fees, with McKinsey generating roughly 25% of revenue through risk-aligned structures [49][106].",
+        "questions": [
+          "As McKinsey expands value-contingent pricing, how does that shift client expectations during the final delivery phase of a strategy study?",
+          "For consultants with product and tech backgrounds, what opportunities exist within McKinsey Digital or QuantumBlack to build reusable software assets alongside advisory work?"
+        ]
+      }
+    ],
+    "verify": [
+      "Confirm whether the mock interview interviewer is an active consultant, alumnus, or recruiter.",
+      "Confirm the virtual meeting platform link and whether the format requires on-camera screen sharing or digital whiteboarding.",
+      "Confirm whether the interviewer specializes in McKinsey Digital, QuantumBlack, or general management practice."
+    ],
+    "language": "en",
+    "web": {
+      "sources": [
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE41tnemECG0vsSbjtplY_Ig-EfMb5E7qs9gxNV4M21WrQqbWCVrip5-N3VsOV6r-HdN9CwtT2A1UFp6d8vmlahkVoEjizZolhMsNUwIbLozD8RrcHu4BAHn4Q0qnaSphXAaxK7kK5ptGZS",
+          "title": "salesmotion.io"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQECN7S9c3qiTUwLC741Eq-rqupvC7E4Oy9nMdE5FZNStEvMVaDv2AQyuPONhFg8PM27YQiJ8jDDyI5p7_6BWJE7VfWn-EPmdbLhNgCkeU6Y5czpWyGemzn3WIv0DRxhioqYjqse64orRQ==",
+          "title": "wikipedia.org"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGCjNpYy0eLzuj0uvVeeXSIiqYXlSjNbCW9f1W-dTJ5QeG80VKavgErxJBVIJaIMV_pA9y94lky321mRUgja-2HUzzu2idMICPbB1BOr9lDSyDdBX6FtE_slEAnQahzNaXLQ78xDW2T224jJtOulpFcr4s=",
+          "title": "thefinancestory.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFr3Zk8v5M5yQ1fWzsqjxLf1nwXRSj7Gij75yDPhw91XraD5eixpVIcdxLshOVw72YQJW0WRqq36wYUWyS00E_TYS7alBMTtB1Om6B5-1jsveL12dnqlyJ_vfKcW2lntvsHzjoNZUumm4aD8TagMlgcpQBtldwxxTjUJcqgVL5cQQjgxRDI",
+          "title": "igotanoffer.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHo6PgoXfue4pTTpQ_A2pI47uKFrMIGG4GAgO_2SAHxqENJFDGr07QY00ShNcrQQjbb0-YpPfLmiIJCS9Qb8hUajo2cUS4KQMPPvxXwyEr2kDQrQ2VJmBfnW9wixozSys9JDIh-Y39V3fMgZBqsmqYPY7q3dMU9iBUmUn5w5UuZXSauzjQOvH-eegKsbkoITqBslVk8ab98HBC1YsgSEuUFLdo-xbfVDPIsfKSlYg==",
+          "title": "mckinsey.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEjKcBA7y_a1QfFeavKvwbi95Q3kZs_TCCxvx0s_HdKImUVl90KpodWwoxACdZmq1dshUT4kvhBepRI4EfQr0vnJPU2_VwE-F0dI4vNSYxmTfTK3FfxvVY7Nm_2dF30xlQi5Kw64XD2bP2w3BgQs0J-7BKZswBN4H5NFi67JUnuseivcecA5psPLMP9VvapqflkV0M2DzjjsVUVwnZF",
+          "title": "alicetechnologies.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE8g2_f9rvt5JrRx-FY2b0IP-r1rrY6Q3NQv0EAvLW_hXeDeWAAvquV3oLrdS10vw3frkN4jGqR-N6pu6DhE-nKjyeS1oT0msTVnUdFtOxVTCLFh60XsDPN7aZoKD2CMUR3lwkHr3n08XQKIrr-KkyEex8=",
+          "title": "hyper.ai"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG1nw4kwVHyfN-Ju9r9au3bQnXfYevPLzt2azbp8WOkWQEshuVexlOdp7Q8XbrImZEN2b4rYlIHAhKneaKmAKqNny9clkA_bEHzxTDZypNPQl7MdD_GWFmsfNdmDi4KnmqLSGTqMY8dG9EkPmYK",
+          "title": "finalroundai.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFgxGLUZo8hpZpvgRFEMNfZcISq_MzQX5GJMzd67_CEwt2vQQHGRnA9LNMjkWNpqTpKwyFmarN6OTOwFBaD7ML15e9xZUW0ADB3y-VLP0IvDgZbfLaB0FRG_EkYjtedFYwu1KElH6Q1c3LI",
+          "title": "qz.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGWMqB_v_d9NDU-7kohdd7jBdpUNhfsaMNexoTIA-l97_N2eWtAqUuaMLV7o2jAgu2tTK7q8okrsBbq1eOatiL4FMGflXvwWoL-ddL8j2ITuKZ-8iKIgciTSJgNRi-E4aTQPr-jr5p-Qihy",
+          "title": "mckinsey.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFX0TE08vC-sdHz8HlRjDG6YgBmSfZfu_f7eM4UxWBwBh3cWQQ31U5LFdr3pyoKQmOA5um7yZFXhRHa1goehkM3ewF85N1suxsa8kHp5pamna1qQ7IWf88_UjDfqty8r2ydLIWJfi3Q4UMyOCkYKcUVIRlNk2KsMnQLvYncEux5Qcm7VacO",
+          "title": "wallstreetguide.net"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHMzqgc6D3hOgeiVuqCZzZDedSwKJyqqdVRx3y3turGcTnuGtVOs9KykoiEILjhp0g-wLHIQnCgpGE7b7weN7Dgr00-ItvjUACmAHXa1CtJzDUbRD5UUUrLoI7r9xt0gyND0FtaMS26h8ve2ZvhqmPNApDsYDauJg==",
+          "title": "mckinsey.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF-aPFLhgu-d97wyeR57FOuLNOIay1Gz48C0Wye-OeiiUmLwmlmfsTb0Nc8TpjazRWzTbn_y-QKawNbVT380HC-VjeK4KDm1XmdCFg10N5VK26xruj-EoJe6XjaYHcgKkgY2DuCed6bgXrq-F3ap5ON7ji74VvSDA==",
+          "title": "mckinsey.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFqKFRKK_vzLQpFeAwMTnjaR4SAEjEIGCmXS_bthBEYT_lKISAHYpeR7If2HPeVQf81Y0wXVUvFXcOwDlwnuhOdPAS4oRwiCkFQ17lz06kWOTY9ect5l3Ol27Gsj9D15Q-5hdWUs5myrTppOgeIdD698P7WmTVkJ2u2dYKjUFtbQ_nlMxPc4_9XJ3ePYRIrt-EEfyeooA==",
+          "title": "advizehub.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG9pFj7tAWEjAgnAbPuJOP6UOkZQZO5wphAHmZrM5aCLxsswq_IYWLUGuTtlzv0InVvUOkCpe04K39lltyZqpSuLA09471ZjeGSLyT9cAtyhS-yzJ057qahekcqNFn5l1yb_EEF8EA1gfbLsstg",
+          "title": "fasterthannormal.co"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF1KVWLa9LJQmiH4ZFIRj4Wzk9450Ov2DFWVJrXS9a5Tpq1g9wAA22B_txyZu0LYXbbe4CNxLAlyc436s7apVqbajj3PJ67LI4brwhQ3ekndrQ6taRSgM3UzYoJKnBoZvUCmuKPenEMeexrrHwo-J0iB7rK5HpkKu88H0TOOuj51QmLCc-iKjbh8geDlwulePPZys-F7xCVMP-G7hdZzA==",
+          "title": "irishtimes.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGDY47OQaZUwfHrSomc5S4mNq-lwJ2H0g5uRxkwBmnvBAiN8i2qQlQjGqOK5G5ta9auHyiM4cvBD26gjhPlHuGx6qZVBHl3XXgn0wLUZm4vM98_RU_N3RwPB0nnUDEnrYFcqeidqBgdX_BKPkn01kG6KqQLCcH5zkBVYntKebbj7UA59EdZ2cA3GAos1pW63mxF3vyoafvB3QzELIG1nVRw3uIx-tePvGhFbbn0NekQ96XtO9Gq",
+          "title": "mckinsey.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHyxt6qzkWKZVDAvOam-Cl6FQkiicwr3S7U9GwusN_QBArUL5lq_uM55ktudYAleTpHzuTvQ2HQaKeHuvpxu0LLyZjrFOo6Vyr60SZqFWKmYyLF7H4ZyhNc3theaoDObe4RvmjBEkqGu8RimZOSdA==",
+          "title": "owler.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE5OUcZnURxwUPxU_G0_pDLyB_Mz5QqyABgn5qYlRuU_32NFfKlcQX3WS9-6MQJmdHqcylT-CvATq3xoqo6ftN0ukSYEe6SH70Ogy80SWztpYzCUGytn07dCTHr4q7dfyWOBhFDzTFDPUrxXAwv1nFBQzOeiOQFu25U_jjzQ0Q=",
+          "title": "helios-re.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGg0qCGnkTOLk5fX9IDC33YXPwg95pHul1Cwhq5HePzrnRXTxcst7ubLQAdWQR-qwpCzIPfM4-F2uvmi-S8F_vp6LAKuhkjOtfYmznWtR7VnqHfurJj4Zcre6puIVL-G3HL",
+          "title": "youtube.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFLjnVs1-Oa6DfUK5M1RdPGmMwcc3jVFd1f4puBt1EBUzjS4UoT3zsJyT7k-VGhVg0LF9d3_bJ3XDRnSuYKh3oIC6HMpu88j1yzizDb0dXE5TKUfJgoEXXd0W029VQG_S3g1qokytN_mnvgZB2O3vqMmCoSQoVFuumacMzVq6kBz8tQtAY=",
+          "title": "thebusinessresearchcompany.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH4DriIshF6OkVaGN3HsDrB0-158WUQ-UUpjYLJmMsxEFF0xmRDAqsv5IkSERQsX2WPNlPYQdus8HfiWeLotpYyWhLYfdWkE0V15BBQqmq4LQRm",
+          "title": "premier-research.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFni8F_dotOcoHBtWehM2jIWgH5aigEmS6ICGEPPUYnwboO89FazZaqkod4jSRP7lEELa1_pGMICSxXHArSuhZGczb_XkXic7Ac3qDezrQvcDCuixqhhuKhDrLDbRU813VXzA2V2h-_CdeM0Y2RcEG-hW8LKA0=",
+          "title": "mediabiasfactcheck.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGCLeDQFN7R4HUSvqixxNCryTf0tEPIwvwJ3NydZPQSHP6uh_ykh_pPbqSa6URNHIBYMOmF0oMh5oybfYx_UHjU-Ohg6Yg-5eMmBQpY3tOQQ6RSqGPgB8ET",
+          "title": "clevelandresearch.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGc9_zlMaYYBS8VZT4SvzZhktr9GJqkd5qR9iCH3ETKKVuJaXmNwIf_Yrmzif7Oo0zxAQl5sE3UzHf8bpqz6AuiX4QmVyQul7mXYHFO5VtNBD7EXLDSNJxTS16ZCEt0wE6ftS_UCAzaCwy95A==",
+          "title": "businessinsider.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEuapofxdViGnddsodr2Z2yiTVkYLduFklj7SjetprAMhG5Dt5OFd3euriX5-pxPKq1oLkaDNbbwons6niOSnYurd6Vfl6zIwyRv2M01ZQPdDLX5St9MfNFa9Nltmr2oNj-0BYxB2yPutk=",
+          "title": "investing.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF5ZK-kkvu369nFq3HLjtHPsDh8UxA9uy7ziiWc1mrQhbE-MJKBM7CMX1BOipSyM7Atmy8YMReCEhNKLF52DVLbHekWjRvNUdVq8uUAKsigBAOmjGqqDJnS8-0P8ph1_2D-sK77BDgF-c7BZzGy0JTh5oM=",
+          "title": "thebusinessresearchcompany.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG0-4IMjfJ_WcvBiE9LW98nrOQu4ariDdx6mH0nJe7O0bjavhz3v48iLWiRZ8qZceJ5P873GQjSfvF1qDGX3HSw2Drb1EvIk4TUSwx5av4HAgv2XSrfmPYfWL6yMI69-m4=",
+          "title": "thebusinessresearchcompany.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHAZo0-124htFBBHqcLqBESale5RAqjbe0PkXtfUzFD1p_4IP22nsl9rB1rRbNfK4PfdZmJwOG0hXQRm4gK3MRAbDtV31iEoJ0tchVwzQsAgoD5n0N1EQbPXQuSpWgEL9W5OCb5cO23D62ti-nui1Y81DhXpvJb9OZa-L-3FCX30yu8GOFdFWNFgDOkkJ64EyRzbQK-1orr3QGfSmkuq7USg_qcyLjlRSa8seZh81Tb_pSoFqiK3UaIfBXh35pqjYw=",
+          "title": "thestreet.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE-n1Tbc16Rp2ZvJxE1gB3QSRgfyZrFjmQRZY1P9aYmXBT7agfvVttuDNzzIsgFy_3Jr8BDc7eOiKfSf9TGnCXqfarDYAwqv2qcTWRaIkkXaKb_EJVgAhgBhPn-B1SqxvgQ",
+          "title": "youtube.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEPLXt2zXo_AZCgUp9mS6iNRNSnQT4Xh_R2bdU9cWXsOG44886zoqG2qzhM5wUFfdFLObY2R3Xlm7rIF3B0JJCZ6fFESFbL6B_TuMTwifjQQpwpj_iImPp5Zo92a6bes0ib",
+          "title": "youtube.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG-g6HgpoLThWCM8x-w6qCovf1FFcXNJjDPTMuoGMRIHZlI8vZs2_8N2Ms9c1F0p5_aKYgfwL-ap_SpU1ihvj2YPQeDghj-WTGSQDAGLf9djzgYHdnRcRQxbbUh2Zx6LPyTEVNQuE9lWV0zbdMnpbSSxTxTj18ES5cTqEiGctsgHs4WFrM=",
+          "title": "thebusinessresearchcompany.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHCqF9MlTfSb6IGGYT1ZCEC59NHr8sONW75pRSK3o4AqNHHeD-79L33GKde5Qw43tfd3ObZo0ly-aRAVGKSJBZCw-0lCsfUshc68RyYkxjeQdAvolzaSzkNx61jQB8h6JUdvr_qVirr1cI1D-M_HZpCONlIxScAei0HzDrHbaIlFszADcE61HH8uMUK4eDMrLP0M1ze_owLJEzGDX3o5gOxv_b80vodXy7C9ZpEQ7FcFvsuwzZq10GyJyA14A==",
+          "title": "einnews.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE_U_mIFFx_40-UjaQXX_5Ste4yCp2VRcuIPjU4M3n2eMnJxUnEGtroveiUs6VYCNiINtKdiRS5keXXcXZXTO2RDKbWCdvmO7QeO7lYwmGtZsFnHEOQvh52dACO7KkXhBDRnkyV0f3MHoQ_4XrxZw==",
+          "title": "growjo.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEXV0RxPI7nDlj1guuxXvWiMqSyoPHpcPN8XbPPz5edS3LMyIESeWEiEW6X9kzXaAdbXvcTIGDNnp0OiYMgXIB3cO0hSLlHmJp4l76AoO7yC00JzAxR_IAVzKq4NcfrYvCYTuPSpaRdOz8VDoU=",
+          "title": "fasterthannormal.co"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEOqGW22wWCsh6JJ787LhlBNHMmHS4DoCrhfwsJmyYMth_XV3ARwTSOtYoPcd0TfH0tw-O5HCUeUzRM1zeIIulpg-dhwOwgTEjWcK8w0X820XwmCsolj0FALyKHt8VGWVGtEYH9Nml-oPs=",
+          "title": "salesmotion.io"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFSd2Qiq01NZMx8Omvr56MGW8tluwbiRWf4LUkPpDiwgUso8zlcplgEmbn1jCnJdL8p3ppRX6lF6STfeiTmvt54AkHzrOPHWXg3MjqGNhxuNRsdQmue59HfKq6ZIOFKIp7iyMD3NR_xPcDU0gjNV-ps3M8hggVAMFQHu-m4el2hcD5wPfraScKG5f-Bz-J9KUIXaNkjZZQ6C_ls79lg0_HnR0A-L6AsHxL_5A==",
+          "title": "slashdot.org"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHBQCNexBbNiH_QqBC4lQOMT3LKMkhO9WefmJ5zV97yArkRgMBwmOBtiRXZuIWMrjYdLCb6gK6f5kk_vtZehaygTGRLgffRJji3g_m76qf2c25fSRjUe94=",
+          "title": "slidescience.co"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHyS9r74WSDIlCsOkxO535gahfawG89qtByIgfKohGrTwXSte60w3pe0GWQUvw3X0UOGmXRWf4Ed7I2K2IYTOJxdqHCTyYfgrYdj3ZCD9BvrkMChcQa7snsgqoICbroJAvJLY3Sea4EJ90BjHvUqg==",
+          "title": "strategyu.co"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGRQ6yiETNjsBCNtbn0Zq31b3pwk2WXWF3Yt_YHnIkSWH21vTG4DTVbU_PjZEX7cPsKR7dKKurUmT61D62y8GDd2y774tgw9WVCTxWGlEoi4lpTmRMRYuwiOX2rHuzTke1reuujVI2ZkFeY9jpVcoPECnE0sfsdaOcDkcG1mh_f63Pk3W3I85wK9EaV_9Xy",
+          "title": "cityam.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFgyrTgNzttGL5PNnhVQnbLuylWwwha1WWr2KO6_1pJPP1YroZg_yxVw1wC46wng993CCf2jmQBnZZSV5PGo7vp4ViMDjZvLKM1lpFG-aIGcCjzRKCXktKTJTlAr0RyF4LUvFh0e6dSY-nYJneWdmj8A-mGqZC85HgKVn4=",
+          "title": "consulting.us"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHoS2zw6X6158PDRQ_3mBRLweploQm1rdApy4EblzH0N_3ZdXBhwltOCI7goi-Y330EESW6spjy2tNUmCi-52njx-wcUhqbcKQUjsRgurMTBtZDVMVes0p7J7EFrOzQAIh8oTFe1UwLqUQCh0nSyzMctPOYmz8w1buZd6DmstCwwIWx-ZI07cRe7asK8MpN0GSxK_AUqbMhxbPvpg==",
+          "title": "reddit.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQELHcigD8ddUJg5jxJW43mrgNJfy_itulGdtgirmVVyo8TSR8_5LtB7qHbm6MWXa9YwD7tmtdx54v8SSpLXw17YiIvsLq8QY23PmbPBwXFeMjXbodQrlJm59LjLPFc9Fcg-iXIjCUSbrQUPNML1fBnVwRMQXzNaEps0DvDIkNRF99Zgrod6sqZt7l5a02SQcDF8M3lmscx-3R3TfwWWJWKlaPqju248rOCJLg==",
+          "title": "indiabusinessjournal.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE6OqGzYrXXt8zxG6vX0mk7bkxA2vG7kYYINK4xsO7c00qG6V0kJds2xUTACy6FkBjIEv2Lu4LLWm-pxA9MXJKxTLVRPUeX4oTs6XQ61pYL1WpPgwArZkyBxlA7Phc2EsDO7VBbJQqInME=",
+          "title": "rocketblocks.me"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGmaW0gaA8Bjv9UMKpvQixHInghEblbOMBVXKipWTfyqIxrc3ocev8r-0ibGTk2BJr5exLVFukPnf1e9IXX4czYwn-NsJM_8UFY2kNtAMMmsHNHBmO9fs2wxvDtqRHh0TCmNV4RiItsA0rjKHxQ",
+          "title": "roadtooffer.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE2y2LUruKMn0YjV9FRsnyo1pvACBE1JerMF06-NzebdvndjptfWl8TWcOA_pXCLMus49SFkP0LD1hoxIj54BkjFdZyKxb9c44vN6psc8AAmHA3hRmIMmW9Mdkeh5uVFNPYaSlRIuFsRQ==",
+          "title": "slidescience.co"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHQ0iBSlXPqDL2HjUYAvCnx6l974jzCdFcM1bDvygCn5ziBdPzY-AQcflPjXPhFsS99dUaJAzBwqcoBAW7169U2hcUunTIarjIfVhz69GrTvOfbe8iYw2OA76NSyxlpRuOt7J-P3zebze066piO-0UwtahRV3UNo7YVRrc=",
+          "title": "caseinterviewhub.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHSlZcHKBi6WW5eMW_WxLnNSqwOHV_GKQqpzlLx7quRoIHIJsMrk-aVDxDVjvHCQbMdh3GDcfBlwEWhZIHAzsXwukV21M4BG37900z2lqlcrG_RYMitK-HCy9txIH975vgW-a2tHKDgURZbDZXeanI3l9fGeb1J3dFL1OBLStwMBZtoZtclyeohJPkOcZ8=",
+          "title": "slideworks.io"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHogjDSQG8BdD6zC2-Jg9ihVvwVV0WdAHtkNdzNmas0nKJieCMtgR_qSFAWSC5tlB2zGOxKM_UNGeV-_FU43ssG1bf30IJMNZ9Lo5wkuHBAVglmiCofHc9SMlLfXKn7RsQxaFlDnUPQ-4rf3tv33M5RXCps",
+          "title": "goweaver.ai"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGbJJcKmxeElVnWA0nEgqMgtWBee1g1o-jgkvAhpSnRnAnk0eVOLTaWCWhmdFDJ7_JIj1NSTs8eMbZcveCVuls9Amot2S-aVjYKRqwkJW6fx5WXj9637Ho0_UWH9NNVlkLQx47qPLjaFVePUj8dLiPN_p25_zNd8FXkLhijyyk9DQJYr3oB76d8kB2WDEBWiKW1sWdpSjlhs8Ukag8aIMdn",
+          "title": "dataiq.global"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFGG-cFOIMUnI_oaMTG6olhyN1eTQkxgHhJqp7Z3eMLpKyZeduVq0Jh35jAxeL8bS8nbRQH2RGX86oVG0p2Eg8h4pJNshu-oESbAwvnoqQqUxKckR1ayRBxTKIZGJXO7ZuQUSmIPZgvuWbbWpJMgpM5QiEkRsVfVN8dHi-FNieyfa3ffEt_3VAz_Fop_tz-riO-gw4eN78v78WR4Kr6AtNmDQSGUWNFCJG4DzYpOKNpdf0ahfWtAekAAoxeXk2DeefYSKFvIoTD",
+          "title": "mckinsey.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGoxw_z-Xwnq4DtTzPAV0oKNcD8pBUNslh7wbj9wwmXSJWkhDTv6tCCfOcPonHW_-EAHN1Qd0mjtVmuKIqXDZQPrWtofVNA1mcn0VwQu8DtJXjwFPd8jTQoukSu93Yr6oSvghqqe2VmuSUZp_Qqd9F8pebWovyEC6vtOz-ysnEYYevNNO0u-TDx9koOaAeDC_IaEGYNXXUBiw6wStc6kix6I_NK5PP9aLR_KfQ=",
+          "title": "mckinsey.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH3QYlzmLzqFAXmgTKogFMdv9rI_kBn2Vvz5SZKEeHm58Q8d76243UdiS4u-6J7FFB5mmPD0Ghz6U6bUP4qMKsKVrVAR1QOhyYwk7Szs1IGglR7XmVt4KY82Ng=",
+          "title": "imagine.ai"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEXbz2mjmufCLNpj5NNDnB9Ic53mEexudujWjgWYH5FEyGOCmbP1UNH7l9uAd54QNNx_JV7pE2kv7VXrf9G5X39nXYKHrQdhSrZLgvd1xF6JDlYLSDWduErPl2FN9pNyBs=",
+          "title": "youtube.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFPPpb1prH067NdgO0wJ0J9lpAmTSgLhXG0V_aL98mY8fHD-9CdQt2qFTKHNPGdflinAajXKYaHcVgw2bbkklYsdvIzhKlq3ku8GvDOKmFfJrjMFkozOmjs2PIrK-g65PcUzeAo5rPBE4Pm3fmqO4w9N33wV0R5Zb6uNNsVyue3bHCWtJUpQNs-vR-vNAo=",
+          "title": "mckinsey.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHl1Raa9ngFOkAlmxbUGovs-JPP-gCPHftNOe19gcqyRhXs3csRzD3vx77I8_AfZAsYTTqvJF2sjeGcwYBrgKK6RQgBHfcN7aPCc2QPDM2AyXvIfu_QX6C6io-eljOIHEOYMzBcooLBVFgLQxMAeg-JmiIpTgW2mzkiLwyFbwd6BeMEbaSv_w03chgrY1xcBuFC7I7NuOwg",
+          "title": "reddit.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEDS921akUelscrZzTnbC1y5MrF-FIRRqnqGAnh2YnPtVnPHFoBccOC3Sv-Kz42ODEXvkdzYN_U1Rx_pY2xAeYc8KT4Ynlv_PKNjgfN89S-T3_4jFdpRG2lHCf5XMqokrt4QiLEhsfGDkL7aYcOS7NmhfJasDAhWoQ0u41Gzf7ac9klxe6d8SYCl_B6hzro1iOIszOLeXrQcpVp1urrHHRx-ErPD2tr8GAU",
+          "title": "mckinsey.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGLBRGszc3p672nCLkk21Lf-XUmnOVMD9iVwFeuO0Yz-cPTHmuWd5_7-N_8GZH-X0aClMD9PNNIbFiNQ0OeA9XCcSgRRQsyQhpjHiKjtbXbaiN6HorNdWQZq4tuyXBsIA==",
+          "title": "ai.engineer"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHgZ_tMqr0foxssXJj2Qap6R9VSoPM4Y82nsDOK526merNjV0XibfGGN2S4-JcGPhTmxCzkLLhqCmGKlypaKgWfc1AhkcFQPh9jNkxo7Xvy_GSs7OLsEYcaaMlnekoSQ-DejMv9z4nCe7rTYGNfufKD1St6Rzm1Fure5Tkf4Hy6DgH3Vfo9dE_L3wlgV_tZATrsEVZOlV0KwiQDTpbLD4UBscm5r8-SlxtT2-N8z-mccteFlhPIDjIEE6msq3ohVb-JAK45oI1_l76oAryjngfDX3x-iDMHmiMgyHwo5enfBXA=",
+          "title": "mckinsey.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFHt82EhBJioxUHS_tNd0V0ToAKuVN69acbBRjnkXkxqvkBlHf1TYMEAjkhH951INUzHNye3UDiIEOm8sqzW6DNuDMKGTvVBIEEmMeRj3eVYm27gBOtmok0cxAs3tjhWE_h7EYttpeYbUKZG5EtqZj6l-_VY9uLM_J3hnq1WhKfCM3fhiNGyg9M74bSUTRe-M4o2emCbcRFnZhUmqjvGfxN6NQ5tSdAtjkYlRedU3UQZmVBz_sX",
+          "title": "mckinsey.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFyBq-BasTtq7Bpq_MJzIHPHSMDF7ueWiadXPtqXV2EZkgEv_FZ5yFNi-7om70IVtDqXunj8xYj4b2iMok88WXJnZ8mb1_izumgPfxHIG_hIlT_D7uaWaVNoC4Lj6pOLSZdU0qMcdlXB7CA1-RWvtebN-eiC0WW2s6rSxBbfTn1UBtZGReNteCNyPG2te0rzOTV7sAcTBtI1zFcPzH-LA==",
+          "title": "theconsultingreport.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHh2RJvsgc4a1UIFAm6QUAGqpAvC0bqwPNtlPdmF-xjgOSf6aK-AJ4pCiOO3WofcVWrpY5VN1Tz6vqlFNHCNqyvCpJ6aYlfL2m7ThooHUUbzPKc-7PZm0H4aQmu-GsgSW89nlGFdP2yoa1UGVCEYomGFcYI_4Od5su16veNcM3oOyCW1D_Gp7a6yKIlgB57FJWTIpXxAKeh8ubv95EGS3s=",
+          "title": "consultancy.com.au"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHxxMQ58nr0Der5vpfqhD21IU_A00my-YFb2iYBNzGBinPQK-ZabcI1Wr8H6EvI5Kjawq4E2UhmIFEqwZ2DhDDXm8hqH_NR9VZ6_G37yViTGBdhQ7u4-E7d1qcUvIyOeg-q5o78qZbjxQ==",
+          "title": "mckinsey.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF7u8EOUmaFrow4CIKwcD_uHhSzBWU1XWm2fNkXnTSvZFqc8Sh5d1iNhUnNQbdKerxkgt5BwIWfvyUHKf0B8atIS-c578GgHp2lSypsuTfutgttu6x-CEgZKZ9VgNRAOGm7E1mZQWwajCvzTdg1HfCMwrbLN3X8sShwhWDbFFjZFPJcpBzTohLwmhdcARFC",
+          "title": "remio.ai"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHfbI3uGAg-PZBKm-MX7HWXh-_fLokTlB1NHyVKS3BfProKpQmfuSlgKLu8mRoxIjB6pVvc8iEyIK7SeRjZ022I8FXM87YlcbHaQPVlglkMaruU9vVv6xMRiGA2gFpmtpbBHyIRT85Cq1_IFYh8VRN7Xlfxj2c3sdikltmOXvB99mPhXQXUP-a_7sSflT-siDHBnet2K3FD0TbdusPh_wNHUuQQXSPjxYYL2E4SbR72Uan_ZWeyKGPE9A==",
+          "title": "pbs.org"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHM3csHSxr4C6b6LXrxapUzBqjazSrGMa6bdUegBF-CXt-MpGIscxogaExx9a3ZQQgMzld8aTSosDLajwis7BfBndkAo0syvvRhk_BemF0W-0HujZJ5P31yRkHPj3afs7u3UGXBbUhK2prl1RJmsw==",
+          "title": "settlementinsight.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFAZM5iYcYtSDR9xqb8b1esYakObs8qLCAP6T6X8_F_JdZSllli18hxmDrHrCUMKDxlufsVKI31DL7hgbr0IswQoxNeknFtQJBsDrrH5l_K_Di0GAgHIZqK_OtZUkWBSQImi2r443H6iFQjLvNb3WqJBM4RwyGHuZxgGEd2YtXQ4LQ8A0vrblrKQgSbxn63NKOHaAvX4aoBeQGgd7MK2D-FCB0=",
+          "title": "consulting.us"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFJdmj1ShG-6VTEWVzOOzZGdCmbwheG5XwiqxViURf_58AiMMnC7t5df8shX2BGEm-cBjvYKEQIR3i3TaWH3OAGC2UufgietCfonNGnxtHJwjmMBbhFlqwtQ3Cc70oT-XOIQvUgje3g6F8JPkmYRgcYnuGAhwVtyU1s5C4i0AZRlHNlLfdF6B7FiEKuz9z-",
+          "title": "dataconomy.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFIIkg3G_NsfGHvw8e-ik2yh8uilmC-fkqywDWSk3JHcGos12LXHmjgzdaffHxd7w2_yucRXvJQ9dErrd1F6DgmdaLnLQKpq7l9dMBk4_KeydWd49Q8x1iqdlCCbChGlTYRW-LqC4WJp-kVCHYKn3uPEedNZZF0PvXwBfUv5VW-06c=",
+          "title": "cryptobriefing.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEJSG3XuiWSKl5QJxclYJYMT6ytVU7xn5hI0QMitBKACHfa4EVsF-ethCcqA-UP29enERhJHR5ODAwXg1nDtzVdY-jI_yAMAwNOoS6Wzkk2zUs6lXpkNmYc9OvnyXpsEY_Qcu14HwSZlJVOb1DISqYbE7X2TroBT54g3PBREhN72sJaezzd1QUBTtsb7UXTih2C_jaZrN4CcixI4vvEO8_06yi7iegEyNYTYoI=",
+          "title": "mckinsey.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGvFfapoFJ_h2zqgS1rbuNBv5iP_IpsTDhhOoN-9xjgLpx0ixg2Kwug56omaVAm8CtKKsgk8BzI5IV-OzvqDMRRLhYxSg7fwt48JNCUL3_GCUGeWA3aYDOBGlLBIUuoY-NZIhnZGpdyr6LQIDIMp9btGi50xf6x8Xq52e3a1CBBTNKxAlBBo80WjxANJhsIZ3DK312GbOp7EkSc",
+          "title": "fortune.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEmy-UScOACco3GBvftzPskvmmhPB8xCGzDqr_ZwGTlMUZ0rM2qjwbDddfSEaQTHAFZ0L57nu51-Yhj6pJRtpPwj4v3vtr4KjY7QDgWUx_eNxlE2SPHcdJNR4qZeNOnlb7KPKf4hJ3vgw42MnlYfFAuz6y36SF2eycbVAO84BYG8sakuw==",
+          "title": "mckinsey.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHfzmHnQPiwhMLLuq06d0NkovUgKPlEY1_cA_AJUKLAT6-bh0HYwUku8h4vf_FOeTw7zJr5GnzQjnuDFwrwHqJFgxMIJTsFwiffDmXYvfohzTN6X0w-otWHt3bcFqg0vOM7Jby-Rmx-tlXJjniuz7ubFfl9WbW_XMxbBVHczva3DEfMOnHJfFXMQ9m4jtwj_s0=",
+          "title": "mckinsey.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEjy-S8dtP64g-rPOO7hlOfPnD9LO0p68bnSRFnFtgPmifvXZt3KFwqujm15L_01ZyZlam5G0tYGHsQtfNJ9zeYLZSEWb8S_LQfq4GAFdvH3qVcCz47X8NDEakQ8pWh2fhF_o8pXgZQI3fXLwzGQ0anS9Wc38QNXZ5z8-lm6G-eEwXAIxYP-T8P5hA3",
+          "title": "mckinsey.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGqO9hiiEkhY2uXBXQT45zmO-Iw9GKNGqIv7A0GDKoRpBPqejnmosTR2D4bBIx-wplyRCvv3Af0LqoQTvgR16_uvAjQSgLl9ryqjjr_pJxZO6W6IaCMnDnJwGgUm5ichKEGAe1nzFmeNHNLMQqnQqJZUwMc7iPTek2QpHwumpHUKzMmIuPry1I-5mi0emq93kY=",
+          "title": "washu.edu"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH6ZIj9rD72EuxJw6cFdTkqp9-OpPkUhO8i_oktNUreQpPbrMl_rqVQtfZSfn8DIpMNh6_n-_LZhLuRSKAyLws0sCr8Na-c9nJiluZYf0WveslutbB4wYXVuqhDzVqyahmNACQJKnz5QJKEXhF3w8E1k2N0n1UCvatW6z_PhXF9xtj1sTOFwAD06B5Z",
+          "title": "aswell.au"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHlk5tUjIQGAvitWha0ERk55J6DkV0sr7N1KvpAz08XDLX6RKidiCL7_CT7CI6gNswfoqkWnrDdWCAw5yQywp_0H15GgbNMIkh4sy7YgkjW94TwjqH6aKT0pp0=",
+          "title": "mckinsey.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH6ajDwUcrjRzB2i9DVpn7BfWKZ_DCJu7WJ0t_qodBCdGMyg2TINVf7h_HDXf4vXxjunfnaPsAVAwraSPWuGcLxuZV1wPJS1amTq79kAiVn9PrmWnjUhiIk4-mvz0GORA==",
+          "title": "mckinsey.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE5Sk8vKiQMSTPFO9wpsm_Ln_lGarpL89fsN31T0He4ab_kbmySxHo0nImNbwwqUtpk3pNRoQNOIbTJ_fPqyTZVInwfOnVfmzmokd75sU4xGkt0LS3ZTNcUsaDodpWeynW7YdAws-h305IhMTru0N-GnCip3XzQBaFgx-1Jo-28zlugVuxdd20DaS2EjaVnHvJCna5C_uiqr1GrwaJ6pmKQPGGpDn4SEi0q_s7WEi9GwVmM08e1gaIl6e1VyGqXJ3QL4FWrErJGMQ==",
+          "title": "mckinsey.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHUQLWjGIvDUDA1ad_RqBdk3-wnRNfsxjZieFAFv7xD8ajdEtAdd06tOY7hdPEh6c9AqzsH_-QghsrfZ3KBC92lHfAVp7l-9V_8iW_3hvwizpt3R-Xf3iHPzuwfS_KNFSk=",
+          "title": "youtube.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFf2fcufvv2VwNpestzor2aFc_c3QUlgjii8fxuvcsd9Mip-6pnYR-QlfepBywFvLg_4c094DQBbygaYASmFCdYaBBV66vXReCAv6v180746RAPRlmwhZXm4DCJHItIel6UTWYPn8t8e5WidPvaEkDW37xPjWY7tRY2uuhJfDJDsdaie4F7OS8VgBWSnMM=",
+          "title": "dataconomy.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGdRi9KETMFH4IN1IKXcfq8TZzvveHsQNgqPmXW5GYkw_wcyRZRAwFhV6JErjuI-8sDEjZypmAYKGNQPAuuEfocQYYRafJiZ48FhN88J8Z-pqk1nyRenDFgHnUUAxG2n5oVqk8NaTVFWGpJMd3o4H9FUay3bxH1fZjbKYKFbGCcIrhXuL4KkwsFEnvcnPY=",
+          "title": "briefs.co"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGFaHwZ5jP5QGMMYPGbWFQXxLE3sdrqHh_wK14XQDV4VS-_4lcxBnFgipDSy4F-0g9t8GDb02U1lgRtIMaiP2Ox-wF38IKmL_terUjZ9poz_nka70U8FPsfAFMq9X1JQI9h3fBpI3sgsL_7lHhXzg==",
+          "title": "settlementinsight.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHtpVGCOrX_eXFkNUF0JlFQbPB9_XpWb2LIQxxejCQi_JRVHLXT01oiaB5ZRt8Tki0hawvG1TEpF44xVBT1LD2LILOjuWdR8VpE5XqKb9GsZRhNo60hwxWJOoN5DAgNwnOKKYO3adptOUjGnCcc2FonR9xqT_PeIVvvwh4FIeQ9WkYqo29bcPO00V-F9pVXCx5eRWZHk-BEIJr_gncAI5UBgXc=",
+          "title": "rgrdlaw.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG2yPNx66BDGYfCjobt9eZ6fa_XvBx4cgTxiqYxPij8rBCDrwctsfy6rhyRStlDvH9DrnYEQLkGyRqrh4WpN_scxL0_6cDLb4s3eriPD2pTCI-7BKiq0ZZkJ7vCbbHtnCzJ6YF5EPNfpyw1y9zxdMHQVlazebn6WGOhamtxUECkVnKB_rN1cuMem672T6KpVfy6sx0O8jX2_T6U224RkztJBRP011hY",
+          "title": "courthousenews.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGsiM6UmfYhlBc63KrHGon59fsE3eq3mq1vcoeYPwPYQ51yu9Bby4FadbM9fq4Q-q7gBKl-ZTZTXGR045GC6B9F9E78euezHQ-1qRGnEyUZ_rNGV84saaRHgkkFLxQX1rEwiALdW2P5Uz-i_b_G",
+          "title": "finalroundai.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHIh7Rah9YYaLJNgbrZhx6fS18BSRt4zzk3FbxPtzl2n7lx9uN_q8ddbycOu7wRJvlSO6oVAvDMkOpnAeMhS73TPuEh2Ajj8NHWvs1IL1XQIOSyDtcxfkw_5IlPmJHzGoVbRHH8yA==",
+          "title": "strategycase.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFWc7G7AUxV8filjsmtyn2GTwJuXb2437sPUoqvRfZJ5DWObqXo176OLZQZ-5Ug3SluSpsDDcKd9f9WzM0kzrxLceNgDW3aXmrnymIUNhtA88TPXDZ4SHnwtrNlhvaYdeJXKPMsO2fBWYUPvIRno3nZg4CVP5NwJjTRSknbAwYMYoFyyg==",
+          "title": "strat-bridge.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG3LJHA5eMgPQmclOUDjW8wvIIieDyGdvsC8acAIvtpHP7IIH9jd7l3JKdEYfORVpp4lTOSl0deII5onZOjX031Ma1bluQhSBG5CNTqOr-H9Dp9KJyU0O8G2_U2tPFqSkaQgjJvSJDQq14ZTvaUaCvONa9w3cQ2aIrdHPooQBWRdL-t5zFc5S605TW2aadi0P08I5Mq7zaj12GGflZCpPEx927AvRbVFIc=",
+          "title": "parloa.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFpWll4Lr9cLmHwOIjJp8NeoRx_akkVrxJ-a9EcN2FTcSjrVwaTnqQiabjO0-KBNe3dVZxxgJnOq9JvZDyN5EdS8QNtBxtkwA9nqzCbfkL6VA8Q-u-pjQhaUiYnLzrAHEdt4nU2Ft_1ky41Ot23XXj-jYSpzw==",
+          "title": "provequity.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHQ7RvAhSBylhj41YIBqR3M_usNziyj_M7Oc4I-xPeHIIJbtGhJ5r7b0h1Nysk4e0T0q6-eavxB_wNbovdy75A3eTAhPJkfvfsd9GdUo4eiE9pBd90GYiDYgqG-iHuOHDTJBZkQbat36MC73HmBb5zCbKn9DYzkHsZDyV-McCvNa57DA7gefpyOvl8jdqm94mQ=",
+          "title": "mckinsey.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH5AZdtaSIMwZUbHAebfJPglZmTgiAFLG9vi3FawWwE93WJ4HfafNlt4oAKt5uT-k3jsMEaBZb0cRKqVTgkj8PRngeY6EzjLoY-OE-MJJEipD2ntO4JjAuCcgGpg7-3SXO81l5R6mW6sBzHpTBdj1xd5YJID_vZhSxliUsnQOKKd1pe3qL4mGbZ6pOt",
+          "title": "mckinsey.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG35sYcHJvgS0EOIng6B6wZVTty45kDcKhiUUxWZL1HGnOhsLjLsbsDJemOZwHZCalyhsgLH_NWiUqfJUIobD5DfnWqd0evsrJxFGwyEQabyXILBNCVW2oOYVJRlKK6t-r_3vJb3xeTSqZqRm9Pbjp8a945vYPEvrW7Agr1fBfa4cpb0P4g_tpn6IlIIuOtaeNqtbq5follSmuSJZC2dtb9g7i3kRkDOeGmMW4G2LPMRzmL9WW-6wQUSjdv",
+          "title": "dhinsights.org"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE0kIemlfG2f5d09sUpodIfpIiPx1F_t3Ct4AwSKWhuy-ZrcRElbRSXvWWqOJgQqU6AoBKd7Xhxo65liuap5K2B8tynDU-VEIt5yJUVmB_I-pFLegINiVo6T0YbUBeai9XiHPXOr-WxGgT9ArHNRShMWFeI_g1h4iRoW4BL03V9BwBTttMrEQk=",
+          "title": "consulting.us"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHd524qrVN2eBsliQ5nIP_93k3fUdzyj5VM3H7foK4vhJbuK9OFjupP60EwlV0dzJX6W8-OWgGGJ9NTqQM2f7hbg9w1T22kuEVqlSfCV5X7RD88DsgqIe9niqGtfHDuNmHaitB8UYpdwOFBit78PqOVi3oSRWMgf8lQhwxLSypQcYPMl52X0Q6qlaY3xtE-_fI4om7r4_MWG-gbhV1RrQUN0qmoCVnasoXSfjVpjA8HEO1Yw0fyhY_jC9Vi8MGXVI-YcQLtzm7Sh3GpvusbYM4=",
+          "title": "prnewswire.co.uk"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGX_G9wJKqJx2XfQMIX7sWqrrl0TZ_YQ3noLI93g5sYSJAzb8Uu1Q13Lqh1F_PIhFw35i_Ps41CsxaeOmvpFgPsaNrDCsuD580PsE0aNX67qfj9OjTeiivuHlMxc7I=",
+          "title": "mckinsey.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGa86DEB0xTz5NK3AI164gHToDHbNdMq892r8smA5KCgsGR3v1DGXQWpcX0zFZlwmXqX1MJRzByLybGqabJkS8WELhWC2wdsnODtL7tHlSm_S8Hnd7rkyjwGBPyhBw=",
+          "title": "mckinsey.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF-oYy4tB0hdjyWmnvkPc-nMTQwER1z3lAzE9Crb8-AGeQ8u2e6LQHUP1B7Vcm_darnSy48YrjTDGvjbN0uJUS-ptpiAOhrE6wv_LwJkS6TxtY-Jx2GvDc-DO9VKe_f2eOHzJg3",
+          "title": "mckinsey.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE6HELzkRx8Gi1NImf3K9uHve8ubZ0zPR8vXWX4tPxmF-52pvY-6IAUpTj7skeQ6T8pcjgKytcadZwPdjCLjVUq_Yav3xmT_qTbYRDo1i6-p59LaLXN74TC74RheUO_sw==",
+          "title": "mckinsey.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF-qTzHyAzDf_PnSbgXqgesyTZjbFaZVTdErB4B6mNIEe5rV9Neyi1qkpUboS-oAzTTo8o_EnrkKm4yp2c8uvmDP6pfCgsRafqJQO-nAph1ZEdxIRxk-Cwn634cEEqlZhS1TMA9yrMN1Q==",
+          "title": "mckinsey.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFLdPjdrQuy4kB_vGFTk-VE7DeuMN_LG_0QGyIFfcMrwYl60vKeA7V79nTfh6hY2tYj8KVIyBUx_hzbY0qWJsywrIl444qpB30Mm0dNFljGE1srflo3WE36R5jvA0NMrR1SdVwGdJrNSqmgXa7TP0Cd4NSI6Zae-6hIhOHyM-82pyy1n_sgeoO8R0XiRwx58zwTUCjjwYBymF3d50s96wuz9EuVbcSinTC5PCA4c93GZUCqBUE2ZTYL5hZQIl_mvsb0qGgvC2W1oA==",
+          "title": "mckinsey.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE9WAuRt54iszxaLEv-MBhEarkbY6_WywvURhIh1zhmhGmNKq83Jt0zYxr6bTpSMq1JE1Xt9EYymie4uec9gs2rLtNDpXOlhApnjw1nmxCdWu_V9oqJSorOq8oSmRpFNcQl0__PVSTxJsVDMKXlIWOGS2Rc0c04DgLUKgHPO65SoyBqaOAbFQSh8SQdwEB3FehXcYCG99RGCcMPIsdvUCX8MDd5F_J2FEm5xFDhdw2A0PslE9JUWeqlpShbUzm1UQ==",
+          "title": "andina.pe"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEhjSOaspYmFHtWPy5XCvJgqtyL4-NghDFZ5GLfqPlLY1qygi1vRhuMWlT8aeFZi4pu5h6-9PjGTepoHGTX90ydugywatrzC_sP7jqxGVbcXAvU9cPlF8EprMMSVjfvTxeJdw==",
+          "title": "gartner.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF8_tkhe_yS0u9h2rhmri49bEnc7fJOK1rBtDvamt2fE7moxr5O0B7m58bl3B4AjnOvDFDWluYJPGYs3IlhZgNv-lzIlUnVoSQwWswQFf8yrRoqZV_Jp7YX11QdkG1bxWuOoXi5crsS86HDeWZk4EAhtYpEHr243PxHtpMGWa1LqXjqtdgC7wwgOKvKnZ32",
+          "title": "crossing.one"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG-iucwDy50T2juf9A8GoJyQdgg-cYB8T2c-WVLkAHHNwE128bzGn8Glni3lW3siXE7Epwx_8MkMXRN507HEsj8X9gRazm55EHcvQDCDgfYfQ3hW2_b82__OBOfFHgttlew8lLBUPoMJRP28tsi6P1HiHv1tP56R1XKg7VyYP-dwiOt",
+          "title": "flowscope.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHRVmzIwR4lNHQfkFCjKvGp3Am1lEEb5aCE_jkQOS-N2KsukM7UXYjrw5oMMrlMHM5M4JRWoRmjGw-BAUYBzGtWRy2zEH6LMrFsLvPWwQ1c26X9tE2eba5jDm5efJgr80o7zotmPDQTFiwexA==",
+          "title": "leadwithai.co"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGuNcD3_ioIi6GDsdeNiVaiBK52Lbnw1FW-tA_JEIC0ve3pAGrAGYVem5DCbQbrl-tuuzhRz6nNwG2K_8nf0q1ZldC6b1onM4fpN-J4h26fVTGEJ4XIEk0BeX902pVXd_QeDy3g1YsP4ojrk3a3Al-vh6P1zrZOx3VYFSIK3ANEt2VizfJ1CNo-uBuSka2A7krY",
+          "title": "sourceglobalresearch.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEpRGi-FjYTRWx4c7t7wY0r4Z5-EUnJ-A3jZ3RdIV1n43-0tqIRfw3KeIHup9GAoREbCe7IOTvDMuUV_CPX22XaJQ_ssHQ4BwKQGmgwHMbEYRpdSZO4wLuyZPYm49RYPPJmJRxtSA4zGf6pH30nXuCDYoMZGiSjLCajfB2OZF6rmW03JahibJRmTzEyLAIPVumjA8CHags_Vx5rxDKLrtycuMj7yasY3X8tn1AqpWX7gBQ3QRytBEvkzk299A9d8bAOY8bxAQ==",
+          "title": "sourceglobalresearch.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHe2zWWCJVbIZ_aTuAOw_rp6UZIwpjBIzQyHkX2dUeoDN5TrpJHHQv-E4pTL9mWfiiknmlP2jCYv1mm4Tir0Btr8rDIKcEZXlA2CDgaLqBCvWI7gV9aN6KFXXH9OFerWrBuPhr-yUgX8DfD_pGgODdufT4l5XXwdehJ7cVUaPdjvLKxwTRyLb6Rnk-XBW8l2OQHWOMP0yt0i4GtWyeScbs9s394ugdbgdyoKzTIY5NX8NWyw-PmGMfVIm72oQmnhXBGT_lw",
+          "title": "roiscale.ai"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGbCSs0-TSFmax3ZGECvsCA2vQiY0UwAv9ZMJXQLqZoA5fVCX17oNlE4QZ2RwTbSB8ivM5-s7_mjnCFUC0I5ZVKB87xVzkHG-bFAaGbvNNocyYydAEizVMzNUtat6ZDbJGG8dJvCLY5CVq8uu-VZ0aN0yAkp5Mq-RrCGuaCkqU7rg22imjhPzl0C8IsLbT0QjXkFxkZCTo5wTK6IeS5NzSGvM5j44uNbg_cu_Va-JWE_AVGuHzvWgtjbY8oPAcww8PzCbu7hPA=",
+          "title": "gartner.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFPuoVxPyf7BDGHZAjj2LuyBw5yvd1G7hehHU7b3_eGqL9EinWsG1TUKyAWANJY6mOeAXjUizwvc0IPJmMjBxVHM8FrRigBq7rPE6SasMTWBoQ0M31bPkr4ZSuJazFGZK5Fp2-rZd43XkhoahOsDLFJC7NHwMVIzgn56B9ZY829zsfNIfaFsd6dx4nIqrYO2sVif2l-mIDJt451-meqvLIzN6-mGkH0",
+          "title": "inc.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHCSwnW7Epgy6hCM9TBwNQTVEVFdlPCdYaNpgd0NBwf0D44HbbXkPAbO7ypQoUtxHV83FVDARJ_3p1msJ4vX1_3OuwXgZyFeWP8TM6MlhKelXbA62r-Mvtl0Vw5_sr1_nR4mD9MZgMbh5EPNF-gZPsYX4ltGNy37o9fUU6ofqy2DhTqMUWma1oOFEROZJWY2WQq1kg=",
+          "title": "mbaandbeyond.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGhKoI5JM3kh803tw7i-MgBmVJgFV2pLV5zwrRLvrZL6TJnZIckCs7Eu8asp60S485v90u6SQtPShP9Yb-pN7lNC0_OPHcN1a467i5R3Kb3M_oGzWFAFEnk3KEfTp9j4l1HBn4=",
+          "title": "itbudgetcalculator.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHsJ5rvw63NaubmllmW4aAOFOv0poZc4u8GMB3LEBLNtmMKpHL34muMcl7ohbSZRMYEJVywtFCoCehNgT0WFtfJaujglRgMbCcMuT8AjU0bsJgbRRy2aCkSQYRbtg_WVF_Z",
+          "title": "bcg.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEuZ-L_pol410ilo9gxa0zFQ9Q6gIxn3haKDyQpcpzwb3K8rj0nkSupaZ6WXLxVvMRW49hMhhENdfjq6gxYQDjl9cpmtXTwLthnWA3bboqiiKHgKA1aF9EsGnKgBbDYJ9XTorj_1pwJijRa-D5gohZiyE4wP6R8JP5BOCZBJw84KjP-PHyuiQ4Pj4OaWcI_Eh9HE2znS-oe6WS-9lwT2rhiu8WvZ8KMYwhZ9AAFo6ltPWJOa_0ZbylIN5qV8q7tVjHObg2LMWrdFVk=",
+          "title": "prnewswire.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEU3-t5TYXQDJFNHQQtkkvMRuOpjZuEci_MkJz0MCYVUnxzhmJU1HglixIwjHlpfzc9jzsQ5IlwbkFIjXa-6URfdKIV2kMrDizI7ww0BJrYCjM7I73KGLnxQQ6t2u3K-NnV-GSpPR5sKn0Vr1ptSYhIaJo794EBwspSoC-P",
+          "title": "bcg.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG5dAf5me-gSnviBPAfxcl52VaLjoTargJ1bD9kP3ETDL6eNYDN9AAPf5KThve_1XWtZS5un1cH2aEYQ4GUoBitTs6snjrPYtMyLe8tq4YzeHNxWr8RysWwQNFf0aIMHCsQBZ-2MfOOK78=",
+          "title": "deloitte.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEOdOl73j6cx2T6jlE7HKaef-fD5R1zjh2cJndkL8uk7VqqR1jcC3PHZNSWJm4RHfH_TS5BkLvpQwtFmsMSfUSMi7Ae5LBQ6XuSaCp9LdXy-YWqr_n_gllC6jiSjzKCNevB-A_2A6fsY30Y2z0=",
+          "title": "deloitte.nl"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFumF53YqCyCZdLsMFnDv5D4pFD9biYhXQy-LNC8kQRkSnEBFjndH0Ub9I0sP01gCMTrWvfs9qOpY3DsPffCtAXjGSWilgdZr4qXHcq8TKQKjmLykC_tkNxQeiBHaa7TGYeX50935zwp4XTxQYmN1eIJ1R_RdRQdswG_lN0p2r7l44qBDrjtHUn2h9dCPY_kQ4aWyUZOsiA374nLMw_qsCrlmERAWFF",
+          "title": "deloitte.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGc5NFX4GK4Tddfzgh2ULTDSU2h5HDciKzFPtXUxOwSpU3s8rzFq0BfonMT1JYWOzqY_4LW8--TEV_xtMTv2RzsR_D6jo-XFGKmxIDS-sgkGH4DYQcHZvHLnE5b1Do=",
+          "title": "pwc.com"
+        }
+      ],
+      "queries": [
+        "\"McKinsey\" \"partnership\" generative AI 2024 OR 2025",
+        "McKinsey company revenue 2023 2024",
+        "McKinsey layoffs investments AI acquisitions",
+        "McKinsey MBA associate job posting description",
+        "\"The Business Research Company\" careers",
+        "\"Research Company\" business",
+        "\"Research Company\" stock ticker",
+        "Research Company",
+        "\"Research Company\" OR \"Research Co.\"",
+        "\"The Business Research Company\" revenue",
+        "Research Co",
+        "mckinsey lawsuits opioid settlement 2024 2025",
+        "mckinsey consulting revenue target",
+        "mckinsey revenue 2024 2025",
+        "mckinsey \"QuantumBlack\" acquisitions partners",
+        "mckinsey billing rates pricing partner",
+        "mckinsey layoffs restructuring \"Project Magnolia\"",
+        "mckinsey lilli ai technology",
+        "\"Bob Sternfels\" re-elected mckinsey",
+        "McKinsey Latin America payments fintech",
+        "McKinsey Peru payments fintech",
+        "McKinsey news October 2026",
+        "McKinsey news November 2026",
+        "McKinsey news September 2026",
+        "McKinsey Peru Lima",
+        "\"McKinsey\" \"Lima\" office Peru partners",
+        "McKinsey news 2026",
+        "McKinsey lawsuits settlements 2026",
+        "McKinsey news September 2026 OR October 2026 OR November 2026",
+        "McKinsey layoffs restructuring 2026",
+        "McKinsey Peru payments consulting",
+        "McKinsey acquisition 2026",
+        "McKinsey partnership announcement 2026",
+        "\"McKinsey\" Peru \"payments\" OR \"fintech\" 2024 OR 2025 OR 2026",
+        "\"Source Global Research\" \"AI\" consulting 2026",
+        "\"Source Global Research\" pricing outcome-based 2026 consulting",
+        "management consulting industry trends 2026 data Gartner",
+        "Source Global Research consulting market growth 2025 2026",
+        "MBA consulting hiring trends 2025 2026 Financial Times",
+        "Gartner IT services consulting spending forecast 2025 2026"
+      ],
+      "suggestionsHtml": "<style>\n.container {\n  align-items: center;\n  border-radius: 8px;\n  display: flex;\n  font-family: Google Sans, Roboto, sans-serif;\n  font-size: 14px;\n  line-height: 20px;\n  padding: 8px 12px;\n}\n.chip {\n  display: inline-block;\n  border: solid 1px;\n  border-radius: 16px;\n  min-width: 14px;\n  padding: 5px 16px;\n  text-align: center;\n  user-select: none;\n  margin: 0 8px;\n  -webkit-tap-highlight-color: transparent;\n}\n.carousel {\n  overflow: auto;\n  scrollbar-width: none;\n  white-space: nowrap;\n  margin-right: -12px;\n}\n.headline {\n  display: flex;\n  margin-right: 4px;\n}\n.gradient-container {\n  position: relative;\n}\n.gradient {\n  position: absolute;\n  transform: translate(3px, -9px);\n  height: 36px;\n  width: 9px;\n}\n@media (prefers-color-scheme: light) {\n  .container {\n    background-color: #fafafa;\n    box-shadow: 0 0 0 1px #0000000f;\n  }\n  .headline-label {\n    color: #1f1f1f;\n  }\n  .chip {\n    background-color: #ffffff;\n    border-color: #d2d2d2;\n    color: #5e5e5e;\n    text-decoration: none;\n  }\n  .chip:hover {\n    background-color: #f2f2f2;\n  }\n  .chip:focus {\n    background-color: #f2f2f2;\n  }\n  .chip:active {\n    background-color: #d8d8d8;\n    border-color: #b6b6b6;\n  }\n  .logo-dark {\n    display: none;\n  }\n  .gradient {\n    background: linear-gradient(90deg, #fafafa 15%, #fafafa00 100%);\n  }\n}\n@media (prefers-color-scheme: dark) {\n  .container {\n    background-color: #1f1f1f;\n    box-shadow: 0 0 0 1px #ffffff26;\n  }\n  .headline-label {\n    color: #fff;\n  }\n  .chip {\n    background-color: #2c2c2c;\n    border-color: #3c4043;\n    color: #fff;\n    text-decoration: none;\n  }\n  .chip:hover {\n    background-color: #353536;\n  }\n  .chip:focus {\n    background-color: #353536;\n  }\n  .chip:active {\n    background-color: #464849;\n    border-color: #53575b;\n  }\n  .logo-light {\n    display: none;\n  }\n  .gradient {\n    background: linear-gradient(90deg, #1f1f1f 15%, #1f1f1f00 100%);\n  }\n}\n</style>\n<div class=\"container\">\n  <div class=\"headline\">\n    <svg class=\"logo-light\" width=\"18\" height=\"18\" viewBox=\"9 9 35 35\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M42.8622 27.0064C42.8622 25.7839 42.7525 24.6084 42.5487 23.4799H26.3109V30.1568H35.5897C35.1821 32.3041 33.9596 34.1222 32.1258 35.3448V39.6864H37.7213C40.9814 36.677 42.8622 32.2571 42.8622 27.0064V27.0064Z\" fill=\"#4285F4\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M26.3109 43.8555C30.9659 43.8555 34.8687 42.3195 37.7213 39.6863L32.1258 35.3447C30.5898 36.3792 28.6306 37.0061 26.3109 37.0061C21.8282 37.0061 18.0195 33.9811 16.6559 29.906H10.9194V34.3573C13.7563 39.9841 19.5712 43.8555 26.3109 43.8555V43.8555Z\" fill=\"#34A853\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M16.6559 29.8904C16.3111 28.8559 16.1074 27.7588 16.1074 26.6146C16.1074 25.4704 16.3111 24.3733 16.6559 23.3388V18.8875H10.9194C9.74388 21.2072 9.06992 23.8247 9.06992 26.6146C9.06992 29.4045 9.74388 32.022 10.9194 34.3417L15.3864 30.8621L16.6559 29.8904V29.8904Z\" fill=\"#FBBC05\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M26.3109 16.2386C28.85 16.2386 31.107 17.1164 32.9095 18.8091L37.8466 13.8719C34.853 11.082 30.9659 9.3736 26.3109 9.3736C19.5712 9.3736 13.7563 13.245 10.9194 18.8875L16.6559 23.3388C18.0195 19.2636 21.8282 16.2386 26.3109 16.2386V16.2386Z\" fill=\"#EA4335\"/>\n    </svg>\n    <svg class=\"logo-dark\" width=\"18\" height=\"18\" viewBox=\"0 0 48 48\" xmlns=\"http://www.w3.org/2000/svg\">\n      <circle cx=\"24\" cy=\"23\" fill=\"#FFF\" r=\"22\"/>\n      <path d=\"M33.76 34.26c2.75-2.56 4.49-6.37 4.49-11.26 0-.89-.08-1.84-.29-3H24.01v5.99h8.03c-.4 2.02-1.5 3.56-3.07 4.56v.75l3.91 2.97h.88z\" fill=\"#4285F4\"/>\n      <path d=\"M15.58 25.77A8.845 8.845 0 0 0 24 31.86c1.92 0 3.62-.46 4.97-1.31l4.79 3.71C31.14 36.7 27.65 38 24 38c-5.93 0-11.01-3.4-13.45-8.36l.17-1.01 4.06-2.85h.8z\" fill=\"#34A853\"/>\n      <path d=\"M15.59 20.21a8.864 8.864 0 0 0 0 5.58l-5.03 3.86c-.98-2-1.53-4.25-1.53-6.64 0-2.39.55-4.64 1.53-6.64l1-.22 3.81 2.98.22 1.08z\" fill=\"#FBBC05\"/>\n      <path d=\"M24 14.14c2.11 0 4.02.75 5.52 1.98l4.36-4.36C31.22 9.43 27.81 8 24 8c-5.93 0-11.01 3.4-13.45 8.36l5.03 3.85A8.86 8.86 0 0 1 24 14.14z\" fill=\"#EA4335\"/>\n    </svg>\n    <div class=\"gradient-container\"><div class=\"gradient\"></div></div>\n  </div>\n  <div class=\"carousel\">\n<a class=\"chip\" href=\"https://www.google.com/search?q=%22McKinsey%22+%22partnership%22+generative+AI+2024+OR+2025&client=app-vertex-grounding&safesearch=active\">&quot;McKinsey&quot; &quot;partnership&quot; generative AI 2024 OR 2025</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=McKinsey+company+revenue+2023+2024&client=app-vertex-grounding&safesearch=active\">McKinsey company revenue 2023 2024</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=McKinsey+layoffs+investments+AI+acquisitions&client=app-vertex-grounding&safesearch=active\">McKinsey layoffs investments AI acquisitions</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=McKinsey+MBA+associate+job+posting+description&client=app-vertex-grounding&safesearch=active\">McKinsey MBA associate job posting description</a>\n  </div>\n</div>"
+    }
+  }
+}

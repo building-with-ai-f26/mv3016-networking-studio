@@ -250,6 +250,8 @@ export interface PersistedState {
   dismissedSuggestions?: string[];
   /** Google Calendar events of the last month (cleaned: no emails or links), kept even after Google stops returning them. */
   calendarCache?: GoogleCalendarEvent[];
+  /** Real news articles the student saved (Build 4), so Saved and Lab keep them after the daily refresh. */
+  savedArticles?: Article[];
   version: 1;
   profile: Profile;
   briefStatus: Record<string, BriefStatus>;
@@ -431,6 +433,8 @@ export interface AiBriefV3 {
   event: { title: string; when: string; where: string; format: string; topic: string };
   angle: string;
   angleBullets: string[];
+  /** Build 4: the 3 things to remember, shown in "At a glance". */
+  keyIdeas?: string[];
   /** The big picture: what is happening at the company, industry shifts, competition, open challenges. */
   bigPicture?: { company: string[]; industry: string[]; competition: string[]; challenges: string[] };
   people: Array<{ name: string; roleNow: string; affiliation: string; summary: string; timeline: Array<{ years: string; company: string; role: string }>; education: string; highlights: string[]; whyItMatters: string; caveat: string }>;

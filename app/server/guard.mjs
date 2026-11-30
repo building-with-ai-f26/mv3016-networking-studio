@@ -24,6 +24,8 @@ export const LIMITS = {
   gmailSend: { max: 10, windowMs: 60 * 60_000 },
   // Discover (web search, newsletters, CampusGroups): runs on its own once a day / every few hours; this caps manual refreshes.
   discover: { max: 10, windowMs: 60 * 60_000 },
+  // Real news: cached per day, so a visitor only needs a few calls per hour.
+  news: { max: 20, windowMs: 60 * 60_000 },
   // Without sign-in (demo mode, identified by IP): stricter.
 
   aiAnon: { max: 10, windowMs: 60 * 60_000 },

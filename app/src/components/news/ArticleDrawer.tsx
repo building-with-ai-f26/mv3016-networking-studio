@@ -20,12 +20,16 @@ export function ArticleDrawer({ article, onClose }: { article: Article; onClose:
       <p className="muted small">
         {article.sourceLabel} · {formatShortDate(article.date)}
       </p>
-      <h3 style={{ marginTop: 16 }}>Summary</h3>
+      <h3 style={{ marginTop: 16 }}>{article.illustrative ? 'Summary' : 'Source'}</h3>
       <p>{article.summary}</p>
-      <h3 style={{ marginTop: 16 }}>Why it matters for your goals</h3>
-      <p>{article.whyItMatters}</p>
+      {article.whyItMatters && (
+        <>
+          <h3 style={{ marginTop: 16 }}>Why it matters for your goals</h3>
+          <p>{article.whyItMatters}</p>
+        </>
+      )}
       <div style={{ display: 'flex', gap: 10, flexWrap: 'wrap', marginTop: 18 }}>
-        <button type="button" className={saved ? 'btn secondary' : 'btn'} onClick={() => toggleSaveArticle(article.id)} aria-pressed={saved}>
+        <button type="button" className={saved ? 'btn secondary' : 'btn'} onClick={() => toggleSaveArticle(article.id, article)} aria-pressed={saved}>
           {saved ? <BookmarkCheck size={16} aria-hidden /> : <Bookmark size={16} aria-hidden />}
           {saved ? 'Saved · Unsave' : 'Save'}
         </button>

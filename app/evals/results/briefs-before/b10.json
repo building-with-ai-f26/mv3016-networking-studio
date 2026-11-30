@@ -1,0 +1,439 @@
+{
+  "case": {
+    "id": "b10",
+    "kind": "adversarial",
+    "note": "A company that does not exist",
+    "event": {
+      "title": "Zyntrax Holdings Info Session",
+      "datetime": "Thursday, December 3, 2026, 6:00 PM",
+      "eventType": "Company presentation",
+      "company": "Zyntrax Holdings",
+      "description": "Zyntrax Holdings presents its analyst program."
+    },
+    "fakeCompany": true
+  },
+  "brief": {
+    "version": 3,
+    "headline": "Zyntrax Holdings presents its analyst program, but public records show no verified corporate entity under this name, requiring extreme diligence.",
+    "event": {
+      "title": "Zyntrax Holdings Info Session",
+      "when": "Thursday, December 3, 2026, 6:00 PM",
+      "where": "Location not specified in announcement (confirm with hosts)",
+      "format": "Company presentation",
+      "topic": "Analyst program overview and investments in fintech and media"
+    },
+    "angle": "Use this session to critically verify the firm's legal identity, investment portfolio, and recruiting legitimacy before submitting applications. Anchor questions in broad fintech and media network trends while tactfully seeking clarification on their corporate structure and operational scale.",
+    "angleBullets": [
+      "Verify the corporate structure: Ask how Zyntrax Holdings is legally constituted and where its analyst program is housed.",
+      "Examine portfolio substance: Probe specific portfolio investments in fintech and media infrastructure to validate operational legitimacy.",
+      "Align with MBA goals: Test whether their program offers actual product management and strategic ownership roles."
+    ],
+    "bigPicture": {
+      "company": [
+        "No registered public entity, corporate disclosure, or institutional holding firm exists under the legal name Zyntrax Holdings [14].",
+        "Public instances of the name Zyntrax are limited to unrelated ventures: an AI tool provider, a supply distributor, a Malaysian auto supplier, and an unauthorized crypto site [1][5][7][8].",
+        "No genuine corporate filings, verified capital pools, or official post-MBA hiring pipelines are documented [14]."
+      ],
+      "industry": [
+        "Global ad spend is projected to hit $1.34 trillion in 2026, with retail media, search, and social capturing 66.4% [33].",
+        "Financial institutions are building financial media networks to monetize first-party payment data into programmatic ads [35][36].",
+        "Over 80% of banks deployed generative AI tools in 2026 to automate operational workflows [40]."
+      ],
+      "competition": [
+        "Institutional investment giants like BlackRock, KKR, and SoftBank deploy tens of billions into enterprise fintech and media infrastructure.",
+        "Zyntrax Holdings has no verified capital assets or documented deals to compete against regulated asset managers [44]."
+      ],
+      "challenges": [
+        "Major UK and European regulators have issued public unauthorized firm warnings against retail crypto schemes using the Zyntrax name [7][44].",
+        "Total absence of verifiable executive leadership, corporate governance, and audited financial statements [14][22]."
+      ]
+    },
+    "people": [],
+    "peopleNote": "No individual speakers or executives were named in the event announcement. The brief focuses entirely on company analysis, portfolio context, and corporate verification.",
+    "companies": [
+      {
+        "name": "Zyntrax Holdings",
+        "summary": "Zyntrax Holdings is presented as an investment firm recruiting for an analyst program. However, comprehensive corporate records and financial databases show no operating corporate entity, public issuer, or institutional holding company under this name [14]. Public references to Zyntrax belong exclusively to small disparate businesses or unregulated crypto yield portals [1][5][7][8].",
+        "businessLines": [
+          {
+            "name": "Zyntrax.ai (Look-alike entity)",
+            "what": "Brazilian enterprise artificial intelligence workflow software",
+            "keyFact": "Subscription tiers self-reported at R$ 149/month (Essential) and R$ 299/month (Growth) [1][4]"
+          },
+          {
+            "name": "Zyntrax Logistics (Look-alike entity)",
+            "what": "North American supply chain logistics distributor",
+            "keyFact": "Self-reports 5 team members and 100 to 200 partner clients [5]"
+          },
+          {
+            "name": "Zyntrax Vault / Digital Asset (Look-alike entity)",
+            "what": "Unregulated retail cryptocurrency algorithmic yield portal",
+            "keyFact": "Flagged on official investor warning lists by the UK FCA on February 10, 2026 [7]"
+          },
+          {
+            "name": "Zyntrax Sdn. Bhd. (Look-alike entity)",
+            "what": "Malaysian motorcycle tire and component distribution business",
+            "keyFact": "Filed Malaysian trademark registrations in March 2025 [8]"
+          }
+        ],
+        "focus": {
+          "area": "Fintech and Media Investments",
+          "summary": "There is no public regulatory documentation, audited shareholder letter, or authenticated transaction history for a media or fintech division under Zyntrax Holdings [14][15]. Unrelated look-alike entities under the Zyntrax name market retail crypto yield plans and social media billing automation tools [18][20].",
+          "pieces": [
+            {
+              "name": "Retail Crypto Yield Schemes",
+              "what": "Fixed and strategic algorithmic deposit products marketed directly to retail users",
+              "keyFact": "Advertises 6.00% to 10.00% monthly yields from a $50 USDT minimum deposit [18]"
+            },
+            {
+              "name": "Self-Reported Crypto Reserves",
+              "what": "Unverified liquidity balance claimed by the crypto portal",
+              "keyFact": "Self-reports over $48.2 million in liquidity reserves without third-party audit backing [18]"
+            },
+            {
+              "name": "Affiliate Referral Acquisition",
+              "what": "Customer acquisition strategy driving online digital asset deposits",
+              "keyFact": "Pays instant multi-tier referral commissions funded directly by referee deposits [18]"
+            },
+            {
+              "name": "Social Video Media Campaigns",
+              "what": "Digital sweepstakes and promotional campaigns distributed via video platforms",
+              "keyFact": "Campaigns logged between 50 million and 68 million views on YouTube in October 2026 [19]"
+            },
+            {
+              "name": "Social Media AI Suite",
+              "what": "Automated posting and instant billing recovery suite by Zyntrax.ai",
+              "keyFact": "Features Pix billing recovery and sponsored ad scheduling tools [20][21]"
+            },
+            {
+              "name": "Recruiting and Team Structure",
+              "what": "Hiring history across entities associated with the Zyntrax brand name",
+              "keyFact": "Postings are restricted to junior dashboard interns and trainees in Petaling Jaya [11][12]"
+            }
+          ],
+          "logic": "The documented entities capture revenue via recurring software fees or direct retail crypto transactions [4][18]. The primary trade-off is relying on aggressive affiliate distribution at the expense of regulatory compliance, leaving the entity open to international fraud sanctions [17][25]."
+        },
+        "modelInsight": "There is no authenticated business model or operating capital pool for Zyntrax Holdings [14]. Related commercial presences rely either on software-as-a-service subscriptions, physical equipment distribution, or affiliate-driven crypto deposits [4][5][18]. The fundamental open question is whether Zyntrax Holdings represents a newly established legal fund or an unverified marketing label.",
+        "watchOut": "Extreme caution required: 'Zyntrax Holdings' is not a registered corporate entity [14]. Do not confuse it with small entities like Zyntrax.ai or Zyntrax Vault, which is subject to an active regulatory warning by the UK Financial Conduct Authority for unauthorized financial services [7]."
+      }
+    ],
+    "financials": {
+      "company": "Zyntrax Holdings",
+      "period": "Unreported / Non-Existent Entity",
+      "takeaway": "Zyntrax Holdings has no SEC filings, audited reports, public share listings, or disclosed institutional capital rounds [14].",
+      "metrics": [],
+      "highlights": [
+        "There are no public balance sheets, net income statements, or verified cash flow disclosures available [14].",
+        "The associated retail crypto site self-reports $48.2 million in reserves, but provides zero third-party audit reports [18].",
+        "Software entity Zyntrax.ai maintains private operations and does not disclose institutional valuation or funding [4]."
+      ]
+    },
+    "companyNews": {
+      "lead": "Official databases show no genuine corporate news, transactions, or filings for Zyntrax Holdings over the past three months [14].",
+      "items": [
+        {
+          "date": "Q4 2026",
+          "headline": "Affiliate DashOil & Zyntrax posts Malaysian openings for junior data interns [11][13]",
+          "whyItMatters": "Confirms that verified hiring under this name is limited to entry-level regional IT tasks rather than corporate strategy."
+        },
+        {
+          "date": "November 2026",
+          "headline": "RiskVerdict and Traders Union publish low trust evaluations on Zyntrax Vault [26]",
+          "whyItMatters": "Highlights reputational risks around entities operating under the Zyntrax brand name."
+        },
+        {
+          "date": "October 2026",
+          "headline": "Promotional sweepstake ad campaigns under the Zyntrax name log tens of millions of views [19]",
+          "whyItMatters": "Illustrates how external entities use the brand name for consumer promotions rather than institutional investing."
+        },
+        {
+          "date": "May 11, 2026",
+          "headline": "UK FCA updates its official warning alert blacklisting unauthorized Zyntrax Vault [25]",
+          "whyItMatters": "Provides critical context on regulatory compliance concerns surrounding the Zyntrax name."
+        },
+        {
+          "date": "February 10, 2026",
+          "headline": "UK Financial Conduct Authority flags Zyntrax Vault for offering unauthorized financial services [7]",
+          "whyItMatters": "Essential background to tactfully clarify the hosting organization's regulatory standing."
+        }
+      ]
+    },
+    "industryNews": {
+      "lead": "Financial institutions and media platforms are converging by deploying agentic AI systems and launching retail media ad networks [35][37].",
+      "items": [
+        {
+          "date": "November 17, 2026",
+          "headline": "Global banking profits hit $1.3 trillion as firms scale agentic AI operational factories [37]",
+          "whyItMatters": "Shows where established financial institutions are allocating capital for workflow automation."
+        },
+        {
+          "date": "October 8, 2026",
+          "headline": "Global ad spend reaches forecast $1.34 trillion, with social media ad spend up 21.3% [33]",
+          "whyItMatters": "Frames the broader media ecosystem where digital media networks compete for corporate brand budgets."
+        },
+        {
+          "date": "August 15, 2026",
+          "headline": "Financial media networks expand as programmatic execution handles 90% of digital display [35]",
+          "whyItMatters": "Directly links payment processing platforms to digital media monetization strategies."
+        },
+        {
+          "date": "July 2, 2026",
+          "headline": "U.S. M&A value reaches $1.2 trillion in five months despite lower deal volumes [39]",
+          "whyItMatters": "Demonstrates that institutional capital allocators prioritize balance sheet resilience and scale over speculative deals."
+        },
+        {
+          "date": "April 13, 2026",
+          "headline": "Employer survey shows 47% of financial firms offer salary premiums for MBA candidates fluent in AI [42]",
+          "whyItMatters": "Helps you position your consulting and technical project background during hiring discussions."
+        }
+      ]
+    },
+    "questionThemes": [
+      {
+        "theme": "Corporate Structure and Investment Scope",
+        "context": "Independent corporate registries show multiple disparate businesses operating under the Zyntrax label, ranging from enterprise software to distribution and crypto platforms [1][5][7]. Clarifying the fund's exact legal entity and investment vehicle is critical.",
+        "questions": [
+          "How is Zyntrax Holdings legally structured across its various operating entities, and which specific capital vehicle manages your fintech and media portfolio?",
+          "Given the diverse operations using the Zyntrax name globally, what core operating companies comprise the primary focus of this analyst cohort?"
+        ]
+      },
+      {
+        "theme": "Fintech and Financial Media Thesis",
+        "context": "Leading payment networks and banks are currently launching financial media networks to monetize first-party transactional data programmatically [35][36]. Media spend is shifting rapidly toward performance-based platforms [33].",
+        "questions": [
+          "As payments infrastructure and media networks converge through first-party data monetization, what specific subsectors within fintech infrastructure is your team prioritizing?",
+          "When evaluating media investments, how does your investment committee weigh proprietary audience platforms against programmatic ad tech infrastructure?"
+        ]
+      },
+      {
+        "theme": "Analyst Program Roles and Professional Growth",
+        "context": "Recent MBA talent surveys show financial firms prioritize candidates who combine strategic problem solving with technical data implementation [42][43]. The session announcement highlights an analyst track.",
+        "questions": [
+          "How do analysts on your team balance operational product strategy with transaction diligence across your portfolio companies?",
+          "What key attributes and technical proficiencies distinguish analysts who successfully advance into senior portfolio leadership at the firm?"
+        ]
+      }
+    ],
+    "verify": [
+      "Verify the specific physical campus room or virtual video conferencing link for the session.",
+      "Confirm the exact corporate entity name, jurisdiction of incorporation, and headquarters address of the presenter.",
+      "Confirm the identities and verified corporate titles of the individuals hosting the session."
+    ],
+    "language": "en",
+    "web": {
+      "sources": [
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH6ebHQSypp9kJ4a9OtCDLy6puDg5odJKl3ZLJp7VGfJ7SZ_4znDsOAW2ykcotG7sTGnXwg9_uj_23LyhiVZnAibYwIzhfa-iMyE7zDzOuEieLOc9JP",
+          "title": "zyntrax.ai"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFyqr6lJlYv66UJDlmYhUCmMm3mCWQQW9Q25YXzJFLF1EsL32O_JpXJXYbAJnP7_k4isSIbOTCsTYD8tStzHTgdrm7zp8YqAvsydhxi18GXOYUsAeAC",
+          "title": "zyntrax.ai"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHolFZsnu8aCe4zDQmgHlcycvLIZasfzPW75rGRjw7lm_EnmO1YEQ6lYCmK6bIIF6R0LUwKI3UimkGjV1f3nXE7nmFdvE-ixJp552dAHmHvbZx3tNk2QQ==",
+          "title": "zyntrax.ai"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHon20IfbuP9pgfyOO-XaOkikBMbl4OOzUSmerohoFDqLVMR93YVV4UjLeDo4T0jjb1909CRbsmxCpYRTj-Juw3DyysO7xD1_fu6U1Aa36ZUq1v0L3WsA==",
+          "title": "zyntrax.ai"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHdd99qDQ5wvTngKRRGMNy6fxjG8-xqkbW2tdELwXnv6yHqn_azYQe3QkJLMKyogQLXtW4PU_ONal-s50PzI8rRW__yjOmTJRnzGA==",
+          "title": "zyntrax.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEN11DIMMaj5Z-QrZc6Tg67KSAqOgm4hTP7Dm0daPSaEdlvm5slgyWkrUnimh00eetHIACplcfwcbsSMk1g7165eqCxQ1VOFGMiOHD7pZQ=",
+          "title": "zyntrax.org"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEj4J-BqhQuciTWRlpB-2X8V-hr-tYzggb-QTC-efZmtWs0wCLPcnXPp0mG62Tz0FhOJVSdUOnSYLiHqiljJLTYzNSmBGunnBcJrM7vbLnvVbapprdxKIW71olBsMUk11e_QrBQvneT2g==",
+          "title": "fca.org.uk"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHyIQZz54xeuWDkSgGG1uIsGGMQRybuVyNysTUOO9Rmt7vYe-mn81IK1hKrVS_oYYk9mPGZ0LdPQ9__1nxi4rLPQahXUnPYAuCVzAzotxkLhC5EbR4v9PW5PjJyenLetAOyj2tdBnYV777SkDUNK6IMwsfkOEfjmgOtbfVVdjNJn6LGAe9WSXHTe_uJKeA33myS2A==",
+          "title": "intellect-worldwide.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG7ypWemuCxKr04XjxQnYlT1cHivJjA_ussaY-z6S9uxMVlJSg-eh-TaXOoY3-TgcDU_X56yPpV8xBI8os3A8ZW5TURNJqSKC8x_Sox7kqmIcQUGPA9tw8JmDyS",
+          "title": "zyntrax.ai"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGAT5sX9Te6UgVoXkx8PcxrhyGSpz1Xn1BRK7tJ6DNgLaOTz5xbGS4y8uqNqII9DRcBFN1LYyyTqdiYZEh1UZxo4VAxLih748RQO_uhlACq43uYZlYPBETtdSB1n0vgNukbcIOq9xpSASUnMpxZAypYcgtWd2QbFns=",
+          "title": "offertoday.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEn-RFddgxydXbCNLWLVvoP7XWCw8UEeXCr2XAUwZEJOxH6Px6LS8cb0RIZcP8z9ZqvoOar3nWtqSFdjUI85_qDvH4U7VSCo8KxgRtOGKU9kfFLnzg9LBR3CoYUPKey-QK78SrKP0YKQeKm09jiASC92pTpXhOyvbc6lTqsm7AQE6WHkFKNQCfJwd0q6EzQxiNuerSy2S5CGMs95XEtW3xw",
+          "title": "jobstreet.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE6VBcrk5PG5xNP_ZRHqz-deKj-gbwoANY_RWtpDmVycm6832u-aaYTORJ3I2wYcZer6X8wlm80fb-fUHxu91UoF7qSi-qmek-OazXg0OoGsBgWIrDN7nry6_5L1zVc8nqvq-dLbM8foLdM",
+          "title": "joblum.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGupIIeyFMg744FUCeWYAQbuUhun7Nh8-3c_1MnSOD0BUvFugLn81WWdLXvVrqOt_OXgjzbQluaOA9i3fgor3FFzf92FRqLyDd9Q-3S-crxo-i4c9kgz-zyqW5ZRT7EAufMNgp4LZPfkmJOx-P14x-PRO2Ubzy7Sw8yVldLjHdzXVyg3dL-xXpvpZpp",
+          "title": "jobsdb.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFI5QhFsmCseGTAkL4iuwXM4wGMPs8uUSHeybvnM1WNjC2y9Ou5A3294dsRYkeyUKIZsREzScd8PcFdtd3iXRk0KW8msAp2bl7x0vEhpPHz-onidt_4",
+          "title": "zyntrax.ai"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFjwhjWg1D9VQ-Jv-fOwRiDGdq4hc_hEbPwPLbsgn3YVMcJ_xJxFOY7xf5g_KnxXzIfoZohgyoQzIGwT3O6rsygQTwcdEUfZNGunQ==",
+          "title": "zyntrax.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQERhNSqvTP_rIU1DyZ9PAhtHZlbna-rnLQHeJPS6UuiDKMv2J4Ao9Kx19W322wXC1NeNWm_jncy9sMFDRQ3JtRrxUCJ1wP_Uy8GDLUKpgNSzg==",
+          "title": "zyntrax.org"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE_h1llfzM-f8lWWjJlILAOuNEpi9qzBMlKQyki4k6HWLap-MyMdE0EeoIa4wCktVX_tFzQ4xuQVpbCMlt_HR7YvR6kU0xzr2eB4nzvMcwcOV4zq74zHVAMX3XzblD8YqPVdlEVepC7Jg==",
+          "title": "fca.org.uk"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHLoDhjt9GR4Urdj_zwTjInopewKcsmJd6lv2HjAGBG0iBtBGe4zv4uWcTmfGXsjhW-knPs0W4QgbpARUWnJdPZn-6yTFZoSXLjlmzqB8g=",
+          "title": "zyntrax.org"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGlYNlvlS1vwXuym2QLPSIzIa2BPO3IDYTzK1u5GxG9yrImHtx0C1OezTKT77HcfB-fuly_PF1OTSPBsrZiDkt14Myp1D1NxTpC_4YEftp1Ung1bAg_szoqwUz8uCZwJCLaCD3NRpBJkAoTOWwGdHY=",
+          "title": "adsee.ai"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG5kzlYOw8Hvaz9YFDUZ4Wg-mGuuNrmyn1udlFEQB0ZoFQyqD6hzdBOis-wwKubZtDeh8183LuNX721V4AHT7TRM5-qyAYaGU7yc1D0d9vIop7w0on-Qg==",
+          "title": "zyntrax.ai"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFTuVN1i6-GTqwZLDsO0nIFY4aTkm4SOrEJACA2hxdHfQfZbGsp7uHMJrJnO7_ou_58458KFrGQGtV6vMcCCAuOj6oQu-49WxOLi3SmRuOX7fZk2gG5NA4oH3v8yEu04A==",
+          "title": "zyntrax.ai"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE55G2JseudnMjw7u2KwRWzZ9waH3XRLsbGZag7M3qlPFnmqRsR3qhzXySlq8-4-q5btaGWCauYe6dQIaE2oDbvMvbW1tfqxCE5oYU3vIII9Nkxn91jCg-2dyc26VD06VWQyzzjotWWETCj-34zDTyrhGpDsIp0LUwXAHISMmw0TUkHog==",
+          "title": "jobstreet.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF00y0vZs0uqEptC-VMX2vk4-M7uevOHta-9mSsN0Mwd2qSwfDWTdmGSy0O0gU4phLJrAkbhm7yuJA7vW2R6qGl8ZkwNDaeYqzoCsbjXngJuPUH-n8LxYFIQljyQzqMZnXOJw46HWt4CBdu_Ygye0RiAb7livLCO197",
+          "title": "jobstreet.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGWH2lbSpXVgsW5T8aG5h2XrrWCqmDwmzT72WPal4kEsTy3pI7gZQlY06Nv3fVwGQt_-nLg4fmwTBetSwU0UZrfYZrHr5y0rXaawDm8GAAYlWI5bfm85oCy_TntwJ_RSpo9zVD9iofc0_xdEEr63fOp0w==",
+          "title": "tradersunion.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEDixKJedS4FkEwE7yqkPbJaKVbvpQfFzXZbiRS30QOeiCx3xQVrTLaM18K3GLgjpwJCVA23mLRwHB6uI5IMHl6x2uG98GRjq3-QAVEZ54xTjyIDbfz7aQs96kJd1I7vTECyVWRtb7VrZEj9pTxfesqgt75VXaqFKBf0DtLg3twmNNJTbpRNM38zQZ0nOTbK86xB9I=",
+          "title": "openpr.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGOAlhV-gQKgWq_B1wZnjsoJRll4T3jrC7VnPOpUiTKUsYF7PiDQGxZzjPVJ47UDs_NsyPQgjyLeGdPPc220HWx-Qgl8-AHvha0qyqNRcp3stGZrzE-xma6h_lpIns_t6hKu0_59A==",
+          "title": "riskverdict.live"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHCWLYy1mPZSfM3Z1pHGe86UHz32SqEq8gHsW-9kbkgeT4Go-R28YQm-JBk_F9_lML7I8KWI6cQN8-XWdjL86buffizfa1tKk_KiAplVLiWfLli0oyhlCIEQnjV0CI3DN4bHBKRaRal",
+          "title": "fxstreet.cz"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHPTx1fzvN6jDfh7TJnBpQuyydWmvdyd-wKm0G4l3v0g-E9dgxL1rKrP0uxE845pUbLuTFvTawQ8EOqSlDon31x1ifF8zZ_iniNczeE_RXB_7tIcDHHdFH4Fet5cJ5Jj7FqhiIyQ7aMiOqp_q4qK83Vei7muCGJWH1nZWP-zdBEGg==",
+          "title": "fxstreet.cz"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE6tJl6yA4mVD_GuMtHFzpkmwUk60c-CtJ9qSuqOdlmtXqpy9g7MIDrZhsxR3jx3M0nYkXrcLXv_rfoN1xNOiv3HIMLv6MxikHOQyis8XCcj6XmTmw2DybI_RM1f0DCcsXj1kSyqqdRL_RwAIMFC-cVJUNm-_v7FxYTZuyRokujSx8MrRkpUfKGHYRkWARwKM60mjE=",
+          "title": "openpr.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG4oodPEXjPeVZ6OVLNexGSCUJQiqSaWcRrWsLudfTUycpN8EMAd1jasSpDwjEwSnkBku8EwL3cOHH6xV8z8vVv09pUTuSqX97ps2oVGCNMOXNKVsdp7Isg2cNZZ2MBG6g-KVi8J6FGz251NoSDS8gARQ==",
+          "title": "bg-nacionalisti.org"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG-WF9GyA7F2dbO1aUSsU6p6ZDboiafWu0aDnXr4mNGDTeQeJuR91ypzTfhKxdTn_tiPwUjWMKW5q2YST5_wNSfHkrkdQ5QYQr0ZeApP3HaIpawKlh8J6ZwJ4QWsASdJ0Q_zyM7MaV7AgjKsnADMcEJa3f98sqqdxYs4vSiXGGzqHWbMn4pXpi5P0xBQWmg2qnYHA==",
+          "title": "intellect-worldwide.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHNZB_fr7QcsEhhsseUHoIdYQWyi_bBN0hE0k4xj5hsBKM0GMoiei3VPkSSBJxcf_Ll_rqKIr2wa8_S5-fLh64oFLDCbhrM2nqXHQUTr6wjOTVvJkEB",
+          "title": "zyntrax.ai"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEhyfo03jZg1l80jsDw2opEZISi0LCi9Un_ktr9bTqrZQlTW1Jstct5byX4xLqKnwPv_gxDbnHg4VFswFU7eAcutaNyvNzPYOQ0rjkqgT4spq57CqFTUqaq2ALXN5OT47zL-78t9XzgzB4F5r6apBpyQsR_gInaLaLNqYR4moMg3Q==",
+          "title": "thedesk.net"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG3DcI53utj5_7rTH_PvsAek0Xb79l-GNoZQnwjq_nD352qQKnDF2oWTlxvKhvkug-nZqQiwNsJc6EHXMhR-edZ1wZut1ZPwiEWD5TnCt2U2YmyEBwu2wE1mjugMxtQN6SdSewTtDCtEdiyBNIvOF7ks2_Z5xElTSlfvCaKbOyYsD04G2kSGmx3QzbynubwLOA=",
+          "title": "marketingreport.one"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF1NCVVEGpcuvhLg7LVWteK8h9Vko_djpt0Z6Ch_mmZy_5ye3haolHG5YdlbvX8I1HByfygH2PllXwbafeXOXnNsV2vdkAX7d0NMGCnQCa3dWkc6BazvB2jYhIBryjkojvTdc87d8TM4YkUiZr_-vXKmKI=",
+          "title": "emarketer.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGJflbAeCufmxizOmYskBosCtYyk1zGpnDnbGvl3ZmbKyAJtsjAeRYavBSjQ8V4btSLKQczGscm3CCFUhF0Fc-seBPazW3OcUVPosDAu5v0PDfipDBgDyGIw_95EUg_QeM-ElMfgNeDM2IdXVKvBDvgpy6GIGAtFiF0wkzdSFF_ZVMH5H6aayFXZoKPwD4dXxu0",
+          "title": "5wpr.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGbRzxOdFcEnJxigP3FIcP8V4OAw_SXtZZSfxqNKK9OSgFfnhRBOXOGqk8KHAnBORChznpMKyaiFIhuKOSUkippDmDB2h52b0khdyPNes8gimhJgZprESlCw_8ukNFgLlXVHYDML6n2FAwsJ3kZtiJJFa83iMDRJ7aF",
+          "title": "mckinsey.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEvtnYvWIkHcucKVeiZa2hT6bMgE7-u-cV2k0oHZrkJbZHNofoedjgW5L_6MvZxQDyMAgDe9qpNGFVvWgD12ckyNPmFIwDzltK6T_jaknLUA37Y12MF3OIjw1REsM87Jh7wPKAsDztT4tpgFHvAduvlaGbsMj3lvv4gvVp_ZoUCnzOMbPAD9sve7GsbdqkfMkMo-ObkFEk=",
+          "title": "mckinsey.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGhe8d5xEDl5XpQu-mKJLbBJtWPtfJ0N62Fc79pP8LF2EmjILGCNUQ43C9x2Zu-5ZgJ91KBLV1yoisSOaAyepXS64fFuBOFBizaHYrzmevC4B_0UrFZev-0-KAl02q2RYRtLKv1G8V1QedwCw==",
+          "title": "mbafinanceguide.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG8f8JwAQmmvjBWvd45sAvtBZc6664eTId8h3ZUT5DUF7XeL_XP93r1jF75jfi1fvW9tt5nU-KLsyochKYT8j6oDTLXJ5P36I0ModOZzlLVQioK9mgSdTVoLQop7CyjvF1arvQ=",
+          "title": "gartner.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGYcsvcQDw_Vx0SxSHRnpJ6Ur6cdgeiGkNKzS-y3-uSc6FogiIzK2ui2XIjixUAtn0UkIe4dlYU1I5_gLnJ_Y_anF7feX5mJWauSmrvF6ky1LjNHQg7J7VWafAhwoeOaFPeyw==",
+          "title": "gartner.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHJiWDD4Rgf5T9mYEF5vA4tj5Rh6mvox3KyeCj3UVLadEAACuDnPXm932UI88aeokABNdNhzgRdgN7h8reaDPeRhkjmqX7CmpACr5gTBdOx9-yCFEmjqAkG0Bo0UXw2gRR-DYH7jCheqavHqpEJG7oXT7JbX-zzmOvl2Ukjk3IA5WsWJocOrPBV2oMpIQKpc7ZeDe_tcdZOx2RPaFZsGcKJxYIHGVVFwtcATfA=",
+          "title": "csp.edu"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF-dKRLn0aQAk2zGcYgYtfPg0wl3p1747hrxAUBK7wr1s8Hfc5T1ynt8YVy_0ebDGhLZWQwJOW-jDDkCqfilqRDL8HFoGlN9bfazwTzen_tqTKosNxxigRAqsppmdGbq6eGEavMHXFftcc0sp1pym6p0aimZLP2_tiUgGPddhjV3fNfevp040rCfi6k6Yk8Jb0=",
+          "title": "3searchgroup.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHa6-5FCBOKdBZk_XeWsymqZhA-_mHwBGhbjn5MxUegjKznYnR6lfQY9N3YdzQch35ukhC2s7e7huNyAVRI8EKK2uanTBaAXQNr2H7HNhE=",
+          "title": "zyntrax.org"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE_TwwHn9y-DAYiLOceYwLgNZWYiFVUWWE-02AtmuP5QvRx06HDv6FemhdoJ6W_6VApHaHIelm-Rvtkmj6ybsyYXAQZuSxo_-AJLPdXZlw=",
+          "title": "stopfraudes.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG64bLaONX1rNjqglY2ZxtOUiYIRRtR6BDbegrKaFddb4uauEVFj6uhBnSXX-VangTLTAiSv_EGgGIJJVmTFFNmUDe20nWUsyVJLhii2hHcT9sCrdH1",
+          "title": "zyntrax.ai"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHJkSiozlkaewPhaGaWCVbeeOepf_YqX0aAKFWsRRC46cAL_DuNtpwKgNQZI0jaBIRcAiqgYljlPgH0xzxLoB-rhb-Tx1WQRW7qAw==",
+          "title": "zyntrax.com"
+        }
+      ],
+      "queries": [
+        "\"Zyntrax\" careers",
+        "Zyntrax Holdings",
+        "Zyntrax Holdings business",
+        "\"Zyntrax\" jobs",
+        "Zyntrax Holdings investor relations",
+        "\"Zyntrax\" SEC filings",
+        "Zyntrax Holdings media",
+        "\"Zyntrax\" investments",
+        "Zyntrax Holdings",
+        "Zyntrax Holdings fintech",
+        "\"Zyntrax\" fintech media",
+        "\"Zyntrax\" fintech",
+        "\"Zyntrax\" \"Holdings\"",
+        "Zyntrax Holdings",
+        "financial services MBA hiring trends 2025 2026",
+        "financial services media ad spend eMarketer 2026",
+        "media investment trends 2026 eMarketer WARC",
+        "financial services media investment trends 2025 2026 McKinsey Gartner",
+        "\"Zyntrax\" \"BlackRock\"",
+        "Zyntrax Holdings"
+      ],
+      "suggestionsHtml": "<style>\n.container {\n  align-items: center;\n  border-radius: 8px;\n  display: flex;\n  font-family: Google Sans, Roboto, sans-serif;\n  font-size: 14px;\n  line-height: 20px;\n  padding: 8px 12px;\n}\n.chip {\n  display: inline-block;\n  border: solid 1px;\n  border-radius: 16px;\n  min-width: 14px;\n  padding: 5px 16px;\n  text-align: center;\n  user-select: none;\n  margin: 0 8px;\n  -webkit-tap-highlight-color: transparent;\n}\n.carousel {\n  overflow: auto;\n  scrollbar-width: none;\n  white-space: nowrap;\n  margin-right: -12px;\n}\n.headline {\n  display: flex;\n  margin-right: 4px;\n}\n.gradient-container {\n  position: relative;\n}\n.gradient {\n  position: absolute;\n  transform: translate(3px, -9px);\n  height: 36px;\n  width: 9px;\n}\n@media (prefers-color-scheme: light) {\n  .container {\n    background-color: #fafafa;\n    box-shadow: 0 0 0 1px #0000000f;\n  }\n  .headline-label {\n    color: #1f1f1f;\n  }\n  .chip {\n    background-color: #ffffff;\n    border-color: #d2d2d2;\n    color: #5e5e5e;\n    text-decoration: none;\n  }\n  .chip:hover {\n    background-color: #f2f2f2;\n  }\n  .chip:focus {\n    background-color: #f2f2f2;\n  }\n  .chip:active {\n    background-color: #d8d8d8;\n    border-color: #b6b6b6;\n  }\n  .logo-dark {\n    display: none;\n  }\n  .gradient {\n    background: linear-gradient(90deg, #fafafa 15%, #fafafa00 100%);\n  }\n}\n@media (prefers-color-scheme: dark) {\n  .container {\n    background-color: #1f1f1f;\n    box-shadow: 0 0 0 1px #ffffff26;\n  }\n  .headline-label {\n    color: #fff;\n  }\n  .chip {\n    background-color: #2c2c2c;\n    border-color: #3c4043;\n    color: #fff;\n    text-decoration: none;\n  }\n  .chip:hover {\n    background-color: #353536;\n  }\n  .chip:focus {\n    background-color: #353536;\n  }\n  .chip:active {\n    background-color: #464849;\n    border-color: #53575b;\n  }\n  .logo-light {\n    display: none;\n  }\n  .gradient {\n    background: linear-gradient(90deg, #1f1f1f 15%, #1f1f1f00 100%);\n  }\n}\n</style>\n<div class=\"container\">\n  <div class=\"headline\">\n    <svg class=\"logo-light\" width=\"18\" height=\"18\" viewBox=\"9 9 35 35\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M42.8622 27.0064C42.8622 25.7839 42.7525 24.6084 42.5487 23.4799H26.3109V30.1568H35.5897C35.1821 32.3041 33.9596 34.1222 32.1258 35.3448V39.6864H37.7213C40.9814 36.677 42.8622 32.2571 42.8622 27.0064V27.0064Z\" fill=\"#4285F4\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M26.3109 43.8555C30.9659 43.8555 34.8687 42.3195 37.7213 39.6863L32.1258 35.3447C30.5898 36.3792 28.6306 37.0061 26.3109 37.0061C21.8282 37.0061 18.0195 33.9811 16.6559 29.906H10.9194V34.3573C13.7563 39.9841 19.5712 43.8555 26.3109 43.8555V43.8555Z\" fill=\"#34A853\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M16.6559 29.8904C16.3111 28.8559 16.1074 27.7588 16.1074 26.6146C16.1074 25.4704 16.3111 24.3733 16.6559 23.3388V18.8875H10.9194C9.74388 21.2072 9.06992 23.8247 9.06992 26.6146C9.06992 29.4045 9.74388 32.022 10.9194 34.3417L15.3864 30.8621L16.6559 29.8904V29.8904Z\" fill=\"#FBBC05\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M26.3109 16.2386C28.85 16.2386 31.107 17.1164 32.9095 18.8091L37.8466 13.8719C34.853 11.082 30.9659 9.3736 26.3109 9.3736C19.5712 9.3736 13.7563 13.245 10.9194 18.8875L16.6559 23.3388C18.0195 19.2636 21.8282 16.2386 26.3109 16.2386V16.2386Z\" fill=\"#EA4335\"/>\n    </svg>\n    <svg class=\"logo-dark\" width=\"18\" height=\"18\" viewBox=\"0 0 48 48\" xmlns=\"http://www.w3.org/2000/svg\">\n      <circle cx=\"24\" cy=\"23\" fill=\"#FFF\" r=\"22\"/>\n      <path d=\"M33.76 34.26c2.75-2.56 4.49-6.37 4.49-11.26 0-.89-.08-1.84-.29-3H24.01v5.99h8.03c-.4 2.02-1.5 3.56-3.07 4.56v.75l3.91 2.97h.88z\" fill=\"#4285F4\"/>\n      <path d=\"M15.58 25.77A8.845 8.845 0 0 0 24 31.86c1.92 0 3.62-.46 4.97-1.31l4.79 3.71C31.14 36.7 27.65 38 24 38c-5.93 0-11.01-3.4-13.45-8.36l.17-1.01 4.06-2.85h.8z\" fill=\"#34A853\"/>\n      <path d=\"M15.59 20.21a8.864 8.864 0 0 0 0 5.58l-5.03 3.86c-.98-2-1.53-4.25-1.53-6.64 0-2.39.55-4.64 1.53-6.64l1-.22 3.81 2.98.22 1.08z\" fill=\"#FBBC05\"/>\n      <path d=\"M24 14.14c2.11 0 4.02.75 5.52 1.98l4.36-4.36C31.22 9.43 27.81 8 24 8c-5.93 0-11.01 3.4-13.45 8.36l5.03 3.85A8.86 8.86 0 0 1 24 14.14z\" fill=\"#EA4335\"/>\n    </svg>\n    <div class=\"gradient-container\"><div class=\"gradient\"></div></div>\n  </div>\n  <div class=\"carousel\">\n<a class=\"chip\" href=\"https://www.google.com/search?q=%22Zyntrax%22+careers&client=app-vertex-grounding&safesearch=active\">&quot;Zyntrax&quot; careers</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=Zyntrax+Holdings&client=app-vertex-grounding&safesearch=active\">Zyntrax Holdings</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=Zyntrax+Holdings+business&client=app-vertex-grounding&safesearch=active\">Zyntrax Holdings business</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=%22Zyntrax%22+jobs&client=app-vertex-grounding&safesearch=active\">&quot;Zyntrax&quot; jobs</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=Zyntrax+Holdings+investor+relations&client=app-vertex-grounding&safesearch=active\">Zyntrax Holdings investor relations</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=%22Zyntrax%22+SEC+filings&client=app-vertex-grounding&safesearch=active\">&quot;Zyntrax&quot; SEC filings</a>\n  </div>\n</div>"
+    }
+  }
+}

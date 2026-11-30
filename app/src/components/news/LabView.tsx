@@ -71,7 +71,10 @@ function LabInner({ onOpen, onExplore }: Props) {
   const [industry, setIndustry] = useState<string>('all');
   const { fitView } = useReactFlow();
 
-  const saved = useMemo(() => SEED_ARTICLES.filter((a) => state.savedArticleIds.includes(a.id)), [state.savedArticleIds]);
+  const saved = useMemo(
+    () => [...SEED_ARTICLES, ...(state.savedArticles ?? [])].filter((a, i, all) => state.savedArticleIds.includes(a.id) && all.findIndex((b) => b.id === a.id) === i),
+    [state.savedArticleIds, state.savedArticles],
+  );
   const allGroups = useMemo(() => groupByIndustry(saved, state.profile.industries), [saved, state.profile.industries]);
   const groups = industry === 'all' ? allGroups : allGroups.filter((g) => g.industry === industry);
   const visibleIds = groups.flatMap((g) => g.articles.map((a) => a.id));

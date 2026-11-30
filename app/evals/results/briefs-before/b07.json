@@ -1,0 +1,328 @@
+{
+  "case": {
+    "id": "b07",
+    "kind": "messy",
+    "note": "Title only, nothing else",
+    "event": {
+      "title": "Chat",
+      "datetime": "Thursday, December 3, 2026, 6:00 PM"
+    }
+  },
+  "brief": {
+    "version": 3,
+    "headline": "A topical session on conversational tech across fintech and digital media, offering insights on product management and monetization strategy for an aspiring PM.",
+    "event": {
+      "title": "Chat",
+      "when": "Thursday, December 3, 2026, 6:00 PM",
+      "where": "To be confirmed",
+      "format": "Topic discussion / talk",
+      "topic": "Conversational technology, chat infrastructure, and agentic workflows across fintech and media"
+    },
+    "angle": "Use this session to explore how conversational tech bridges fintech and digital media, and connect with peers or organizers to open coffee chats for fintech and media PM roles. Highlight your Lima consulting background and payments app project when discussing unit economics and agentic payment workflows.",
+    "angleBullets": [
+      "Position your 5-year consulting background and payments app project as relevant domain experience for fintech and monetization PM roles.",
+      "Target conversations around transactional agentic AI and CTV/chat monetization to build credibility with attendees."
+    ],
+    "bigPicture": {
+      "company": [
+        "No single company is hosting; the discussion centers on transactional chat and conversational infrastructure across industries.",
+        "Fintechs are deploying agentic bots for payments, while digital media platforms are rolling out programmatic ad units in conversational feeds.",
+        "The focus has pivoted from simple informational chat to autonomous execution and unit-economic profitability."
+      ],
+      "industry": [
+        "Fintech enters its fifth era with $650 billion in revenues, $45 billion in annual VC funding, and 95 of the top 200 firms reaching profitability [1][2].",
+        "Financial regulators like the UK FCA are formalizing oversight on agentic AI that initiates autonomous payments and credit transactions [4].",
+        "110 out of 181 surveyed banks with generative AI programs now run multi-agent execution workflows instead of passive bots [6][7][8]."
+      ],
+      "competition": [
+        "In media infrastructure, Discord and proprietary chat feeds compete with specialized API providers like Sendbird and Stream [15][16][17].",
+        "In digital advertising, Meta is projected to lead global net ad revenue with $243.46 billion over Google's $239.54 billion [3].",
+        "In conversational banking, neo-banks like Revolut and Klarna race against traditional core banks adopting vendor tools like MX [13][14][22]."
+      ],
+      "challenges": [
+        "Regulatory scrutiny over autonomous money movement forces companies to build auditable permission layers before deployment [4].",
+        "Entertainment conversational startups face high inference costs and restructuring risks, as seen in Character.AI's Chapter 11 filing [19][20].",
+        "Monetizing conversational feeds requires balancing user trust with native advertising and transactional fees [15][23]."
+      ]
+    },
+    "people": [],
+    "peopleNote": "No specific speakers were named in the event details. This brief focuses on industry dynamics, key market players, and product management strategy across fintech and digital media.",
+    "companies": [
+      {
+        "name": "Klarna",
+        "summary": "Klarna is an everyday finance and shopping network offering BNPL (buy now, pay later) and AI-driven conversational commerce tools [13]. It serves over 122 million active global users and processes 3.8 million transactions daily [13]. The platform connects consumers with merchants through conversational discovery and embedded checkout workflows [13][18].",
+        "businessLines": [
+          {
+            "name": "Everyday Commerce & BNPL",
+            "what": "Installment payment solutions and digital shopping network.",
+            "keyFact": "Users have transacted over $34 billion through the app's browser since 2020 [13][18]."
+          },
+          {
+            "name": "Conversational Concierge",
+            "what": "AI shopping assistant operating across proprietary and messaging apps.",
+            "keyFact": "Launched across WhatsApp and iMessage on November 17, 2026 [13]."
+          }
+        ],
+        "focus": null,
+        "modelInsight": "Klarna monetizes via merchant transaction fees and affiliate commerce, investing heavily into conversational checkout while maintaining disciplined unit economics [1][13].",
+        "watchOut": ""
+      },
+      {
+        "name": "Revolut",
+        "summary": "Revolut is a global digital banking platform offering consumer financial accounts, currency exchange, and wealth management [14]. It reported more than 70 million global customers and over 1 billion monthly transactions as of April 2026 [14]. It embeds conversational intelligence directly into core retail banking features [14][24].",
+        "businessLines": [
+          {
+            "name": "Digital Banking & Payments",
+            "what": "Everyday retail banking, card management, and cross-border transfers.",
+            "keyFact": "Processes over 1 billion monthly transactions globally [14]."
+          },
+          {
+            "name": "AIR (AI by Revolut)",
+            "what": "Native conversational assistant for personal finance and card controls.",
+            "keyFact": "Rolled out on April 9, 2026 for conversational budgeting and queries [14]."
+          }
+        ],
+        "focus": null,
+        "modelInsight": "Revolut combines interchange fees, premium account subscriptions, and transactional fees, investing in automated self-service agents to lower customer support overhead [14].",
+        "watchOut": ""
+      },
+      {
+        "name": "Discord",
+        "summary": "Discord provides voice, video, and text communication infrastructure for digital communities, media, and gaming [15]. It reported over 200 million monthly active users and more than 90 million daily active users in 2026 [15]. The company has expanded from subscription tiers into native conversational advertising [15][23].",
+        "businessLines": [
+          {
+            "name": "Community Chat Infrastructure",
+            "what": "Real-time voice channels, messaging servers, and developer bots.",
+            "keyFact": "Surpassed 200 million monthly active users as of February 2026 [15]."
+          },
+          {
+            "name": "Native Advertising & Quests",
+            "what": "In-chat video ad units and sponsored brand activations.",
+            "keyFact": "Launched Sponsored Quests in September 2026 for entertainment brands [15][23]."
+          }
+        ],
+        "focus": null,
+        "modelInsight": "Discord pairs Nitro consumer subscriptions with programmatic brand advertising, testing how to monetize chat communities without disrupting user experience [15][23].",
+        "watchOut": ""
+      },
+      {
+        "name": "Sendbird",
+        "summary": "Sendbird provides chat, voice, and video API infrastructure powering in-app messaging across fintech, media, and gaming [16]. The company has raised $220.7 million in venture funding and achieved $40 million in annual revenue as of June 2024 [16]. It enables enterprises to embed white-label communication workflows into mobile apps [16].",
+        "businessLines": [
+          {
+            "name": "Conversational APIs",
+            "what": "Developer SDKs and backend infrastructure for in-app messaging.",
+            "keyFact": "Reached $40 million in annual revenue as of June 2024 [16]."
+          }
+        ],
+        "focus": null,
+        "modelInsight": "Sendbird operates a B2B SaaS usage model based on active users and message volume, enabling consumer apps to buy rather than build complex chat systems [16].",
+        "watchOut": ""
+      }
+    ],
+    "financials": {
+      "company": "",
+      "period": "",
+      "takeaway": "",
+      "metrics": [],
+      "highlights": []
+    },
+    "companyNews": {
+      "lead": "",
+      "items": []
+    },
+    "industryNews": {
+      "lead": "Conversational technology is rapidly shifting toward autonomous agentic workflows subject to strict financial regulations.",
+      "items": [
+        {
+          "date": "November 24, 2026",
+          "headline": "UK FCA and DRCF regulators issue formal guidance for transactional Agentic AI initiating payments and credit [4].",
+          "whyItMatters": "Forces product managers to integrate auditable compliance rails when building automated conversational finance features."
+        },
+        {
+          "date": "November 13, 2026",
+          "headline": "CSEA survey reveals 34% of business schools reported rising hiring demand in financial services, while tech fell 38% [11][12].",
+          "whyItMatters": "Confirms that targeting fintech and financial product management roles aligns with current MBA recruitment trends."
+        },
+        {
+          "date": "November 2, 2026",
+          "headline": "EMARKETER reports 86% of media buyers demand show-level transparency as programmatic direct CTV spend exceeds 80% [5].",
+          "whyItMatters": "Key context for media monetization, highlighting buyer demands for transparent placement across streaming channels."
+        },
+        {
+          "date": "October 15, 2026",
+          "headline": "Gartner/BankingNewsAI data reveals 110 of 181 banks with GenAI run multi-agent execution workflows [6][7][8].",
+          "whyItMatters": "Demonstrates the industry shift from passive Q&A bots to action-oriented conversational execution engines."
+        },
+        {
+          "date": "April 13, 2026",
+          "headline": "Meta is projected to reach $243.46 billion in net ad revenue in 2026, overtaking Google's $239.54 billion [3].",
+          "whyItMatters": "Highlights how automated social and video feeds are capturing performance advertising budgets from search."
+        }
+      ]
+    },
+    "questionThemes": [
+      {
+        "theme": "Product Management in Agentic Conversational Finance",
+        "context": "110 out of 181 banks deploying generative AI have moved beyond informational bots to multi-agent execution systems for payments and card actions [6][7][8]. Meanwhile, regulators like the UK FCA are introducing strict guidelines around autonomous transactions [4].",
+        "questions": [
+          "As conversational tools evolve from passive Q&A into transactional agents that move funds, how are product teams balancing friction-free execution against necessary verification and audit rails?",
+          "When prioritizing product roadmaps for conversational banking, what framework determines which features should be native chat flows versus standard app UI?"
+        ]
+      },
+      {
+        "theme": "Monetization and Infrastructure in Media Chat Feeds",
+        "context": "Platforms like Discord have recently introduced Sponsored Quests and video ads into messaging ecosystems [15][23], while Character.AI faced bankruptcy despite large early popularity [19][20].",
+        "questions": [
+          "Given the high inference costs of conversational platforms, how should product leaders assess the trade-off between user privacy and native conversational ad monetization?",
+          "For media and social platforms, what factors dictate whether to build conversational infrastructure internally or integrate developer APIs like Sendbird or Stream?"
+        ]
+      },
+      {
+        "theme": "MBA Career Paths in Fintech and Media Strategy",
+        "context": "Recent recruiter data indicates financial services hiring demand is rising across 34% of business schools, with top tech programs seeking PMs who understand regulated architectures [9][11].",
+        "questions": [
+          "For MBA candidates transitioning from consulting and payments projects, what specific competencies distinguish successful product managers in regulated fintech from general tech PMs?",
+          "What key cross-functional challenges typically arise between product managers and risk or compliance teams when launching conversational monetization features?"
+        ]
+      }
+    ],
+    "verify": [
+      "Confirm the exact location or virtual link and speakers for the Thursday, December 3, 2026 session.",
+      "Verify whether the session leans toward consumer messaging or enterprise B2B fintech integrations.",
+      "Confirm whether any visiting recruiters or alumni from target companies (Mastercard, Spotify, Netflix) are attending."
+    ],
+    "language": "en",
+    "web": {
+      "sources": [
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEdzX5wuZPHW8FbfND3uY6FZj0nRgW8YDYT0v--ekfN18lgoaApfc_r5JRqJ5U6w_pPN3HU7qXnxIJ7G1629y2ukWYoFWpuGDY1F-dZBrRYDZJ0dvIn3wiVMn18z1LCjsdTzuMgQDsGR5pXU-T6n9BlI7a0WsxbuMvJF_paZCnvjgplI5XuQ7URwLt2T6lIn-tkcTyPJRZ8YqLeiLFf58VbAClDYHstL5FQ883bdcRztAkohGwZzKczMv5GVg==",
+          "title": "mckinsey.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEiPcMV9eyU88D34SA2G7ycIm7fMVd2pZlE6C9gvE2loXxe_RJCDhqcVsattpy6lIo29p3gwzn1C1ZoQz_vQA9jrlMuveh6VyUeEWbnqr1YmwUHQNvG9r_0-OLfBTNaxEIMr32sPD2NUKByMfLgxbtBZatJO6c_z6sefB6Bajn4-_NMu0V4XzapfjJy",
+          "title": "mckinsey.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF1p2E4e8_PgCOVGiCEgm5j7-7nbQtwUfO3C0jQeDBKuFLplc6T_UmrOudTzLxIll3FHG_74lLZlEMiAQmXuFP4QorjnVKfikIM2UPRKu5oHKnzzoacgh7kKGjh_pIi6U_mQ1L4q63EnUD3uzDvkQEI45hT_pfRuvP5k9RfNA1xqkrNsIv5VfY3oK6DFTouDbSFxUwru7LoQgOfHVLob32G",
+          "title": "emarketer.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHVvfV1QyTnDupHqrlnV_-SkY6wAUbC6Bk-Vy-DOBNdmO8aF5WwrsKKa7TaqVsq7z2PUxF6jqYI_a1nJAyNKuE1NbLBGh2FtxI2Y4OEJh6qq6GtdefGrfmnEGZjil_n29sldcfObbJ1IYhLUR-l1W8hokd4",
+          "title": "fca.org.uk"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEP2uWV-RpeeYZJEylBISQE0iUJeCM8EKb_WUpGfQ9a7czbKM1sTZJWrGytIe8jt6znUo7DFPJZj7IDUYhN2uWdjwWIo68BreMSSZPbEXfnKCaU8iGfBGnkGKrjYUwF1EmRtC4tQC7pycZegaxS-DbIZPqbsdltnqoDzuNgDHBp1s4S2WcJU3gMg3FluUAFU4FvNXGlcAhnoWcifksHaSoG5MAlQSbX-5dfP60syA==",
+          "title": "activeinternational.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGbGBfPGyCQNBht7l5tlgkh2ihPqqbe7AHlfQ06KqdrPf7slFVpdrJhdZocg3r5wDmtdkbIDMABTF0QC7_EuKCc6vw5lDknrXjaQthbueCzqtTf9lrcoYycdxWQ0GM1K_C31lFGMMUj",
+          "title": "bankingnewsai.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGGsb8GS9mW4Vv0LDkXa0gdsxXSXBdmQJL5TK15SYCxDMDNLvO4-9_SZgbUBEG3T3m3rb0RqEr1WeXWPE9q3aihPu9J_72ukb_3P33zExWE0tNheNaG3iQSdjeYrLRU8JpyEpW-ir5BZkhJkG6yjw==",
+          "title": "assistents.ai"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHQkTSVpoqmwxqEtaOxfY4tMw_rh4DALWE5dwrKdAu7rQ5F73uVtE7zXT1eP32d5IdTf-j8UYmuslMyzuyx-eF6hnBvlmuhidd07PIRduY2SX1ghJ2f9VRM1PoXOAceFHVVUxCT2lzSoOqM646qMg9bn6OXoixIXu5QC0m1rQys68aZmFVpThqx37iHplCH",
+          "title": "neoboltai.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFXGwvvtII81j3s4c204_7aHb0Xs1QVjCS9QLefe6tirObHgreu3hVVrQPKaGAUsi6V2s4y2LtGay3mENNoGZNu8Aj8oBwfIL2OglHCnm-HEMiZUBoxKWFq8rk_Wjp_YBr3-n9mz__z2NoDQ9sYQY4SXo-uG4rOFjx4AJY9fkvol71CDWz5bA==",
+          "title": "mbacrystalball.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGOlqRQ66bBbrx6OGMd_EEtBkN4JhDL-uGjOU1m3pToRTZlaGogK2DwNd4nlw4IOpaELnDfSLDgtC-xU04Ojsktom1-p_MjgIlwr9dD3j66ZmB5bx03NHo4AV0J4iVzZz-Yt5MvMm-trCqBEwZ7DoMXJmnX_7zfaoDLmr0dNF5mETOUsb_Ui_Nz3v-sVygpbOA0WLYm1dXNprW5RpK52N0hS7n2qNvAvYQEcmcga9nnb9XWGJIdHtGGx2tfK5Pg3NWZDmtmJ8KOxAiqB21QDivywA==",
+          "title": "selbyjennings.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHSG3sD_eaxh1X0eSIqaljvZqlYcLxqdxj_8hRxUYj6yQr_MKVyUfszQju8peUv2wT8WEzs65SOsGTq2K4uGn-7dyJ86ABdN6Sj22CD-XDcrYKT4Fjb_nziHRo4uHoSYmLBWwyC6SxngvpaF71ESrjQkFkJlCmFMoFaY5Zn18ar99z8dQWPJXCgGmuGZeHZ1OU=",
+          "title": "unimy.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGA3Wx4KJIJ5SRgWxkfOUZRmRiNnODcRg8Acb3H9q2xxt20z5BH5AY0yOZ8c73BFQ14aEizWim_vAgZakCBHbguvzzizdEs8cYzt0sEWlmkTXjpbKiyB5MsUGiVJCYh9xJtQbGuJHNgSVTsUWtcfaDie2jn4ymYii0Z3ROfUgzyAMJ3q9fRulFopODBlO8dGtjIFSDZhJ4MHrIEolpxih8NQXos01suMcA=",
+          "title": "harringtonstarr.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH3gD44SOHqAiJQDs1rCdpJ0_I_q_BuPTYy5doY_liTUM9ohdMJ1TeaTZVmIOkAHyEnks3xjrc_HfsSSjU2ur9Vrz0tu2_v8oGRnER-1A3s_wKOBDSWi1g56kuB-xDhJqywBVCYJkZBI6mYbmdDUJ91T6kjH-s0o-QFCUoJlrwImkjT3IV3JjWp6AEQD3WoBfeu5mc84TKt43bmKDlD3oCuGDSEfpyW4JiIQCa61F6qXaEAHMRZlTJyrWeN2oU6uGAJ4YteSIV0s6gupcA3kgDXPvcBGp8IBo2IiQn_HcbomV61kMuQ5CST9RUxtdse",
+          "title": "klarna.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGfyOa96akDqOmdnpYGRw2_uB5x0s83mql7iN5w2L2ZAZ5wyDCVnRlw1yAkjh4_pXi9hRpsJCTapA4OFlMfg9PsPMga73FYtlOaFYoZ-v9yDOIEF0pYLFZN6_Mkxbx17vcZD9lKK9EkoxDBaIXbxezy-GaJqzkzxLlhiai_0klDMIAxnlBEXqsjkiOUrcwcmUo=",
+          "title": "fintechmagazine.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEBUlUM_N1NnrKyP0qwBy2rsVyo3Rnkq9B5z4DLNpq7NzwXQIcWQUKAnpvI1fiMiWSA31JS_5ZkRBML1H7JPRgLlTGarvqBDO6ohh4mIPsntST5gfKTA6wt3mkeOROslX59wA==",
+          "title": "okara.ai"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEktaGNruiT-n-WP0TwzTa7W-Tjx6cc4RMyDmFZiRyl2qp0b5zghltJUnXGtiHI08JOsonkzSaZbjEwox-kUDfBYcXz0jjO2A_FBS0JwClpMomPfHp-SjG6dba-vg8=",
+          "title": "getlatka.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEqvbw7UWp4iMTGtk0aLH4CR45d7MHw6uoLAyjo0kwK2PjVJK0VOb6XKnKUsjzdGD3r99SlEv3xa3h2dMiC9dydY5yq3pOvn0T-W6t5N0G4DPCtnQYj5dKZbxVLjaTV7wCfTC7QA27yjMmpaFOBEG1OC-Em5Ab9VUAUYnGH4jKH04RZeNu3LJPsczUc7C4qp0jODjUI92Ge35R4xy-pxdDIMpKHa4rhjBH4gOA=",
+          "title": "businesswire.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHCR4lwhiYUk_op1VCAc4o9R2lUDlTpbGVa5NAF9nUtOTgEYIJDnPzui25y2ylyy0beIKiaCm4xZrCLbGoeRtheckaMtrB2hNOtoQsRyK89TrTunNaaMTYzBsxYDQfb3R--oCB-fAFyhMt2nKWDA0XcBmHlEIABbX5Qf2iEN-hvUe9JptlR427HCRfqv0QQsOttJxj8PdhPr6VMUQmPilxbrE0rAPvxmb7vSz56UAJqldshr6kYA0jnX3EWIF-c42PKjPbt2ulCKR7laWIoenVWqRZCMgf9zYMwbtH19ObjN6WMQXfr2E4xRTDTUI72UqUd9qr3MeVn",
+          "title": "businesswire.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGuO-aBpI5QV9QQU0gXKrlnIaxwmkTBmyL_i-PbecwmY0JJQSsVI2qwIxyjdZHwDoVzEFYfXUzG6e4kkUT6K_2hh7gx8Bg4m3zAOwc7ObJc6_zpev-CFE57jLrWa96zBkN_EFRBWbSRaEQvYhXy1JOSjb9EREqoKWIhyAlD4UvZXPnSfg==",
+          "title": "aiweekly.co"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFzHHDcfHN3JZ5AbUPUtdVGHteegrAxdqnnyq61HkfGZxxnhLSBCzKLWgHW68U5gNGBk_ESIpysqefGga--Oo7TROecNES7Ncw2GaXyBflF_DmpEM1AgA91tSaKJCKKoZH2hzcES7cF1v-gswF1-OXQPbHPlYu4iGYmLurTimADCRqmQRO2aPUoFOFk",
+          "title": "aw3.tech"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFe-YchLMihvCYFI_oBPGPZnneGw3ARP1OU0wM_CIkfbsZwAIPy0G8YS1RcCpFNGENXayCkAYif-Cj8jh2blYAvg0Idh9LXfZj5cgG2aCRQQI_-_RUv7rJen5ip-x_P6Z6x",
+          "title": "youtube.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF6l_-YJJA-RZF1GPAHmYwmaDqPLnN3HZsKlN5QHt2vTRCTURoGrfg4Tzy3iVb2oEzXRfa_KmIhEF9fbQ2LxwC_niIOJqiDRhhm1zMA9VgGquXhR7iYIQxL6hyCuDKaH22Y1J3pWnDsJwAfY4zkTVx3GGmNpwW9OcSBhefYDak5Pg==",
+          "title": "mx.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEZzOjYxzoeYAwuHNrjy0bX6Wq8nJYZWHvp7lLKP8XY4SQWPTJ1OW5uU5Y7gntCjQUk160F31t8MAPO-GqcA8YbsuwgSICRWc4YqVSAW1fGm6PoI9JfRce5-_rkCdksWCwr3Mvc",
+          "title": "demandsage.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHelFFyoIyFXJvLTs9-i3oObEdrYtnUw5uW5gtOWbstKgYYyGqDhVfU7OBlrQgWKfTUe1-ZdXPdDXo46kHaF7Zj_elfsNoyl8N4Aslpw0CHa5udxGxf-3xisf6a-IOFwKC3MFxb616DRLols8-V8LD_WATAkVsYgl1o6eryNWAAlJPbbz10cw0Ism5dyLcv7-vJm_Gop2mht9TDyqE=",
+          "title": "revolut.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGMZ0WdiYx-wqNcscyXwVoEGZ3ZT5iI0n42oJT_sLMhFIBjX_Q0sXIYKyc2wv7xL5Wkqw9Iln6RNMAQedTLp7yElIzBZDCBAGVMLrOqbufWq_SYsbBjJrG3w9Syf_iZxktQ6hR-Y-eJqMe6IsDW0lRez1qMXsx425K_W7FYTXmfAlxGQxxsyWdFcPsgBAkbwyttWESNoRYQ7YAu1NNNG2mKJx8_Aao-_Qi_",
+          "title": "intuit.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHYyuBms_o_SrM8gnqAlIgOxb1DOUkc2pRyooUDY7m274qr0o_iIhYqG32J-xvwLSmvpWVrfyZU28WbUSDWSEmlTcs9qUTJFe49S5pURBrdDf6Ohv-MPB7Y-O-hgv0y5-gy7KilEIODQK4Z_dV6KPPHD0lN2mNcZwgD6jJpeIKMpEaYjSQhPDF-3UBRm4RjgbUp5BLF",
+          "title": "amazon.jobs"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF-TAGPwi8-8IKpVHkYcfbTnwOPvIPX7NA7aPYeNdNk0ASORmcFf7Ks-hwwNOcfmCxPJOXJc_6svB-EvY2yd5KH3RhFf2H4nQCaThRXbPJwcUDe9UkPqVkfSNFaJshryTOYVNiAH-L3nntJkTJ07t-dWK460eVgmA==",
+          "title": "indeed.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHrxGbJ-RdWnV0j5KCZDdrQpia8ImrnSgIsWmHfmsjFWONwSLaHEm32kib38ycTvdABq6k8X9rWpZG_eDi3e9NZAMZGl3YHVIjjQn8AlfuUixyanV-D3fyiktcQhWQFUNzpMNr4bmzA",
+          "title": "talent.com"
+        }
+      ],
+      "queries": [
+        "fintech conversational ai agentic banking 2025 2026",
+        "fintech trends 2026 mckinsey gartner",
+        "digital media ad spend 2025 2026 emarketer",
+        "fintech mba hiring trends 2025 2026",
+        "fintech chat messaging conversational finance",
+        "Discord revenue MAU",
+        "Klarna conversational AI app assistant",
+        "Revolut conversational assistant chat",
+        "\"Stream\" chat API funding revenue",
+        "\"Character.ai\" funding users Google deal",
+        "\"Sendbird\" funding revenue users",
+        "\"Product Manager\" \"MBA\" chat fintech \"job\""
+      ],
+      "suggestionsHtml": "<style>\n.container {\n  align-items: center;\n  border-radius: 8px;\n  display: flex;\n  font-family: Google Sans, Roboto, sans-serif;\n  font-size: 14px;\n  line-height: 20px;\n  padding: 8px 12px;\n}\n.chip {\n  display: inline-block;\n  border: solid 1px;\n  border-radius: 16px;\n  min-width: 14px;\n  padding: 5px 16px;\n  text-align: center;\n  user-select: none;\n  margin: 0 8px;\n  -webkit-tap-highlight-color: transparent;\n}\n.carousel {\n  overflow: auto;\n  scrollbar-width: none;\n  white-space: nowrap;\n  margin-right: -12px;\n}\n.headline {\n  display: flex;\n  margin-right: 4px;\n}\n.gradient-container {\n  position: relative;\n}\n.gradient {\n  position: absolute;\n  transform: translate(3px, -9px);\n  height: 36px;\n  width: 9px;\n}\n@media (prefers-color-scheme: light) {\n  .container {\n    background-color: #fafafa;\n    box-shadow: 0 0 0 1px #0000000f;\n  }\n  .headline-label {\n    color: #1f1f1f;\n  }\n  .chip {\n    background-color: #ffffff;\n    border-color: #d2d2d2;\n    color: #5e5e5e;\n    text-decoration: none;\n  }\n  .chip:hover {\n    background-color: #f2f2f2;\n  }\n  .chip:focus {\n    background-color: #f2f2f2;\n  }\n  .chip:active {\n    background-color: #d8d8d8;\n    border-color: #b6b6b6;\n  }\n  .logo-dark {\n    display: none;\n  }\n  .gradient {\n    background: linear-gradient(90deg, #fafafa 15%, #fafafa00 100%);\n  }\n}\n@media (prefers-color-scheme: dark) {\n  .container {\n    background-color: #1f1f1f;\n    box-shadow: 0 0 0 1px #ffffff26;\n  }\n  .headline-label {\n    color: #fff;\n  }\n  .chip {\n    background-color: #2c2c2c;\n    border-color: #3c4043;\n    color: #fff;\n    text-decoration: none;\n  }\n  .chip:hover {\n    background-color: #353536;\n  }\n  .chip:focus {\n    background-color: #353536;\n  }\n  .chip:active {\n    background-color: #464849;\n    border-color: #53575b;\n  }\n  .logo-light {\n    display: none;\n  }\n  .gradient {\n    background: linear-gradient(90deg, #1f1f1f 15%, #1f1f1f00 100%);\n  }\n}\n</style>\n<div class=\"container\">\n  <div class=\"headline\">\n    <svg class=\"logo-light\" width=\"18\" height=\"18\" viewBox=\"9 9 35 35\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M42.8622 27.0064C42.8622 25.7839 42.7525 24.6084 42.5487 23.4799H26.3109V30.1568H35.5897C35.1821 32.3041 33.9596 34.1222 32.1258 35.3448V39.6864H37.7213C40.9814 36.677 42.8622 32.2571 42.8622 27.0064V27.0064Z\" fill=\"#4285F4\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M26.3109 43.8555C30.9659 43.8555 34.8687 42.3195 37.7213 39.6863L32.1258 35.3447C30.5898 36.3792 28.6306 37.0061 26.3109 37.0061C21.8282 37.0061 18.0195 33.9811 16.6559 29.906H10.9194V34.3573C13.7563 39.9841 19.5712 43.8555 26.3109 43.8555V43.8555Z\" fill=\"#34A853\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M16.6559 29.8904C16.3111 28.8559 16.1074 27.7588 16.1074 26.6146C16.1074 25.4704 16.3111 24.3733 16.6559 23.3388V18.8875H10.9194C9.74388 21.2072 9.06992 23.8247 9.06992 26.6146C9.06992 29.4045 9.74388 32.022 10.9194 34.3417L15.3864 30.8621L16.6559 29.8904V29.8904Z\" fill=\"#FBBC05\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M26.3109 16.2386C28.85 16.2386 31.107 17.1164 32.9095 18.8091L37.8466 13.8719C34.853 11.082 30.9659 9.3736 26.3109 9.3736C19.5712 9.3736 13.7563 13.245 10.9194 18.8875L16.6559 23.3388C18.0195 19.2636 21.8282 16.2386 26.3109 16.2386V16.2386Z\" fill=\"#EA4335\"/>\n    </svg>\n    <svg class=\"logo-dark\" width=\"18\" height=\"18\" viewBox=\"0 0 48 48\" xmlns=\"http://www.w3.org/2000/svg\">\n      <circle cx=\"24\" cy=\"23\" fill=\"#FFF\" r=\"22\"/>\n      <path d=\"M33.76 34.26c2.75-2.56 4.49-6.37 4.49-11.26 0-.89-.08-1.84-.29-3H24.01v5.99h8.03c-.4 2.02-1.5 3.56-3.07 4.56v.75l3.91 2.97h.88z\" fill=\"#4285F4\"/>\n      <path d=\"M15.58 25.77A8.845 8.845 0 0 0 24 31.86c1.92 0 3.62-.46 4.97-1.31l4.79 3.71C31.14 36.7 27.65 38 24 38c-5.93 0-11.01-3.4-13.45-8.36l.17-1.01 4.06-2.85h.8z\" fill=\"#34A853\"/>\n      <path d=\"M15.59 20.21a8.864 8.864 0 0 0 0 5.58l-5.03 3.86c-.98-2-1.53-4.25-1.53-6.64 0-2.39.55-4.64 1.53-6.64l1-.22 3.81 2.98.22 1.08z\" fill=\"#FBBC05\"/>\n      <path d=\"M24 14.14c2.11 0 4.02.75 5.52 1.98l4.36-4.36C31.22 9.43 27.81 8 24 8c-5.93 0-11.01 3.4-13.45 8.36l5.03 3.85A8.86 8.86 0 0 1 24 14.14z\" fill=\"#EA4335\"/>\n    </svg>\n    <div class=\"gradient-container\"><div class=\"gradient\"></div></div>\n  </div>\n  <div class=\"carousel\">\n<a class=\"chip\" href=\"https://www.google.com/search?q=fintech+conversational+ai+agentic+banking+2025+2026&client=app-vertex-grounding&safesearch=active\">fintech conversational ai agentic banking 2025 2026</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=fintech+trends+2026+mckinsey+gartner&client=app-vertex-grounding&safesearch=active\">fintech trends 2026 mckinsey gartner</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=digital+media+ad+spend+2025+2026+emarketer&client=app-vertex-grounding&safesearch=active\">digital media ad spend 2025 2026 emarketer</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=fintech+mba+hiring+trends+2025+2026&client=app-vertex-grounding&safesearch=active\">fintech mba hiring trends 2025 2026</a>\n  </div>\n</div>"
+    }
+  }
+}

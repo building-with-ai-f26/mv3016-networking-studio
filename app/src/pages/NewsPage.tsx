@@ -1,4 +1,4 @@
-import { Bookmark, BookmarkCheck, PanelRightOpen, Search } from 'lucide-react';
+import { Bookmark, BookmarkCheck, ExternalLink, PanelRightOpen, Search } from 'lucide-react';
 import { useId, useMemo, useRef, useState, type KeyboardEvent } from 'react';
 import { Link, useSearchParams } from 'react-router-dom';
 import { ArticleDrawer } from '../components/news/ArticleDrawer';
@@ -8,6 +8,7 @@ import { SEED_ARTICLES } from '../data/seed';
 import { groupByIndustry } from '../lib/labLayout';
 import { slug } from '../lib/slug';
 import { formatShortDate } from '../lib/time';
+import { upcomingCompanies, useNews } from '../state/news';
 import { useStore } from '../state/store';
 import type { Article } from '../types';
 
@@ -25,7 +26,15 @@ function ArticleCard({ article, onOpen, onToggle, saved }: { article: Article; o
         <span className="chip">{article.industry}</span>
         {article.illustrative && <span className="illustrative-tag">Example</span>}
       </div>
-      <h3>{article.title}</h3>
+      <h3>
+        {article.sourceUrl ? (
+          <a href={article.sourceUrl} target="_blank" rel="noopener noreferrer">
+            {article.title}
+          </a>
+        ) : (
+          article.title
+        )}
+      </h3>
       <p className="muted small" style={{ margin: 0 }}>
         {article.sourceLabel} · {formatShortDate(article.date)}
       </p>
@@ -36,20 +45,30 @@ function ArticleCard({ article, onOpen, onToggle, saved }: { article: Article; o
           </span>
         ))}
       </div>
-      <p className="small" style={{ margin: 0 }}>
-        {article.summary}
-      </p>
-      <div className="why">
-        <strong>Why it matters for your goals:</strong> {article.whyItMatters}
-      </div>
+      {article.illustrative && (
+        <p className="small" style={{ margin: 0 }}>
+          {article.summary}
+        </p>
+      )}
+      {article.whyItMatters && (
+        <div className="why">
+          <strong>Why it matters for your goals:</strong> {article.whyItMatters}
+        </div>
+      )}
       <div className="actions">
         <button type="button" className={saved ? 'btn secondary small' : 'btn small'} aria-pressed={saved} onClick={onToggle} aria-label={`${saved ? 'Unsave' : 'Save'}: ${article.title}`}>
           {saved ? <BookmarkCheck size={15} aria-hidden /> : <Bookmark size={15} aria-hidden />}
           {saved ? 'Saved' : 'Save'}
         </button>
-        <button type="button" className="btn ghost small" onClick={onOpen} aria-label={`Open summary: ${article.title}`}>
-          <PanelRightOpen size={15} aria-hidden /> Open summary
-        </button>
+        {article.sourceUrl ? (
+          <a className="btn ghost small" href={article.sourceUrl} target="_blank" rel="noopener noreferrer" aria-label={`Read article (opens in a new tab): ${article.title}`}>
+            <ExternalLink size={15} aria-hidden /> Read article
+          </a>
+        ) : (
+          <button type="button" className="btn ghost small" onClick={onOpen} aria-label={`Open summary: ${article.title}`}>
+            <PanelRightOpen size={15} aria-hidden /> Open summary
+          </button>
+        )}
       </div>
     </article>
   );
@@ -59,7 +78,9 @@ export function NewsPage() {
   const [params, setParams] = useSearchParams();
   const raw = params.get('tab');
   const tab: Tab = raw === 'saved' || raw === 'lab' ? raw : 'new';
-  const { state, toggleSaveArticle } = useStore();
+  const { state, toggleSaveArticle, googleEvents, classified } = useStore();
+  const eventCompanies = useMemo(() => upcomingCompanies(googleEvents, classified), [googleEvents, classified]);
+  const news = useNews(state.profile, eventCompanies);
   const [industry, setIndustry] = useState<string>('mine');
   const [search, setSearch] = useState('');
   const [open, setOpen] = useState<Article | null>(null);
@@ -79,23 +100,28 @@ export function NewsPage() {
 
   const myIndustries = state.profile.industries;
   const savedSet = useMemo(() => new Set(state.savedArticleIds), [state.savedArticleIds]);
-  const industriesWithArticles = useMemo(() => Array.from(new Set(SEED_ARTICLES.map((a) => a.industry))), []);
+  // Saved: example articles saved in the demo plus real news the student saved (kept after the daily refresh).
+  const savedList = useMemo(
+    () => [...SEED_ARTICLES, ...(state.savedArticles ?? [])].filter((a, i, all) => savedSet.has(a.id) && all.findIndex((b) => b.id === a.id) === i),
+    [savedSet, state.savedArticles],
+  );
+  const source = tab === 'saved' ? savedList : news.articles;
+  const industriesWithArticles = useMemo(() => Array.from(new Set(source.map((a) => a.industry))), [source]);
 
   const visible = useMemo(() => {
     const q = search.trim().toLowerCase();
-    return SEED_ARTICLES.filter((a) => {
-      if (tab === 'saved' && !savedSet.has(a.id)) return false;
+    return source.filter((a) => {
       if (industry === 'mine' && myIndustries.length > 0 && !myIndustries.includes(a.industry)) return false;
       if (industry !== 'mine' && industry !== 'all' && a.industry !== industry) return false;
       if (q && ![a.title, a.summary, a.whyItMatters, a.industry, ...a.tags].join(' ').toLowerCase().includes(q)) return false;
       return true;
     });
-  }, [tab, savedSet, industry, myIndustries, search]);
+  }, [source, industry, myIndustries, search]);
   const groups = groupByIndustry(visible, myIndustries);
 
   const toggle = (a: Article) => {
     const wasSaved = savedSet.has(a.id);
-    toggleSaveArticle(a.id);
+    toggleSaveArticle(a.id, a);
     showToast(wasSaved ? 'Removed from Saved and Lab' : 'Saved — added to your Lab');
   };
 
@@ -108,7 +134,8 @@ export function NewsPage() {
         </div>
       </div>
       <div className="notice info small">
-        All articles here are illustrative examples with no original source. In the live product, this tab will show real, linked news for your industries.
+        Real headlines from Google News (last 7 days) about your industries, target companies and the companies of your next events. Updated every day
+        {news.updatedAt ? ` · last update ${new Date(news.updatedAt).toLocaleTimeString('en-US', { hour: 'numeric', minute: '2-digit' })}` : ''}. “Why it matters” is an AI-generated note based only on the headline: open the article before quoting it.
       </div>
 
       <div className="tabs" role="tablist" aria-label="Industry News views">
@@ -160,7 +187,15 @@ export function NewsPage() {
                 ))}
               </select>
             </div>
-            {groups.length === 0 ? (
+            {tab === 'new' && news.loading && news.articles.length === 0 ? (
+              <div className="card empty-state" style={{ display: 'block', textAlign: 'center' }} role="status">
+                Loading today’s news…
+              </div>
+            ) : tab === 'new' && news.error && news.articles.length === 0 ? (
+              <div className="card empty-state" style={{ display: 'block', textAlign: 'center' }} role="alert">
+                {news.error}
+              </div>
+            ) : groups.length === 0 ? (
               <div className="card empty-state" style={{ display: 'block', textAlign: 'center' }}>
                 {tab === 'saved' && state.savedArticleIds.length === 0 ? (
                   <>

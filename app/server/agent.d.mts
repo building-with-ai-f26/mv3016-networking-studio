@@ -24,3 +24,5 @@ export function runAgent(event: any, opts: { student?: any; language?: string; c
 export const SEARCH_METHOD: string;
 export function dateValue(text: string): number;
 export function newestFirst<T extends { date: string }>(items: T[]): T[];
+export function tooVague(event: any): boolean;
+export function vagueBrief(event: any, language?: string): any;

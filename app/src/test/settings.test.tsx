@@ -16,7 +16,7 @@ describe('Settings', () => {
     expect(screen.getByText('Settings saved')).toBeInTheDocument();
     first.unmount();
 
-    renderApp('/news');
+    renderApp('/news?tab=saved'); // saved articles cover all 4 industries (New shows live news)
     expect(groupOrder()).toEqual(['#1Industrial Technology', '#2Fintech & Payments', '#3Technology & AI', '#4Media & Entertainment']);
   });
 

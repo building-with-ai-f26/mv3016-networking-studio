@@ -69,6 +69,8 @@ export function cleanDescription(text = '') {
     // Keep only the email's domain, so "Daniel Ortiz <dortiz@stripe.com>" becomes "Daniel Ortiz <email at stripe.com>".
     .replace(/[\w.+-]+@([\w-]+(?:\.[\w-]+)+)/g, 'email at $1')
     .replace(/https?:\/\/\S+|www\.\S+/gi, '[link removed]')
+    // Meeting passcodes, passwords, PINs and meeting ids: never needed for networking prep.
+    .replace(/\b(pass ?codes?|passwords?|pwd|pin|meeting ?id|access code|c[oó]digo de acceso|contrase[nñ]a)\b\s*[:=#]?\s*[\w-]+/gi, '[code removed]')
     .replace(/\+?\d[\d\s().-]{7,}\d/g, '[number removed]')
     .replace(/[ \t]+/g, ' ')
     .replace(/\n\s*\n+/g, '\n')

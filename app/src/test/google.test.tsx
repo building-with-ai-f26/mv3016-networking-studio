@@ -49,6 +49,17 @@ describe('Google server helpers', () => {
     expect(d).toContain('Sam (email at meta.com)'); // the name and the domain stay
   });
 
+  it('removes Zoom passcodes, passwords and meeting ids before anything reaches the AI (Build 4 eval finding)', () => {
+    const d = cleanDescription('Meeting ID: 845 1234 5678\nPasscode: 482913\npwd=Xk29aQ\nA key point for the chat.');
+    expect(d).not.toMatch(/482913|Xk29aQ|845 1234/);
+    expect(d).toContain('A key point for the chat.');
+  });
+
+  it('turns email domains into clean company names (spotify.com → Spotify, bbva.com → BBVA)', async () => {
+    const { companyName } = await import('../../server/extract.mjs');
+    expect(['spotify.com', 'bbva.com', 'Stripe', 'deloitte.co.uk'].map(companyName)).toEqual(['Spotify', 'BBVA', 'Stripe', 'Deloitte']);
+  });
+
   it('reads a name from the email itself (never sending the email): hassan.khan → Hassan Khan', () => {
     expect(nameFromEmail('hassan.khan@school.edu')).toBe('Hassan Khan');
     expect(nameFromEmail('jordan@acme.com')).toBe('Jordan');

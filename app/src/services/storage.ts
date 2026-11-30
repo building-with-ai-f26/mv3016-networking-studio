@@ -6,7 +6,7 @@ import {
   SEED_PROFILE,
   SEED_SAVED_ARTICLE_IDS,
 } from '../data/seed';
-import type { BriefStatus, ChatMessage, Contact, LabNodePosition, PersistedState, Profile, QuestionState, ReferralStatus, UserEvent, AiBriefRun, ClassCacheEntry, EventExtraction, EventType, DiscoverEvent, DiscoverState, GoogleCalendarEvent } from '../types';
+import type { Article, BriefStatus, ChatMessage, Contact, LabNodePosition, PersistedState, Profile, QuestionState, ReferralStatus, UserEvent, AiBriefRun, ClassCacheEntry, EventExtraction, EventType, DiscoverEvent, DiscoverState, GoogleCalendarEvent } from '../types';
 
 export const STORAGE_KEY = 'networking-studio:v1';
 
@@ -290,6 +290,28 @@ const parseAiBriefRun = (x: unknown): AiBriefRun | null =>
     ? (x as unknown as AiBriefRun)
     : null;
 
+/** Saved real news: only plain text fields and Google News links. */
+export function parseSavedArticles(x: unknown): Article[] {
+  if (!Array.isArray(x)) return [];
+  const out: Article[] = [];
+  for (const a of x.slice(0, 300)) {
+    if (!isObj(a) || !isStr(a.id) || !isStr(a.title) || !isStr(a.sourceUrl) || !/^https:\/\/news\.google\.com\//.test(a.sourceUrl)) continue;
+    out.push({
+      id: a.id.slice(0, 40),
+      title: a.title.slice(0, 240),
+      industry: isStr(a.industry) ? a.industry.slice(0, 60) : 'Industry news',
+      tags: (strArr(a.tags) ?? []).slice(0, 3).map((t) => t.slice(0, 30)),
+      date: isStr(a.date) ? a.date.slice(0, 10) : '',
+      summary: isStr(a.summary) ? a.summary.slice(0, 300) : '',
+      whyItMatters: isStr(a.whyItMatters) ? a.whyItMatters.slice(0, 300) : '',
+      illustrative: false,
+      sourceUrl: a.sourceUrl.slice(0, 1000),
+      sourceLabel: isStr(a.sourceLabel) ? a.sourceLabel.slice(0, 80) : 'Google News',
+    });
+  }
+  return out;
+}
+
 /** Parse untrusted JSON into a valid state, falling back to seed values field by field. */
 export function parseState(raw: unknown): PersistedState | null {
   if (!isObj(raw) || raw.version !== 1) return null;
@@ -304,6 +326,7 @@ export function parseState(raw: unknown): PersistedState | null {
     version: 1,
     discover: parseDiscover(raw.discover),
     calendarCache: parseCalendarCache(raw.calendarCache),
+    savedArticles: parseSavedArticles(raw.savedArticles),
     dismissedSuggestions: Array.isArray(raw.dismissedSuggestions) ? (raw.dismissedSuggestions as unknown[]).filter(isStr).slice(-2000) : [],
     profile: parseProfile(raw.profile, seed.profile),
     briefStatus,

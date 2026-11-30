@@ -10,6 +10,7 @@ import { buildClassifyRequest, parseClassifyResponse, validateClassifyInput } fr
 import { buildExtractRequest, parseExtractResponse, validateExtractInput } from './extract.mjs';
 import { agentCostUsd, runAgent } from './agent.mjs';
 import { icalEvents, newsletterEvents, webEvents } from './discover.mjs';
+import { buildPickRequest, buildQueries, cacheKey, fallbackArticles, fetchHeadlines, parsePicks, validateNewsInput } from './news.mjs';
 import { composeRequest, contactActivity, createDraft, findAddresses, findRelated, findReplies, linkedinNoteRequest, parseCompose, parseLinkedinNote, sendDraft } from './gmail.mjs';
 import { checkRate, isAllowedOrigin, overBudget, paidSearchesOf, recordSpend, usageSummary, visitorId } from './guard.mjs';
 import { buildChatRequest, buildMoreQuestionsRequest, estimateCostUsd, parseChat, parseMoreQuestions, validateEventInput, validateFollowUp } from './brief.mjs';
@@ -288,6 +289,43 @@ async function handleClassify(req, res) {
   }
 }
 
+/**
+ * Real news (Build 4): Google News headlines for the student's goals, picked and explained by the small model.
+ * Cached per goals per New York day, so it refreshes itself once a day and repeat visits cost nothing.
+ */
+const newsCache = new Map(); // cacheKey -> { articles, updatedAt, ai }
+async function handleNews(req, res) {
+  let body;
+  try {
+    body = await readJson(req);
+  } catch {
+    return send(res, 400, { error: 'Invalid request.' });
+  }
+  const { input, error } = validateNewsInput(body);
+  if (error) return send(res, 400, { error });
+  const k = cacheKey(input);
+  const hit = newsCache.get(k);
+  if (hit) return send(res, 200, { ...hit, cached: true });
+  const items = (await fetchHeadlines(buildQueries(input))).slice(0, 80);
+  if (!items.length) return send(res, 502, { error: 'Could not load news right now. Try again later.' });
+  let articles = fallbackArticles(items, input);
+  let ai = false;
+  if (process.env.GEMINI_API_KEY && !(await overBudget())) {
+    const r = await geminiModel(MODEL, buildPickRequest(items, input), 45_000).catch(() => ({ ok: false }));
+    if (r.ok) {
+      const out = parsePicks(r.data, items, input);
+      const costUsd = estimateCostUsd(out.usage, PRICES);
+      await recordSpend(costUsd);
+      console.log(`[api] news ok · ${items.length} headlines → ${out.articles.length} picks · $${costUsd.toFixed(5)}`);
+      if (out.articles.length) [articles, ai] = [out.articles, true];
+    }
+  }
+  const entry = { articles, updatedAt: new Date().toISOString(), ai };
+  if (newsCache.size > 300) newsCache.clear();
+  newsCache.set(k, entry);
+  return send(res, 200, entry);
+}
+
 /** One Gemini call with up to 3 tries when Gemini is overloaded (503). Returns { ok, status, data }. */
 async function gemini(body, timeoutMs = 60_000) {
   let r;
@@ -420,6 +458,7 @@ const server = createServer(async (req, res) => {
   if (req.method === 'POST' && url.pathname === '/api/brief/questions') return (await allowed(req, res, 'ai', { ai: true })) && handleFollowUp(req, res, 'questions');
   if (req.method === 'POST' && url.pathname === '/api/brief/chat') return (await allowed(req, res, 'ai', { ai: true })) && handleFollowUp(req, res, 'chat');
   if (req.method === 'POST' && url.pathname === '/api/classify') return (await allowed(req, res, 'aiSmall', { ai: true })) && handleClassify(req, res);
+  if (req.method === 'POST' && url.pathname === '/api/news') return (await allowed(req, res, 'news')) && handleNews(req, res);
   if (req.method === 'POST' && url.pathname === '/api/extract') return (await allowed(req, res, 'aiSmall', { ai: true })) && handleExtract(req, res);
   try {
     if (req.method === 'GET' && url.pathname === '/auth/google/start') return (await allowed(req, res, 'auth')) && (await handleStart(req, res, url));

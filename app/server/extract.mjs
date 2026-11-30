@@ -34,6 +34,18 @@ Return:
 - topic: one short phrase about what the event is about, or "" if unclear.
 Use only the given text. Never guess names or companies that are not written. Attendee names may come from email addresses; the email domain hints at the company (school and personal domains are not companies).`;
 
+/** Proper casing for companies often written as domains or acronyms. */
+export const KNOWN_CASING = { bbva: 'BBVA', jpmorgan: 'JPMorgan', jpmorganchase: 'JPMorgan Chase', jpmchase: 'JPMorgan Chase', ibm: 'IBM', ey: 'EY', kpmg: 'KPMG', pwc: 'PwC', bcg: 'BCG', mckinsey: 'McKinsey', paypal: 'PayPal', linkedin: 'LinkedIn', youtube: 'YouTube', tiktok: 'TikTok', openai: 'OpenAI', hsbc: 'HSBC', ubs: 'UBS', bofa: 'Bank of America', amex: 'American Express', aexp: 'American Express', nyu: 'NYU', hbo: 'HBO', nbcuni: 'NBCUniversal', ebay: 'eBay', goldmansachs: 'Goldman Sachs', gs: 'Goldman Sachs', morganstanley: 'Morgan Stanley', bankofamerica: 'Bank of America', ibkr: 'Interactive Brokers' };
+
+/** "spotify.com" -> "Spotify", "bbva.com" -> "BBVA"; other names are kept as written. */
+export function companyName(name) {
+  const n = String(name ?? '').trim();
+  const m = n.toLowerCase().match(/^(?:[\w-]+\.)*?([\w-]+)\.(?:com|co|org|net|io|ai|es|pe|de|uk|co\.uk|com\.\w{2})$/);
+  const base = m ? m[1] : n;
+  if (KNOWN_CASING[base.toLowerCase()]) return KNOWN_CASING[base.toLowerCase()];
+  return m ? base.charAt(0).toUpperCase() + base.slice(1) : n;
+}
+
 const str = (v, max) => (typeof v === 'string' ? v.trim().slice(0, max) : '');
 
 export function validateExtractInput(body) {
@@ -89,10 +101,13 @@ export function parseExtractResponse(data, input) {
     .map((p) => ({ name: str(p?.name, 80), role: str(p?.role, 80), company: str(p?.company, 80), source: str(p?.source, 20) || 'description' }))
     .filter((p) => p.name && !self.has(p.name.toLowerCase()))
     .slice(0, 12);
+  // An email domain ("spotify.com") becomes a company name ("Spotify"); duplicates are removed.
+  const seen = new Set();
   const companies = (Array.isArray(raw.companies) ? raw.companies : [])
-    .map((c) => ({ name: str(c?.name, 80), source: str(c?.source, 20) || 'description' }))
-    .filter((c) => c.name)
+    .map((c) => ({ name: companyName(str(c?.name, 80)), source: str(c?.source, 20) || 'description' }))
+    .filter((c) => c.name && !seen.has(c.name.toLowerCase()) && seen.add(c.name.toLowerCase()))
     .slice(0, 8);
+  for (const p of people) p.company = companyName(p.company);
   const u = data?.usageMetadata ?? {};
   return {
     result: { people, companies, topic: str(raw.topic, 200) },

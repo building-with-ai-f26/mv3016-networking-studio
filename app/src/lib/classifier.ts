@@ -34,12 +34,15 @@ const NON_COMPANY_DOMAINS = [
 ];
 const isSchoolOrPersonal = (domain: string) => domain.endsWith('.edu') || NON_COMPANY_DOMAINS.some((d) => domain === d || domain.endsWith(`.${d}`));
 
-/** "meta.com" -> "Meta", "jpmorgan.com" -> "Jpmorgan", "mail.goldmansachs.com" -> "Goldmansachs". */
+/** Proper casing for companies often written as acronyms (same list as server/extract.mjs). */
+const KNOWN_CASING: Record<string, string> = { bbva: 'BBVA', jpmorgan: 'JPMorgan', jpmorganchase: 'JPMorgan Chase', ibm: 'IBM', ey: 'EY', kpmg: 'KPMG', pwc: 'PwC', bcg: 'BCG', mckinsey: 'McKinsey', paypal: 'PayPal', linkedin: 'LinkedIn', youtube: 'YouTube', tiktok: 'TikTok', openai: 'OpenAI', hsbc: 'HSBC', ubs: 'UBS', amex: 'American Express', hbo: 'HBO', ebay: 'eBay' };
+
+/** "meta.com" -> "Meta", "jpmorgan.com" -> "JPMorgan", "mail.goldmansachs.com" -> "Goldmansachs". */
 export function companyFromDomain(domain: string): string {
   const parts = domain.toLowerCase().split('.').filter(Boolean);
   if (parts.length < 2) return '';
   const name = parts.length >= 3 && ['co', 'com', 'org'].includes(parts[parts.length - 2]) ? parts[parts.length - 3] : parts[parts.length - 2];
-  return name.charAt(0).toUpperCase() + name.slice(1);
+  return KNOWN_CASING[name] ?? name.charAt(0).toUpperCase() + name.slice(1);
 }
 
 /** Companies suggested by attendees' email domains (school and personal domains ignored). */
