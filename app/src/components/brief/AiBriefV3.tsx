@@ -1,7 +1,7 @@
 // Brief written by the research agent (version 3): event + your angle, people (light), companies (the focus),
 // latest results, company and industry news with "why it matters today", questions with context, sources.
 // Source numbers like "[3]" in the text become small clickable links to the web source (clicks are not tracked).
-import { AlertTriangle, Building2, ChevronDown, ExternalLink, Sparkles, UserRound } from 'lucide-react';
+import { AlertTriangle, Building2, ExternalLink, Sparkles, UserRound } from 'lucide-react';
 import { Fragment, useEffect, useMemo, useRef, useState, type ReactNode } from 'react';
 import { formatUsd } from '../../services/aiBrief';
 import type { AiBriefRun, AiBriefV3, UserEvent, WebSources } from '../../types';
@@ -10,12 +10,6 @@ import { AiQuestions, stripActive } from './AiBriefDocument';
 const LABELS = {
   en: {
     draft: 'AI-generated draft',
-    glance: 'At a glance',
-    keyIdeas: '3 key ideas',
-    topQuestions: 'Top questions to ask',
-    topNote: 'All questions, with the context behind each one, are in “Suggested questions” below.',
-    expandAll: 'Expand all sections',
-    collapseAll: 'Collapse all sections',
     withWeb: 'Researched with Google Search: numbers next to facts link to their sources.',
     event: 'Event',
     when: 'Date and time',
@@ -63,12 +57,6 @@ const LABELS = {
   },
   es: {
     draft: 'Borrador generado con IA',
-    glance: 'De un vistazo',
-    keyIdeas: '3 ideas clave',
-    topQuestions: 'Las mejores preguntas',
-    topNote: 'Todas las preguntas, con su contexto, están en “Preguntas sugeridas” más abajo.',
-    expandAll: 'Abrir todas las secciones',
-    collapseAll: 'Cerrar todas las secciones',
     withWeb: 'Investigado con Google Search: los números junto a cada dato llevan a su fuente.',
     event: 'Evento',
     when: 'Fecha y hora',
@@ -169,44 +157,17 @@ export function Cited({ text, web }: { text: string; web?: WebSources }) {
   );
 }
 
-/** Top questions for "At a glance": the first question of each theme, then the second ones (Build 4 short format). */
-export function topQuestions(b: AiBriefV3, max = 5): string[] {
-  const out: string[] = [];
-  for (let round = 0; out.length < max && b.questionThemes.some((t) => t.questions[round]); round++)
-    for (const t of b.questionThemes) if (t.questions[round] && out.length < max) out.push(t.questions[round]);
-  return out;
-}
-
-/**
- * A brief section. Collapsible sections start closed (Build 4: the brief was too long) and open with a click;
- * the body is hidden with CSS only, so printing / "Save as PDF" always shows everything.
- */
-function Section({ n, title, children, open, onToggle }: { n: number; title: string; children: ReactNode; open?: boolean; onToggle?: () => void }) {
+function Section({ n, title, children }: { n: number; title: string; children: ReactNode }) {
   const id = `ai3-s-${n}`;
-  const collapsible = onToggle !== undefined;
-  const label = (
-    <>
-      <span className="section-num" aria-hidden>
-        {n}
-      </span>
-      {title}
-    </>
-  );
   return (
-    <section className={`doc-section${collapsible ? ` collapsible${open ? ' is-open' : ''}` : ''}`} aria-labelledby={id}>
-      {collapsible ? (
-        <h2 id={id}>
-          <button type="button" className="section-toggle" aria-expanded={open} aria-controls={`${id}-body`} onClick={onToggle}>
-            {label}
-            <ChevronDown size={18} aria-hidden className="section-chevron" />
-          </button>
-        </h2>
-      ) : (
-        <h2 id={id}>{label}</h2>
-      )}
-      <div id={`${id}-body`} className="section-body">
-        {children}
-      </div>
+    <section className="doc-section" aria-labelledby={id}>
+      <h2 id={id}>
+        <span className="section-num" aria-hidden>
+          {n}
+        </span>
+        {title}
+      </h2>
+      {children}
     </section>
   );
 }
@@ -245,24 +206,6 @@ export function AiBriefV3Document({ run, brief: b, event }: { run: AiBriefRun; b
   const next = () => (n += 1);
   const contexts = new Map(b.questionThemes.map((t) => [t.theme.toLowerCase(), t.context]));
   const fin = b.financials;
-  // Which collapsible sections are open (all closed at first).
-  const [opened, setOpened] = useState<Record<string, boolean>>({});
-  const bp = b.bigPicture;
-  const present: Record<string, boolean> = {
-    big: !!bp && bp.company.length + bp.industry.length + bp.competition.length + bp.challenges.length > 0,
-    people: b.people.length > 0 || !!b.peopleNote,
-    companies: b.companies.length > 0,
-    results: fin.metrics.length > 0 || !!fin.takeaway || fin.highlights.length > 0,
-    [L.companyNews]: b.companyNews.items.length > 0,
-    [L.industryNews]: b.industryNews.items.length > 0,
-    questions: true,
-    sources: true,
-  };
-  const keys = Object.keys(present).filter((k) => present[k]);
-  const fold = (key: string) => ({ open: !!opened[key], onToggle: () => setOpened((o) => ({ ...o, [key]: !o[key] })) });
-  const allOpen = keys.every((k) => opened[k]);
-  const keyIdeas = (b.keyIdeas ?? []).length ? b.keyIdeas! : [b.bigPicture?.company[0], b.bigPicture?.industry[0], b.bigPicture?.challenges[0]].filter((x): x is string => !!x);
-  const top = topQuestions(b);
 
   return (
     <article className="card doc ai-brief brief-v3" aria-label="AI-generated brief">
@@ -273,7 +216,7 @@ export function AiBriefV3Document({ run, brief: b, event }: { run: AiBriefRun; b
         <span className="muted small">{web ? L.withWeb : b.webSearchNote}</span>
       </div>
 
-      <Section n={next()} title={L.glance}>
+      <Section n={next()} title={L.event}>
         <div className="summary-box">
           <p style={{ margin: 0 }}>
             <C t={b.headline} />
@@ -315,38 +258,10 @@ export function AiBriefV3Document({ run, brief: b, event }: { run: AiBriefRun; b
             )}
           </div>
         )}
-        {keyIdeas.length > 0 && (
-          <div className="glance-block">
-            <h3>{L.keyIdeas}</h3>
-            <ul className="clean key-ideas">
-              {keyIdeas.map((x, i) => (
-                <li key={i}>
-                  <C t={x} />
-                </li>
-              ))}
-            </ul>
-          </div>
-        )}
-        {top.length > 0 && (
-          <div className="glance-block">
-            <h3>{L.topQuestions}</h3>
-            <ol className="top-questions">
-              {top.map((q, i) => (
-                <li key={i}>{q}</li>
-              ))}
-            </ol>
-            <p className="muted small" style={{ margin: '4px 0 0' }}>
-              {L.topNote}
-            </p>
-          </div>
-        )}
-        <button type="button" className="btn ghost small no-print expand-all" onClick={() => setOpened(allOpen ? {} : Object.fromEntries(keys.map((k) => [k, true])))}>
-          <ChevronDown size={15} aria-hidden style={allOpen ? { transform: 'rotate(180deg)' } : undefined} /> {allOpen ? L.collapseAll : L.expandAll}
-        </button>
       </Section>
 
       {b.bigPicture && (b.bigPicture.company.length + b.bigPicture.industry.length + b.bigPicture.competition.length + b.bigPicture.challenges.length > 0) && (
-        <Section n={next()} title={L.big} {...fold('big')}>
+        <Section n={next()} title={L.big}>
           <div className="big-picture">
             {[
               { title: L.bigCompany, items: b.bigPicture.company },
@@ -372,7 +287,7 @@ export function AiBriefV3Document({ run, brief: b, event }: { run: AiBriefRun; b
       )}
 
       {(b.people.length > 0 || b.peopleNote) && (
-        <Section n={next()} title={L.people} {...fold('people')}>
+        <Section n={next()} title={L.people}>
           {b.people.length === 0 && <p className="muted">{b.peopleNote}</p>}
           {b.people.map((p, i) => (
             <div className="person-v3" key={i}>
@@ -428,7 +343,7 @@ export function AiBriefV3Document({ run, brief: b, event }: { run: AiBriefRun; b
       )}
 
       {b.companies.length > 0 && (
-        <Section n={next()} title={L.companies} {...fold('companies')}>
+        <Section n={next()} title={L.companies}>
           {b.companies.map((c, i) => (
             <div className="company-v3" key={i}>
               <h3>
@@ -470,7 +385,7 @@ export function AiBriefV3Document({ run, brief: b, event }: { run: AiBriefRun; b
       )}
 
       {(fin.metrics.length > 0 || fin.takeaway || fin.highlights.length > 0) && (
-      <Section n={next()} title={`${L.results}${fin.period ? `: ${fin.period}` : ''}`} {...fold('results')}>
+      <Section n={next()} title={`${L.results}${fin.period ? `: ${fin.period}` : ''}`}>
         {fin.takeaway && (
           <p>
             <C t={fin.takeaway} />
@@ -495,7 +410,7 @@ export function AiBriefV3Document({ run, brief: b, event }: { run: AiBriefRun; b
       ].map(
         ({ title, block }) =>
           block.items.length > 0 && (
-            <Section key={title} n={next()} title={title} {...fold(title)}>
+            <Section key={title} n={next()} title={title}>
               {block.lead && (
                 <p>
                   <C t={block.lead} />
@@ -506,7 +421,7 @@ export function AiBriefV3Document({ run, brief: b, event }: { run: AiBriefRun; b
           ),
       )}
 
-      <Section n={next()} title={L.questions} {...fold('questions')}>
+      <Section n={next()} title={L.questions}>
         <p className="muted small">{L.questionsNote}</p>
         <AiQuestions
           run={run}
@@ -522,7 +437,7 @@ export function AiBriefV3Document({ run, brief: b, event }: { run: AiBriefRun; b
         />
       </Section>
 
-      <Section n={next()} title={L.sources} {...fold('sources')}>
+      <Section n={next()} title={L.sources}>
         {b.verify.length > 0 && (
           <>
             <ul className="verify-list">

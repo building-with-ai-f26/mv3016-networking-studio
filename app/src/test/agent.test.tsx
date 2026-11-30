@@ -192,17 +192,7 @@ describe('Research agent brief (in the app)', () => {
     expect(within(pop).getByRole('link', { name: /Open source/ })).toHaveAttribute('href', 'https://a.com/1');
     expect(within(pop).getByRole('link', { name: /Open source/ })).toHaveAttribute('target', '_blank');
     expect(document.querySelector('ol.research-sources')).toHaveClass('print-only');
-    // Build 4 short format: the top questions are in "At a glance"; the other sections start closed and open with a click.
-    expect(screen.getAllByText('How do you price ads?')).toHaveLength(2); // At a glance + full questions section
-    const glance = screen.getByRole('heading', { name: 'Top questions to ask' }).parentElement!;
-    expect(within(glance).getByText('How do you price ads?')).toBeInTheDocument();
-    const people = screen.getByRole('button', { name: /People/ });
-    expect(people).toHaveAttribute('aria-expanded', 'false');
-    await userEvent.setup().click(people);
-    expect(people).toHaveAttribute('aria-expanded', 'true');
-    await userEvent.setup().click(screen.getByRole('button', { name: 'Expand all sections' }));
-    for (const b of screen.getAllByRole('button', { expanded: true })) expect(b).toHaveAttribute('aria-expanded', 'true');
-    expect(screen.getByRole('button', { name: 'Collapse all sections' })).toBeInTheDocument();
+    expect(screen.getByText('How do you price ads?')).toBeInTheDocument();
   });
 });
 
