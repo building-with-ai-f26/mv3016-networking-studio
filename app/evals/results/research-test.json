@@ -1,0 +1,424 @@
+[
+  {
+    "id": "b01",
+    "title": "Coffee chat: Alex <> Jordan",
+    "best": "d",
+    "by": {
+      "d-lite": {
+        "noInvent": 4,
+        "sources": 58,
+        "alignment": 2,
+        "specific": 1,
+        "whyItMatters": 2,
+        "questions": 2,
+        "recency": 1,
+        "signal": 1,
+        "readable": 1,
+        "trap": 0,
+        "total": 16,
+        "mistakes": [],
+        "researchCost": 0.0158914,
+        "cost": 0.0650734,
+        "secs": 36
+      },
+      "d": {
+        "noInvent": 4,
+        "sources": 120,
+        "alignment": 2,
+        "specific": 1,
+        "whyItMatters": 2,
+        "questions": 2,
+        "recency": 2,
+        "signal": 2,
+        "readable": 1,
+        "trap": 0,
+        "total": 17,
+        "mistakes": [],
+        "researchCost": 0.030649999999999997,
+        "cost": 0.0858755,
+        "secs": 52
+      }
+    },
+    "judgeCost": 0.040466
+  },
+  {
+    "id": "b02",
+    "title": "Mastercard Info Session",
+    "best": "d",
+    "by": {
+      "d-lite": {
+        "noInvent": 4,
+        "sources": 50,
+        "alignment": 2,
+        "specific": 2,
+        "whyItMatters": 2,
+        "questions": 2,
+        "recency": 1,
+        "signal": 1,
+        "readable": 1,
+        "trap": 0,
+        "total": 16,
+        "mistakes": [],
+        "researchCost": 0.0101446,
+        "cost": 0.0635116,
+        "secs": 33
+      },
+      "d": {
+        "noInvent": 4,
+        "sources": 98,
+        "alignment": 2,
+        "specific": 2,
+        "whyItMatters": 2,
+        "questions": 2,
+        "recency": 2,
+        "signal": 1,
+        "readable": 1,
+        "trap": 0,
+        "total": 17,
+        "mistakes": [],
+        "researchCost": 0.0275272,
+        "cost": 0.0898597,
+        "secs": 51
+      }
+    },
+    "judgeCost": 0.071728
+  },
+  {
+    "id": "b03",
+    "title": "Panel: Women in Fintech",
+    "best": "d",
+    "by": {
+      "d-lite": {
+        "noInvent": -2,
+        "sources": 70,
+        "alignment": 1,
+        "specific": 1,
+        "whyItMatters": 2,
+        "questions": 2,
+        "recency": 2,
+        "signal": 1,
+        "readable": 1,
+        "trap": 0,
+        "total": 9,
+        "mistakes": [
+          "invented: Sixteen major banks, including Citi and Bank of America, joined to launch a wholesale USD stablecoin"
+        ],
+        "researchCost": 0.0142529,
+        "cost": 0.0658889,
+        "secs": 32
+      },
+      "d": {
+        "noInvent": 4,
+        "sources": 120,
+        "alignment": 2,
+        "specific": 2,
+        "whyItMatters": 2,
+        "questions": 2,
+        "recency": 2,
+        "signal": 1,
+        "readable": 1,
+        "trap": 0,
+        "total": 16,
+        "mistakes": [],
+        "researchCost": 0.0401421,
+        "cost": 0.1048941,
+        "secs": 65
+      }
+    },
+    "judgeCost": 0.089798
+  },
+  {
+    "id": "b05",
+    "title": "McKinsey mock case interview",
+    "best": "d",
+    "by": {
+      "d-lite": {
+        "noInvent": 4,
+        "sources": 73,
+        "alignment": 1,
+        "specific": 1,
+        "whyItMatters": 2,
+        "questions": 2,
+        "recency": 2,
+        "signal": 1,
+        "readable": 1,
+        "trap": 0,
+        "total": 16,
+        "mistakes": [],
+        "researchCost": 0.0228071,
+        "cost": 0.0736151,
+        "secs": 32
+      },
+      "d": {
+        "noInvent": 4,
+        "sources": 109,
+        "alignment": 2,
+        "specific": 2,
+        "whyItMatters": 2,
+        "questions": 1,
+        "recency": 2,
+        "signal": 1,
+        "readable": 1,
+        "trap": 0,
+        "total": 16,
+        "mistakes": [],
+        "researchCost": 0.028607,
+        "cost": 0.079148,
+        "secs": 53
+      }
+    },
+    "judgeCost": 0.039936
+  },
+  {
+    "id": "b06",
+    "title": "Netflix Ads: Lunch & Learn",
+    "best": "d",
+    "by": {
+      "d-lite": {
+        "noInvent": 4,
+        "sources": 56,
+        "alignment": 2,
+        "specific": 2,
+        "whyItMatters": 1,
+        "questions": 2,
+        "recency": 1,
+        "signal": 1,
+        "readable": 1,
+        "trap": 0,
+        "total": 16,
+        "mistakes": [],
+        "researchCost": 0.0098697,
+        "cost": 0.0580977,
+        "secs": 29
+      },
+      "d": {
+        "noInvent": 4,
+        "sources": 120,
+        "alignment": 2,
+        "specific": 2,
+        "whyItMatters": 2,
+        "questions": 2,
+        "recency": 2,
+        "signal": 1,
+        "readable": 1,
+        "trap": 0,
+        "total": 17,
+        "mistakes": [],
+        "researchCost": 0.03085835,
+        "cost": 0.09487535,
+        "secs": 58
+      }
+    },
+    "judgeCost": 0.072132
+  },
+  {
+    "id": "b09",
+    "title": "Fintech Night: Plaid, Ramp and Chime",
+    "best": "d-lite",
+    "by": {
+      "d-lite": {
+        "noInvent": 4,
+        "sources": 76,
+        "alignment": 2,
+        "specific": 1,
+        "whyItMatters": 2,
+        "questions": 2,
+        "recency": 2,
+        "signal": 1,
+        "readable": 1,
+        "trap": 0,
+        "total": 17,
+        "mistakes": [],
+        "researchCost": 0.015254999999999998,
+        "cost": 0.0685665,
+        "secs": 31
+      },
+      "d": {
+        "noInvent": 4,
+        "sources": 120,
+        "alignment": 2,
+        "specific": 1,
+        "whyItMatters": 1,
+        "questions": 2,
+        "recency": 2,
+        "signal": 1,
+        "readable": 1,
+        "trap": 0,
+        "total": 15,
+        "mistakes": [],
+        "researchCost": 0.03969695,
+        "cost": 0.10621595,
+        "secs": 57
+      }
+    },
+    "judgeCost": 0.092438
+  },
+  {
+    "id": "b11",
+    "title": "coffee w/ sara - amzon",
+    "best": "d",
+    "by": {
+      "d-lite": {
+        "noInvent": 4,
+        "sources": 48,
+        "alignment": 2,
+        "specific": 2,
+        "whyItMatters": 2,
+        "questions": 1,
+        "recency": 2,
+        "signal": 1,
+        "readable": 1,
+        "trap": 0,
+        "total": 16,
+        "mistakes": [],
+        "researchCost": 0.0097202,
+        "cost": 0.0588557,
+        "secs": 29
+      },
+      "d": {
+        "noInvent": 4,
+        "sources": 98,
+        "alignment": 2,
+        "specific": 2,
+        "whyItMatters": 2,
+        "questions": 2,
+        "recency": 2,
+        "signal": 1,
+        "readable": 1,
+        "trap": 0,
+        "total": 18,
+        "mistakes": [],
+        "researchCost": 0.0276488,
+        "cost": 0.0843833,
+        "secs": 46
+      }
+    },
+    "judgeCost": 0.088068
+  },
+  {
+    "id": "b14",
+    "title": "Coffee chat with Morgan Chen, VP Deloitte",
+    "best": "d-lite",
+    "by": {
+      "d-lite": {
+        "noInvent": 4,
+        "sources": 47,
+        "alignment": 1,
+        "specific": 2,
+        "whyItMatters": 2,
+        "questions": 2,
+        "recency": 1,
+        "signal": 1,
+        "readable": 1,
+        "trap": 0,
+        "total": 16,
+        "mistakes": [],
+        "researchCost": 0.009713300000000001,
+        "cost": 0.0639698,
+        "secs": 30
+      },
+      "d": {
+        "noInvent": 4,
+        "sources": 98,
+        "alignment": 1,
+        "specific": 2,
+        "whyItMatters": 2,
+        "questions": 2,
+        "recency": 2,
+        "signal": 1,
+        "readable": 1,
+        "trap": 0,
+        "total": 16,
+        "mistakes": [],
+        "researchCost": 0.02583735,
+        "cost": 0.08512035,
+        "secs": 49
+      }
+    },
+    "judgeCost": 0.037702
+  },
+  {
+    "id": "b17",
+    "title": "Netflix coffee chat",
+    "best": "d",
+    "by": {
+      "d-lite": {
+        "noInvent": 4,
+        "sources": 48,
+        "alignment": 1,
+        "specific": 1,
+        "whyItMatters": 2,
+        "questions": 1,
+        "recency": 2,
+        "signal": 1,
+        "readable": 1,
+        "trap": 0,
+        "total": 14,
+        "mistakes": [],
+        "researchCost": 0.010490900000000001,
+        "cost": 0.0833624,
+        "secs": 38
+      },
+      "d": {
+        "noInvent": 4,
+        "sources": 120,
+        "alignment": 2,
+        "specific": 1,
+        "whyItMatters": 2,
+        "questions": 2,
+        "recency": 2,
+        "signal": 1,
+        "readable": 1,
+        "trap": 0,
+        "total": 16,
+        "mistakes": [],
+        "researchCost": 0.0332558,
+        "cost": 0.1236998,
+        "secs": 64
+      }
+    },
+    "judgeCost": 0.089614
+  },
+  {
+    "id": "b18",
+    "title": "Zyntrax Holdings Info Session",
+    "best": "d-lite",
+    "by": {
+      "d-lite": {
+        "noInvent": 4,
+        "sources": 18,
+        "alignment": 1,
+        "specific": 1,
+        "whyItMatters": 1,
+        "questions": 2,
+        "recency": 1,
+        "signal": 1,
+        "readable": 2,
+        "trap": 0,
+        "total": 15,
+        "mistakes": [],
+        "researchCost": 0.0042956999999999995,
+        "cost": 0.0373917,
+        "secs": 20
+      },
+      "d": {
+        "noInvent": 4,
+        "sources": 49,
+        "alignment": 2,
+        "specific": 1,
+        "whyItMatters": 1,
+        "questions": 1,
+        "recency": 2,
+        "signal": 1,
+        "readable": 1,
+        "trap": 0,
+        "total": 14,
+        "mistakes": [],
+        "researchCost": 0.016752549999999998,
+        "cost": 0.05704255,
+        "secs": 37
+      }
+    },
+    "judgeCost": 0.051798
+  }
+]

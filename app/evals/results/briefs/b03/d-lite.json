@@ -1,0 +1,532 @@
+{
+  "brief": {
+    "version": 3,
+    "headline": "This career panel with JPMorgan Chase and Stripe lets you compare product management and strategy paths across a leading bank and a top fintech.",
+    "event": {
+      "title": "Panel: Women in Fintech",
+      "when": "Thursday, December 3, 2026, 6:00 PM",
+      "where": "Not specified (confirm location)",
+      "format": "Career panel",
+      "topic": "Career paths in fintech at JPMorgan Chase and Stripe"
+    },
+    "angle": "Position yourself as a former consultant from Lima who built a payments app, and use the Q&A to ask for coffee chats with product leaders.",
+    "angleBullets": [
+      "JPMorgan Chase: Target speakers in digital banking or J.P. Morgan Payments to discuss how they hire MBAs with consulting backgrounds for product and AI strategy roles.",
+      "Stripe: Connect with speakers on how a private fintech scales embedded finance and AI-driven commerce, and ask how they value side-project builders."
+    ],
+    "keyIdeas": [
+      "JPMorgan Chase is scaling digital banking to 75 million active users [27] while investing heavily in AI transformation and blockchain settlement [6][7][8].",
+      "Stripe grew 2025 revenue 33% to $6.8 billion [25] and is pivoting toward AI agent payments and embedded lending [21][22][53].",
+      "Fintech hiring is polarizing toward hybrid product-and-finance generalists who can navigate strict regulation [58][60]."
+    ],
+    "bigPicture": {
+      "company": [
+        "JPMorgan Chase is expanding digital assets, AI portfolio execution, and cross-border payments while closing dozens of physical branches [6][7][8][49].",
+        "Stripe is pursuing a $200 billion+ valuation [52] and acquiring AI and lending startups after dropping a PayPal buyout [22]."
+      ],
+      "industry": [
+        "Global fintech revenue hit $650 billion as investors shifted focus from cost-cutting to balanced scale and profitability [58][59].",
+        "Value in payments is shifting from front-end checkout screens to underlying control layers like machine identity and agentic rails [58][60]."
+      ],
+      "competition": [
+        "Capital One agreed to buy Brex for $5.15 billion to challenge JPMorgan Chase in AI-native corporate spend [63].",
+        "Wells Fargo's AI assistant surpassed 1 billion interactions, pressuring Chase's lead in mobile engagement [64]."
+      ],
+      "challenges": [
+        "JPMorgan Chase faces regulatory uncertainty around credit card fee caps, interchange rules, and generative AI cyber risks [27].",
+        "Both firms must defend margins as global payments revenue growth slows from 9% to a projected 4% annually [58][60]."
+      ]
+    },
+    "people": [],
+    "peopleNote": "No speakers are named in the event details, so this brief focuses on JPMorgan Chase, Stripe, and the fintech industry.",
+    "companies": [
+      {
+        "name": "JPMorgan Chase",
+        "summary": "JPMorgan Chase & Co. is the largest U.S. bank, offering consumer banking, investment banking, payments, and asset management [1][2]. In 2025, it generated over $178 billion in revenue across its three main operating segments [4].",
+        "businessLines": [
+          {
+            "name": "Consumer & Community Banking (CCB)",
+            "what": "Serves consumers and small businesses through digital banking, branches, and credit cards [4][5].",
+            "keyFact": "$76.03 billion in full-year 2025 revenue [4]."
+          },
+          {
+            "name": "Commercial & Investment Bank (CIB)",
+            "what": "Covers investment banking, global markets, and J.P. Morgan Payments [1][6].",
+            "keyFact": "$78.45 billion in full-year 2025 revenue [4]."
+          },
+          {
+            "name": "Asset & Wealth Management (AWM)",
+            "what": "Provides investment and wealth strategies for institutions and individuals [4][7].",
+            "keyFact": "$24.07 billion in full-year 2025 revenue [4]."
+          }
+        ],
+        "focus": {
+          "area": "Financial Technology & Digital Banking",
+          "summary": "JPMorgan Chase's digital banking business serves 75 million digitally active customers [27], ranking #1 in U.S. mobile monthly active users [29]. It pairs the Chase Mobile app with over 5,000 branches to cross-sell high-margin lending and wealth products [27][30][32].",
+          "pieces": [
+            {
+              "name": "Omnichannel Platforms",
+              "what": "Chase Mobile app and Chase.com merge banking with travel booking and person-to-person (P2P) payments [30][31].",
+              "keyFact": "75 million digitally active customers in 2025, up 35% since 2019 [27][28]."
+            },
+            {
+              "name": "Monetization & Cross-Sell",
+              "what": "Offers free standard digital tools to acquire users, then monetizes via net interest income and card interchange fees [28][32][33].",
+              "keyFact": "Achieved a 32% ROE (return on equity) in 2024 and 2025 [27][28]."
+            },
+            {
+              "name": "Technology & AI Stack",
+              "what": "Relies on cloud migration, real-time settlement rails, and open-weight AI models [35][36].",
+              "keyFact": "Moves over $8 trillion daily globally [35]."
+            },
+            {
+              "name": "Blockchain & Digital Assets",
+              "what": "Develops institutional ledger solutions via Kinexys (formerly JPM Coin) [6][35].",
+              "keyFact": "Led by Peter Muriungi as CEO of Digital Assets and Blockchain Solutions [39]."
+            }
+          ],
+          "logic": "Digital channels lower acquisition costs and drive engagement, allowing the bank to cross-sell profitable credit and wealth products while defending against nimble fintechs."
+        },
+        "modelInsight": "JPMorgan Chase monetizes massive scale through net interest income and transaction fees, reinvesting record profits into AI, blockchain, and digital payments while trimming physical branches.",
+        "watchOut": "Do not confuse JPMorgan Chase with historical acquisitions like Bank One or Washington Mutual [2]."
+      },
+      {
+        "name": "Stripe",
+        "summary": "Stripe is a private financial infrastructure company providing online payment processing and software tools for internet businesses [15][16]. It powers payments for 90% of the Dow Jones Industrial Average and 80% of the Nasdaq 100 [18].",
+        "businessLines": [
+          {
+            "name": "Core Payments",
+            "what": "Processes online card and digital transactions for a commission (standardly 2.9% plus 30 cents) [17].",
+            "keyFact": "$1.9 trillion in total payment volume in 2025, up 34% year-over-year [18]."
+          },
+          {
+            "name": "Revenue Suite",
+            "what": "Software tools including Billing, Invoicing, and Tax for enterprise and SMB (small and medium-sized business) clients [18][19].",
+            "keyFact": "On track to hit a $1 billion annual run rate [19]."
+          }
+        ],
+        "focus": null,
+        "modelInsight": "Stripe pairs high-margin transaction commissions with sticky software suites, using strong free cash flow ($3.2 billion in 2025) [25] to acquire AI and embedded finance startups.",
+        "watchOut": "Stripe is a private entity; do not confuse it with public rival Adyen or its acquired subsidiary Lemon Squeezy [20][21]."
+      }
+    ],
+    "financials": {
+      "company": "JPMorgan Chase",
+      "period": "Q3 2026 (Jul–Sep), published Oct 13, 2026",
+      "takeaway": "JPMorgan Chase delivered strong Q3 2026 growth driven by asset management and payments, though specific intraday stock reactions are not detailed in the release [2][8][13].",
+      "metrics": [
+        {
+          "metric": "Managed Revenue",
+          "value": "$50.9 billion",
+          "change": "+8% YoY [2]"
+        },
+        {
+          "metric": "Reported Net Income",
+          "value": "$15.3 billion",
+          "change": "Not specified in release"
+        },
+        {
+          "metric": "Reported EPS (earnings per share)",
+          "value": "$5.57",
+          "change": "Not specified in release"
+        },
+        {
+          "metric": "Managed Overhead Ratio",
+          "value": "54%",
+          "change": "Not specified in release"
+        },
+        {
+          "metric": "J.P. Morgan Payments Revenue",
+          "value": "$5.6 billion",
+          "change": "+14% YoY [8]"
+        }
+      ],
+      "highlights": [
+        "AUM (assets under management) surpassed $5 trillion on record asset management performance [8][13].",
+        "Added over 650,000 net new checking accounts in the quarter [8][13].",
+        "Note: Stripe is private, with 2025 revenue of $6.8 billion (+33% YoY) and a $159 billion valuation in February 2026 [25][26]."
+      ]
+    },
+    "companyNews": {
+      "lead": "Over the past three months, JPMorgan Chase expanded digital payments and trimmed branches while navigating a vendor breach, as Stripe chased a $200 billion valuation and AI deals.",
+      "items": [
+        {
+          "date": "Nov 26, 2026",
+          "headline": "Chase closed dozens of retail branches across 16 states between August and October 2026 [49].",
+          "whyItMatters": "Shows JPMorgan Chase's shift toward automated digital channels; ask how product teams manage customer migration."
+        },
+        {
+          "date": "Nov 24, 2026",
+          "headline": "Stripe entered talks for an employee tender offer valuing the company above $200 billion [52].",
+          "whyItMatters": "Signals strong private investor confidence in Stripe's 41% H1 2026 revenue growth [22] ahead of any eventual IPO."
+        },
+        {
+          "date": "Nov 19, 2026",
+          "headline": "JPMorgan Chase confirmed a third-party vendor breach leaking roughly 16,000 Reserve cardholder emails [45][46].",
+          "whyItMatters": "Highlights cyber risk in vendor ecosystems; ask tactfully how product teams balance fintech partnerships with security."
+        },
+        {
+          "date": "Nov 11, 2026",
+          "headline": "Stripe closed its acquisition of Parafin to embed small-business financing into platforms [54].",
+          "whyItMatters": "Demonstrates Stripe's push beyond payments into embedded lending, creating new product management opportunities."
+        },
+        {
+          "date": "Oct 29, 2026",
+          "headline": "J.P. Morgan Payments launched the beta of its Payments Partner Network marketplace [43].",
+          "whyItMatters": "Directly relevant to your PM goals; shows how the bank integrates third-party fintechs rather than building everything in-house."
+        }
+      ]
+    },
+    "industryNews": {
+      "lead": "Fintech has entered a mature phase led by AI enterprise adoption, shifting value to underlying payment rails and polarizing MBA hiring.",
+      "items": [
+        {
+          "date": "Sep 25, 2026",
+          "headline": "McKinsey & Company projects global payments revenue to hit $3.2 trillion by 2030, growing at 4% annually [58][60].",
+          "whyItMatters": "Slower top-line growth means firms are shifting budgets to machine identity and agentic rails over basic checkout."
+        },
+        {
+          "date": "Sep 11, 2026",
+          "headline": "IDC reports AI has replaced cloud migration as the top driver of enterprise financial tech spending [61].",
+          "whyItMatters": "Banks now demand immediate hard savings from AI, favoring broad platforms over narrow single-function apps."
+        },
+        {
+          "date": "Sep 2026",
+          "headline": "Sixteen major banks, including Citi and Bank of America, joined to launch a wholesale USD stablecoin [68][69].",
+          "whyItMatters": "Directly challenges JPMorgan Chase's proprietary blockchain lead by setting an industry-wide settlement standard."
+        },
+        {
+          "date": "Jul 29, 2026",
+          "headline": "Experian's 2026 State of Fintech Report finds data strategy is the top differentiator in credit and fraud [62].",
+          "whyItMatters": "Shows why product managers need strong data and analytics skills to build automated credit products."
+        },
+        {
+          "date": "Apr 20, 2026",
+          "headline": "McKinsey & Company notes barbell-shaped capital deployment, with early and late-stage firms capturing 40% more capital [58][60].",
+          "whyItMatters": "Fintech hiring now favors hybrid product-and-finance generalists who can navigate strict regulation."
+        }
+      ]
+    },
+    "questionThemes": [
+      {
+        "theme": "Career Paths & Breaking into Fintech PM",
+        "context": "Fintech hiring is polarizing toward hybrid product-and-finance generalists [58][60]. JPMorgan Chase values consulting backgrounds for strategic execution [7], while Stripe prizes technical builders.",
+        "questions": [
+          "How does the day-to-day role of a Product Manager differ between a regulated bank like JPMorgan Chase and a developer-first fintech like Stripe?",
+          "Coming from five years of consulting in Peru and building a payments app on the side, what skills should I highlight most when recruiting for fintech PM roles?"
+        ]
+      },
+      {
+        "theme": "JPMorgan Chase: Digital Banking, AI & LatAm",
+        "context": "JPMorgan Chase serves 75 million digital users [27] and recently launched its Payments Partner Network [43]. It also benchmarks Peru's Yape wallet in its Latin American payments research [51].",
+        "questions": [
+          "With the launch of the Payments Partner Network, how do JPMorgan Chase product teams decide when to build a feature in-house versus partnering with a fintech?",
+          "Having worked in Lima, I noticed J.P. Morgan Payments highlights Peru's Yape as a real-time benchmark—how are lessons from emerging markets shaping your U.S. digital banking roadmap?"
+        ]
+      },
+      {
+        "theme": "Stripe: Agentic Commerce & Embedded Finance",
+        "context": "Stripe recently launched Treasury for agents with Anthropic [53], acquired Parafin for embedded lending [54], and supports cross-border VAT compliance in Peru [56][57].",
+        "questions": [
+          "As Stripe moves into AI agent payments and embedded lending via Parafin, how do you balance launching fast new products with managing compliance and credit risk?",
+          "As a developer-focused company expanding in Latin America, how does Stripe's product team adapt global tools for local tax and payment rails like those in Peru?"
+        ]
+      }
+    ],
+    "verify": [
+      "Confirm the exact campus room or virtual link for the panel.",
+      "Check the speaker names and titles once announced to tailor your coffee chat asks.",
+      "Verify whether JPMorgan Chase or Stripe has an upcoming MBA PM application deadline."
+    ],
+    "web": {
+      "sources": [
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH4lbG--SOERkd-5ylmEtJX7wYoesiLA1VbDl9uENbuN4XqCxNGQLDke4xKcFiRd1GXX1HB4MbR7fix1xYYm0AwRPvKFsd1iRN7GEX0OV_rksrC7noM0kE3UtBp4G4zEedxq4zv8wxTPxC_c0P0VVd5vyMPrZRchV5eSZE6aKlRjflxjgKekvs58EcXxVVSaxCqowIvxUMWQSIffGD9MlQE9a2NU8G47kzSJhXK2A==",
+          "title": "jpmorganchase.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFBWHXBLPGm07bs9XO2Dtjk4LSVgo96z7kf3-dbzs8caofqpA6oM_7Ll4wTYRiHVurfThwbJoK8D3HDP9gWgdxWjDLiZ_zjG1UY0vUfN4twNBb96OwanD7s89szeXlKMG8pRwmuHfxHcWTlFQJkaLwO5bM=",
+          "title": "fortune.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHw1JArUwDQ6cUKBY8sPm335YpCsZedyWiayS4Tvxx2fnCXcqkWGqzwZOJHdwp8VFm5YAlHslXs5L6ohtciN2MGu-tV0wGVlujtp0ZsjkHcTLrJNNwCa6SqknA4nhd09dHVvnybXkbl4CM6KpZeLX7qKJDrY3OeYmoHzs1IGavsbERnaLXmo_ocovwcpxuv8IcU-f7xeryidUGNMwVkBNg_H_gKjIYoxm6Krr2ozPn_u77VH75jXijRHuGb5zl7ILYk6FYRIvmG343mPflsow==",
+          "title": "jpmorganchase.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHSfpiDLgPvRymf8dBeALfyJKKCem8XhxQEZgMYB6boyvzN1sqTm2cqpkWMYtdRqRBzZfipx7ETUVG6ten6Kark5uu4A0YT8trV_xChMC8svNwHrP49_BkGEe2jP9TA6Ths64Xebnz9UxdFt2Pc7qO6RDg_L69pcIr0_Vc=",
+          "title": "bullfincher.io"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQETHULotPeqJWr4U0ijKHaP27vOtokTae4fDUghZEmoZfWTtDptShgZgHxwRbqVvGzwBRCK4dNWKlEL1Rl0bp1b-QDM_AzMBsj_uTW2TuP3tNPe48zGKILe_QRkOv5Vysv2aVtRZQmPg_KPCMJrDVcTamZ68uQ-lZEFv4eDo4Th1wD_TxDSSBLKxFE6JORvsG4xsOaDpFahQTAMKLk5YWJ3dR8cBiQ495Xl8qMf_PGwGuhN1eANv2YZOHYZYQBkTqWg",
+          "title": "jpmorganchase.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEvT9DCkpqabNOWOTZeLkrZqIkVX-jcGGci7sEMsDHO6WjXZYUMWUuIItDXeNZpV4rG7bal4TF22XW4G2b2do72pCAQhTxXwvkREGaIMlmBVgL-tZhlbK-xVJXaue9VaC2BAGHkpseEK4HjMmujybRdBiW9SdHaTW0HaA==",
+          "title": "jpmorgan.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHDCnX7sTLf6TQwH_n-TrEJHfXJC6KrbXA5DCfvnsMYfa0ciJWtwN2E2bxYUN64vgrUl4pbm-Z6AMydyK6UP-TSWfvFAeeV0pd29o7S29Sgi5Vm3a9j1bV-c8AXERRSlrOm7oax2DNDaFwQb3KmEQ==",
+          "title": "indeed.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFvvOXP3x0-aVTdWxTqIs8ZCNZEzJF2Z_3i1ja2pS9nx_QLDv5ZJEthaq8hycVUuYRT0BoTjy3fU25dBqKo8-gOD5dvNeboxQo5OtFgMq098Z5-aHh1BYLs0YqBb4D-0pGbfM35dZAoRXj728LTx_ux5OmnmvXK52pGvA==",
+          "title": "jpmorgan.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFUujCHOpbU_dhy_ED8eL5kcuGpOUkProsP_15x4E5I8o5DKrVgeqimVb6lNElNyJfJCPpa3gQl-0depjgK9GYgAeRkA0TjpiUevHBysmJOx2b_-XgX1YvRAn9bWYg84a6R40av8V27b6XOTtxa6vl_s8bEp_I6WRFWVYb-_dq5h6a3p78O0xDzpyP1UsTuxD8mSr80RLw=",
+          "title": "sec.gov"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHXpO8_UiCxCZw3XwGI03mqCFiD2BdkdkCWSmVbRVPucnDQpVb2cGRTu6-PMu3gReISpsEa5McrFCZsu5JLejttja7_HCj66DffuarLCW14gepDF9lkqUPhuVuTkxAAIABGhPDw4WHYYM3a-5GAkZ2kH3xhk6OG0pKIu7ykIePxSYQBHbESS49I9gxyV2H7kAuM-nLpKVSpCKBAWlJm7WhITSkUS2RNJE9r6WOZIrmW8PZBE0kTL18hiVtb0VloVTJASyqCV-zxcUa154fbo5l1mX1Q8s0vGQsVVur_UcrTRL0FPwzk",
+          "title": "jpmorganchase.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF_Wc02Z56BBIVe4i2J097aaehoS2rD4l3grIEVuxelU43DPixkZZ9JsqiOHe18rX2X154y3cqs5N0sC5D1-uYAE3596eEThT2x-h4XzZPeDJRw_T424sUzVqt1fC_exyMTYKBQN-CGKpzfODVDNbChQcPcMW3AkgEJOAmLBXhmlnbeRiQ5vfM39x6Xxu6p1S_yjOyUC3_GM4Notk_hSg==",
+          "title": "oraclecloud.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQElXWMeISvJSvEuNaOlYxZyfIWCI21aMG8Uj3bUvS8RpipjQQJzASI28hyKvnpbsmF0U1WGORFFBwzhbm2ajEThA45OAeDY4FV0xLbwbblttXsO7bNcmPy-AjscnjAYUeqtm-bLpNw7O4b5QuA=",
+          "title": "resumeadapter.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFV3mOyybVm30X869N-8eNJuDPwzQCIXG_9_K1tgAhWpyEMz_RdWfLTDevfSDkWTQ6hLgDA-24od5gDGJ8QrCMs8kuX28-aBE3GIASEapOxT1nPGzlPxHWywDoD6totN7N1Ym9FXT1Uw-Ul8JApe757AVG31Qx9k8gQOldgBqnE7w5z7klGeCSkUILOmy2THq_bixzdazw7GjPNXSi4Ws8wlfhUKq8RpR25GqKqkx98gAWB4RF7huq2Wjwq3c-SjYCFbPF84twwLTxrFNEgygcvT7E6yV8KZ342yrtRvu_N4ifnCFln",
+          "title": "jpmorganchase.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHdGJN3amIao7CvmQMGN8FP9uoIDSOdV7hYX8__nxNld7FF-zr-dd5AmJsl9eHATElx27PgcsOZw48wiX7ObTaJmPweZtxn4InNMuu2al7-JY00l-doVuiTXlxNZreeSaTFp2Z2utIlk1NjC50u0pQF-sljt8x6jPti1WMlAFKgf5irH3tTYtg6aXBolJ2V2BWmMZ-dUomtdQmGUpo_sMOuY8uQ3HSudarPErZ4rw7xJZR_wpcU8mz9EBwtlZtBvTH_bmjeohFfCYbALTdbSMKG3UaVj5wKGusRLjbQ8JLLkMcFecCU",
+          "title": "jpmorganchase.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFAv5JX-DoKw_cmeVs5QrJy0Nbh7xLRhY_GytvSkM28bGCXSyki_Rq8HbGL13ls_bEF9HTK0_UgeuSzvjIht4HF5BKOBA_MY03NMtypSbRa0ZiedpmF-t8Cbe3vy9Dpz8pebzlYqv-dccQ=",
+          "title": "markets.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEtQnAjakARqtgxvJwoGdHqx8LxpiFltGpuw7NIJ4gPFA77m7Ubnt7dKOfGPy0eRxjPYAmuxNDPL8DwdujCuCg14ohPH-8oyccikS9HBnobjZ-phgCDiesfNVdkTfJMiA==",
+          "title": "multiples.vc"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGVgKItsCjH7HPsVNvsPp_rK859oy4hGbl3deC_BoB0-3bBDLpIHxQBina6Dba9gRxqx9ZSnTtiLclXAfJWTsIcls5CmbssJ8A3OPYM3L9BVDCRsusLUL_TCGvREent1yFuS3fflA==",
+          "title": "searchengineland.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFgluXOWkqL21CU1Im3N4nyOWyPxv97Br_Gnr8W2Gx5xzMJzJYw100Fgz4GGPPBYUdrQGzh5f-bYEdaObSaX1YACyfa7O5F9TFmoQGDYMcq1XMfLA3ScrDB8_S1Y3whBrVPVio3ipvEj4pRIMNtoH805R0dwTAsz4Oxxzx9jD-FFfJGRcEVr_BzM8KZPN6-0_-fzg26somaSpr4U13khLooY7WvI6f9Actx5ejDBTQq80_Tsesm3kIMxCfuZrWRVUN6",
+          "title": "stripeassets.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFaFjK5cqDF-9q9vgCq750JWJRlXd_PPgi3sPqDzAfqMQmY5pvfrzNIEs0p0osPy_mCKy3sROQcE0aL3Zv_Urar4xQVzhv9X6M7LqhgM_SAlAeeA98MySgrQD7kMVZNsKLCnNh8R4TMUBs=",
+          "title": "stripe.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGGT1bbOlVoxAgdUnI0y_QRmlZiYZkYe7KPRTDrrFpY5MXiHF2QXvHu3yK0dVB7MFpqP_LiGp83ynJdT5jhfIWpXQtrkbMCrxwV5ATqzTE2_tURRt3Aad7HQ9M=",
+          "title": "akka.app"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHG1g_j3D6Zw6au1CFWZOVMU1w_3UfIQoj95yUPB2H9N9tAam-ZugsmKD2XKU8ckB-uAp8dhSFXG3UuW1lhrY0zWAvi8hJCeG1R76POUw-VlIkuoC0JtU2zbwNvm10JTe6gM-beQzET0p18mJXk",
+          "title": "privsource.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE0ShQ9Ow5bNyAY-M5Jnz2hqs2Q8oXm8RLIR-xr26vWhT5gGkdTVVPeHeS9J7oBVq5PqQ3pIMMF8KJkn9jG6EwJ8h5SgsWGZFHtc6yuroPVvuQHDYOIWYPxCGF67mjijqdJLd_aOpqiPN1cCJ2nRT6ktv6eE5jaogDjt6bcGFeJ50P4hoFU3vYFdFnBq0Ux0w==",
+          "title": "dealroom.co"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFpMivAd6TpRk9JkOQU1bwkBq7Py-2uh-Wf6CbKrjhLJhKvhtJo8VrlNHzFUdU6M6sYoqHdNjMVViu6x8ZH1QrMykZUT5etmK9kJUF2u8us-elA4nPC-YYET2ko8AMwYc18a0wyAnBxqKYdiTc=",
+          "title": "parafin.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGWitr4-M3DvSbynooC10uhX3Vxs8-C0EgU6syUTge-dj1rzvGfN2Z3BhHGM-Db5hruas1ys6yg5rKH91vmppmhPD8UhErWo496501SbpCkeUw3AFXplYDl2j2ibnUGlFRW",
+          "title": "okara.ai"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG5UDGE0HSMBp5XT6NktSoBTUgjBcer7tSRXzI-8y0FQj4lDc9BrjQNRzgWqVqDSyUHWutoXeqGeFyFRLq83B5AJPoTPZ6kGH0X4u5nB7NyiKgzV5rqn0d8VGmHXFA7gBeqUbM8gpbvf22-sqD6EBltOaNGW3rk9FXHCX2xYPcACLadrkGp3QN4rIxJW-tHR6nGFNc1xGAGm1zG8KuFO_DP1vKgg7vOw94YTGKXCHDuZllSkgE=",
+          "title": "saastr.ai"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEKSfMnCooqwxtYTp82I6blo0gvVsgVd3nfcBKOnqP00Wi5iq-p9AZaJgt5omyKADbtE2bWxJSeph3uXeWc-aPfxdCSLSwXnGGSfP5P7rJxuErNWBAXU1lQq_T30gCH9Ad3CEH0C41XOn4=",
+          "title": "growthnavigatefunding.net"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHbUzakelZQ3VCFyV9BydpewMMTs_Gx5J4L6NbxSf9S2Haq4gYlAQZA5WD_S4pIyL2EosanrJ-v-Sp7lP2rMJ3tJs5t0c6xd4sGpWUQZB9PZkj6pxaWrUVb-I230NlRp1_tMQ_N63ukay7oQCRgA5KNkzc57Eo3ICnXwBk4leguXK89U2JKoyuFUpcG5FfwJiEpwDnE4Lx6ah1PuYsw3fadoXCoTBGonEzYInQwQlpy4WxCrShAH1UoN4t6mWkVkorq_3wwT0Rf",
+          "title": "jpmorganchase.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGPAEW9J0qdE4kqu5mppOLlRni574Ttzv_Zn9zV1b6i_Qo179JwcLMaMIkX7n0Tt23_z2JfBZxbSYC-0sbbO4tXConshnV70SypP_f9gmfnrEp9GoEZ5s-2OzBeNfbYpq0xN0B-okxEsVcdDbtK_e0pqJ8IZOMWTLyuwpqbO-YVmQKfm5_-vpyQA-roefT7EJVnqmixphEcefhfiN6ECXlzF4X_2wfV9HE4mX3NqbL5pTOkuKXJgAKRFJqVs-k2vyDUoA==",
+          "title": "jpmorganchase.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF2a3YiyFxCgZMS8mbtO_8Bzh0tRzaW-4oyIe1xwUF3-0yxRQCSBjoeqO_t_wk4ZYJBz4TVQaF5BcT_rMljKuUnRnf_bTfrgGSzFqUc5u8eaMUqF2Faq8IHy6f5hhTo0Hzh30_acxazseTYVCq82RWmUp75saG_RxGpgWOr2mmHsg3APN9PXxRZqRJbtoIex6uSOZ6Kl6TCUn4i2ZsORyCjpqzRhpqhK3BRxz2i9T-58jI3a9BiYIFr8q3Bi8xJ3B9Opym6kIWCNqDohcfbJKRfEYiM-dslFUDY3w==",
+          "title": "jpmorganchase.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGXjL06Dvy89v6dlSD2DEwTB9vt2qYRVa35mlukHAECHBwcw9R6r_AEXqLiVLynx_Hqjn3iCpd_yex7V88_Nrp6Je4jChLLkVym7gninDb5O7b-7T_i3AKx14YQcIxDUnCTNm8xCtn6Xl0bNupv6_Lk6XpNkSGx-n2ZWRU4R3nrfw==",
+          "title": "jpmorgan.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEVhki8_cs4X-uRVUoYTCw6yoWjwD9TMV1_rPdmbSpwIHyx6C5FOcYGwiR5ajHkvCFpy6cE-7r8-3Tu72BzgeBZrKErZYuqTFlnEvTKBpp6g-S8Vb6AYii0LmEATB5cKrSC2Q==",
+          "title": "chase.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFEdzmsqH_0pFkIoTFozKJmOdrbBU9gj3RqHiPsHKk3XluQPTlyf3UxDr1Ud1psrMVVJZ7jmhyHE8vXX7ha7NixtKdSycc76RaqcpZCZcObywyIHWLbsTyF2QREo6CSgFGEeMJkXAgvbGVgRH3eIGE9ndkMuyv8Grpume_nU4VbIHQ4Yos5nMkLt-sB77hdIoTyxtQaps0hY0Str1vdpQjKCOLWjQ==",
+          "title": "chase.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHOeypMML-6mNLlt1SoN1IOmZk6B_iE4drH_mAP43uM71AVKIIScVZ63oQBDJCVUDyVyDSrWhKxLi8C8hLJGyEfSs6vTU78_gjw3y5QsOJNra6QGAjmlNGBbcps-iigQLvaUs8VcJKd9ZYzoFgyG5oDBueJecG40kxS9Mc=",
+          "title": "jpmorgan.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHTSdjT3HIbaLq-tciniVU95QmStKi7NIueunEIj4nZEhY-eigMpEETTgAugKlgPaECQX1_dBVgMeRrLjaijXAcx9NEluJ03rKwdqtNQapV8TshcbXZo0fInaOArCMnZiWS9JSn5FW4rqJuNn-5i5TC1fda_307l9YFqgAue8VXLfiOY-anDRsdA_oTREc4HYgKnM6LYY-bvVSQIKwDimaQAaAuP4ytnki6NSof",
+          "title": "jpmorgan.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFFIY1fQ1a6KOKFVeITH4cr2Anh0GHxehJsE9Afiouhn9hJaEA4NZiPZo0tqDQY3Ar6G76BglNMybkCFf78nSDmK5f6LB54gv5HQpnHePuPd5sytdtcN_MyErvK7JpgzN5a_95cL7EplFzFsLS6nhmUXoeX8Ds0zpTReyI36eb6LAPtftLHIwX4-3m9lPKr1B7V9pGRO78blM-m4jEVb8sF",
+          "title": "jpmorgan.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEjaAQIuEU84Zk2gMkbrX9t3jhqnpnrbvutdK0UDsARmYgAc5klEyC1PoeY3yfia1J_7hqXDaAtOISNS1dfnmHL2yHuGcNRhiNbxNPKzOcR7MOa6-aSlc7nwYQ7C4hqqt9avl3zAJqQo1t8ZkvkaCvl3M_NRgt_QfB-46VFh_su-IjBSn5ewFNSK6_OJwmxJTFAK0uBZHKGQXbigMfF7OIPgwn_PLxLHbXNESU=",
+          "title": "medium.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFaUxK6vts5G5tkBWh5vTJ8qG0rO540ehd2yzzJpMS3Y6cBA1q5E2jMvghaGysomuZqZb1G2OkGHT_HA6G-PXrLfFPt9cVrp-qg1GyXvDuIgS7dpEQLzVxfE23ggSzmVQlvvjEc89q8Nj3TrXaQRVNf_2B7bfTupM3_5lN3ywvl2DHFoPxTfMan",
+          "title": "medium.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHsavNsWHkDHmAXK3pRj4oMRU4EUfagQWsPhtzGk_qnlQE6Pwit57UsbuLLuc3o2Obre_cw5nDohUEL0z7yYTpajDgcStuuMDMwWCTWYtIDjpmuD5UH5E5gcVfoD3lNwwG2vvOZ",
+          "title": "jpmorganchase.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH6RBCD1OFg7uMrNgcoGX20dtmx6wvTzfCy-_l1z2hpJOcUqQhw0zTUyIScSB9yGugIfqd2oOXDbm10olrRLtjKmWPlpJhXac-U3icRcj29wAeSa4Gfm_IL",
+          "title": "chase.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGd0XV1rpXKD2FH-ARpF_sOOmRn7-gDovvuvktmR_la8yGu7tcnPd77S0m3SusMzW-PbljFJ2Nzv16lnbBFI_j1whWhslOvxuEdNw7-rxsB2BimLqLGyY8bcEy7KzpwEY7cBcoiR1umSLKZ978sE_hb8Ly7CQlHdNcLdkePNPMy-si-ZIvXLd-Ht_oci1VwEw1dBTP4uz7OkjPk",
+          "title": "onebullex.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHq7orJyts0UiejLnNMGCvKuQYeFzEmilzTTwYxoySGWMzCQdiSi_WEMMLc29LCD3ZfIcU__5Z8k8WlE53OYKTBRc0Ljaem2lxgdLilyUTdgSqorqbsiCSjczAkw3pftG3LXaRI_ejLXS4a9c5Z-0XmuM1kmh43hVd8scRelLsw6ck3qmt-8A==",
+          "title": "jpmorgan.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFpNP_GgVwBssiuA93PgCmTBS64XV3EnyrjSu4g9x4vCKRRSy43PmDFVX05chC94XCUF1fbHg5lt6yitgck5DTEmwELRRiSWNw0Kzqqtz4bZjusS26m9mjyJ9TAFE8zk5Z37oHFonTZug0Q1WG_alsGUqw23vOO3mDmP6elTIU=",
+          "title": "jpmorgan.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFEvd9-i5ToXCBmxNxNikIwK2pXNMug00j2EVy-N3w3H5bz3dxZlI-D6aqDeDAzoQ1dh_f3C09qp94leKG6XPrMrs_ggV4_h_Tuxz9Ds53q5e61QAuJj9xO_TSRe-3XDKHpAZ2NOgLMoNgTeevKhdOpi9oeA8zU8nyRYKwZLwXZcjOanTqQAn9l1gPG4A==",
+          "title": "jpmorgan.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH2CVaDJ9-ndw6psEzBDWLqlj_HJmQJDsW43yxZuzmJIl0SmdAuJD-jcgCxukR5CYWAZDl6KYqRU1s2dnLRNAEjbNNHa5Kb-cUbrkQDf9CpbncJyHaprfqgg3PK04mrJiKK8OaA__nXYWrbz80=",
+          "title": "spotontech.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGgwAPrD5nksURuiurO1gY6rK5r_y4RjSwxOfiRde2u8G_olWgP05x3nCrsrYmwVCl5o-i7U5z54M9HSuP64-FcfSUiByqPm4SfZ8V-P2xs0a6cBdcggamWizhNs1GAWvdIx00fDtqTQvfEuusTF2AWQhs8gXfcofWpbbsPUVekuhs2bYg=",
+          "title": "databreachrelief.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGlKiK1YYahOpBYfkC0A117UpXi23LHcJuka6vm8GrgEIVa0EP-bhC-q2KfxwGTaVzEwkLPFU3hO4NfRMNR2K92Ad2XsL0iUZYj-0XkqDuelyxNEOfl6-XWfpwlQkZx-Wd6EmBpnvo1cztnNMvkICpiMitTC2afLP7zUAfy",
+          "title": "thedailyhacker.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHg8B0ZQb76HnewoWQw23LBiiAlOgEIf2LhVwPulXlZoktPi4HNRSmOzmEL_3iOq1dlBsBSRMwK6C-A4vJ0bskzRQlxRlTZa08oMIW-ohi7mNDANvhF9BNPQo_ucfGA8kexthdWcbA2vfCsXJ5wOAv4q0qdDI59JlGgq7MgltCEsnl0NYU4xwm_Uw==",
+          "title": "jpmorganchase.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFZafnL5IHehSjijGaFpl62-oAD8JuJbV_bd_LyrZjeVQ4vTiiYCuD5roiBhvMH4b7X9BuHr_T7w7-bwPTAEWE7u7RXv4TWrWXZ_m404Rq6s0Bb1Rikro3aKla2L9bNB1z3l1Tl8yBCjqmGQ--LZrI=",
+          "title": "jpmorganchase.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHqftKGDq_aMGFWLPucd5f_J-EfRRfBOQfEN3xdiHQeY7LoRsF2N46tubcucvznKnD1dy0atU7mW6nHC1yQ9s_M76mxvIjI1A9BAxbjCtotqp_dQc0uyiyvP8qtFF9n43RI0jv8SYSDM6ok_6o5KHRY",
+          "title": "thestreet.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGjbAmfjof0iutVEe_xZLl6z9fFgiw6E-g6RrbInNkAJqyhVfJmBg-P_wJn7ulsdScEKbtJEVF15Vh9sOgXT27Jxy_61SY_h7Esxg0w6fKFvpIakGrY8L2V06Jhoh3U4_zM89z6CzyMxE0Ri5k-OhKU6R3x-Ye9WeKgaPIHrFUNiuj7xgh07STryiiB8u0KAcnCt6fxrqtJZZLafPFXbA==",
+          "title": "tipranks.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHUdGhjzda-pDbdbxtCZHLiQ1O5QvdR0PLJpsIEF2xQHTux9cp3CTsIdWCtOtX-wxX8QZfw4gtguup4ITW2KFoJzIrxSbsfs8EmRwYaxxsJlL91ClcCvJWJqRCBbrLZLnmuE89yBTiUIlGltky_Ajn1kk5aqRugpaWQtv-XwJ44xdKgoDgsor9LbP1EMOeaJSibFHWlWPgXc1C4RrmtoQ==",
+          "title": "jpmorgan.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG5Zgk4l5Dj1yLeMkISF60KT8MhNhv1ykMPx7XCL8dHpXEU7iW0hr4amrjjxKeGsTAkv6CdvOiFxwJBAdi7KdVdw8BM-CQbYNnBPhKsUKdlPuY9HfU2ZQoM9OZas-6INn-l9IR-Ct0PYX3KK71ZLlTb8V10IiQo_lOuHluA04kGf57Oc63sr8xi8ELk3KZelNkf-Ff7vg5GqO3c1A==",
+          "title": "mlq.ai"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG_LVEi5kOxn_lwHNC7qx8y7k6RgkFB1iBBq-2jUkd-pd2aJf1lbdGAv-fYYrP5RYUglNXTZiMT97bgpebcKTQuuBiYohSjJwUV6v5n5lFdNKTFuEwR",
+          "title": "stripe.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGPdzbWJnkzephX81wigEoDQ28zrKraX-XEvU4V6QVPfxZAPLN5XdCAryPYy5RvDjV7FrWLMNKmOPfeswRh35bLLj94org8YMFBqjsF6U-a7aGRdon14pOjJ-gQ1RKJk5mJLgupMPwE8qwIXRSBP1O1_Ad4WWktea-ty7fZMNC3JGAjO61TRrpK4aYYOR1-",
+          "title": "dealroom.co"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHk6KTmvFFBxlenSfcfIH54PBHHTicNHb3JSEC7n6LBUtyq3yhttAmceL7OthrUdHPaUuMaFxd-EehuIbL6OksftMSJWa2CPsU-EQERDxdFkx1Y6kwNKxCl_XtFZ4ojZqS_tAopV87KmQS6NaZz1w3lSB_Cs9p65skapv68rGjtUlQO56rmOZl6",
+          "title": "eastandpartners.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFqneHlQMxRMGRl9p9IeM27eRxT636Om0aUOXZyBqi_LqB9P67s4fERabcpQVNlVOssEro4QX_7b_rtLQA-Ubhas9sM6A3o4IQ6rKaNiHEOspG2EsMKvOVsTRj8CC58VN_cl-NLdxjyh7YqmiLQe-BIibsyaxApnqKgUPNx4bd_tzH-L-o0Dzs8322xz-9Wt_46jdM3WQBZNoymQW7kdoGVxmdnqxjWZdWZPz5fk0CYRA==",
+          "title": "stripe.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGrwXzGTMvJAE9Ok3af626bYx5P5rkBN1JaOicqvRuMSXWBNRoHrztSLEi15Yc6hFQaEJA3R7w5BNyD47MzlcPCXK1jMI-4pKb70s8-0xNMhR_NjoJcYN0V6zAcb0AErVViCJqtqC1kqRuu7NyF",
+          "title": "easybrise.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGqJSk-f_0fvvJ3Fwk849twL-TwQ0G8uaEotV2qldPx9TfqjECJd9iHNc7G84X0v7-JO3sIwtskV6ZVWk4q-FSzRl2V2r8aGXYbJ8p4Ulaf1nIf8Nunw5XK_eIrwKP1JwA3FkGZl3IH84FB35jo9T5dCqfANfHauEySyG563uThYuEXkUr80DH4MR0ThgSEDb25rTlaf0s3BCkGRmL0xDbUy8qa8woku-uC1mlCgnz7rq1rfCAKeeLgxwFf6Wg=",
+          "title": "mckinsey.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEBpZRUZnViEoMSNu8PBKxx1EO62xuMtX5Zq1gf6307D7FFXLnvsKqHDN0eMsRuaJGmKvY-gNbjR361CkHQLo9O7XynMaskyXWb1W0iASm2TRPwMDd_-ucNo5hE1ABuI4M5y9sQZxVFPl7yF2IYvNEn9Wllb2mHydxjDPvPvmIWEqcJT10vWHoiYDF2Ow==",
+          "title": "mckinsey.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGJEI3J_FKzBUBzyEvBYqXOUwNJbuGciQfSMCMvlqBEIH_R5HsApiS5pUNHoTME5t-OHYFrZAUcGlLL8zswizeoDCTTLHXeKYXMXgCrCsRVZ52A0CpWr6TRIqoFMflUKDfENpEYBTPI80yW3wXw6jj2iF1lpE503kA7KuWOE0MqSUjEUlBp8yGUjrPdE17PAn8=",
+          "title": "mckinsey.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFVcR5NHa6VihhXTnI1G5vc7Bq3_0RuU9ADM5s3qAuEAQZ2qg-nWleGD7Baaz2AQmQk2Z6t64-bHIIE-PkvZv_BSjrMtXPBneYfIimYAQU7qfFTnoD3-KddXPYCsn7r0oznaEXPE5SNxe70wIWCXLYa4TqM6SFUrOkLvldpwo6tYviOCqFup1WgcNIkKK4fnzq988fGxs09O9KfHY6ajWQLA81_WDmvAX19bhXsd1MS2YxRjXRl7oX6PYJsYg==",
+          "title": "idc.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEJqKa0WjxC1mTEOaB6rbWLTcONuk7Xp5hBcgFinCpi-z-xpW3517Ouby57XDZ7fE0ck-m4VQvF3g6WKJtMmr9CFkiX2kkzVG9yqMp8T_kpOm3gaNvJR5NjP47os_kGG2iZ9XwhCm9Y0wri1f4nT31S7WI4iIQLChul2--xazUGdQqCCVj1FjU=",
+          "title": "experian.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE920zXv9UZi-Jf81m-yUNnIO6Ug7fE7GnHFiSGZN33C7fqf9eJO-fsH_NHwO5muwqxr8CFO-SMyL51tiSPw2xXtkhFtYPTQ8gv5rXWtI0z6-b3NVtoJ9BCT-m1MTC2apjlgbLlSzs7MVJlUMTxlqbHWc5ks1xxTpqggOR0EezYI5K2tq-qutmwfT207VTSc_WV",
+          "title": "capitalone.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGzBZc1wemxdDK7LVxcYsoF5wUSgSom30gyiJd9dSuTBbbVoAk723ZG90neviM3lQcVjquMBlNI_fZ-gpAFOXlUxtqhb2onyo3qb0L5TVKs5P4gml0JWiJ3c4-GkwAqUe4voi0eWDiUY5myUL-C9jhCoVuNsw36c1zOmk9xuSIVPTy76pa6fYrjv8uYqSxIVr5AbE__hV9MC1Fz1Z87h1qWQfL01dw-",
+          "title": "wf.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGo3wgUyk_A2t387r9A06wzFVnOqFYOkczbr-wOBbCBwPvHIQnZbb9K5JRc46Qcw92MAnw-K3pJa69IA8KNZ_qRXuqJ0exeWqk6Bs7TjkbMfYR-nEhlgSLr44Eal4lvog-BKJsbnpvkwbxnBfCeAbnzRVgOnUqQU_T7Hy9VNu13ATh1XV1xdR6uqJtNU802jBeHNAJ4QJu6UaePcvPjXEyWoHXmz4s77Vs8i9lcytmohWv2VvlLBJ79",
+          "title": "fintechfutures.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGIYz48DgT3e9rYOxw1nVnktA7hoRxB9alVqyVTwgwJgX1Ffb-YkTAMC9W-qkAkoiv72CAKakDHW46HqKovZtnEnW8bcqg3vmHIU_vUFcihmqzclWYwoOyuzmTgg1IKpXDj3Wv58ZcR8BpLmZvGSYJIoaziIns9gDs_9QQbc5mDpkoWzouHmBYBW6Vqs2rnrT8O_aTCbF2vYpnleLirU5OajWPPHsPV9k-awvbp0JkeSATIXebeUqedFu8BtE0bZqkrCTUDFAJw0lualFd4KDjr",
+          "title": "citigroup.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHh6T3wpn0BeEtyvydMX3BYDmApX8lztkOncYE6UObP2-3Bp850lYRpTMwfc96fXQDOCe5qYWt62riDKfxDYw25pWLGdFmU2Ird-grdBurkfZHkatVHnP2kn7lmLAY68vcCg-br59gMkDPGVdS8ZhPfiSEbk3gnXeFmHbwVkB-yFPL6gjBjzd0uGEV1LEnhjX7G8-tTdK9h776qguKt9saTIK1zzgBvx-fQaazgmngtLb49GK19lksPn7xqH5BKr___uukX8DPDdT9h",
+          "title": "wf.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE79BFHYQz9F8GIGNW1iwdLy9NqvFsNJRJuBuN3KArhmz1UngMYGbyjxAtGh23EChoKA7jUgIBLzTnduCthC6JQjFrX0tdG6JM5ZKGitPnxSOfVq7IPNrYlq5K9f2J3sbf0xIZlB2tEneO8ViBq9oaeKA==",
+          "title": "embeddedfinanceindex.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHKK09w_V7ROygp6TjQ0MjFLNWERytKqPTmf9DX7XUiwJJ4waD2DXRJ_bgMjRY6IRxXeKNreJtm84mdzjPhEBK3YO-hylCTsgsU5poRKv-glzt31K7JRXrD9YkWl8jahx4yO2kvi7ZET1Wknj0DedH_",
+          "title": "embeddedfinanceindex.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHlKbrnVofW4HSg24pFbS9R0ulTbCzIdTaUx9LwXEHge4ZZXlUP3mqDlfdOuDXsKFsul7UBXlDvRkxMK6_KNI7FZBAhZH0WTEYMDfKe9JX7VAMQzNxR4NSUxR47s8KMrCmuCEgTqsKc-UYg3MwHe2wdx-nz-_BM0sKD5M81kLwd9fo5-Rz414Ovs8l8KarTjVSl7wDhnBBV2paE_xvS8kxQI3zuSBWDCHtBzA==",
+          "title": "investing.com"
+        }
+      ]
+    }
+  },
+  "costUsd": 0.051636,
+  "tokens": {
+    "inTok": 9889,
+    "outTok": 4907
+  },
+  "ms": 25784
+}

@@ -42,7 +42,7 @@ const write = (id, f, v) => writeFileSync(new URL(f, dirOf(id)), JSON.stringify(
 const call = (body, model, ms) => gemini(model, body, ms);
 
 // ---------------------------------------------------------------- research (same steps as runAgent)
-async function research(c) {
+async function research(c, researchModel = agent.RESEARCH_MODEL) {
   const { event } = validateEventInput(c.event);
   const t0 = Date.now();
   let cost = 0;
@@ -60,10 +60,10 @@ async function research(c) {
     p.tasks.map(async (t) => {
       let last = { t };
       for (let attempt = 0; attempt < 2; attempt++) {
-        const r = await call(agent.researchRequest(agent.taskPrompt(t, STUDENT)), agent.RESEARCH_MODEL, 120_000);
+        const r = await call(agent.researchRequest(agent.taskPrompt(t, STUDENT)), researchModel, 120_000);
         if (!r.ok) return { t, error: r.status };
         const u = usageOf(r.data);
-        cost += costOf(agent.RESEARCH_MODEL, u.inTok, u.outTok);
+        cost += costOf(researchModel, u.inTok, u.outTok);
         last = { t, data: r.data };
         if ((r.data?.candidates?.[0]?.groundingMetadata?.groundingChunks ?? []).length > 0) return last;
       }
@@ -280,6 +280,75 @@ if (step === 'judge' || step === 'judge2') {
     );
   }
 }
+
+// ---------------------------------------------------------------- research test (approved 2026-11-30)
+// Does a cheaper model research as well? Same writer (Gemini 4 Hydrogen, the winner), notes from 3.8 Flash vs 3.5 Flash-Lite.
+//   node evals/run-briefs.mjs research-test        (10 events: research with Flash-Lite, write, judge, report)
+const RESEARCH_TEST = ['b01', 'b02', 'b03', 'b05', 'b06', 'b09', 'b11', 'b14', 'b17', 'b18'];
+const LITE = 'gemini-3.5-flash-lite';
+if (step === 'research-test') {
+  const list = CASES.filter((c) => RESEARCH_TEST.includes(c.id));
+  const hydrogen = VERSIONS.find((v) => v.id === 'd');
+  for (const c of list) {
+    if (!read(c.id, 'research-lite.json')) {
+      const r = await research(c, LITE);
+      write(c.id, 'research-lite.json', r);
+      console.log(`${c.id} research (Flash-Lite) · ${r.registry.sources.length} sources · $${r.costUsd.toFixed(3)} · ${Math.round(r.ms / 1000)}s`);
+    }
+    if (!read(c.id, 'd-lite.json')) {
+      const out = await writeBrief(hydrogen, c, read(c.id, 'research-lite.json'));
+      write(c.id, 'd-lite.json', out);
+      console.log(`${c.id} written by Hydrogen from Flash-Lite notes · $${out.costUsd.toFixed(3)}`);
+    }
+  }
+  await Promise.all(
+    list.map(async (c) => {
+      if (read(c.id, 'judge-research.json')) return;
+      const order = shuffled(['d', 'd-lite'], `${c.id}-research`);
+      const map = { A: order[0], B: order[1] };
+      const notesOf = (v) => read(c.id, v === 'd' ? 'research.json' : 'research-lite.json').notes;
+      // Each brief was written from its own notes, so the judge gets both sets (labelled by letter, not by model).
+      const text = `EVENT\n${JSON.stringify(c.event)}\n\nSTUDENT\n${JSON.stringify(STUDENT)}\n\n${order
+        .map((v, i) => `RESEARCH NOTES FOR BRIEF ${'AB'[i]}\n${notesOf(v)}\n\n===== BRIEF ${'AB'[i]} =====\n${briefToText(read(c.id, `${v}.json`).brief, 'build4')}`)
+        .join('\n\n')}`;
+      const t0 = Date.now();
+      const r = await call({ systemInstruction: { parts: [{ text: RUBRIC.replace('the RESEARCH NOTES the writers had', 'the RESEARCH NOTES each writer had (each brief has its own notes)') }] }, contents: [{ role: 'user', parts: [{ text }] }],
+        generationConfig: { temperature: 0, responseMimeType: 'application/json', responseSchema: JUDGE_SCHEMA, thinkingConfig: { thinkingLevel: JUDGE_THINKING } } }, JUDGE, 1_800_000);
+      if (!r.ok) return console.log(`FAILED ${c.id}: ${r.status}`);
+      const u = usageOf(r.data);
+      write(c.id, 'judge-research.json', { model: JUDGE, map, out: JSON.parse(r.data.candidates[0].content.parts.map((p) => p.text ?? '').join('')), costUsd: costOf(JUDGE, u.inTok, u.outTok), ms: Date.now() - t0 });
+      console.log(`${c.id} judged · $${costOf(JUDGE, u.inTok, u.outTok).toFixed(3)}`);
+    }),
+  );
+  // Report
+  const rows = list.map((c) => {
+    const j = read(c.id, 'judge-research.json');
+    if (!j) return null;
+    const by = {};
+    for (const g of j.out.grades) {
+      const v = j.map[g.label];
+      const w = read(c.id, `${v}.json`);
+      const res = read(c.id, v === 'd' ? 'research.json' : 'research-lite.json');
+      by[v] = { ...points(g, auto({ ...c, __format: 'build4' }, w.brief)), sources: res.registry.sources.length, researchCost: res.costUsd, cost: res.costUsd + w.costUsd, secs: Math.round((res.ms + w.ms) / 1000) };
+    }
+    return { id: c.id, title: c.event.title, best: j.map[j.out.best], by, judgeCost: j.costUsd };
+  }).filter(Boolean);
+  const n = rows.length;
+  const avg = (v, f) => rows.reduce((s, r) => s + f(r.by[v]), 0) / n;
+  const label = { d: 'Research 3.8 Flash (today)', 'd-lite': 'Research 3.5 Flash-Lite' };
+  const md = [
+    '# Research test — does a cheaper model research as well?', '',
+    `${new Date().toISOString().slice(0, 10)} · ${n} events · same writer (Gemini 4 Hydrogen) · blind judge ${JUDGE} (${JUDGE_THINKING}) · max 20`, '',
+    '| Research model | Best brief | Score (avg /20) | Serious mistakes | Sources found | Research cost | Cost per brief | Time per brief |', '|---|---|---|---|---|---|---|---|',
+    ...['d', 'd-lite'].map((v) => `| ${label[v]} | ${rows.filter((r) => r.best === v).length} of ${n} | ${avg(v, (x) => x.total).toFixed(1)} | ${rows.reduce((s, r) => s + r.by[v].mistakes.length, 0)} | ${Math.round(avg(v, (x) => x.sources))} | $${avg(v, (x) => x.researchCost).toFixed(3)} | $${avg(v, (x) => x.cost).toFixed(3)} | ${Math.round(avg(v, (x) => x.secs))} s |`),
+    '', `Judge cost: $${rows.reduce((s, r) => s + r.judgeCost, 0).toFixed(2)}.`, '',
+    '| Case | Title | 3.8 Flash | Flash-Lite | Best |', '|---|---|---|---|---|',
+    ...rows.map((r) => `| ${r.id} | ${r.title} | ${r.by.d.total}${r.by.d.mistakes.length ? ` · ${r.by.d.mistakes.length}⚠` : ''} | ${r.by['d-lite'].total}${r.by['d-lite'].mistakes.length ? ` · ${r.by['d-lite'].mistakes.length}⚠` : ''} | ${r.best} |`),
+  ].join('\n');
+  save('research-test.json', JSON.stringify(rows, null, 2));
+  save('research-test.md', md + '\n');
+}
+
 if (step === 'report') {
   const rows = [];
   for (const c of CASES) {

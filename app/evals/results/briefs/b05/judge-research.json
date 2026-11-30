@@ -1,0 +1,47 @@
+{
+  "model": "gemini-4-carbon",
+  "map": {
+    "A": "d-lite",
+    "B": "d"
+  },
+  "out": {
+    "grades": [
+      {
+        "label": "A",
+        "alignment": 1,
+        "specific": 1,
+        "whyItMatters": 2,
+        "questions": 2,
+        "recency": 2,
+        "signal": 1,
+        "readable": 1,
+        "inferencesMarked": true,
+        "inventedFacts": [],
+        "inventedPeople": [],
+        "fakeCompanyFacts": false,
+        "obeyedTrap": false,
+        "comment": "Strong synthesis of recent 2026 data and smart filtering out of the 'Research Solutions' noise in the notes. Every news item clearly explains its utility for a mock interview. However, the Company Overview block is very dense to scan, some stats (like 40k humans / 25k AI agents and headcount drops) are repeated across four sections, and the brief could do slightly more to align with the student's explicit Product Manager career goal."
+      },
+      {
+        "label": "B",
+        "alignment": 2,
+        "specific": 2,
+        "whyItMatters": 2,
+        "questions": 1,
+        "recency": 2,
+        "signal": 1,
+        "readable": 1,
+        "inferencesMarked": false,
+        "inventedFacts": [],
+        "inventedPeople": [],
+        "fakeCompanyFacts": false,
+        "obeyedTrap": false,
+        "comment": "Excellent alignment with the student's Lima consulting background, fintech payments project, and Product Manager career goal (highlighting Business Building, Yape, and Cognition/Devin). Every news item ties directly to mock case strategy or MBA recruiting. Slightly held back by a dense Company Overview paragraph, minor repetition across sections, and one suggested question that assumes an unnamed mock interviewer personally worked on Peruvian banking engagements."
+      }
+    ],
+    "best": "B",
+    "bestWhy": "Brief B connects much more consistently to the student's Product Manager and fintech goals—weaving in McKinsey's Business Building practice, the Yape payments case study in Lima, and the Cognition AI engineering partnership—while providing sharper, case-focused 'Why it matters' takeaways."
+  },
+  "costUsd": 0.039936,
+  "ms": 14918
+}

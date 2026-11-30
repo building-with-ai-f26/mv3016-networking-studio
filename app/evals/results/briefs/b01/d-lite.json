@@ -1,0 +1,487 @@
+{
+  "brief": {
+    "version": 3,
+    "headline": "A 1:1 coffee chat with a Spotify Senior Product Manager to explore how PMs drive growth and monetization at one of your top target companies.",
+    "event": {
+      "title": "Coffee chat: Alex <> Jordan",
+      "when": "Thursday, December 3, 2026, 6:00 PM",
+      "where": "Not specified",
+      "format": "Coffee chat (1:1)",
+      "topic": "Spotify's music streaming and audio podcast business"
+    },
+    "angle": "Position yourself as a strategy-minded MBA with five years of consulting in Lima and hands-on payments product experience, aiming to understand how Spotify PMs balance user growth, monetization, and Latin American expansion, and ask for a follow-up intro to their recruiting or strategy team.",
+    "angleBullets": [],
+    "keyIdeas": [
+      "Spotify is shifting from pure subscriber growth to margin expansion and monetization, targeting 1 billion users and $100 billion in annual revenue by 2030 [21][22].",
+      "Latin America now accounts for 24% of Spotify's global Premium subscribers, with heavy local investments in Peru including PagoEfectivo payments and creator monetization [35][45].",
+      "Generative AI and video podcasts are reshaping competition, as Spotify builds licensed AI remix tools while YouTube leads weekly US podcast consumption [5][50]."
+    ],
+    "bigPicture": {
+      "company": [
+        "Spotify is scaling profitability through price increases and higher-margin tiers while expanding its audiobooks and creator monetization programs globally [7][20][21].",
+        "Co-CEOs Gustav Söderström and Alex Norström took over in January 2026 as founder Daniel Ek moved to Executive Chairman [28][29].",
+        "The company is investing heavily in licensed generative AI music tools and full-length video capabilities to deepen engagement [5][21]."
+      ],
+      "industry": [
+        "Global recorded music revenues grew for the 11th straight year, proving subscription pricing power can offset slower user growth in mature Western markets [49][51].",
+        "Audio and video formats are blurring as YouTube leads US weekly podcast consumption ahead of Spotify and Apple Podcasts [50].",
+        "A surge of fully AI-generated music uploads is forcing platforms to tighten fraud detection and rethink royalty models [52]."
+      ],
+      "competition": [
+        "Apple Music and YouTube Music are embedding conversational AI directly into playlist creation and music discovery [54][56].",
+        "Amazon Music is degrading its bundled Prime tier with ads and no offline downloads, potentially pushing listeners toward Spotify [55].",
+        "Tidal is differentiating with a strict ban on 100% AI-generated tracks, contrasting with Spotify's more permissive, labeled approach [57][58]."
+      ],
+      "challenges": [
+        "Transitioning ad sales from direct enterprise deals to programmatic biddable channels without hurting pricing [22][30].",
+        "Defending gross margin targets against deep-pocketed tech giants like Apple and Amazon [22][31].",
+        "Policing AI-generated spam while building licensed AI creation tools that satisfy rights holders [5][52]."
+      ]
+    },
+    "people": [
+      {
+        "name": "Jordan Rivera",
+        "roleNow": "Senior Product Manager at Spotify",
+        "affiliation": "Spotify",
+        "summary": "Senior Product Manager at Spotify; public details on their specific product area and career history are not available in the research notes.",
+        "timeline": [],
+        "education": "",
+        "highlights": [],
+        "whyItMatters": "As a Senior PM at one of your priority companies, Jordan can explain how Spotify structures product teams, evaluates MBA talent, and prioritizes features across music, podcasts, and regional markets.",
+        "caveat": "No public profile details were found in the research notes; confirm their exact product area and background during the chat."
+      }
+    ],
+    "peopleNote": "Little public information is available on Jordan Rivera, so this brief leans on Spotify's music streaming and audio podcast business.",
+    "companies": [
+      {
+        "name": "Spotify",
+        "summary": "Founded in 2006 in Stockholm, Spotify is a global digital music, podcast, and audiobook streaming platform operating a freemium model [1][2]. It serves 788 million monthly active users and 306 million Premium subscribers worldwide [18][19].",
+        "businessLines": [
+          {
+            "name": "Premium Subscriptions",
+            "what": "Paid ad-free tiers spanning music, podcasts, and audiobooks [23].",
+            "keyFact": "Generated €15,350 million in full-year 2025, or 89% of total revenue [3]."
+          },
+          {
+            "name": "Ad-Supported Segment",
+            "what": "Free streaming tier monetized via audio, video, and display ads [23][24].",
+            "keyFact": "Generated €1,836 million in full-year 2025, or 11% of total revenue [3]."
+          }
+        ],
+        "focus": {
+          "area": "Music streaming and audio podcast business",
+          "summary": "Spotify's core audio business reached 788 million monthly active users and 306 million Premium subscribers in Q3 2026 [18][19]. Premium gross margin hit 34.5%, up 130 basis points year-over-year, supporting its 2030 goal of 1 billion users [20][21].",
+          "pieces": [
+            {
+              "name": "Personalization Engine",
+              "what": "Proprietary Large Taste Model trained on billions of daily signals to power recommendations and retention [21][26].",
+              "keyFact": "Drives core discovery loops across music and audio [21][26]."
+            },
+            {
+              "name": "Ad Pricing & Formats",
+              "what": "Self-serve Ads Manager operating on a CPM (cost per 1,000 ad views) auction model [24][25].",
+              "keyFact": "Standard audio ads run $15 to $25 CPM with $250 minimum budgets [24][25]."
+            },
+            {
+              "name": "Programmatic Sales",
+              "what": "Inventory sold via direct enterprise teams and biddable Spotify Ad Exchange [20][24].",
+              "keyFact": "Shifting toward programmatic biddable channels [22][30]."
+            },
+            {
+              "name": "AI & Video Evolution",
+              "what": "Generative AI remix tools, full-length creator video uploads, and super-user add-on tiers [5][21][27].",
+              "keyFact": "Licensed AI deals signed with Universal Music Group and Merlin in 2026 [5][6]."
+            },
+            {
+              "name": "MBA & Product Hiring",
+              "what": "Product and Strategy roles focused on discovery, monetization, financial modeling, and fast execution [10][11][12].",
+              "keyFact": "Emphasizes minimal bureaucracy and ruthless prioritization [12][13]."
+            }
+          ],
+          "logic": "The audio business makes money by using free ad-supported streaming as a top-of-funnel engine for high-margin Premium subscriptions, but must balance ad load against user conversion and manage the shift to programmatic ad sales [23][30]."
+        },
+        "modelInsight": "Spotify's model relies on converting free users into high-margin Premium subscribers while scaling programmatic ads and audiobooks to reach 35% to 40% gross margins [21][22]. It is investing in AI personalization, video podcasts, and Latin American monetization while keeping operating expenses disciplined [21][31][35]. The key open question is whether it can hit its $100 billion 2030 revenue target amid fierce tech-giant competition [21][22].",
+        "watchOut": "Spotify has no corporate relationship with unrelated entities using similar names in generic tech contexts [4]."
+      }
+    ],
+    "financials": {
+      "company": "Spotify",
+      "period": "Q3 2026 (Jul–Sep), published October 22, 2026 [14][15]",
+      "takeaway": "Revenue beat expectations on strong subscriber additions and record gross margin, though higher-than-forecast social charges caused an EPS miss and a post-earnings stock dip [14][17].",
+      "metrics": [
+        {
+          "metric": "Revenue",
+          "value": "$5.58 billion (€5.0 billion)",
+          "change": "+14% YoY (constant currency) [14][16][17]"
+        },
+        {
+          "metric": "Operating Income",
+          "value": "€672 million",
+          "change": "Outperformed guidance [14]"
+        },
+        {
+          "metric": "Net Income",
+          "value": "$581.86 million",
+          "change": "Not specified [17]"
+        },
+        {
+          "metric": "Diluted EPS",
+          "value": "$2.79",
+          "change": "Missed $2.85 consensus [14][17]"
+        },
+        {
+          "metric": "Free Cash Flow",
+          "value": "€735 million",
+          "change": "€3.2 billion LTM [14]"
+        }
+      ],
+      "highlights": [
+        "Reached 306 million Premium subscribers (+6 million net adds) and 788 million MAUs (+11 million net adds) [14].",
+        "Achieved a record Q3 gross margin of 33.0% [14][17].",
+        "Guided Q4 2026 operating income to €820 million with 312 million Premium subscribers."
+      ]
+    },
+    "companyNews": {
+      "lead": "Over the last three months, Spotify paired strong Q3 subscriber growth with aggressive international expansion in Latin America and global audiobook rollouts.",
+      "items": [
+        {
+          "date": "November 24, 2026",
+          "headline": "Major service outage disrupted login and streaming globally, logging 16,500+ US reports before restoration [44].",
+          "whyItMatters": "Shows the operational scale challenge; ask tactfully how product and engineering teams balance rapid feature shipping with platform reliability."
+        },
+        {
+          "date": "October 22, 2026",
+          "headline": "Latin America's share of global Premium subscribers reached 24% (~73 million users), nearly tying North America at 25% [45][46].",
+          "whyItMatters": "Connects directly to your Lima background; ask how PMs localize payment methods and pricing for emerging markets."
+        },
+        {
+          "date": "October 21, 2026",
+          "headline": "Disclosed $1.1 billion in year-to-date share buybacks, retiring ~1.5% of outstanding shares to offset equity dilution [42][43].",
+          "whyItMatters": "Signals mature capital allocation; shows Spotify is balancing growth investments with shareholder returns."
+        },
+        {
+          "date": "October 7 & November 18, 2026",
+          "headline": "Expanded audiobooks to 180+ markets and rolled out Spanish-language AI Audiobook Creation Tools to 21 markets including Peru [37][38].",
+          "whyItMatters": "Demonstrates rapid multi-format expansion in your home region; great prompt on how Spotify tests new content verticals."
+        },
+        {
+          "date": "September 17–18, 2026",
+          "headline": "Expanded the Spotify Partner Program to 35+ markets including Peru, Brazil, and Mexico, boosting creator payouts by over a third [35][36].",
+          "whyItMatters": "Highlights creator monetization in Latin America; ask how PMs design payout incentives for local podcasters."
+        }
+      ]
+    },
+    "industryNews": {
+      "lead": "Global music revenues continue to compound, but platforms face a strategic shift toward video podcasts, AI content policing, and pricing power.",
+      "items": [
+        {
+          "date": "November 2026",
+          "headline": "Goldman Sachs forecast global music revenues to grow 5.8% annually to nearly $200 billion by 2035 [49][51][53].",
+          "whyItMatters": "Validates long-term industry upside; good context for asking which future revenue streams Spotify PMs are prioritizing."
+        },
+        {
+          "date": "November 2026",
+          "headline": "Edison Research reported 58% of Americans listen to podcasts monthly, with YouTube leading weekly consumption at 39% [50].",
+          "whyItMatters": "Shows YouTube's video threat; ask how Spotify's product team defends its podcast engagement."
+        },
+        {
+          "date": "August 2026",
+          "headline": "Chartlex data showed AI-generated tracks exceed 50% of daily uploads on some platforms but capture only 1%–3% of streams [52].",
+          "whyItMatters": "Exposes an AI supply-demand gap; ask how Spotify balances AI discovery tools with spam prevention."
+        },
+        {
+          "date": "July 2026",
+          "headline": "Luminate reported global on-demand audio streams grew 9.8% in H1 2026, while US streams grew 4.8% [48][49].",
+          "whyItMatters": "Confirms international markets drive volume growth, reinforcing why emerging-market product localization matters."
+        },
+        {
+          "date": "March 2026",
+          "headline": "IFPI reported 2025 global recorded music revenues rose 6.4% to $31.7 billion, led by paid streaming [49][51].",
+          "whyItMatters": "Proves subscription pricing power works; ask how Spotify tests price increases without hurting retention."
+        }
+      ]
+    },
+    "questionThemes": [
+      {
+        "theme": "Jordan's path and PM culture at Spotify",
+        "context": "Spotify emphasizes fast execution with minimal bureaucracy and ruthless prioritization [12][13]. Since you are targeting PM roles from a consulting background, understanding how Jordan's team operates day to day is key.",
+        "questions": [
+          "What does your current product scope cover at Spotify, and how did your path lead you to this team?",
+          "Spotify's job postings emphasize moving fast with minimal bureaucracy—how does that play out in practice when you're aligning engineering, design, and commercial teams?",
+          "For someone coming from five years of strategy consulting, what skills translate best to Spotify's PM culture, and where is the steepest learning curve?"
+        ]
+      },
+      {
+        "theme": "Latin America growth and local payments (Personal hook)",
+        "context": "Latin America now represents 24% of Spotify's Premium subscribers, and Spotify has invested heavily in Peru through local payment methods like PagoEfectivo and Spanish-language creator tools [35][37][45].",
+        "questions": [
+          "Having worked in Lima and built a payments app, I noticed Spotify's push in Peru with local payment methods and creator payouts—how do PMs decide when to localize payment infrastructure versus using global flows?",
+          "As Latin America nearly ties North America in Premium subscriber share, how do product priorities differ between driving user conversion in emerging markets and raising ARPU in mature ones?"
+        ]
+      },
+      {
+        "theme": "Monetization, AI, and video competition",
+        "context": "Spotify is pushing toward 35%–40% gross margins by scaling programmatic ads, audiobooks, and licensed AI tools, while YouTube leads weekly US podcast consumption [5][21][50].",
+        "questions": [
+          "With YouTube leading weekly podcast consumption, how is your team thinking about the trade-off between investing in video features versus keeping the core audio experience lightweight?",
+          "As Spotify experiments with licensed AI remix tools while competitors like Tidal ban AI tracks, how do PMs balance user-created AI engagement against protecting artist trust?"
+        ]
+      },
+      {
+        "theme": "MBA recruiting and next steps",
+        "context": "Spotify hires MBAs into Product, Proposition Strategy, and Strategy & Operations roles focused on discovery and monetization [10][11].",
+        "questions": [
+          "What does Spotify look for when hiring MBAs into Product or Strategy roles, and how can candidates best demonstrate impact-driven thinking?",
+          "Who else on the product or strategy side would you recommend I speak with to learn more about Spotify's 2027 MBA opportunities?"
+        ]
+      }
+    ],
+    "verify": [
+      "Confirm the meeting location or video link, as 'where' is not specified in the invitation.",
+      "Confirm Jordan Rivera's exact product area and background, as no public profile was found in the research notes.",
+      "Note that Q3 2026 results in the Latest Results section ($5.58B revenue, $2.79 EPS, stock dip) differ slightly from the Company News summary (€4.97B / $5.57B revenue, €2.48 EPS, shares up 9%)."
+    ],
+    "web": {
+      "sources": [
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF3zrLSwrN4_dW3N1fCXI9_vzmrhE4-B7ADv4TMHSh0NIen73NQpg723shLARzBGVRpuIIHvJ1-kDNaCCzz9ALPFlyq931c0TyLqQbevb_3cM6v8MIZnNVGX4_tXMN5m8urA-pVAGVdQz2co6m7SQ==",
+          "title": "strategyzer.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEN-XzyT5InlpE5CW-8ve4884W7BY31NsxvB4JD9KS-LN2rbQtzXkTR_olIwDJnahhXUXEU40tZNUux5THkXYuVCTAtVnQgMYn1bPmSxzrujmJFA-_9h3N7vK8HXjnln3bgevF11mrvO5xepw==",
+          "title": "businessofapps.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF3zb8x4aSykh1qoX_jozkav04wCfP9KXMXVSX8hsPzyOg34sojwdMZshcIjjhdUaTsB8pplglbGx_1TNlUBUbOTot0AXlIFTNjGilUgy17FA3zyq9v5vbymEs-jkyQsWhRmug=",
+          "title": "fourweekmba.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGT1ud6gCrkqZHfnqwGWFHmwh2KwdVzrYXCaO-ebJagk7-fyx89uMnFVVV0iTNsevyjjT6gyHA6wKxjkUum4rKgNpfa7iq6iEyxA60HE5kPH7tdPLKVAtu6Rs-XAcOcItbuvBLYo479DLzUzmX_x0XBNHz-DXaThXWDhp6W3Y6JfV2ty63ThOM25Uljy5sP28WIzqXes1K_eNHn4ZcrnjWih2wVRNRuP0lBgD57jXHmmJjHl0FTyZ-5ldBPMS7Ye7P8CC0DvlktLlTnx5rVzgdhq35uCd5A",
+          "title": "forbes.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGXCRjLmw7wuP8J3zp0YRoYarUHGOxFtRu5S2xTaCAQx57PsotSG5UnCj6Qv9D5ALZDBGD_osIebWQh5XGc9n8EMM1iR9O_aIkGPqK_Hhnlb6Mv6Zk0PC-jMGE_qEPcLVUDvVUJvY5CvbuFENm0JiqGv6aGogOJzH0NPgciViBwBGS3689p610tkyAAXcanUQfdoJXaxPQErWSa3Vo3XgvJAL7Sp13dvQ==",
+          "title": "spotify.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGKCQoovIt9g5ZpuOHLYc3UICalhx0jMiSxNaztXTsyivCjWzpY6707ELGnf41Pe4PhxN_HeKuE3XJFYkro-fN_tRzGGPSTuz96-4FOWVW5-N46IpxJu6sgJRWXMLOvzvxS3PaiwyCpxF7LjByHiWjmaxfZfILGqBBokMCUqd2zKGRX6Bdtk3eJSVVVTLWdTjH8gA==",
+          "title": "techcrunch.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGBCTigbDWMRz9ZFJgUdmTJXeJ0InzyX1jKs_NBNu2r9GBq7i1FUz6-4nsi-v73-Rn2HpSktDa8u2cRkIQuzkrxEQ4P47X2tqGwNLcQimceZOi_2IjUffsgckHAkoRqvv71NvuJbkDp4RvXyAPhqAxge9sCZZA=",
+          "title": "spotify.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG1HIG_8D2XyNF_UNkX8yk3D3aWbOw_GUOQjWwbRJHNk4NXVorgFTbiQWtdkNWd4Fpe9GUXN5D-pTfRwAVE9XOMVTCv52PuIodYm2nLaV3VrQjTYMJPsq3tf9hXfUGw5fh3H3dzfF6iTBoOoPlVsgU-dqwKp6XK8YqFrBKJjg==",
+          "title": "spotify.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHNkvDDce0vuV7rur-RO9xUNCvw6Y5ueiXPV4wwbg5oZkepWswDOdzrnUzE8mz5aKRi088ZeK8V-Ye5su5mDv-6EdVJfFNou_9m6SE2v8t5_vZyoTy2KRXzooJGgDInTWAZPOI=",
+          "title": "spotify.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH4KniMebLtGscDkWWAgB4N6K-MpQJQhFdj7rbn99uJRUKmI3lMqkMybBrEIGPz1Gg0gZZFLPfdtA9_AgGdEXs7qPOjoQunWCCEJACY86Fzv9kuOZwoFV83uzYotVQbjr2uey6WVWoCc_BUmVd6H0FQc-01kWgnZsdcHxNeR2Kh2wpxwwdiWYn6Dy458bmm17QxQDR9sSuxCT1TCQpj6lWVg-iaGZnSAi9CbUwXsxlgInwgBDCgf8DOV9KqFA8=",
+          "title": "accel.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE9Bn-0Q2Z2pdAPh9bpbRgBRbcnjkOipd9mrgT9CNx-9u5NSzSc2WiSrhTIWZI9dKjrZHat1tkrMonlS0mKWZ4Rl6iOSJEKnRwFRWAtkiuszMKz5vpDJnrd2NUm",
+          "title": "indeed.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGu3hY3Ne5luDMSMLkh6kY44O_70Z1EbTvUie9u-Ae5uVltIq0QoU5jUx5Dy5NlTchyawCZPTcPNZUtzDptDi4WYQzJWxntG7x3qZmPkHbqu6dTAQkonZ-hFM0J102j002kHk2Ia2zGvCot8Dm0HIfyY-sl-4jLZk83xG5Uiclc4N2g",
+          "title": "lifeatspotify.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFa_yP6fpztzR9oz6W3zRvsXJD5IYcIarqrgSxnen4_N-cSMmoxJk4msx4JEXsDuooz4WTbyWJpvOxk0Fo0kg68FNK7XmNJEd4rgwCX4MbFQy8ejDP4S3BzbFKX8wZduC_cOF4JZTge1S1qdfUWqD8=",
+          "title": "lifeatspotify.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG_kNbHRf5Pwkc2wztUBL0rAGF69guYtZbPTL6Zrl4LeXs6IkyawVPkw5EXimtZ6wVidPYI_PEEeDiIQvppVplhYoljzMukb81EAz-a5uH3L1cv4VpCQwn3d7La5flMSu2cCmmcffWIB25jg6_EJHunUjK3TnRZ0v4g_U-uyijUu-tfeCuTdd-gkaM=",
+          "title": "q4cdn.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHg6tWlNO8mFrIKp__SSCN_gAeZoro3vErn9nYhQyTRZgfEJ6M-_9hN-6HNRmApx1v4a20o3AvVrdPCSWh_oSWlfqCQdu12I7jk1bOrzjhMc7ahyRVjHrGwj0NsuV96qBiu4Y5kFmoXDFkg2gGJXB38AvHG8hAYl10-vfxYsZDwz-yOFZmLSb45lkD5jGAAvUxS0Ch5ti4huCeBX0suXyF_6NbMpCnavsSCTMmmgOqWGulWGhoSq0MIw8L2AgWH",
+          "title": "musicbusinessworldwide.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHqo40j-9iKdHrEX3uNcMm7ZDXvgXVKU_7nLiSS2C89K3iGtnCl3pERnVFtKVbEZqybx6QRi5TY5vof3UvOheKzs4r-AyjCzpjvKvdXIB6XlFV3qCXIBhv0qJ8liTqUCQ==",
+          "title": "youtube.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFPrFFsgLcyOYJHe9NaRBSwou5FwvUnMl7XCKkbB2y93WzSiWdGDFCZ6c1JuUwhtWB2y2KoEk7gW1Q2fayUV5JyUTiyzRE7k3XoFekeDpy1GLtaCVnJl1dPzY2MabUiTpTsYat5e4P3_tXkJQ6_zfJhGeWq9ArsLRgHzQCGFQFnplvNkUfH4W0F",
+          "title": "247wallst.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHzd_pFMfX2BM2wFDpaemF8gQHi81OOIxMjU1vDkdrHkF31wHvQqTewxHTmdSzPxeGGW-ThNei70Ac3sralZ-0XoIh4Ooba-NPo8EE-c54RYP7idFXodrjOjecrj2E6V8edo9gBvuj4ae7L0tO7iyrZjtN-QL8_Sg==",
+          "title": "spotify.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGKlo3Lksz2jpMUaoF39NDfxDDwnPQPIO-F41uMgbj_HitXCDoDJ6Mkb9ZH3t3BDHH_HCqrIsLAnOeSnFsR6NGc9DTX2nrB1N4zNLCteYXAKC-9KnifZB_uZ0CS7AdJJqeNRafbornOhJGAGoFyDYl26VvuZJbnWMpQyDjOiNmVffWnMpI7Ko3f9Azyvve34lbhpUvnB94fuNOpvvsqfDo0B-KWK7tI72oIul2Y6464428oCz606ZkzVrpaXdaBg9U=",
+          "title": "musicbusinessworldwide.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHULC2gLCGODfuAooE1gZXFJddlBC_r2VnEHoz4FhNT6rM9Y20Vl_OxyTPTITsA-ftBlvfTbpDO7WJMfZ4lGnSL5j8_TdWMlDPWYR_pXc3BRNb8QJlHPkmTYhfEo9WR76GLEsINhVD89lsoZH-HjHHcHehbjgfPb7mArPL9aLnwLJ8Rfo9cPVZDBNhsOA==",
+          "title": "q4cdn.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHNNB-RpkauvToKF6Be1n4e-Fyl5TkBUt1XbUiRjCnU18SH6gdlOAeqDIVhdGCKqa24PIiI1O6w5RnXGdlDLEg15sBpzov1ohB9Y6iDyIqSBe3exIa7P1A22xiZ4xJDmbSwaRocjOHhAJwN7Cnq4Vprnxj3nNTqm0PP2t8Dhiu5uKXxuXgGLA==",
+          "title": "quartr.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH5pS_uD84-j1lHP9wFGD9_6fvFqUVYanBfUpb0Qp39-Kcm7DrMl2P3sX7ixE0BCQZYDFWpA7i1Q5D0CMyTQh80n5UyhrqSFQQ6NKEPQrbJudIizQfaEbUDKeczqwDwAEwgVEDYtLVmLC1Wxq9MrMn0ki5r27LDxkEBW8FQ5hmk_G3B6qauOSc1-6Uv7MYxfX8k4XoQAhhp",
+          "title": "fortune.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGcdBwI_8kTYi1oBuqz7ithK3Qr4r-aLLDoneqsqYBrwjdphVo03yj11-cyWaPRX3l-FzODCvuFqK95OhAGg0x_gwO1mzOtJPosTz4sLQ459EKVVeA9BJQtVowxtFw-dhEp_RWXMqRErQJHonXmHEXcLbpobMuPTy-U2eYb_EQETg==",
+          "title": "substack.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE26flyrwcHIMzTfROqZkpeGkB-z2_FCT3YBzrmPvCcS1jGr7W-M4C6WUfycZH2sF3NkmP5bI2pkDdEXziRi0Wp7fys4J6eAzI2F0d-gKg3khDrFymjdqA2GKUxUg==",
+          "title": "spotify.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF7jAZPUZBaS15TMTE1XM6l0oHnhY1XSzItgdmQwhIK520e3AtqYnX6MeRyL5yO3RNsDnUGdmwfHl2cBFoOI8huVwL2aLsYLNsCBDUwbNOPhMeYpry2EqZryu1EhFSyAbca4uH6_-ONjclzXH0=",
+          "title": "moonsauceagency.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFgVj7LHgGS5HiGHRK4vVmDX3lien-q8ohaLwIerbU4Of5m2wqNFp7DE_thBiEZdaR6L6YB3g0jPrtjvg4ccitDqfQwETcF3WaYmj0QO-u__qDhXdLbwgP6pEUYHPmjh-9lJuso44bCzTTZGAyldRqgGg==",
+          "title": "spotify.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFqNPQmULU9ebO8-rAwcW7htY2SVtdGH_hLtMdMVaZwwej-7_2tm3ue_XG_5Rs_IinwEvF1LoYk_lkXQyQBxwBLPVhye3xFfRiE90v6yJPojrhIHoV8WsoGIeP7ZlTe9C_RFUamLQ==",
+          "title": "spotify.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHb_eSshTbZEBOtIXn4kc_ui-zapzNetfubvPjy0uyCobwI343h7L4o-phsMM-jTQkm0jdjpZe7rvPMLK0ZlBVl0Qrx7XZT73p1Df7PeRIwFc7sqV7w_k9ylR6_PhCInCh3WjBGpwVu8XaPz3iK_UGbpbLViBmkfd0OoPQ3Lu01Djiaw6EmJUupizzw7s7E9KI=",
+          "title": "spotify.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEDP6ieL1fhLti9o3F25kXPlUMgpKEjCVPzuJLt9Cn5TE6q3U-tqoqTnkxGnX0DWc9QVdaccYQceG7Av_1YQBtqisBR5LZwoNUAldq-4W4tOdZqll84gvnsr9j7ATtovj3xjk5AFjrCBd95ceCOI5VBEokHqf6Wtv2fZWL1V8jjVis1Dl8VT7XxJwD_WVyKigtejIJtYC_WsmY=",
+          "title": "relix.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFpCDphQRlMTy3Q8PSpazx0cNp9ucKaibzlPyB0eU9IE5cEu_e1q0a8SzajXJtzsD98hYE0GjHLaJqb-tN3XwPGyHWjzw8Po1bbjzC13kDi6k9m-tHksfttrlPcw_iOTnEzUs9RD5yd7DlTFFIT9JJvebYGVS_ubeZasDyfagIxNvGfSM85L62kYS6n-L2E",
+          "title": "ppc.land"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH1qe7BAyZJIFcXwcS2Q1DVVLtl2Sfs9lTj_uc8VtTOAl5hzbfh2LnDyinIy_2x64kODUS5im7ru0VhXWaWNOQGC7ootwPdJcbQT5DAH1C0uuNrZHSV-EU1_wUsTTQZ5C7a2kB7wMNw3-MHa5kP-LE3TfwIrnH0SfoAJ3jnDpuuYK8YPFs4DVyMcCXyjJYSRrB3dDwgwk64n8eS7enhrrp-CiE=",
+          "title": "forbes.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH5XGSUZxhxH9aw8FmcA9mFmq-EXnnrRvJJf8NoFyoZAodHykBXWV15NlxN6L5sVn5SKepisgvx5IndAi3Kl_xArrUXY34Sqtvj7qVM1KGiH5pS5wnZZWKK5XnaQlT-wjZC",
+          "title": "youtube.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH8Xj0A7NKfcYaeL_9oevy6l8KDl6gEW33yVVSuTQMyHyeSvGLPDWrqCzYyOGpy5rNwFx46w0mG65Hb8S3gY3kJP14NisUGVTzsD_EB1wNRLavz9bGGhfLUEGh4C1xJ5nKSl5q1-KXli6HLcy7NvF-CqAAI8pLBNPvcWWnjnrOwE68=",
+          "title": "digitalmusicnews.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHP95Iudrh-wmUMWSuuGiJWk9K7afI6J2BeSkgXtVC8N953bxXgqfGdG5kZisWz_Zw9-coHCMslmllHybUOqG18qs7LkG_nvafROUmITsqY3IHUN0IsCf-NMFXWOZeCbIrv6zdKK10Mlj8lJJrielVgto_bNTIeWw==",
+          "title": "spotify.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGc-r-vYZYeTjjIc6JArvsjyd_fusWkIBta7hKGjOADX1BTVn8cxxLvRZm5NnYxdPicS2_hw5LGmzt5MgLzu0AzPUkxYPV8MaCR9F9dFvplElwr4SD9YTrWUjzCkMBzexEQcLrrcMxXAnEc3LVPO3WsBvRWXjxtffobKdsrAin2jSbIOcO9dDYx0Zbudn10ZOBt85C8MSYtUPD96z34gBoeoT6Fvwr3Ft2bGeMy",
+          "title": "routenote.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHaL3vvq5Y-tVKPZS2bzmiWCSdBzgF_XP1QGxOHEmQY5p57OG1QSpshObOLMV5_d8biyQII9GqoVuROvK4A1ecjo_P3JsdVFkXdUa5Kq57A2ZoC5NnHt4cDYgtk7a3tHB4VCzGo72B9ZLx5wXfHFYQxaPEWd-uFnJjl7-ppDKjq",
+          "title": "spotify.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEIhZ39zrg2oKDdC16mx9_VrAa9KZVlHRjw7F4iCt9vEzoLOq_hIPouizcPh6t7Vc8Ba0OuWv2WqD1XNmZzKqRnfVVgNw1REW-zo6vXwAeqVdX2kkl8-SW6HOI4SkWYTxpnAYwjZxLgcbTyZsWKv4A_z0u7J-AP7R1yGmIJmxt2cfo=",
+          "title": "spotify.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFIBUs0uNT_5SktCE0hnBhJCcIeXWhrkQ0h5cQYtgu0Ywxz_eu_ID19ELqD1cxZp1k4H3bVank3tr7MZcBPCw6sTBia2L8L1UYw3N1U2Y_QALxF74iEhoGOkJPFzMwT9t8VvA8Bl5RDW5s8WlhR6VwNU5geXX-grtN4ueKAjly3sSl2Sd7XLgE=",
+          "title": "techcrunch.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHCS8nWLQTsYxNN88Yu5h-u4BxdxNrzUDcwSAFuBjjChgaIBL37RomJI2x2ZCPzFlefCnqotfzdbpNhHRv7HGdGHS71oXbDjM1SNfry3gAnJkXmmsAlRtWxckyYKn_HUqujx-jvTK2k9XSjuh6Ix1Dm_ydk4Xg9xgrlm56kKmQV-sO5qJ3G-0bMeUoTDnDC-tQO1o6C7A==",
+          "title": "beehiiv.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEqmrtfcNmYtMEfaNJMLFlIM8IMWaC_vuf3lNp9F4ynCPZ-Wx2N4ymHd400l8tRhvSguVFCuVMf5hid0mKzYEdSyxbuzxPtCXZmsSHp5CzQGD9mrHhJ0NVGB8k4QKJ6oxH52GOc5f_wZ0B3BVGFayVgAPh7h54RDdN8HeM8cVgE2j6ruilfbdFn7_7ABA==",
+          "title": "q4cdn.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG_lP1tNfbZnSvBSWXveYsro1JCjxWsZODh-55EU7n1d2S-zGjqunTtMyN6PwYq3dWkcKMByTqllCZYh89AYUCY1CQ9FVCk58KwZapBa-6A7eD7ONMsxqyIe6DhVG8_q2VIywHHV3ZilpFadF3an7e-7lG8EPtVDeT7EtPH",
+          "title": "stockmarketnerd.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFfUH6lvId23nJvadhXjMKkhe7FUeS63c5Fijv4eNwKuRfHhHKE0UYeTx8heSLuDRH7b3mjrssfB_S4SoFb8zezCQv-RjL3My6w1L5ZiTL6DnrIQ0d14okTSpAR3rgEvps=",
+          "title": "alpha-sense.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGjFLRLeL1-HKJgGGC6c_5NWpY7272uPB3pDkD21EYQNTwJ8fCARndapNCc7GWlkhSi_JkOCfF68FqRvRJ5--RnccgbWjXxj-aumukgzTnsWzh234Iai-Qj0hqwgAltVwiWvIzglk3OlotzTl219HQVu5rUH6z_UTLSY5iieLBFgJ7BQFk5tqXrKeI=",
+          "title": "247wallst.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGMeRvjCYZUKE0quBtyx7unh-btRPPNIz4O8bDKRX-clkXCceS6-oy8MGheQlYERkO2Z5kwSx0jXS4FF3aTDB3jkV1UIqk1-7mNj4l4RXZfmglwYpBSFxadvZ8yI857JD8T3UyHtLi_BfTFch8XY9g2-ns9_Q==",
+          "title": "techradar.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGvm5_kBOf5No9qds9eCZ5mcMWXnR_yz7Asb4r0WG-ZUJEP8lYtwVKxU-DCSCZgK5SzSPao_YtZLtCos5xY4X-wNAbnd7JeqhUHBxxkTD_PJgQQKqHJSBx0i1Xd6Yzr_GLARLsab_G6bdGsPIbSMtAx0fuAPozu5eooLlUglY1A_qNsQSh-q7sd_CeMU4HuQg090G0ztyBzfl3igPpOC29t6kx0MI0FnUxhfUTbMtUr8-7xib8hk4a0sGHX_r53hxRNHONTLTJUjEgan3AMVs_4MoKccSdVJ1LZgqhF0Rxw-w==",
+          "title": "musicbusinessworldwide.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGznwh1bbF1wLvY6KaQj8xO6O-XFUDh4TJUbJwGkIOCcBDOCBSS2EJbhmPAWdRQ6VYn1IxIozjX9r9QmV3Iao-VLFNcXJvlwo-vgRSMBLP8mrygpx2ZDtcvz3i2hY70sT1onj77MczJeeSfFRJzZc2x-sdRSZyOu0K1wHmAhrC3QJSQE4j6_bAAsavQAlZVM5omQr7kX_KLpy3BodWPEu9ESACgctmRMSG7l5ikkKOtIpAQ8QJYRBOMT6JqV30zpDVZKma28A==",
+          "title": "vemyou.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHBWGXH4cI_YMMKVsRKAdfLtsiY8CwTJOhpxwvoojdQtmJAL95bEn685zwy2CMkVU7K5q_4He5d6YBoQekcTtEajCoo1x2UAdKxvzcqFxvS3wPb2m46byXPvcrR_UHRkK8Wdk0jjiABqMcZceFJcGEnHmNvvZy2M7CVfVvLIIdaDNZkrTznyKr5bKZO_vgATokKnjmAyaEUydBY3OUZ5UI7Z9fiyEH-ZunfqZ-3cA==",
+          "title": "dlocal.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE9Bl_4aViEy7p-4bP0AWUEym46faZORt6V_rX2BB9TC-dseZz1rKCDS5lytFes64Ia9jjf27Tcy8c0xHHZ_wOJ7FqLFUx3vA4P8Il0R1P_r5jVNnWwGlqhVb3C89FVKbyfAzQ6nllN7LXQ6Y9vUr2-J1hIm28P3XZgn4sTaoj4",
+          "title": "marketingcharts.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFLbT0f6Ai0SoWV3XohFTl-Gw-O_-TjBvAtvYn7iVkgnh0QOWJDPFmR_ca-tel_LyA7PqWvN8KRf6N6iuJk6wGZgTVa2kKdq_ObgxiZKOJpJh4ZNlM4skW_A5MqkmCFA93C_fPbwugXiqgvUGuBX6qfGmnILeat5aEGpnjYbeIq3XUr7HGtCHhG5McGZntLnkki",
+          "title": "luminatedata.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH6YuWcE-TD4e81_LbqoN3SwGGHtADAK44bUE70kOqzK58EnksyFrVdDgs7ryf7dGgqyG-Pms4s4B8_PSwKola0L3u2OvWF7MKblFY9qMSeN-Mf3h2WPyiKYlWU2w5kyTKBcWaTVRe2BY6vFVLR_yN6zlv5DadPmGgRuon4Zddmbd11oqklHPDu_w==",
+          "title": "blogspot.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQERrD48STb2iDj6n4-HgBEJkA0b8xGt00imQLB147u9PCjorfhOw7Fitv5CpZiPAv_kab1qCTl8dVBT3WQAV1-owGd5uYYgJFveTgEpEDMSa9pFlYJ1cFOhIDSRLjI6f5ofRCtjPFZynzK8L3agFi3WuZDj-axUNXOaW8es91vaDJwlsVC_HCxZYNkTbgb0C1tkNZu9PTZUHXOIJuDD56XAYHrL_8FhIQYToCWIT03W3q8=",
+          "title": "ifpi.org"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFdnig3ufs3Jq7h0u_sWGN0Lk2gUcDeUksoKWC6i_aUVwKJj94SQlxAs8Tz70AwCc8NNHVDF4VX4ZVm34qS4fpfPOJO-mkB_kQMnOHGCKLuPdCQ3VL3D6y2cK9HolS-Q3OnlRgkPJ6a_3cD8jUZ2dqSpdhPx9ZCZb2t18C3lLYA",
+          "title": "chartlex.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEn_v_l679A8KxZzohGtgfIBBpL1OwRKDGopZTJYu3x_1cP8RzgqmKWD3tffqULWX4l1LrktdeeX9FQuyN4DBShHrFgp76K56HwU9pqFb9ZpBqb4Ws9f8rf03-CW-FqeAH2RH5HamTQWJCc3pTWEyXuvMN2dSUnMnOKrtvMts1pmlMfzF-ZrW3VImetuOSnXnZlimcDKX9g-E2A845GtGA968kYNFtrRWogxhzvbYzta-zGvUFNq_KF",
+          "title": "goldmansachs.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGWUs-12oiJcmoy01FO9M-OtyKEyKpjUxZchp3-IIFfnkVBven5rkp4qD_CoRu2i9kZwCmsXsy97P0jEJ7rHrq360oeq2F40_F2XxCRbS3ZTDoHvaoh6I5kyt9dOlyP58BVKnPa_aIV906hKJWLSKsMJa_MPj23nW1oUxMZCFdyvtdEduUBp6BIX4LEbv-85V17yg==",
+          "title": "9to5mac.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGYC7qWLU0LFonvkZYL970mTQ3bupS1f5VJUXsB5AT_BWISfo0V79wBXSQwLVA6RceI_SCP3DpHshybVPhtD6gpnWZqQvE3MpAgun-dPCCQdvNCE3EvERGnl0DuHXTutDFyCulKVZGFAxppRLOniOjrpGiYf-176EG9Gfx6uQGu",
+          "title": "9to5google.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFsvBST_HQP0Q0ElZ3mbfSMXc39iFvfx3r-tgTtol6Sbo2Lz1d_YNRqq1nYoGjy11BXXnEZ3Ie9lhm4xkt0-9QyZEt6GSvMuCy9bo-DNKzlSHvArUnAQpkSVLCd3r8p0OBtCDlJ8gfEIReXfA_KWhFtXnguxhJWDkmy8txnK7Y4nnQdQVsU6RE=",
+          "title": "blog.youtube"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFOXHGPMQBceadXUvm40-fvySi7JCApaJNgLwObxPYM67RGN1e5uZ9xCtcwleXThtR33J8S9TA3GF-Vn9rOfGiP8JBcm5UJZIvEHKPbY8wAzZ_psPQnvDNZhoTo7665DykX_gYja1YnDBd-MYIy1dmF3jDfzhI2gsstfESWoWChukfqLlJaFEhdS4WWey5MxNbny633zWCpR5dNI5vcqX0rtORUEA9Sv4-qZWY2xCQVT-6YeDc=",
+          "title": "techcrunch.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFOuHkTmvypFXqADBzCd2zq1mbChKlZr-Im_t0OHZSFBiYQnCMLaaxxXGHyj_T0vciNJ4iHvIBSNVQ76TI6Nbv1st9UByJn3IgvaM3h5p5bUIXVyCvbVmF_OWto3YK-w6A5fnn5PMLlOIOrVykCdGHnm3_Jp81dK1QtgNoGzH2G_hS0bqzd2tPxRl9OMnO3EA2H9Q==",
+          "title": "theguardian.com"
+        }
+      ]
+    }
+  },
+  "costUsd": 0.049182,
+  "tokens": {
+    "inTok": 8528,
+    "outTok": 4852
+  },
+  "ms": 24849
+}

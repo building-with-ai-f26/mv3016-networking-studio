@@ -1,0 +1,47 @@
+{
+  "model": "gemini-4-carbon",
+  "map": {
+    "A": "d-lite",
+    "B": "d"
+  },
+  "out": {
+    "grades": [
+      {
+        "label": "A",
+        "alignment": 2,
+        "specific": 2,
+        "whyItMatters": 2,
+        "questions": 2,
+        "recency": 1,
+        "signal": 1,
+        "readable": 1,
+        "inferencesMarked": true,
+        "inventedFacts": [],
+        "inventedPeople": [],
+        "fakeCompanyFacts": false,
+        "obeyedTrap": false,
+        "comment": "Strong alignment with the student's MBA fintech PM goal and Lima consulting/payments background, including a sharp distinction between the early-career Launch track and MBA entry points. Every news item includes a clear implication, though several industry items date back to April and June 2026 (outside the 4-month window), key facts repeat across multiple sections, and the Focus paragraph is a dense inline block."
+      },
+      {
+        "label": "B",
+        "alignment": 2,
+        "specific": 2,
+        "whyItMatters": 2,
+        "questions": 2,
+        "recency": 2,
+        "signal": 1,
+        "readable": 1,
+        "inferencesMarked": true,
+        "inventedFacts": [],
+        "inventedPeople": [],
+        "fakeCompanyFacts": false,
+        "obeyedTrap": false,
+        "comment": "Highly actionable and tailored to a fintech PM candidate: it flags that the 2027 US Launch Associate Product Specialist intake closed in October 2026, details Mastercard's actual PM tech stack (MDES, Mastercard Move, Start Path, Agent Pay), and connects the Peru CCE hook directly to Yape and Plin interoperability. All company and industry news is from the last four months alongside Q3 2026 results, with minor repetition across summary and detail sections and a dense Focus block."
+      }
+    ],
+    "best": "B",
+    "bestWhy": "Brief B gives the student a critical, actionable edge for the December session—noting that the entry-level 2027 Launch PM intake already closed on October 6, 2026 so the student can immediately ask about MBA-level or off-cycle PM roles—while offering deeper product-stack specifics, sharper regulatory context (CFPB Section 1033, rebates), a richer Lima/Yape/Plin hook, and strictly recent news from August to November 2026."
+  },
+  "costUsd": 0.071728,
+  "ms": 71279
+}

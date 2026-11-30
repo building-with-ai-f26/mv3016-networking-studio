@@ -1,0 +1,438 @@
+{
+  "brief": {
+    "version": 3,
+    "headline": "This coffee chat with Taylor Brooks is a direct chance to explore Product Manager and Strategy roles at Netflix, one of your priority companies.",
+    "event": {
+      "title": "Netflix coffee chat",
+      "when": "Thursday, December 3, 2026, 6:00 PM",
+      "where": "Not specified (confirm location or link)",
+      "format": "Coffee chat",
+      "topic": "Netflix's streaming entertainment subscription business"
+    },
+    "angle": "Use your consulting background and payments side project to show how you think about subscription pricing, ad-tier monetization, and user retention, and ask for advice on breaking into Netflix's Product or Strategy teams.",
+    "angleBullets": [],
+    "keyIdeas": [
+      "Netflix is shifting from pure subscriber growth to ad-tier monetization, though it trimmed its 2026 ad revenue forecast to $2.7 billion [4].",
+      "The company is investing heavily in live sports and owned studios like Radford Studio Center ($380 million), which pressures near-term margins [4][10].",
+      "MBA hiring targets Business Finance & Strategy and Content Strategy roles that blend quantitative rigor with entertainment intuition [11][13]."
+    ],
+    "bigPicture": {
+      "company": [
+        "Netflix is pivoting from password-sharing gains toward ad-supported tiers and live sports to sustain double-digit revenue growth [4][24].",
+        "Management is expanding its owned production footprint with a $380 million studio deal while cutting 6% of staff to stay disciplined [4][10].",
+        "The company is building new commercial partnerships in real-money gaming and sports betting advertising [9]."
+      ],
+      "industry": [
+        "Global SVOD (subscription video on demand) growth is slowing to single digits, forcing platforms to focus on pricing and retention [31][32].",
+        "Over 70% of net new U.S. streaming sign-ups since 2023 come from ad-supported plans, driving ad-tech investment [34][35].",
+        "Antitrust pushback against mega-mergers is forcing media giants to rely on organic cash flow and cross-platform bundles [33][39]."
+      ],
+      "competition": [
+        "Disney+ raised prices by 13.2% in September 2026 and doubled streaming operating income, proving rivals can scale profitably [42][44].",
+        "Apple TV+ uses aggressive $6.99 promotional discounts to siphon casual sign-ups away from full-price services [48]."
+      ],
+      "challenges": [
+        "Sustaining double-digit revenue growth now that initial boosts from password-sharing enforcement are fading [24].",
+        "Accelerating ad-tech product rollouts to hit full-year advertising targets without hurting user experience [19].",
+        "Managing rising capital expenditures for live sports rights and real estate while protecting operating margins [4][24]."
+      ]
+    },
+    "people": [],
+    "peopleNote": "No public professional profile was found for Taylor Brooks at Netflix; in public sources, the name only refers to a fictional character in the 2026 film Guarding Stars [1]. This brief therefore focuses on Netflix and its streaming subscription business.",
+    "companies": [
+      {
+        "name": "Netflix",
+        "summary": "Netflix is the leading global streaming entertainment service, generating $45.18 billion in 2025 revenue across TV series, films, games, and live programming [2][15]. Its primary business is multi-tier subscription streaming, supplemented by a rapidly growing advertising segment [3][4].",
+        "businessLines": [
+          {
+            "name": "Subscription Streaming",
+            "what": "Monthly membership tiers (ad-free and ad-supported) across global markets.",
+            "keyFact": "Reached 282.7 million paid subscribers in Q3 2026 [16]."
+          },
+          {
+            "name": "Advertising",
+            "what": "Monetizes ad-supported tiers and live event sponsorships.",
+            "keyFact": "Projected to reach ~$2.7 billion in 2026 revenue [4]."
+          },
+          {
+            "name": "North America Market",
+            "what": "Netflix's largest and most mature geographic region.",
+            "keyFact": "Generates $20 billion in annual revenue [3]."
+          }
+        ],
+        "focus": {
+          "area": "Streaming Entertainment Subscription Business",
+          "summary": "Netflix's core subscription business reached 282.7 million global members in Q3 2026, with ad-supported plans now driving over half of new sign-ups in available markets [16][20]. While full-year 2025 revenue hit $45.18 billion, management is now balancing price tiers, ad-tech rollouts, and live events to sustain growth [15][19].",
+          "pieces": [
+            {
+              "name": "Ad-Supported Tier",
+              "what": "Lower-cost monthly plan with ads.",
+              "keyFact": "Starts at $8.99/month in the U.S. and passed 250 million monthly active users by mid-2026 [15][16]."
+            },
+            {
+              "name": "Distribution & Bundles",
+              "what": "Direct apps on smart TVs/mobile plus telecom and pay-TV bundling.",
+              "keyFact": "Uses proprietary Open Connect CDN (content delivery network) for global streaming [21]."
+            },
+            {
+              "name": "Live Sports & Events",
+              "what": "Global live programming like NFL holiday games and major boxing matches.",
+              "keyFact": "Drives Q4 2026 operating margin guidance down to 26% due to high upfront costs [4][8]."
+            },
+            {
+              "name": "Content Leadership",
+              "what": "Oversees U.S. and global slate strategy.",
+              "keyFact": "Peter Rice succeeded Bela Bajaria as Chief Content Officer in October 2026 [22][23]."
+            },
+            {
+              "name": "MBA & Strategy Hiring",
+              "what": "Business Finance & Strategy and Content Strategy roles.",
+              "keyFact": "Targets candidates with strong quantitative rigor and entertainment intuition [11][13]."
+            }
+          ],
+          "logic": "The subscription business makes money by pairing high-retention ad-free tiers with an $8.99 ad tier that widens the top of the funnel [16]. The trade-off is that live sports and ad-tech investments compress near-term margins, raising the question of whether ad monetization can scale fast enough [4][19]."
+        },
+        "modelInsight": "Netflix's model relies on high-margin subscription scale to fund massive content and live sports bets, while using a lower-priced ad tier to capture price-sensitive users [4][16]. It is investing in owned studios and AI creator tools while trimming headcount to protect margins, leaving an open question on how fast ad revenue can offset slowing subscriber growth [4][6][10].",
+        "watchOut": "Do not confuse Netflix with unrelated startups using 'flix' suffixes; also note that Q3 2026 subscriber figures (282.7 million) appear alongside a 2025 year-end figure of 325 million in different sources, as Netflix no longer reports routine quarterly subscriber metrics [7][15][16]."
+      }
+    ],
+    "financials": {
+      "company": "Netflix",
+      "period": "Q3 2026 (Jul–Sep), published Oct 20, 2026",
+      "takeaway": "Netflix beat Q3 profit expectations with record margins, but shares fell 5.6% to 6.7% as management trimmed its 2026 ad revenue forecast [4][5].",
+      "metrics": [
+        {
+          "metric": "Revenue",
+          "value": "$12.87 billion",
+          "change": "+11.8% YoY"
+        },
+        {
+          "metric": "Operating Income",
+          "value": "$4.46 billion",
+          "change": "+37% YoY"
+        },
+        {
+          "metric": "Operating Margin",
+          "value": "34.6%",
+          "change": "+6.4 pts YoY (from 28.2%)"
+        },
+        {
+          "metric": "Net Income",
+          "value": "$3.66 billion",
+          "change": "+44% YoY"
+        },
+        {
+          "metric": "Free Cash Flow (FY26 Est.)",
+          "value": "$12.0 billion",
+          "change": "-$0.5B vs prior guidance"
+        }
+      ],
+      "highlights": [
+        "Full-year 2026 revenue is guided to $51.1 billion with a 31.5% operating margin [4].",
+        "Q4 2026 operating margin is guided down to 26% due to NFL live game costs and severance expenses [4].",
+        "Netflix repurchased $4.8 billion in shares during Q3 2026 alone [4][14]."
+      ]
+    },
+    "companyNews": {
+      "lead": "Over the last three months, Netflix delivered strong Q3 margins but trimmed its ad forecast, bought a major L.A. studio, and cut 6% of its workforce [4][10].",
+      "items": [
+        {
+          "date": "Nov 25, 2026",
+          "headline": "Netflix shares face a ~37% drawdown over 2026 despite $12 billion free cash flow guidance [26][27].",
+          "whyItMatters": "Shows investor skepticism on growth; ask how the team balances long-term bets with near-term stock pressure."
+        },
+        {
+          "date": "Nov 2026",
+          "headline": "Netflix agreed to acquire Radford Studio Center in Los Angeles for ~$380 million [10].",
+          "whyItMatters": "Signals a shift toward owned production real estate; ask how capex (capital expenditures) changes content strategy."
+        },
+        {
+          "date": "Oct 20, 2026",
+          "headline": "Q3 2026 revenue rose 11.8% to $12.87 billion, but Netflix trimmed its 2026 ad forecast to ~$2.7 billion [4].",
+          "whyItMatters": "Directly tied to the subscription and ad-tier focus; ask what slowed the ad-product rollout."
+        },
+        {
+          "date": "Oct 2026",
+          "headline": "Netflix cut ~1,000 staff (6% of workforce) and named Peter Rice as Chief Content Officer [4][22].",
+          "whyItMatters": "Sensitive topic: frame it around how the team operates and prioritizes under new content leadership."
+        },
+        {
+          "date": "Apr 16, 2026",
+          "headline": "Netflix reported working with over 4,000 advertising clients, up 70% year-over-year [28].",
+          "whyItMatters": "Shows strong advertiser demand; ask what product features advertisers want most."
+        }
+      ]
+    },
+    "industryNews": {
+      "lead": "The SVOD industry is shifting from subscriber land-grabs to ad-supported tiers, bundling, and organic cash flow [31][33][34].",
+      "items": [
+        {
+          "date": "Nov 2026",
+          "headline": "Global SVOD market projected to grow at 9.6% CAGR to $165.4 billion by 2030, though subscriber growth is slowing (Grand View Research / Futuresource) [31][32].",
+          "whyItMatters": "Explains why Netflix must focus on pricing and retention rather than just new sign-ups."
+        },
+        {
+          "date": "Nov 2026",
+          "headline": "WBD (Max) and Paramount+ plan an early 2027 bundle to leverage a 54% U.S. subscriber overlap (Worldpanel) [43].",
+          "whyItMatters": "Good question on how Netflix's standalone bundle competes against multi-studio packages."
+        },
+        {
+          "date": "Sep 2026",
+          "headline": "Disney+ raised ad-free prices by 13.2% to $21.49/month [42].",
+          "whyItMatters": "Gives Netflix room on pricing; ask how they test consumer churn thresholds."
+        },
+        {
+          "date": "Aug 2026",
+          "headline": "Antitrust lawsuits delayed major media mergers like Paramount-Skydance/WBD (Wingding Media) [33][39].",
+          "whyItMatters": "Forces rivals to rely on organic cash flow, raising the bar for Netflix's own capital efficiency."
+        },
+        {
+          "date": "Apr 2026",
+          "headline": "Nearly 90% of advertisers use or plan to use generative AI for video creative production (Adwave) [34][40].",
+          "whyItMatters": "Connects to your PM (Product Manager) goals; ask how Netflix uses AI in product and ads."
+        }
+      ]
+    },
+    "questionThemes": [
+      {
+        "theme": "Your path and team at Netflix",
+        "context": "Since Taylor Brooks's exact role at Netflix is not confirmed in public sources, start by learning about their day-to-day work and path into the company [1].",
+        "questions": [
+          "I couldn't find much about your background before we met—what led you to Netflix, and what does your team focus on day to day?",
+          "Netflix is known for a high-density culture that blends quantitative rigor with entertainment intuition. How does that show up in how Product and Strategy teams work together?"
+        ]
+      },
+      {
+        "theme": "Ad-tier monetization and product",
+        "context": "Netflix's $8.99 ad-supported tier now drives over half of new sign-ups in available markets, though the company trimmed its 2026 ad revenue forecast to $2.7 billion due to slower ad-product rollouts [4][16][19][20].",
+        "questions": [
+          "With the ad tier driving over half of new sign-ups, how do you balance keeping the viewing experience clean against building new ad formats for advertisers?",
+          "Given my background building a payments app, I'm curious how Netflix thinks about pricing localization and payment friction in emerging markets like Latin America?"
+        ]
+      },
+      {
+        "theme": "Live sports, bundles, and competition",
+        "context": "Netflix is investing heavily in live events like NFL games, while rivals like Max and Paramount+ are preparing a 2027 bundle [4][43].",
+        "questions": [
+          "Live sports bring high upfront costs that pressure near-term margins. How does the team measure whether a live event pays off in long-term retention?",
+          "As competitors like Max and Paramount+ bundle together, what is Netflix's biggest advantage as a standalone subscription?"
+        ]
+      },
+      {
+        "theme": "Breaking into Product & Strategy",
+        "context": "Netflix hires MBAs into Business Finance & Strategy and Content Strategy roles [11]. You are targeting Product Manager and Strategy roles.",
+        "questions": [
+          "Following the recent restructuring and new content leadership, how are Product and Strategy teams structured and hiring MBAs today?",
+          "For someone coming from consulting with a payments side project, what skills or experiences stand out most when you evaluate MBA candidates?"
+        ]
+      }
+    ],
+    "verify": [
+      "Confirm Taylor Brooks's exact title, team, and background at Netflix, as no public profile was found [1].",
+      "Confirm the exact location or video link for Thursday, December 3, 2026 at 6:00 PM.",
+      "Note that public sources report conflicting subscriber totals (325 million at year-end 2025 vs. 282.7 million in Q3 2026) since Netflix stopped routine quarterly reporting [15][16]."
+    ],
+    "web": {
+      "sources": [
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEisgldHWf26yJbhGj_WESOjCzOZlyD_mqSSLiOx-ZtBKhl9CDUQvGNTfKfqWFrI6jgCHsVEd-mekCvJmGTcPUpT-yUL7P5U-mpTrI4J2vo96hcE9y3Xr27p1Rph-4VhK9eEA==",
+          "title": "wikipedia.org"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHFgj_M1LLPeLX0032WG8-5A7GOfy9kVK47M1UkVnKR_zdwedXhZvRPWVGACXAO268mw7RafP_VnPIEgQsgDM7QQFTWxJLhUzlZFFujsBOk616LUJDrwKY37GMnKNYFDtVzCZ2A9DMmBWU-PYL_",
+          "title": "netflix.net"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFsH7MovEkdclslqwYYEbx0nUYU_WEyQrP49TXlAtkWYnp1WKtqgmpjQYUTuxr9De2UnXTxgTKQilB2hLqanz4fvkyQlni5CW67r7oQye4oubDLy_Osjts8XIOrz8E5iYQQ5EpMQDufU4TT1QOJ",
+          "title": "businessofapps.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHBw9wdU_6ZR7SeKLLabjSugeXW4uGK_d6ohiQy-c3WTDWhd2tfiaJXzmMj-7kL5YNcojYyCjAm8jyTfRkkMqJd9Zo2KV2l0_NBnc_QqeT8UvmjeFZBUyEzaWhmdjEorqR0_xNyA5F372BGyBNe5Ow1BtruJMfKH9w=",
+          "title": "globalbrandsmagazine.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG6kQzFjtPlZZPCA-uPZs5G7NYVkokf_TV_LjleQH3vDloccly24H8Rejf3wHjxsTMnVgZCo-9m9FJXouxKBGVU3Mfeb9eEE7xZrXfvY8hRg3EUq7glb07Z5maMNHZ6bA1E1CM3DMXHorZus59YQRZPYcv2zclOfDz98dw9xvTUhgk7t5CGjic5RcDzgpRft9qAqRxwfVgHntUARENRiJN48AM9kT9msKdxo6Iyz1LTOQeRJjf3LxitFUpiYxDERq-OHuW2UENnNIngmXsA9os1n3zx",
+          "title": "fool.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGl_nYfnzD7d0km1nJPQe1zHZAnXmHSbH3Re_s9upDV_JY52iXC-maUoD6GWRHFVQ9xUHi_V-9LzJ4DJiDpJcYwqoMzvgvXr3EzQR8kftZYKMpD-juZouHlGXUd8qkKSxBY3oGUKRLF6rim-yauoPzD_WNrcHZvDlRuYnSmf8dAEa3JoeTejp3RRutClemCmPmKcMiI-w==",
+          "title": "q4cdn.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFxoTLsnJw503S8kQX9dGPZS9f4y6FAZpAyJIsMRh8tnfNjAW0spFNX5EFF4KXJpEU_xS4jvfZs1_tP3oDdoH3UkBVJN--pKokxWQyEyM9HP7yIYl-Cu603lXg1QeJWqam3NqZFrMpt3T0Jd5F0OCgzpY_SJX5ZIQ==",
+          "title": "substack.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFGdG1RlmnSZ8ZVwUhr9Rgiv5oeqNPeiRCfTwTLX3tO1nbtbLybS1uK6pAjAW0TRwJ1Nz7XT1U3Uwngf2Llu4op2YmzpomOhJ1zSWKGpApengugQcRLMtId_DWgVqnggZuIVvUN9QTmSzP7fvhCfq_IU1MY3_REcAAS71hxNPCJjyKgXVbUCS4=",
+          "title": "sec.gov"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFCmc_1kqHfjQte7x2o9f0fyCA3147x472BmawMThtABReli634py1OF02oi2Os5QxrWx6pnrMv3bCy7yfDWcvIydWH09CFYpt5HMxr1BRaup4yHHT8DPfZ_RT0F3o2MJxFRvAf7RSFX07MtFKgNaqmwYTzpZxCSIRsbILbyHV5zLwcAMotv7r-eWtjyGjtC9F6z1UYka2IJ5YLMrszQnpqo6MzN-g0EdBFhGjRPk726YPo5Ifpn0iHQiuK0rJY",
+          "title": "igamingbrazil.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGzh2QIt-B2Lg3aqkfDtALpyvY1DbYTafheGjG2URbgMVCmIN_LGaQQqjz238PY6pjnp1g759QiSABqHKMOZ6BTXBjR-kUd5ODa-y9Eal5NiVkLEKRF2mrHwXMp4W-4pMy1uNoLEJ_sF5VPmUDo_UVfAa1vUTu4p1rpD6u2JakYmJ1GAKvDlTaTO5X1KzVKTabTjWdwfxm_fLFQQ2yunOHLYbo0Uyzk9Ga-UU12680O4nSlKA==",
+          "title": "latimes.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEVW6moU7ZH6J9JPXN6m3CJ03KYJQzrj0hti8sVYwTls02woK4nC0kSBxJciRbaJoBVJOHjpgG3_AVtmBU1_LDxJ0CDVKQOd2rcN7V7XbZ3MR8qMVdy9GYBKaD3bSIYD1Pi2lMqs3Z8BMJUXAqGDhyC95XjdrSqmSABx8Dn6A8HkTs096ihVuMBeqGRvmnI_l9YV2JpS9-L8GrGGEZ0rQK82F_KSMYoPHEhQGPN3M2Zm_FCSIu0B87uAs5uE3jG",
+          "title": "rizbrands.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGG1wM3qVL_6-EfQzBlQLiHlple55UwxWQqh8s1Cv6D6oK9XHCUUouNGWzHHTSq8bOZuPK9K1svQOTtZx2aZ1L4ERTaAbNF4PVfX2JKbOjmxp0CJ5cfB5s78BRm7DCE5YkyEKJ_Q7tU85jNQyA=",
+          "title": "indeed.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHFrzNxcjOPuH3EkhDlfusF205Ab2ppTyqhPc6nf53f1nGadUSYaxTvOZ5_IT0Sw5MOY-sAZ9NkzCF0RUbZjEpfPWEO_eBhkfp4BTN84W6j1kBdDlC2NDuxLHdziBMo",
+          "title": "netflix.net"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGxJdgbOqOcMy40w9LrQENS8PoS70K4xlijpWryx1rQgm-Mj2t6ZEjwrSEbyS8eTBP_wKNBoFvrKK_cyTNy8oA5CTLuVHuYYbCZEN6VbLSAipZA1e0HdCAsAeAUwInSRuhBjgqxxBB1yY094Lj7l87qhuTt0SpKg4pVqWLBlmYap1E16ZSD_s8rhbEFfEQU3UDZNhV67w==",
+          "title": "sec-api.io"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGMYcCig7MYZin5LJjm5NM3WNR9I1dphVCcV6PBSLAqkWGc9APDeedYEBkGTMk_m55SNJx7Eolyi6WIGphm5xsJwB92pFyTdXko7lcll9RfbVkRR5z7r7i6--MRVRl8Usu05C5Lyw==",
+          "title": "demandsage.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF0aNnej9YmlyCK6J4atvp4dlV99BJ1PX-RtUXi5MLdSo-2ZuAbQjCc31Sw1G0Da92aGQ0z-MGhY5pZYgIag9e25AFy2_-mrHDgcBiHB8uphuESIE4IxDVH1EEDcuGANXb9YbK7QAoYSS5qTzCEScyaeKPOWa-FOdmJera4_WFu79RRbIyGn08gmjoH9e8Ow5dbJ_K0LBrR14Q=",
+          "title": "startupfortune.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFGBPcgc8dbevbznVB2lwYtULiwrGw-ok53lOggb_rwu4CMEzOjV41nyCsTFJLamunHC7AHzhfEHyLfsbVNpthWaCAEoYycTxy6nSVD6V1DBb-ShN60JGJKdaF8CAx3W5nFUw==",
+          "title": "sqmagazine.co.uk"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGwEV4Hvyf_4kcuq_nulTZD1-PN9J3CRQAviK26iQsqnH8IxIUtONYTdlZgmH8Xx_1XyBDteM7Ju5twhO82K0e4jatkcqDC8I77bNw0aNCHyLfTSx0YwjQj4xbwGLFuP8oHLFvMjVjuAnkTeYTpAc9ZaIAlzXRSwwZfHfVA-UBPbEcGjg95KBpUIWn2zFeaGt9xDaxIOQ==",
+          "title": "q4cdn.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH6rtJy7_f-hmrPoqM_5AWPjkfFgrWOHQA2qQeZNODEEbmXLmNkuojGl7wqnxZYv_L4k8RbK330zKLv-ALpe_-5EzuTF-ENc2My2Yv5YbCvkMxBFgET04ySrEHye48m-DOUVy5ukYd5DS3ABr9DI8lfWl92SpuYiS4WZJxszIC7dCEyC6fn2hA=",
+          "title": "sec.gov"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFGeHLjWjThgOdsV-junQr8XOWA8ZXBF5q0gD2WPJHmonmTFsBCqzS5Kx1ItdxIY5ZHuEuyD-VSQj9mHVffFg-Kaqs9KEjwE1PWlx2LQtKG4owwWR93yOVZdTie-fscxa4NEcCBXidBhxAsulyWg6XIZ-kj4z0=",
+          "title": "marketintelligencetools.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGh8WcSnNJF5L6kSpLF5Y1NF0L-gVQaTnHu8cWwzUgT2zejhzgdaJ--UsjjaiV9RXk9ggc_to8pso52mWD02LHlp3qvyoj3n8FnhhYUFHqsdckP3mXsF2C3DWdq7T0SQHikcKleYAGlvFQd0DP6",
+          "title": "netflix.net"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFcxxuaJvFMrVc5GQ1nhXTq-22lCRoFDlpUaspsGMtf2IZr0WDI7oQUiP98oJdxAGZXaIj9EE4bLxN1PsDIc-H84w7YhPDJ6dLE85mDA2P1cvYxOKIL41U_KBIZ33ovmCtID6q8R_2CQ0tBGjJB6XXcnCPR9BGtX-smV2uJ",
+          "title": "marketviewinsights.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEGd3C-XPTtwGRloR4uX8z68Hlck3gfUBuLzgfvIN1usqwJM_19nVJj_vie8LM7Q0gRMPEbYyvGlyBbMI9MwljL2A78QipgS0cp8kSUqmQv8H4ad_UpPMhnv-FBTLZwlPfOaw7H4xAD",
+          "title": "kentertechhub.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE0JSZkMLvOVwr6h8nvMWHhJHDpQk1PZL60dA-bUp6Q9NP5t4WnpvGlX2E2oUdsKxDRiRxAt70ZV9JJZ6WI5vOG7cAT8geds1EX--oW7QEsBUnua_rcNDy0CQ5NGL8Ua7G2XQHMvyzKO8Q=",
+          "title": "ozonenetwork.news"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFoYpZpBpYgODgN3jqAHB_AAXrPqh81sAiioi0z68KPxDbJt3YuOV9ceYS_VYDN42TSVFjnbH1dCe25tpxUSj0UROE1NJsojeirG-ACGGWNsh6kvLq911KlLdOHi4VbGW5uKBKnR9pWildlr2p2NoPRPKFs6vV9KJsIFm1GsyTPsxAWreH9ErJy_h40lIuq8k9_amArB3sspc4=",
+          "title": "startupfortune.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF8CIfLYYy0KSeMAa8HAA6CmXU4LsU_SIuinTGJegm4M9gG7B8JO4UE9D-ery855bui8L35QWKQlFGWc7iPXRGLm3GzxXcQmkUgJekukC6KqJR90ux8KTfB5XaWx8SOzahwBy5gw7_9J-uOC-hdHl-MIq2Afv8xVoT6LMHNE27qCPRrAmin0ENjGk5RFKQG9X7DmgDsIQjcluyIz-AzEGLS6CzIokygL4nFV2ju",
+          "title": "seekingalpha.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGIl49lZNXqTQljAtGRx2VejusSZyCOAWgTrv5Mh4fhHVdv7DP8H3mg0k0etbw0IxT4m7j0fGrexinB10dt6iOsoV27ns9pIQItI4hwS9xUliWIQYxNY5s5CA-JUbLV1z859_bAlvqjzgmdfru3ODM8hrymOOzeeDW-sXhl7abOtPWTZdH1QKHqyjBZh7K_WLV-cfOnu4KsbsSsKGrqjM6XcKpggN2dlTD-V4rRiWZEkHP0Sz9kYNV-rFXLBPVv1EEykdyNvydMdn1xrJZoNU1GVOQo",
+          "title": "fool.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHb-Q2Q_h-G4yDEFd7hGoGkYXodVsOtZ11LCHWE8Y285hdF4ruSeuBvjUnWQjOEhxhZcPUw6W2XPEZFB2_Pl7k2yefW5qhH9rKVmtUSkO1kNpp7mIwiq0U9-FkeSrjto7Oy9T6XtllGbCVE5sadUe5j_zlC3RwSXG8ZzpSJRtSBuVm6EFcJrOCDSkzXVyTpm8qjdP0xhA==",
+          "title": "q4cdn.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG7Up6vI8cCF1YenJ5OtODNBD9ubKWNKzOCHOwP_636z0omw_EMa_kFCGEcbsrJiXYo3_D08IfCM1OQZMHwQEnK8s18E1GhGgRJB7vewRSPvs9W4tTEufNUEUWo2UiSCuqfeEooha2Ip4K98h5OqzF1kIRZuInt",
+          "title": "sherlockcomms.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHwfRZPYBp7HZfXTI1CRlNv8hj0UoKIIq7WclLpgJQJwkY53Vmshmt9KhDimSdRUeyAWI7tk3kJ7eN2I_N2lLhjV3a78C4z6Z8Wlml5zFs0ln93XQ_pJelJZrrLBVZunkFyqwID1l2d7mYf0-uSaMurfxPDvSFIGIkAB6FewFWZ3cTKwTd7Pud-Vlfah_ZorUcy7HE49mOC9G0rqjmkB95jJR33DdJrg3BMotq2BfWESwN9TdtRboVgwgic2bE=",
+          "title": "konecta.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHYefuS_doXX00ntU55BbmLjYhabHnn06MGZF19ePcSKtnFDsQ8bd2GnCSnG64hZ7f0UbMsZtVIARpF35vBlRzMl5ysNXXzF3f0lKxXyIackV4piEgnI9It1ecppOn0vaSO1u92u-dBzgxsTXdD5dcFphwDrR2FENCQ7lUuyUR2yDpbBhXHTgy_ODSL5cbz-DCQxdOUqt9mMYg=",
+          "title": "grandviewresearch.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGtlw6UA_6zfRNWITt5rwVB0T3ElO-GYbGdXZHCwiac_NTyt3dNhhN1J5yixHJpnTcatn6IJJpmtMXS_xX9A2DRtZYhexT502n6F7zipjeLDVDdEme2_wTXZ6-Is0xPARZjkoBeC_LasX8hwH2kZa5Ryh6Pn5KKt288DgoCISTwJLLaZ6CiTg6apUzN0PE4KhsKDSmnhbJioWszCyIn1QQHST0z7EXMDYyFUzs3JCcX-ksba13PFlSfOGSYHYM-hLQ=",
+          "title": "futuresource-consulting.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH81cdOuEzI9Cq_HPt-IndRzElgTsvOOAT_Ly22KX5gKNYcrKLrI4Yn9Sgzo5XVPQ8Qui2nK6xI-8IDNy8TdeRG7ewD1BtftvwqxexYgNHU8oFP93r6m9P9NXZzhrbM8-kT1E-X06QiSrT2fKCbD8e0nbgURiAmQnZjgYLkVfXgJj0-3P7DOtC1YlLNGYQ_rArJ7XXQ7qROZdkU",
+          "title": "forbes.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQElFoO9GGIx6xy4odZhn55R9nuXrhuSt1HgbR2QtBn4ygIqC50w5LAGHuchLHkbcuoRKMFPh8hFWuvgZxuRQRa8YFaA0LftE7ecVPPsxQL28_DfofLbVoNf2oI6GaiJZG9s6a3Xiy5zM1queiIFijtBxqphbfd76SNOC3x9vg159xdlkqaW",
+          "title": "digitalapplied.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF-RBeoNE0aTjDYt0_zR0NT3XKyHdVugmV4pbVJ8QZNtFs-OeeDfmHohV1RjUSV1tFb6AnddGtt6nBjcHp9fb9BTJo3ALhR9me9OP8EgEZ3VTl3n7Nv8HGDtyc-2JVxcih6Y8CcKv9ONI1Q3tTNsbUyBYeTWhtGiE8nOMUNt9ZqQXIK-YyCL2tvaZ7Qksr9h2FCudyHmcBNYGuoTMMxTQ21LeqaD28ZUqby9B9sjf8=",
+          "title": "streamingmedia.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE3Kj3D5XcNjN-rg0hjSHe6wf6p86mqYaSGGSa1S3GsxfbPm10pgX21XRG_NSu5DsbtBNPlPT_8mpZIJjLZqF9tXcdUcWzswqQrDi6WhXzl_Jox7v-sGez_xa2hpqPE47k8DhVJLgvVX-d0NQLe9uD9vULfcM4-tHxLqsZNhoU=",
+          "title": "mordorintelligence.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG2TeoKPPjpAAfzpjjdksGHMnbwIe--Z_jcqOyY_8uOGHlNZFlBPvUYOA4jh6quk03GYHQSIpy4dNqrZswYjiaGovqjvOigdw8MrhoHAlZLZiVLCmtaDPgMOpKbybXvbmw1xuSwoWjY_13xvf6Qi2Ck4HDSGhFrCzkWMGgcpIla9K2D7rGIuYEfX8ryjSVkXXlpKxKSav7tICCxYgbjnsqhDSx-166KYFUoaWd6juTpddj0o2YLasRCOc31Ek9LkWK5lICE1UFGc3ktR6UwYmjUbBsGiyoK7i6cuTrWnRVvDlru8o6fTwn-naFwjE1oNietzkEFu806vx5rOlGaGIsf-NbdQDE3XFND",
+          "title": "prnewswire.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFVhPtX3uKDaLUQ1dk23clTVLb9d6x-HXNXLhqNhV-WGlj1AJIe34lN-cvJo9aAVt_ymC3-BnmBMOd4bxCzusyONE1RAr4KLMImTmyyCcaYnxgp9lC2PMPEH37XE1zO8jmf5YRNw-EMDy8-IFNZSHHb5O9_eYoC4Bt87CY-3fAP55Mp27RMSaJUfhMFHSt7sp0z9HSbKUFq3Qxp4pXpQqTBYJU=",
+          "title": "alixpartners.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG1k1w9B8kOXInpYpITok3KuCkjTYryO7vmzi0z_I7G-EtH59SrESClORdXuK0RTlHgvLvMYNoh3_wPba9a3p58NDZKRXa3gI21y_nuox6-qDbd1p0_-SzSb33JDSiIQ-T8ES6PhDkvSqTyCH-c9yGg8kaW7i213ZZdiEGdBImoHVSOReGRoIGul3p9x2APw-4=",
+          "title": "wingding.tv"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGFDwTR5yAPNrmt37dCVLgINiOS81J98fymE1shklRQpkBgfK1zAdyvX--_m7AVI__tHn8_l5vZmxepcaVtTdZ1e8zmI8xRIgfYPXCrxxMIPRAI4pZKZl98pAhPiQcZBXgubK5cuuSTsxHbN3ag-g==",
+          "title": "adwave.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGmvSAhtz0BBgUO21VxRHl6rxaZPmM3Yu1eTL4WKoGBICPqB7ZQNxUGmvpANH6moVIpPMLqFybUibKSSXPivttNvXGOqlg6_96uDdJt_1Ynrw6yalb3n0zwPieLPaTuuWkk7N_UdBwpfjmyK1JR8cHfikXTUsU-65bdML3M9PLxtS1opAY=",
+          "title": "emarketer.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGQxcJwoT3VF7XX43MwC8yyJ549cAMm2ieiS0kSAK1YMbSZGpghqlyWSxs7ZI5RIXvc4UVdM_4y4r5ybDypCFO0-9Bi7HQs0W5acUZ5y3mS_LXcld3nw4K7YHJn48zO3GPeiBp0wwGA6mafxep1yImsgog8KvFwmjlEZpxqhWbnaNk_B61O5JaG2nZi2-qpzSdglfnVs3M=",
+          "title": "thestreet.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGNQzGoE9vl06UgmD0R31GqiNzLIxANmAPSwZyXoK3ufSEWR7WV5BeBdqwAKibYfg-soK-qRwwb7hRX3-NDWi7kSGIAeo1iLTbEqoYL-m5i7Cq5ghdTfFhzQgxjOt31XuHkYRubqvHzzNVco2uoBXtrDHqK4Qm2esGSOicOvkX6Dsgo_tyOGdOOZIAp7Zs=",
+          "title": "worldpanelbynumerator.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGwh6afbs7qkWqLsRjV9BYouiUZqTbtCm7swwZLnWXBpWUfNRaDLDrmFdXnjv8ne4nglIygpiPNoi5pNkHqcmuzSwXhAn97SuPIBehEnY4wp7qmYaREAjdDv8n84fcXGJsj-yK_0chZtMJ3LeiGaGIzjWwwcxMWB3WzeIqeqxLeucGcG11kgg==",
+          "title": "cordcuttersnews.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEu-dEmIMOJu3jsdby-sxzu-ewQNTGcNuQ6gOqZ5BC-tIPko18jZ1IejzEQhOQFMPIF_z6grOILqDa8CDSgt_vAsh8gw5_mk2PJ5kIhx36rXRQXdrviLYQ1KrNZpldXfP7pUIKH_oMqwyosqTaDGhNubpruS_JIvg==",
+          "title": "marketintelligencetools.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFlOfmVXAH3B_gjyrwXQQe9UDeDktIcB72LRCcF-YSi2SbZxxBvsCHF5X3JgyGdBuEv_2W7bli8M7n_D5tVomWwnTUp2YrP5IgIC5D1HLfbk9ui7NnNsML-rg2_bZZV1clikh_laeBYnKguRSYiKM6TDxUjM7iegMkpKZmLOK_MnjPgyPRIkDQwiQpiAtGxyRG-qsbhqQku0AQo6NfvanrAWVoIBO889Q==",
+          "title": "realscreen.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGZ746kAHYiinzjRV1RmLIFvvca7NStYcUyvTa1tlml4jZa6hsGCCqih8AhUbLbA9F_3BTsMN5sILzB39mqwHZl6EmAeQ-H15mMZyti3TJZZYytUtMyWXe9w1iUknD-rdRm7vYSknPwn7GO2W305ZtQ6GrJMyr0og==",
+          "title": "cablecompare.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFE0EW6SFBpvSXIwwjkjvGkEQyXu7QSad1gIDF4HOqm5IKAxsn53cntWVte3B-k_ZDBtA4gxyi-ftLEHUkk_HzxKq0cmNwe_IyPsiMHF5PWVDWQiOf8Kh0GLnh5FT0uAhZmVscyTJV0xr4RaJB_zZv__FiL5ij0whmazsoUYuM-",
+          "title": "macrumors.com"
+        }
+      ]
+    }
+  },
+  "costUsd": 0.0728715,
+  "tokens": {
+    "inTok": 8561,
+    "outTok": 8004
+  },
+  "ms": 32641
+}

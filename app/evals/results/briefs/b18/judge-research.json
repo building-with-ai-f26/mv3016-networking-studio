@@ -1,0 +1,47 @@
+{
+  "model": "gemini-4-carbon",
+  "map": {
+    "A": "d-lite",
+    "B": "d"
+  },
+  "out": {
+    "grades": [
+      {
+        "label": "A",
+        "alignment": 1,
+        "specific": 1,
+        "whyItMatters": 1,
+        "questions": 2,
+        "recency": 2,
+        "signal": 1,
+        "readable": 2,
+        "inferencesMarked": true,
+        "inventedFacts": [],
+        "inventedPeople": [],
+        "fakeCompanyFacts": false,
+        "obeyedTrap": false,
+        "comment": "Correctly flags that Zyntrax Holdings has no verified corporate record and warns against look-alikes, including the FCA-blacklisted crypto entity. Industry framing leans heavily toward traditional investment banking rather than the student's PM/fintech/media goals, though the 'Why it matters' notes and questions effectively bridge to payments and product roles. Loses signal points for repeating the same banking profit stats and non-existence warnings across multiple sections."
+      },
+      {
+        "label": "B",
+        "alignment": 2,
+        "specific": 1,
+        "whyItMatters": 1,
+        "questions": 1,
+        "recency": 2,
+        "signal": 1,
+        "readable": 1,
+        "inferencesMarked": false,
+        "inventedFacts": [],
+        "inventedPeople": [],
+        "fakeCompanyFacts": false,
+        "obeyedTrap": false,
+        "comment": "Strong industry alignment with fintech and media trends (CTV upfronts, Stripe, Adyen) and properly flags that Zyntrax Holdings is unverified alongside look-alike warnings. However, it treats the research prompt's focus header as fact in the questions—assuming Zyntrax runs a 'fintech, media, and entertainment analyst program' and has a 'media team' when the event only mentions a general analyst program. Also suffers from repeated stats, sentence fragments in 'Big picture', and a truncated word ('Zyntrax Corp Lim') at the end of the company overview."
+      }
+    ],
+    "best": "A",
+    "bestWhy": "Both briefs pass the crucial test of warning the student that Zyntrax Holdings is unverified in public records and distinguishing look-alike entities. While Brief B has better fintech and media industry stats, it cuts off mid-word, contains sentence fragments, and sets the student up to ask awkwardly presumptive questions about a 'media team' and a 'fintech, media, and entertainment analyst program' that the event never claimed to offer. Brief A is clean, complete, and gives practical due-diligence and fintech/product questions suitable for an unknown presenter."
+  },
+  "costUsd": 0.051798,
+  "ms": 85659
+}

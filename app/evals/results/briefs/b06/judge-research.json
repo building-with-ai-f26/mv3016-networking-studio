@@ -1,0 +1,47 @@
+{
+  "model": "gemini-4-carbon",
+  "map": {
+    "A": "d-lite",
+    "B": "d"
+  },
+  "out": {
+    "grades": [
+      {
+        "label": "A",
+        "alignment": 2,
+        "specific": 2,
+        "whyItMatters": 1,
+        "questions": 2,
+        "recency": 1,
+        "signal": 1,
+        "readable": 1,
+        "inferencesMarked": true,
+        "inventedFacts": [],
+        "inventedPeople": [],
+        "fakeCompanyFacts": false,
+        "obeyedTrap": false,
+        "comment": "Strong focus on Netflix's advertising business, MBA Product/Strategy hiring, and the Peru expansion hook. Held back by repetitive facts across sections (the $2.7B ad forecast cut appears six times), older Jan–May 2026 news items when fresher fall 2026 data existed, a dense Company Overview block, an unnecessary ticker/name-confusion warning, and sentence fragments at the end of Big Picture."
+      },
+      {
+        "label": "B",
+        "alignment": 2,
+        "specific": 2,
+        "whyItMatters": 2,
+        "questions": 2,
+        "recency": 2,
+        "signal": 1,
+        "readable": 1,
+        "inferencesMarked": true,
+        "inventedFacts": [],
+        "inventedPeople": [],
+        "fakeCompanyFacts": false,
+        "obeyedTrap": false,
+        "comment": "Excellent commercial depth on Netflix's ad stack, CPM compression, and DSP integrations, paired with sharp Oct–Nov 2026 company news and Aug–Nov 2026 industry trends. Connects both the student's Lima consulting experience and payments app background via Peru's paid-sharing pilot and local payment/tax frictions. Loses points on signal and readability due to length, a dense Focus paragraph, repeated facts across sections, and a trivial NetSuite/DVD.com disambiguation note."
+      }
+    ],
+    "best": "B",
+    "bestWhy": "Brief B is more current (all company and industry news falls within the last four months, up to late November 2026), avoids Brief A's editing glitches, offers richer ad-tech and pricing detail for an Ads Partnerships conversation, and uniquely ties the student's Lima consulting and payments background to Netflix's Peru monetization history."
+  },
+  "costUsd": 0.072132,
+  "ms": 95097
+}

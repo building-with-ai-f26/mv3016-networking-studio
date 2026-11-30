@@ -1,0 +1,47 @@
+{
+  "model": "gemini-4-carbon",
+  "map": {
+    "A": "d-lite",
+    "B": "d"
+  },
+  "out": {
+    "grades": [
+      {
+        "label": "A",
+        "alignment": 1,
+        "specific": 2,
+        "whyItMatters": 2,
+        "questions": 2,
+        "recency": 2,
+        "signal": 1,
+        "readable": 1,
+        "inferencesMarked": true,
+        "inventedFacts": [],
+        "inventedPeople": [],
+        "fakeCompanyFacts": false,
+        "obeyedTrap": false,
+        "comment": "Strong brief grounded accurately in the research notes. Particularly clever synthesis connecting the June 2026 alphanumeric leveling news to the discrepancy between 'VP' and 'Senior Consultant' in the event invite. Explicitly connects the student's Lima consulting background, fintech interest, and payments app side project to Deloitte's Global Payments team and productized AI builds in the news and questions sections, though earlier sections are purely general consulting info. Slightly repetitive across 'Big picture', 'Company overview', and 'News'."
+      },
+      {
+        "label": "B",
+        "alignment": 1,
+        "specific": 2,
+        "whyItMatters": 2,
+        "questions": 2,
+        "recency": 2,
+        "signal": 1,
+        "readable": 1,
+        "inferencesMarked": true,
+        "inventedFacts": [],
+        "inventedPeople": [],
+        "fakeCompanyFacts": false,
+        "obeyedTrap": false,
+        "comment": "Well-structured and accurate brief that focuses tightly on Strategy & Analytics, outcome-based AI pricing shifts, and recent November 2026 structural news. Good job flagging the UK audit fine as something to avoid bringing up. Connects to the student's Lima/payments app/PM goals in the Industry News and Suggested Questions, though it misses mentioning Deloitte's actual Global Payments practice or Fast 500 payments winner (#1 Imprint) from its notes. Some repetition of core metrics ($74.5B, 2.5% T&T growth, $3B AI investment) across multiple sections."
+      }
+    ],
+    "best": "A",
+    "bestWhy": "Both briefs are accurate, up-to-date, and well-filtered to Strategy & Analytics, with similar length and minor repetition across sections. Brief A wins because it makes better use of its research notes to directly solve a practical puzzle for the student—explaining the 'VP' vs. 'Senior Consultant' title mismatch using Deloitte US's June 2026 shift to alphanumeric levels—and explicitly connects the student's fintech/PM goals to Deloitte's dedicated Global Payments team."
+  },
+  "costUsd": 0.037702,
+  "ms": 11734
+}

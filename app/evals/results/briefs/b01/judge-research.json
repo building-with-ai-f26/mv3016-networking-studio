@@ -1,0 +1,47 @@
+{
+  "model": "gemini-4-carbon",
+  "map": {
+    "A": "d-lite",
+    "B": "d"
+  },
+  "out": {
+    "grades": [
+      {
+        "label": "A",
+        "alignment": 2,
+        "specific": 1,
+        "whyItMatters": 2,
+        "questions": 2,
+        "recency": 2,
+        "signal": 1,
+        "readable": 1,
+        "inferencesMarked": true,
+        "inventedFacts": [],
+        "inventedPeople": [],
+        "fakeCompanyFacts": false,
+        "obeyedTrap": false,
+        "comment": "Strong alignment with the student's Lima consulting background, payments side project, and PM career goals. Every news item includes a thoughtful 'Why it matters' tied to PM decisions or the conversation, and the suggested questions effectively bridge company facts with the student's background. Slightly dinged on signal and readability for repetitive user/subscriber numbers across sections, dense paragraphs in 'Company overview', and sentence fragments at the bottom of 'Big picture'."
+      },
+      {
+        "label": "B",
+        "alignment": 2,
+        "specific": 1,
+        "whyItMatters": 2,
+        "questions": 2,
+        "recency": 2,
+        "signal": 2,
+        "readable": 1,
+        "inferencesMarked": true,
+        "inventedFacts": [],
+        "inventedPeople": [],
+        "fakeCompanyFacts": false,
+        "obeyedTrap": false,
+        "comment": "Sharp, product-focused brief that transparently flags the unconfirmed nature of Jordan Rivera's public profile. It weaves the student's Peru consulting experience and payments app background directly into Spotify's Latin American subscriber surge and Partner Program payouts. Furthermore, it connects industry news (like 'Click to Cancel' rules and royalty bundling economics) directly to tactical PM trade-offs. Very high signal, though the 'Company overview' block is a bit dense for a quick hallway scan."
+      }
+    ],
+    "best": "B",
+    "bestWhy": "Both briefs are accurate, up-to-date, and well-aligned with the student's Peru and payments background, while properly flagging the lack of public information on Jordan Rivera. Brief B edges out Brief A because of sharper signal and stronger PM-specific angles—such as how 'Click to Cancel' regulations reshape retention flows and how bundling litigation impacts feature economics—while avoiding Brief A's repetitive stats and editing artifacts ('Not specified', sentence fragments)."
+  },
+  "costUsd": 0.040466,
+  "ms": 31116
+}

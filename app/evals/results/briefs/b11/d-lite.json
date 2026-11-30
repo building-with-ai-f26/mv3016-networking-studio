@@ -1,0 +1,447 @@
+{
+  "brief": {
+    "version": 3,
+    "headline": "A 1:1 coffee chat with Sara at Amazon to explore how its fintech and payment services operate and how an MBA with a payments side project can target Product Manager roles.",
+    "event": {
+      "title": "coffee w/ sara - amzon",
+      "when": "Thursday, December 3, 2026, 6:00 PM",
+      "where": "Not specified (confirm with Sara)",
+      "format": "Coffee chat",
+      "topic": "Amazon's fintech and payment services"
+    },
+    "angle": "Use your five years of consulting in Lima, Peru and your payments app side project to show product sense and fintech passion, while asking Sara how Amazon's fintech teams hire MBAs into Product Manager or Strategy roles.",
+    "angleBullets": [],
+    "keyIdeas": [
+      "Amazon's Q3 2026 operating income hit a record $28.08 billion, yet shares fell over 7% as $220 billion in AI capital spending pushed trailing free cash flow to negative $42.4 billion [3][4][11][13].",
+      "Amazon Pay processed an estimated $95 billion in volume (up 11.8% year-over-year) across 720,000+ merchants, while AWS just launched a new Payments Manager for enterprise clients [15][31].",
+      "Fintech value is shifting from front-end checkout screens toward an 'invisible control layer' of dynamic routing and AI-driven compliance, an area where Amazon is actively building [17][33][39]."
+    ],
+    "bigPicture": {
+      "company": [
+        "Amazon is pouring roughly $220 billion into AI infrastructure, custom silicon, and same-day delivery in 2026 [3][4].",
+        "To fund that AI expansion, the company is keeping tight headcount and expense discipline across standard retail and fulfillment operations [5][27].",
+        "AWS remains the primary profit engine, growing 39.3% year-over-year in Q3 2026 to a $184 billion annualized run rate [4][12]."
+      ],
+      "industry": [
+        "Global fintech has entered a profitability-focused era, with 95 of the top 200 fintechs now profitable [33][34].",
+        "AI adoption is now a baseline requirement, with half of funded fintech startups embedding AI into their core products [35][38].",
+        "MBA tech and fintech hiring is rebounding selectively, favoring candidates who combine AI product fluency with regulatory awareness [40][41]."
+      ],
+      "competition": [
+        "Stripe is in talks for a $200 billion+ valuation, pressuring AWS and Amazon's embedded finance tools for enterprise adoption [42][43].",
+        "Apple Pay is deepening mobile checkout lock-in with redesigned iOS flows and native American Express rewards redemption [44][45].",
+        "Adyen grew Q3 2026 net revenue 23% by winning large omnichannel merchants, while PayPal partnered with Amazon.de for buy-now-pay-later in Europe [46][47]."
+      ],
+      "challenges": [
+        "Balancing massive AI capital expenditure against investor concerns over negative free cash flow [4][13].",
+        "Defending checkout conversion and payment data as rivals like PayPal and Apple Pay gain ground on and off Amazon [44][47].",
+        "Navigating mounting regulatory overhead and integrating autonomous AI agents into core financial workflows [20]."
+      ]
+    },
+    "people": [],
+    "peopleNote": "No full name or public profile is available for Sara, so this brief focuses on Amazon and its fintech and payment services.",
+    "companies": [
+      {
+        "name": "Amazon",
+        "summary": "Amazon operates across North America, International, and Amazon Web Services (AWS), generating revenue from online and physical retail, third-party seller fees, digital advertising, Prime subscriptions, and cloud computing [1]. It is currently investing heavily in AI infrastructure and custom chips while maintaining strict cost discipline in core retail [3][5].",
+        "businessLines": [
+          {
+            "name": "Amazon Web Services (AWS)",
+            "what": "Cloud computing, AI infrastructure, and enterprise software.",
+            "keyFact": "$45.98 billion in Q3 2026 net sales (~23% of total revenue) [2]."
+          },
+          {
+            "name": "Online & Physical Retail",
+            "what": "First-party retail sales, grocery, and same-day delivery.",
+            "keyFact": "Backed by aggressive 2026 same-day delivery expansion [3]."
+          },
+          {
+            "name": "Third-Party Seller Services",
+            "what": "Marketplace platform, fulfillment, and referral fees for merchants.",
+            "keyFact": "Standard 15% marketplace referral fee plus fulfillment fees [16]."
+          },
+          {
+            "name": "Digital Advertising & Prime",
+            "what": "Sponsored product ads and recurring Prime membership subscriptions.",
+            "keyFact": "Core high-margin pillars alongside AWS [1]."
+          }
+        ],
+        "focus": {
+          "area": "Amazon's Fintech and Payment Services",
+          "summary": "Amazon's fintech ecosystem spans consumer checkout (Amazon Pay, Amazon Pay Later), enterprise cloud payment tools (AWS Payments Manager), and internal AI-driven finance automation [15][17][31]. While Amazon Pay is growing steadily, Amazon recently divested its MENA payment gateway to PayTabs Group [15][26].",
+          "pieces": [
+            {
+              "name": "Amazon Pay",
+              "what": "Digital wallet and online checkout service for merchants.",
+              "keyFact": "$95 billion estimated volume (+11.8% YoY) across 720,000+ merchants (~6.5% global share) [15]."
+            },
+            {
+              "name": "Amazon Pay Later",
+              "what": "Buy-now-pay-later (BNPL) financing for consumers.",
+              "keyFact": "Over 14 million users worldwide across seven new international markets [15]."
+            },
+            {
+              "name": "AWS Payments Manager",
+              "what": "Cloud-native digital transaction infrastructure for enterprise clients.",
+              "keyFact": "Officially launched on November 30, 2026 [31]."
+            },
+            {
+              "name": "Amazon Finance Technology",
+              "what": "Internal tax, compliance, and financial automation built on AWS SageMaker and Bedrock.",
+              "keyFact": "Cut tax-processing time from 2 seconds to 300ms and regulatory insights by 92% [17]."
+            },
+            {
+              "name": "Merchant Fee Structure",
+              "what": "Dynamic pricing and transaction fees charged to marketplace sellers.",
+              "keyFact": "15% standard referral fee plus an $0.08 per-unit fulfillment fee hike in 2026 [16]."
+            }
+          ],
+          "logic": "Amazon monetizes payments both directly through merchant/BNPL volume and indirectly by reducing checkout friction and selling cloud payment infrastructure via AWS [15][31]. The key trade-off is whether to build proprietary global payment rails or partner with rivals like PayPal on Amazon.de to maximize cart size [47]."
+        },
+        "modelInsight": "Amazon uses its high-margin AWS cloud business to fund massive capital bets in AI infrastructure and faster retail delivery, while squeezing operational costs in fulfillment [3][4][5]. The open question is whether enterprise AI demand will monetize fast enough to offset a $42.4 billion trailing free cash flow deficit [4][13].",
+        "watchOut": "Do not confuse Amazon.com, Inc. with unrelated smaller businesses or the geographic region sharing the name."
+      }
+    ],
+    "financials": {
+      "company": "Amazon",
+      "period": "Q3 2026 (Jul–Sep 2026), published Oct 29, 2026 [11]",
+      "takeaway": "Amazon posted record operating profitability in Q3 2026, but shares fell over 7% after-hours on a slight revenue/EPS miss and a $42.4 billion trailing free cash flow deficit from AI capex [4][13].",
+      "metrics": [
+        {
+          "metric": "Revenue",
+          "value": "$201.94B",
+          "change": "+12.1% YoY [11]"
+        },
+        {
+          "metric": "Operating Income",
+          "value": "$28.08B",
+          "change": "+61% YoY [11][22]"
+        },
+        {
+          "metric": "Operating Margin",
+          "value": "13.9%",
+          "change": "Record high [11]"
+        },
+        {
+          "metric": "Net Income",
+          "value": "$20.69B",
+          "change": "N/A [13]"
+        },
+        {
+          "metric": "Diluted EPS",
+          "value": "$1.89",
+          "change": "Missed $1.96–$1.97 est. [13][14]"
+        },
+        {
+          "metric": "Free Cash Flow (TTM)",
+          "value": "-$42.4B",
+          "change": "Deficit due to capex [4]"
+        }
+      ],
+      "highlights": [
+        "AWS grew 39.3% year-over-year to a $184 billion annualized run rate with a $578 billion customer backlog [4][12].",
+        "Q4 2026 net sales guidance is $240 billion to $247 billion, with operating income of $28.5 billion to $33.5 billion [3][13]."
+      ]
+    },
+    "companyNews": {
+      "lead": "Over the last three months, Amazon paired record Q3 operating profit with a $7.5 billion AI acquisition, a new AWS Payments Manager launch, and selective retail job cuts.",
+      "items": [
+        {
+          "date": "Nov 30, 2026",
+          "headline": "AWS launched Payments Manager to enhance digital transaction infrastructure for enterprise clients [31].",
+          "whyItMatters": "This is directly in your target area—ask Sara how AWS enterprise payment tools interact with Amazon Pay."
+        },
+        {
+          "date": "Nov 26, 2026",
+          "headline": "Amazon entered talks with Meta to let Meta's AI shopping agent Muse connect to Amazon's marketplace [29].",
+          "whyItMatters": "Shows how Amazon is balancing third-party AI shopping agents against protecting its own checkout and customer data."
+        },
+        {
+          "date": "Nov 24, 2026",
+          "headline": "Amazon agreed to acquire AI optimization startup Decart for ~$7.5 billion to speed up model training and custom silicon [25].",
+          "whyItMatters": "Underscores Amazon's aggressive AI infrastructure bet, which is also powering internal Finance Technology tools [17]."
+        },
+        {
+          "date": "Oct 29, 2026",
+          "headline": "Q3 2026 results showed $28.1 billion in operating income, but shares fell 7.3% on negative free cash flow [22][23].",
+          "whyItMatters": "Sets the context for why Amazon teams are under pressure to show strong return on invested capital."
+        },
+        {
+          "date": "Oct 8, 2026",
+          "headline": "Amazon cut fewer than 1,000 corporate roles across customer service, seller support, and retail engineering [27].",
+          "whyItMatters": "Since retail engineering was affected, ask tactfully how fintech and AWS teams are prioritizing MBA hiring today."
+        }
+      ]
+    },
+    "industryNews": {
+      "lead": "Fintech is consolidating around profitable, AI-native leaders and shifting value toward backend payment orchestration.",
+      "items": [
+        {
+          "date": "Oct 22, 2026",
+          "headline": "U.S. fintech VC hit $10.8 billion across 536 deals in Q3 2026, with Series B+ rounds taking 22% of volume (PitchBook) [36][37].",
+          "whyItMatters": "Investors are favoring scaled category leaders with strong unit economics, a dynamic that favors giants like Amazon."
+        },
+        {
+          "date": "Oct 13, 2026",
+          "headline": "50% of funded fintech startups now embed AI in their products, capturing two-thirds of sector capital (First Citizens / PitchBook) [35][38].",
+          "whyItMatters": "Confirms that AI fluency is essential for any fintech Product Manager role you target."
+        },
+        {
+          "date": "Oct 12, 2026",
+          "headline": "MBA tech and fintech placements rebounded, led by Bay Area schools where tech hiring jumped ~13 percentage points [40].",
+          "whyItMatters": "Encouraging signal for your 2027 MBA job search, especially if you highlight your payments app side project."
+        },
+        {
+          "date": "Oct 8, 2026",
+          "headline": "IDC FinTech Top 100 firms grew financial services revenue nearly 20% YoY in 2025, outpacing 12% overall IT growth (IDC) [35].",
+          "whyItMatters": "Enterprise budgets are consolidating around specialized financial technology leaders."
+        },
+        {
+          "date": "Sep 25, 2026",
+          "headline": "Payment value is shifting from front-end checkout to the 'invisible control layer' of routing and AI guardrails (McKinsey) [33][39].",
+          "whyItMatters": "Directly aligns with AWS launching Payments Manager and Amazon's internal AI compliance tools."
+        }
+      ]
+    },
+    "questionThemes": [
+      {
+        "theme": "Sara's path & MBA hiring",
+        "context": "Amazon hires MBAs into programs like the MBA Leadership Development Program (MLDP) and Finance Leadership Development Program (FLDP), looking for structured problem-solving and data-driven leadership [7][9][10].",
+        "questions": [
+          "What drew you to Amazon's fintech or payments space, and how did your day-to-day role evolve after you joined?",
+          "When Amazon hires MBAs into Product Manager or Strategy roles on fintech teams, what separates candidates who stand out from those with a standard consulting background?"
+        ]
+      },
+      {
+        "theme": "Amazon Pay vs. AWS Payments Manager",
+        "context": "Amazon Pay processed $95 billion in volume across 720,000+ merchants [15], while AWS just launched Payments Manager for enterprise clients on November 30 [31].",
+        "questions": [
+          "With AWS launching Payments Manager for enterprise clients, how do you see Amazon's consumer wallet (Amazon Pay) and its cloud payment infrastructure working together?",
+          "Given Amazon's recent decision to sell Amazon Payment Services MENA to PayTabs, where is Amazon choosing to build payments in-house versus partner?"
+        ]
+      },
+      {
+        "theme": "Checkout, AI agents & competition",
+        "context": "Amazon recently partnered with PayPal for BNPL on Amazon.de [47] and entered talks with Meta to connect its AI shopping agent Muse to Amazon's store [29].",
+        "questions": [
+          "How does the team weigh the trade-off between driving higher cart conversion with external partners like PayPal versus keeping payment data and checkout ownership in-house?",
+          "As AI shopping agents like Meta's Muse emerge, how is your team thinking about agentic transactions and the backend 'control layer'?"
+        ]
+      },
+      {
+        "theme": "Latin America & your payments side project",
+        "context": "Amazon recently launched its ultra-low-cost Amazon Bazaar app in Peru [32], and you spent five years consulting in Lima and built a payments app side project.",
+        "questions": [
+          "Having worked in consulting in Lima, I noticed Amazon recently launched the Amazon Bazaar app in Peru—how do payments and local localization factor into expanding in Latin America?",
+          "I built a small payments app side project before Stern; from a PM perspective at Amazon, what is the hardest part of scaling a payments product from early traction to enterprise reliability?"
+        ]
+      }
+    ],
+    "verify": [
+      "Confirm Sara's full name, exact title, and which Amazon fintech or payments team she sits on.",
+      "Confirm the meeting location or video link for Thursday, December 3, 2026 at 6:00 PM."
+    ],
+    "web": {
+      "sources": [
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE16LzWrdNE32Gm9MmByY5f4ryAdzXNW3gn_hgZ7wgbqzF1ZmGXCkxrDjC_YKSnBddYJKnxmIuAOARAjLw5Zepc1zf76QyLndRO9KuCYH8lJ5MYBw7aaVbJkzsT0LubEvXsNtqU07NK4d1-iUXk64WTvU5X05rlRN3HAQ==",
+          "title": "marketviewinsights.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHXblllm7b31jApPKxoMpZN7LwLwI-gelkHasO5hG_-ITw2HDV-0qFyeYz8CijZ2pyUvMnXWP_ycL5HfVh_wmT_aG6dZ4j6GI3KVx5cGGFq5OsJUQ4-R01n8HZjP1vvovIF2ouSZFAKbopC5qQCl2tCVCeTQXmC2ePAf9Bc",
+          "title": "beancount.io"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG95xh8tUhaSUPI59bMZWrNPsAv1zEi1BE2WglNVbHGexnYx4kRzXu0zjDPWvYD8PPbct0iUGcN7rTcBm9SeWhdR3TUbuiaWcPj4Lm_jq8AYqaA7tb_dwIW3zc00DCzlPmOCWGR43zTUdpPRkrzsZLfl_Hz",
+          "title": "kreatebots.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGPBKUfcZkACqSRUwAg1AJkYj0E-9dVCKSnWbaEQYXdwY_CHrysVLotXRV6HDoAe10TFedDAHb0xRY_JKs5reJvbwZBtccbpzNS2AdzaNxp0UQCklagZVwxIAYFYVMwThlhFhFMPrcBsQXX2H9ZDjLOwKn0Kw5fSwU=",
+          "title": "biggo.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFS_1Ys6EenP57gmybsl1ENzX6NSemdRK6cwn731BDP63CRkcNb5RDdh1x5f2_LTmH5_Flh1sT9wzMgzeyHQsNOy0CMO1iO1o8n-vaztHsuD00U_rnXyBf93EGXmO540b7FfBOz3Hky3XooENKNJ8sNai66",
+          "title": "betafinch.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFDpaHhRmM4vabdUN1I2pp1DBx2y93Uv5pV-4qfvOTW27fEOG2HQzWERo3fpbTSISFgXMPVb6D_UDWOZARoUgZG6Gv-PfcfU9vW9gUImGdoZ7wMoHpsA1Cfpfz1hOC5b_q_8NzbzK3Y_7q7R7ne1rrvUAnhBRlnbZRBZugVhx13PmrBEy8NtOE_dHYXZh4VZH5Qn4STGMRjLIUFm0g0UhD5pqFZgAC-tW_8GeZomkKJ",
+          "title": "seekingalpha.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEsApMShypqlTtAKefGeIOv1oW7K6MDw3ArQeyZQQhPvamidADJ7H1we1hx-qqMbilQNVadIfd9tfCmXace5ix9_KxAPmsPHmJF_yYvEAFI_mDiNGi7Ji5CjrE-5mJFoyAceSeH-JnCN3NMN07F08Ck",
+          "title": "indeed.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEDG4JackjJtXOCaK8RVbEqh3Dktt51QgR_lhrdWuNtOKnRlLuRTeWi0WT55unIauhZB_5HVukoxgkIwKDcI97O-Q9YWMERaDcQwfkRsWFFrXif9mXU0ISgvfGbn13y-p2NLRF-mx9tC2FH5rZgmcWl",
+          "title": "ziprecruiter.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE7v1Vs6O6dZmTxGIkpzmn9OHGkdfCHtj-WyLzEXJ2QDHXkhYwjEJXX48Ds98FrsvnPh3IvQ7VDzfyGjGdKIeHF5XygdmhwUVfMj5Q8gW7FU2lCiFX_KVGidDnJE7DndaaGsFwPvY0Am2DtcFaMiwF0",
+          "title": "amazon.jobs"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGs6j_CdzNXPJQHZd3eI5v4_oRqkNNKBo-chyeS4N4iwUL3Cw2gSieHa1HhUWURtNrvPwrF9OKbI5IkjD5WaKyO-Vz0IFeg5dZaqSYvx1qkY83zTByXRVdC615K6nawDX6P",
+          "title": "amazon.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEBl4QQn2GqmYCbEV2_O5k2dItltYbo2_iIX7cULxiPkzXu9xgvK2kUnNc1TcPDxWzIyQoimU1zVGCUo4uPJ5FUWVTmgxD3eODXSjyPYEa0zZDRvOE_oG38FCxW2TG5p9I7oQ3QC8lS__U=",
+          "title": "geminiq.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFokcWlOZRvsjfJbsV-qJFt7raekItUSxkZOIm7o8pNSvRT2afQBI6Q7nul4W0aSQh4kz3XZeLC7YtiQWk0EuiO6LM5heyBhcBVQIqxbkfsJ-D8SjOMYx1YaW6b4M1MOMfqyV3nD2UB5TQKoTYLPc8x9n32KWV20a87SyOWKmeFClPEmJvSru9ApZfCpQo7HwDDqmpOyToFk2bKv-dhVp8PYTw=",
+          "title": "aboutamazon.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEpg-MOpNbBilD6EG1b8zEbv5TrVcaHDFnAgkwDx8bjdgOXKEnx0ETNlPTGGNOduUYV2yKvGJxVSYG2fzJCBIfdNH2KqK0uccpQlH_eZiqchrML2dNzOAJzCR8UbiL5qQB01d7xv_0eIdNykA3wqohIW7YVu9OuqgY=",
+          "title": "biggo.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEIW9Fe-6aPPzQ_RKA7eObgdwHVUk4v_c-1YyVWbrz2A6YgkgFy7NlqgJQWisoMCvPd935FrtWXQZe6Ym9YvVmdAyhbz-k4-J9mmfKQiC69T_JgJ1at67v2r3yIp9q2ASS9MY-Xai6liVsOLlQ6LJJTPS2teIMbV-J6IwYrxrX9UA==",
+          "title": "marketbeat.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGGjbHrATTVaZpk0Tb4AjnfP74UttP9uoPKL6PLPsiy6_3IfqRqD9iCroVarhgn1Ad2FbZiS8UMn2wB9BKYXE2dq4L7TVgmwVmn87M4I6bLFihODX5Axh0M2ey8V1wy",
+          "title": "coinlaw.io"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHTNnB2u7zXvMxjItjsudndBYWhVsq-qSc2Osu8KnGPdXk0hkNP2deCWpGSqQayilf8l9WtHIlXQXVEVBaBcNEgfVB45JlK4IFsCki16LxrfOepxFIYyysWX2IvRYVi3Vd2JzNBkrKo",
+          "title": "titannetwork.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHFsgJn3Pev597h2BcYHQLTf9hat1fQHOwHn4k_xKe0o4y33Svv3FyjirhlAhKju9KeskkW9P9Dv3blg3tztNnHz6tS5tdA_pcjMb84sD9H-wVDpAf5YflDyunhGN1eQEvmVLsbbXO4CKKUiT_1qZSMiVeE20waT6rjp-zaUA==",
+          "title": "amazon.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQExID9gwxvgBfT_EIV8jNC6g7zECD4MW4I22VbFWbr0N0yYQtdGWDrnLw4HzC1byFfNcMcdpmajm2d2Ab2zAdyALZUXLutAOXAyucg10NSsr1RczFEPOT3b9TrdFERVfMcdxSJ7VGCixwUreOcggSztoDG_KHgOAVw21lmbSoqaj4WHMKmZbb6Lg_TEMWmdQORPqL-NRBhPAEX5_39WUSd1wb3Z3PS7",
+          "title": "clickhouse.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHQUqSa1X5cFi79-LJRrlCRq-mWgiiq9pNQuv3E0Q4Q6S55mxweLIOzYC_bdXYRHEVfmkQZfiNPQ7dc_YEUgVnFVYLGTiwbzprRYMeg-RiQPjhpTh3_7Ze_DiqfDNIgCwtyQVL1pc3j3ml0al29aHTbW-zCa7Y7xdA1dlIl7p2Ovsf4EqulFf9osC407PC_",
+          "title": "businessinsider.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHiGZNoryWxc5nio-krEPBsMj08et4n-WaEC-fDlMPgF0BkxZAiAdqz-e4KB_Ef-g58EI1yjGYzy52m92S3yfC0x7w43VVEnw702EA0IUPOOntQSGMqVNaMBaZeFZEAvZAJMiVdg5mP-OOcvxocgtKBApm1dFSujccLuqsomloFuovHhUe_9TApTGq64pmEgWOM6Pdw",
+          "title": "fintechmagazine.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGux_np0aCH3vMB01xirZtmJyX-kjo3XDRW3Rbhwmv35rMAcxnQRn_vvUquzGBGmUKl9xORP63MUfuV7FbWb4HB0IMYh1XMgf2HD0ZJoVRxzbeByaM4tfdjOtalCaYc",
+          "title": "macroaxis.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGL1RPfABVgqCKzgHMRkn56OrCz6NqiN6pGQsGXYyLN-RlgxT145MS39s1K_mYSyckRpSykU8IsWXJLGxL1eAG0TiIzf2qykU-MSlvfl7f86FEn92m6m1V_cALFhGJnArDIm2K5b3ifeLOFWSK3xSfA4dGTzALIv8EcdkUTiVS32okpR9d3GGaJehabP4gURHJxhg4BGg-G3zdWla96RxdReSI=",
+          "title": "aboutamazon.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGze6OEEUWU4BfXdtawBtVXJYuBBYP89UzXFKG-fADnGrE658OrZTyf-LvgV3w1cNKiLkZogsk2bX5jIJvqjvSzryymuOXe9GaKQqYgjkFjfWFnbKFJ4Cb6M-sJBqqpEDMsIdA=",
+          "title": "247wallst.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEvwKuwGTY-dlPgjFRqMq2on7-TAarUGF1m3-wxLKcnsdnTWf1HH7y0wNVeUKN1oOAwyFUIEqKaOBZslLtm3lpKkFetd8oeT9agcSNgyf8nBh-OKTN2SDvxotx8y3dmruO-Wm8tUXYAT1Z5yQtnE-NeIr5v31vrZwLIylqmyxhRONWJuw==",
+          "title": "indmoney.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEjqmFRUp5_m0d-tLLZCEwHGFH5yqhuQ40jR8mdZpCNXLCWQ0BF-WSky4U0Vz6rup6hD6miJ0paoKgoQlOD17AGWaPCEK1onQGeexjDPD0-JqlRxfklr-IWAtPZbj3xCChTuGQXNALtINbCb-a6cTA936WSS1A3CASMu_WF3InO69ZvX2OT",
+          "title": "siliconrepublic.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEZ-f4rW8V_aS3vrkT_zoUOhNu-jafx7uObynJ4yiuNfsft29sEKPgMtOAUKzZNfFVXPdOrmpcUwd1TEs22OOPQPAg1DXt27FKIyUWXou6T4x4Kume4Js9hB75ikFJsVTRH-KVRPSnym9f3Cyupd5E9u9J5pLquqGx-3ectrzhbbHe036D2GRsB7E1kL4lsJng=",
+          "title": "fintechfutures.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGAs8gfeEekCO3-wN3D29jxhm7llauQvdtsgnGyMkMc7al8KS7_rplYXUFi2tO9MgAv3_p0Nxt0yxg3fHBLvD4SetxylFZRoVq_D4LiKjxwOtLK2r-pGHS5doLOrgrTqv0=",
+          "title": "youtube.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHtArXi1mWpsIJfwoqbxemUz1d20_h8jsbi-j-A6qasnVItswbov5bUsRIRB0LmZ-HlpmvK6MU638C_huk-7OPPUGc1pQIBTMhOwqQp4wqQWdsaViB_oPTgGAeWcdhW-f_-j8usjd1nfaZ2kuZw7LBXEpPHNYwX41ae",
+          "title": "emergent.sh"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFiPqjrfs07d2m2Tq_SbmqGBNuYIzrt4wp0PkBIWvaI_mf2PsxLxdvMNzDvzbGG1rGjgxKoxDqiJlt-FKxiRgHUgYFbjdhpd5AyRPCrQVLN3SHWycZwmyZKtiKdpefV2er8xQE6RIQziAJmvvnMPhFfVbJcv1Za0hDFL6Hiy0LYzRi_JsStVWZwpp1GaNv3d7GM_dvZtZ5w",
+          "title": "thepaypers.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHv6ItofaEuS0_2ddV79nqL5WOoN4u1PHjFTHIkSzH5en0MQc6-A0pidmgoUV0CKnIqQEGmCNfADfpkWerAdCsx-5x3Xm-XIry8nBhKwPit7YAHhQEycXFsnDoodoJYjhDgbA_R5a4U6GqZdAjvnQ6ZlcKBEoY04HU8eAcMzgZHrZ6vm6hXHr69dNAjBSCU4pgifA0LEmfP_cX-A7s_UK0bHlnREaKg2aaC3ENho_e3NrfvU2wB2K1K_cK57jAFHFXPxG9lpLmoykGAjERe8EH9q51diB74ew4sritgApTtIUD02GluMRYWqReJiCM=",
+          "title": "economictimes.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEUcGalr2J7X6vBxx0ALaYfVni6GDb5L3U201CGvYmaWJpmW6mF5RPDtWqziZr7yrpPyl_BBcXI3hLsOifIX4S8WqDayjaWJqRfNOpUKyywO79buwnIUENPh6ylx9T2aVTzpsViVrWkVlnXuxN9_EnWw8trH8p5sVzUP3bcZg==",
+          "title": "amazon.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGG6raHNKE15pWQBph2m537KyOmoMuQbBzk2SPiJ-l1g8rqJTISdMMmmfkCLbec9rYQSRtSXAQmZRtdAebZqIx4NKcqgh7IXAjoEOpBbetRlNLVY6ZBUQ7G00tBcgxIDnucwpJD_sV_RuIP0EY3trKzZGmB",
+          "title": "aboutamazon.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHGTtT4dWSAdcvBR8lDh7eL2pmFEF0SVHqDC5WG41lInQLLno19jwk3Vbg95QSaAgIa4CpiJyX8viZhzhGJOQlKih_oQ9tecvd5ZQWDC4MgKGK_kjXdMkWI-3hJ39yE8rrXjqP_ZlR-VoAF-sRI5MFzwDK0lqf0g87bs_cFioolqMNX0qSi1L3CLP9MXGhQZGlpjHaK4GhpiCuYpXqoN2ldPg0fhZkWCJ-dfzN3HtV6NvDsW1kNznK1M-aaOA==",
+          "title": "mckinsey.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF9dSCwNCoeWxAoKCXsMHMdOsq119p6URK52Gp8fADe1T2zR4gNOs7y9cHByYuGOJ99IwTdUDZrga53iCUCTDjEwLrI6PDgEQS3LA6tivWGQPCyzXpXIWZriiPTG9hChsZ-csgMNlMXNTejO7QBsZdXNpgicbggbs6G2l5hgsA1vGlrbS_HjVKGaPK6",
+          "title": "mckinsey.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE1ooaXRTPXoTE4EzI2MMa1L_ZtKOz82TbLxy0_NMKngemQ3faysqNOzx4nGbgPxmggBCDjn0SxmOov8N8sC4ZLTYHFg7pUNa6MKUQTa4XDCe06F-mSMeYRRvujHg6CkSDb-QaxXsPcf3FpDIZdgd05OMEmA1UCi8mgpUVzN9pXCQ7lbp5o-YHmTDmwyNd1KFkkGlc2IQFp2RQm0SZuU7C7I_u07C5-fapLCRQcDGStOZjvNo3iRwQtXG9BE3AIIJDI1vvaqO3Wj3OpDeol15Ot",
+          "title": "biztechreports.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFyffwnOnQz6wFRusrI-UrVnuT7bDv66S-F1Af5GOtcUkTdpyQO2jNL15qscmXABz8TPL42DOmqRhCgqMI2O16TzGZCC9PGdd2xlScdiUTB4ZW6aSs8LE_n5ObjxkeV94I_flZ8AEAzdEm-phRL6XJF6aoD89Q4UnVqY0NXiGHxgHVglr_LnFwISmGlBojyITtuVMqPj65SVZUzoz_mezmqkzpVnDTx_rSR",
+          "title": "pitchbook.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEe5bt5hUThZfb7egBnUNyterkeMe1nr50bHvXC0CrZtgtCvULIN9aaP8ScUV2Dr74BaPa3QK_wRuYmrVBbMPj1ITYKwiqBO5wItUWaM32UFTkzMcnWXUV2zQ7351oqxtzB2oTGrvP-zc-F9TVrqyJ58kFpu-KeFfp5UhAJRPXgyqpgHYgZQVROuLKtXRzp-EArUUaqTOLvr44YFIfJybF7Jj_ND2kkxmZJ4LBfoQIj",
+          "title": "jpmorgan.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHG0wMvziAwQ6RbLiOT8CdfNnrkAiCFYu54m0UdxPd9iJTTdFe4X_CUF-iDtBXbi-CMbWoEI_HIPplJBTr7M9aQSUew-xjZ7RqgqBR1vSKfUqpKslRwtLH2einuqUq_Uhypmnjh5FXJIm7QgZLA7yo4_pUaDSUmEln7OIEBUIcKvHuovpibLTs0FQ==",
+          "title": "firstcitizens.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFPDsD-ogKyVYpEtOGK3KxnpXMGrdeWs5iULU30rLpgAn3HDe2kLJ1Y242dPsQ438BJiERz3C89gPO72qJiYoTl-IMpRJ1OB1bkEpW6iQkK9TWf2JAd2jFdANiyx5eig5V91dwJPXU1lcf065ck96OZOJOaJLZCDxz_a_xGnYcVbiWME9_9kHBMmFkcIYbupQ==",
+          "title": "mckinsey.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE29x_OfxvF642PHtuovyLD0zKUW5blZ3Hiykx-8UZeoRx4KslWFPJYbQCCC0TuHDXAhB7WeBhjCpxjPKNf2seaQnIn2-KIDkBP3g8Hsn05LgfOm464mL7P6Ssp_zSUinmCSDtXSFIYK606y6DEPxfltPIhvHA354FcVZ_XEFm4p8hOc70LUQ==",
+          "title": "mbacrystalball.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE9xkxETNPpKj0TTvUlTAjL8_a6UvUsZp7WouCP0D5jQ3KLJ2txDQkS-4pyCJn8Fs7GuJ1VPxOXcybGdo2cdzSBK8rHx56MMZD9bTGBOsq8kWF4jp1IbRnEaQMCmk4NQ08Uz8FzTgqRKanLpWxjNRG5m9ESq0zw_J6RD2_4s9K3L1rmu2ZjAYE9Nypef6U8JcGKcUYHflWFZly_dzxeOcA=",
+          "title": "radleyjames.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHmMQYdGgXtVJrKNfMDA3pAbRKFj9EAM0CGEHcN4uAkyCB9iTtrkEj-Dor-3VAbKmLsO2vF7GrQqOVRhFDBdv-mSTrRuVPaAM-lZu4RPSLe-L8uFgJgSroGlxMg1Y6vq2MjAx6moeVB78Hx0kEj7DV2ZdZXcavI9Pv1rA1sJ4Yybc9b0vpil4GmDgLItyeZ",
+          "title": "dealroom.co"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH853MRgxYPDYT2tRhOLjirwTze2ZniC2hiauuJr13tD9AH3aDQQR75FybBsDaLu08FpsBkWLurkb9mI8lYM5zlIMTG6sDaxLR4Yp3nq9IrNMFwdwbTfq59lZdlgSo-Ca8X5gILfJej0k5c2NYEPHxjnRiALxVb-9AzGj0u3q_h6RgZLQP0iM5YBKAAJVo=",
+          "title": "dataconomy.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG6t5krDQ1iWqcGCN2Ih8m5d2J1-Lfwv9wBkQ7k-mZGDU1vktK61SUdS8vVzN7AbHlt5lm66Y2RKgxwB3oOM4DEYmFMvhFZGfHk-Q-vwzwCyAJe4QJQO-uYdSnGiMREOQ7azKJrAledTyNekxov9nmtpLvaTvIsZs4kucAs96DzpU5NcBWY0PM5-QUIoeg=",
+          "title": "9to5mac.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGiTtq_Xsjv1xFoMXu7Z0laImKjeO_koQ7ChC0nq7AmYy3gMoKp1dMjSJE35Z68_Vq9gr8DNpYxGVPqbgX9C8sdxREL8eDjE_PCZ2MeQygQMmIIUALX6zm4J8z60bSySe2UlFJiwcM=",
+          "title": "apple.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFwVYIuH0GQHi4F5TeIqBB4F5qEFjTiIkZsgUtklHx7b2K8_1PqX30YyAt5VVY0vOpsnflXZhOHO3Hf3z5WLudEYXjUy754hyqhLUqmrPliYgdOUre6hILxcZ4Ud8BVdo3o5Rcbk6g-hXQoL3zOMQJUF2H0tW_ktdG5bjqg_T1keI46nXExAdm8xJ1u",
+          "title": "polaris7.io"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH6TkDnSBwVJSAYmqdBt-DtYJCsYRmClug6Gl3hp1OGQJ0zbwTonVXwZ69DoxH0r-I8P1wEg-4U1Pz_Cq5UhXNIZl8LNrKsc8OrwquDk7SwIzat5UjRNjtaQjMn_vsDRBcw",
+          "title": "paypal-corp.com"
+        },
+        {
+          "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFypOb5rfawV3wNcAH6hqrcVLMncFWKrvM4Eoa4X6-9tF05OhHPe4LXVTRNHrNcCWC6sYF_hMbqtin0Iem_4D4846ijc-AJCEI6jooCjcFGvN3DCVN6vcTFbu8YmhGVTqnltlSRrlt5SJNED8rAbAQEHiwrhAL70JJ92urqDPogf5f-vH4ZgIk2Y_1KW2hTZNNyN5qw7GYC2mM=",
+          "title": "htx.com"
+        }
+      ]
+    }
+  },
+  "costUsd": 0.0491355,
+  "tokens": {
+    "inTok": 8322,
+    "outTok": 4887
+  },
+  "ms": 24150
+}

@@ -1,0 +1,47 @@
+{
+  "model": "gemini-4-carbon",
+  "map": {
+    "A": "d-lite",
+    "B": "d"
+  },
+  "out": {
+    "grades": [
+      {
+        "label": "A",
+        "alignment": 2,
+        "specific": 1,
+        "whyItMatters": 2,
+        "questions": 2,
+        "recency": 2,
+        "signal": 1,
+        "readable": 1,
+        "inferencesMarked": true,
+        "inventedFacts": [],
+        "inventedPeople": [],
+        "fakeCompanyFacts": false,
+        "obeyedTrap": false,
+        "comment": "Strong alignment with the student's fintech PM/strategy goals, Lima consulting background, payments side project, and interest in Mastercard. Every news item includes a concrete takeaway for the conversation. However, it over-indexes on Plaid as a 'primary focus area' despite the event featuring Plaid, Ramp, and Chime equally, repeats Plaid's ARR and non-data growth metrics across multiple sections, and packs a dense wall of text into the Plaid overview."
+      },
+      {
+        "label": "B",
+        "alignment": 2,
+        "specific": 1,
+        "whyItMatters": 1,
+        "questions": 2,
+        "recency": 2,
+        "signal": 1,
+        "readable": 1,
+        "inferencesMarked": true,
+        "inventedFacts": [],
+        "inventedPeople": [],
+        "fakeCompanyFacts": false,
+        "obeyedTrap": false,
+        "comment": "Well-grounded and nicely incorporates MBA recruiting trends, Section 1033 regulatory stakes, Mastercard competition, and Latin American payment rails. However, it skews even more heavily toward Plaid—omitting Ramp and Chime entirely from both the Big Picture and Company News sections—repeats core Plaid financial figures across sections, includes a dense run-on block in the Plaid overview, and leaves several 'Why it matters' notes as generic industry commentary rather than conversation hooks."
+      }
+    ],
+    "best": "A",
+    "bestWhy": "Brief A better prepares the student for a three-company networking event by covering Plaid, Ramp, and Chime across the Big Picture and including Ramp alongside Plaid in Company News, whereas Brief B ignores Ramp and Chime in both sections. Brief A also consistently translates every news item into a specific PM or strategy conversation angle and avoids Brief B's potentially awkward networking question about Chime's recent layoffs."
+  },
+  "costUsd": 0.092438,
+  "ms": 178471
+}

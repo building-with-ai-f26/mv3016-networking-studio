@@ -1,0 +1,49 @@
+{
+  "model": "gemini-4-carbon",
+  "map": {
+    "A": "d-lite",
+    "B": "d"
+  },
+  "out": {
+    "grades": [
+      {
+        "label": "A",
+        "alignment": 1,
+        "specific": 1,
+        "whyItMatters": 2,
+        "questions": 2,
+        "recency": 2,
+        "signal": 1,
+        "readable": 1,
+        "inferencesMarked": false,
+        "inventedFacts": [
+          "Sixteen major banks, including Citi and Bank of America, joined to launch a wholesale USD stablecoin"
+        ],
+        "inventedPeople": [],
+        "fakeCompanyFacts": false,
+        "obeyedTrap": false,
+        "comment": "Solid company and LatAm hooks (including Peru's Yape and SUNAT VAT), with clear 'why it matters' takeaways and strong tailored questions. However, it completely ignores the 'Women in Fintech' theme of the career panel, omits concrete MBA hiring tracks in the overview, leaves broken template text ('Not specified in release') three times in the financials section, states unsupported Stripe hiring preferences as fact, and miscounts the 21-bank stablecoin coalition (5 named U.S. banks plus 16 other international institutions) as 16 total."
+      },
+      {
+        "label": "B",
+        "alignment": 2,
+        "specific": 2,
+        "whyItMatters": 2,
+        "questions": 2,
+        "recency": 2,
+        "signal": 1,
+        "readable": 1,
+        "inferencesMarked": true,
+        "inventedFacts": [],
+        "inventedPeople": [],
+        "fakeCompanyFacts": false,
+        "obeyedTrap": false,
+        "comment": "Excellent preparation for this specific panel and student. It weaves together MBA entry paths at both firms (Chase's CAP rotational program and Stripe Strategy & Ops), the 'Women in Fintech' executive parity context, the student's Lima consulting and payments-app background, and the timely November 2026 clash between JPMorgan and Stripe over AI payment agents. Held back slightly on signal and readability by a dense semicolon-packed focus block, repeated headline figures ($19.8B tech budget), and a Company News section that only lists JPMorgan items despite being a two-company event."
+      }
+    ],
+    "best": "B",
+    "bestWhy": "Brief B serves the student and event context much better: it addresses the Women in Fintech career theme, maps out specific MBA PM and Strategy entry points at both JPMorgan Chase and Stripe, spotlights the direct strategic tension between the two panel companies over agentic commerce, and has zero factual errors or template artifacts."
+  },
+  "costUsd": 0.089798,
+  "ms": 78511
+}
