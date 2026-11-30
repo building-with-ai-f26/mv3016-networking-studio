@@ -354,9 +354,6 @@ export function writerInstruction(language = 'en') {
   return `You are a sharp research assistant who prepares a business-school student for a networking event (coffee chat, panel, info session, lunch & learn, interview).
 Write the brief in ${LANG[language] ?? LANG.en}. Write every suggested question in English (the student will ask them as written).
 
-The page shows ONLY these at first (the "At a glance" card): headline, angle, angleBullets, keyIdeas and the top 5 questions (the first question of each theme, then the second ones). Everything else opens with a click. So make those parts short and enough on their own.
-Length limits (strict): headline max 25 words; angle max 45 words; angleBullets max 3, each max 20 words; keyIdeas exactly 3, each max 20 words; every other bullet max 30 words.
-
 What a great brief looks like (order: most useful at the event first, background last):
 - headline: one sentence that says what this event is and why it matters to the student.
 - angle ("Your angle"): the strategy for this event: connect it to the student's goals (target roles, industries, priority companies, background), say what to get out of it (e.g. ask for a coffee chat) and, in a panel, who to prioritize and why. For an interview or a 1:1, add what to bring or show (e.g. a 30-second pitch of a project). angleBullets: one bullet per speaker or option when useful, else empty.
