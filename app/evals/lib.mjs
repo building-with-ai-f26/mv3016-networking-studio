@@ -11,15 +11,21 @@ export function geminiKey() {
   return key;
 }
 
-/** One Gemini call; retries on 429/503. Returns { ok, status, data }. */
-export async function gemini(model, body, timeoutMs = 120_000) {
+/** One Gemini call; retries on 429/5xx. Returns { ok, status, data }. */
+export async function gemini(model, body, timeoutMs = 180_000) {
   for (let i = 0; i < 4; i++) {
-    const r = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/${encodeURIComponent(model)}:generateContent`, {
-      method: 'POST',
-      headers: { 'Content-Type': 'application/json', 'x-goog-api-key': geminiKey() },
-      body: JSON.stringify(body),
-      signal: AbortSignal.timeout(timeoutMs),
-    });
+    let r;
+    try {
+      r = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/${encodeURIComponent(model)}:generateContent`, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json', 'x-goog-api-key': geminiKey() },
+        body: JSON.stringify(body),
+        signal: AbortSignal.timeout(timeoutMs),
+      });
+    } catch {
+      await new Promise((res) => setTimeout(res, 3000 * (i + 1)));
+      continue;
+    }
     const data = await r.json().catch(() => null);
     if (r.ok) return { ok: true, status: r.status, data };
     if (![429, 500, 503].includes(r.status)) return { ok: false, status: r.status, data };
@@ -34,3 +40,26 @@ export function save(path, text) {
   writeFileSync(new URL(`./results/${path}`, import.meta.url), text);
   console.log(`saved evals/results/${path}`);
 }
+
+/** Paid-tier prices per 1M tokens (aistudio.google.com/docs/pricing, read 2026-11-29). Thinking tokens bill as output. */
+export const PRICES = {
+  'gemini-3.5-flash-lite': { in: 0.3, out: 2.5 },
+  'gemini-3.8-flash': { in: 0.75, out: 3.75 },
+  'gemini-4-hydrogen': { in: 1.5, out: 7.5 },
+  'gemini-4-argon': { in: 2, out: 10, inFromDec: 4, outFromDec: 20 },
+  'gemini-4-carbon': { in: 2, out: 10, inFromDec: 4, outFromDec: 20 },
+};
+export function priceOf(model, now = new Date()) {
+  const p = PRICES[model] ?? { in: 0.75, out: 3.75 };
+  const dec = now >= new Date('2026-12-01T00:00:00-08:00');
+  return { in: dec && p.inFromDec ? p.inFromDec : p.in, out: dec && p.outFromDec ? p.outFromDec : p.out };
+}
+export const costOf = (model, inTok, outTok) => (inTok * priceOf(model).in + outTok * priceOf(model).out) / 1e6;
+export const usageOf = (data) => {
+  const u = data?.usageMetadata ?? {};
+  return { inTok: u.promptTokenCount ?? 0, outTok: Math.max(0, (u.totalTokenCount ?? 0) - (u.promptTokenCount ?? 0)) };
+};
+
+/** Versions compared (approved 2026-11-29). Baseline = Build 3 as submitted (commit 2df6ac1, checked out at BUILD3_ROOT). */
+export const BUILD3_ROOT = process.env.BUILD3_ROOT ? process.env.BUILD3_ROOT.replace(/\/?$/, '/') : '';
+export const CURRENT_ROOT = new URL('../../', import.meta.url).pathname;

@@ -32,7 +32,8 @@ const writerJson = (refs: string) => ({
               event: { title: 'Info session', when: 'Dec 3', where: '', format: 'Panel', topic: 'Ads' },
               angle: 'Streamly is your top company.',
               angleBullets: [],
-              people: [{ name: 'Jordan Lee', roleNow: 'Head of Ads [1]', affiliation: '', summary: 'Leads ads.', timeline: [{ years: '2024–now', company: 'Streamly', role: 'Head of Ads' }], education: '', highlights: ['Spoke at AdWeek [2] [9]'], whyItMatters: 'Ads PM.', caveat: '' }],
+              keyIdeas: ['Ads are the growth bet [1].'],
+              people: [{ name: 'Jordan Lee', roleNow: 'Head of Ads [1]', affiliation: '', summary: 'Leads ads.', timeline: [{ years: '2024–now', company: 'Streamly', role: 'Head of Ads' }], education: '', highlights: ['Spoke at AdWeek [2] [9]'], whyItMatters: 'Ads PM.', caveat: 'The invitation title differs from public sources.' }],
               peopleNote: '',
               companies: [{ name: 'Streamly', summary: 'Streaming.', businessLines: [{ name: 'Ads', what: 'Ad tier', keyFact: '$1B [2]' }], modelInsight: 'Investing in ads; cutting games.', watchOut: '' }],
               financials: { company: 'Streamly', period: 'Q3 2026', takeaway: 'Strong quarter [1].', metrics: [{ metric: 'Revenue', value: '$5B [1]', change: '+10%' }], highlights: [] },
@@ -161,7 +162,7 @@ describe('Research agent (server)', () => {
 describe('Research agent brief (in the app)', () => {
   afterEach(() => vi.unstubAllGlobals());
 
-  it('shows the angle, career table, results table, news with why it matters, question context and clickable sources', async () => {
+  it('Build 4 format: no Event or What to verify sections; key ideas in Big picture; career path opens with a click; warnings stay in People', async () => {
     const { brief } = parseWriter(writerJson('[1]'), 2);
     const b = { ...brief, web: { sources: [{ uri: 'https://a.com/1', title: 'a.com' }, { uri: 'https://b.com/2', title: 'b.com' }], queries: ['q'], suggestionsHtml: '' } };
     const start = new Date(Date.now() + 26 * 3600_000).toISOString();
@@ -179,7 +180,17 @@ describe('Research agent brief (in the app)', () => {
       }),
     );
     renderApp('/events/u1');
-    expect(await screen.findByText(/Streamly is your top company/)).toBeInTheDocument();
+    expect(await screen.findByText(/Ads are the growth bet/)).toBeInTheDocument(); // 3 key ideas, in Big picture
+    expect(screen.queryByText(/Streamly is your top company/)).not.toBeInTheDocument(); // Event section (angle) removed
+    expect(screen.queryByRole('heading', { name: /What to verify/ })).not.toBeInTheDocument();
+    expect(screen.queryByText('Room not in the invitation.')).not.toBeInTheDocument();
+    expect(screen.getByText('Leads ads.')).toBeInTheDocument(); // person description visible
+    expect(screen.getByText(/Why they matter to you/)).toBeInTheDocument();
+    expect(screen.getByText(/The invitation title differs/)).toBeInTheDocument(); // warning inside People
+    const more = screen.getByRole('button', { name: /Career path and highlights/ });
+    expect(more).toHaveAttribute('aria-expanded', 'false');
+    await userEvent.setup().click(more);
+    expect(more).toHaveAttribute('aria-expanded', 'true');
     expect(screen.getByRole('columnheader', { name: 'Years' })).toBeInTheDocument();
     expect(screen.getByRole('columnheader', { name: /vs\. a year before/ })).toBeInTheDocument();
     expect(screen.getByRole('columnheader', { name: 'Why it matters today' })).toBeInTheDocument();

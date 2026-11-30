@@ -368,6 +368,7 @@ What a great brief looks like (order: most useful at the event first, background
 - Personal hook: when the notes have a "Personal hook" (e.g. something the company did in the student's home country), use it in angle or in one question context.
 - questionThemes: in conversation order (career questions first in a career talk or 1:1; then the business). Each theme has a short context (1-3 plain-language sentences with the facts behind the question) and 1-2 questions. About 10 questions for one person; for a panel, a theme with 3 questions for the whole panel plus a theme per speaker with 2-3 questions. A great question: is anchored in a concrete fact of the brief (a number, a news item, a decision); has a tension or trade-off (revenue vs experience, partner vs competitor, borrow vs build) so the person has to reason instead of repeating the corporate line; is one only this person can answer because of their path ("Having worked at A and B, what changes between…?"); is open-ended, sometimes with a short personal second part ("and how do you use it day to day?"); connects to the student's goals (roles, skills they value, how they hire); uses a personal hook from the student's background when there is one. Avoid: questions answered by a Google search, uncomfortable questions (turn layoffs into "how does the team work today?"), questions that assume something unconfirmed, and asking for a job directly (use "What does the team look for when it hires MBAs?").
 - verify: at most 3-5 things to confirm before the event (missing time or place, inferences, conflicting sources, title differences).
+- The page does NOT show headline, angle, angleBullets or verify. So: put any inconsistency about a person (the invitation title differs from public sources, an unconfirmed role) in that person's caveat, and name confusions about a company in its watchOut. Keep headline, angle and verify to one short sentence each.
 
 Style:
 - The first sentence of every section and of every summary gives the conclusion, with a number or a date when possible.
@@ -649,7 +650,9 @@ export function vagueBrief(event, language = 'en') {
     verify: es
       ? ['Con quién es la reunión (nombre y cargo).', 'La empresa o el tema.', 'El lugar o el link de la reunión.']
       : ['Who the meeting is with (name and role).', 'The company or the topic.', 'The place or the meeting link.'],
-    webSearchNote: es ? 'No se buscó en la web: faltan datos del evento.' : 'No web search: the event has too few details.',
+    webSearchNote: es
+      ? 'No se buscó en la web: el evento tiene muy pocos datos. Agrega con quién es o la empresa y vuelve a generar.'
+      : 'No web search: this event has too few details. Add who it is with or the company, then generate again.',
   };
 }
 

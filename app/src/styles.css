@@ -299,6 +299,16 @@ button.chip[aria-pressed='true'] { background: var(--primary); color: #fff; }
 .doc-section { padding: 22px 0; border-top: 1px solid var(--border); }
 .doc-section:first-child { border-top: none; padding-top: 0; }
 .doc-section > h2 { display: flex; align-items: center; gap: 10px; margin-bottom: 12px; font-size: 19px; }
+/* Build 4 brief format: parts that open with a click (always fully shown when printing). */
+.expandable { margin: 8px 0; }
+.expand-toggle { display: inline-flex; align-items: center; gap: 6px; padding: 4px 0; background: none; border: 0; font: inherit; font-size: 14px; font-weight: 600; color: var(--primary, #5b3fd6); cursor: pointer; }
+.expand-toggle:focus-visible { outline: 2px solid currentColor; outline-offset: 2px; border-radius: 4px; }
+.expand-chevron { transition: transform .15s ease; }
+.expandable.is-open .expand-chevron { transform: rotate(180deg); }
+.expandable:not(.is-open) > .expand-body { display: none; }
+.key-ideas { margin-bottom: 14px; }
+.key-ideas h3 { font-size: 15px; margin: 0 0 6px; }
+.key-ideas ol { list-style: decimal; padding-left: 22px; display: grid; gap: 6px; }
 .section-num { width: 26px; height: 26px; flex: none; border-radius: 8px; display: grid; place-items: center; background: var(--lilac); color: var(--primary); font-size: 13px; font-weight: 700; }
 .summary-box { background: var(--lilac); border-radius: 12px; padding: 16px 18px; margin-bottom: 4px; }
 .doc ul.clean { margin: 0; padding-left: 20px; }
@@ -510,6 +520,8 @@ textarea.input { resize: vertical; font: inherit; }
   body, .main, .page { background: #fff !important; padding: 0 !important; margin: 0 !important; max-width: none !important; animation: none !important; }
   .card { box-shadow: none !important; border: none !important; padding: 0 !important; }
   .doc-section { break-inside: avoid-page; padding: 12px 0; }
+  .expandable > .expand-body { display: block !important; }
+  .expand-toggle { display: none; }
   .people-grid, .company-grid { grid-template-columns: 1fr 1fr; }
   a { color: inherit; text-decoration: none; }
   @page { margin: 16mm 14mm; }
