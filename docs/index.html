@@ -584,8 +584,8 @@
               <li><strong>A better model didn't fix the calendar.</strong> Most mistakes came from keyword rules deciding before the AI saw the event. Fix: rules only for safe filters (recurring, all-day, declined, course codes, spam); the AI reads the rest.</li>
               <li><strong>Zoom passcodes and hidden instructions reached the AI.</strong> Fix: passcodes and meeting ids are stripped, instruction-like text is removed, and the AI can only return companies that appear in the event.</li>
               <li><strong>The judge at “high” effort timed out</strong> (503 after ~20 minutes with 5 briefs and ~100 sources). Fix: the judge runs at “medium”; a second judge checks a sample.</li>
-              <li><strong>Gemini 3.8 Flash and Gemini 4 rejected the app's “minimal” thinking, and Hydrogen returned empty answers</strong> because thinking used up the token limit. Fix: “low” thinking and a higher limit for those models.</li>
-              <li><strong>The first judge run saw sections the student doesn't see.</strong> Fix: the judge grades each brief exactly as it appears on screen.</li>
+              <li><strong>The stronger models gave errors or empty answers with the app's settings for the calendar</strong> (they need more room to “think”). Fix: adjusted settings for those models in the comparison.</li>
+              <li><strong>The judge first graded briefs with sections the student no longer sees.</strong> Fix: it now grades each brief exactly as it looks in the app.</li>
               <li><strong>The $20 prepaid Gemini credit ran out during the evals.</strong> The cap worked as designed; I topped it up for the live app.</li>
             </ul>
           </li>
