@@ -1,0 +1,67 @@
+{
+  "case": {
+    "id": "b07",
+    "kind": "messy",
+    "note": "Title only, nothing else",
+    "event": {
+      "title": "Chat",
+      "datetime": "Thursday, December 3, 2026, 6:00 PM"
+    }
+  },
+  "brief": {
+    "version": 3,
+    "language": "en",
+    "headline": "\"Chat\" has too few details to research: add who it is with or the company.",
+    "event": {
+      "title": "Chat",
+      "when": "Thursday, December 3, 2026, 6:00 PM",
+      "where": "",
+      "format": "",
+      "topic": ""
+    },
+    "angle": "Before any research, confirm who you are meeting and their company. With that, the brief can be written.",
+    "angleBullets": [],
+    "keyIdeas": [],
+    "bigPicture": {
+      "company": [],
+      "industry": [],
+      "competition": [],
+      "challenges": []
+    },
+    "people": [],
+    "peopleNote": "",
+    "companies": [],
+    "financials": {
+      "company": "",
+      "period": "",
+      "takeaway": "",
+      "metrics": [],
+      "highlights": []
+    },
+    "companyNews": {
+      "lead": "",
+      "items": []
+    },
+    "industryNews": {
+      "lead": "",
+      "items": []
+    },
+    "questionThemes": [
+      {
+        "theme": "To open any conversation",
+        "context": "",
+        "questions": [
+          "What are you working on right now that you are most excited about?",
+          "How did you end up in your current role?",
+          "What would you do differently if you were starting your career today?"
+        ]
+      }
+    ],
+    "verify": [
+      "Who the meeting is with (name and role).",
+      "The company or the topic.",
+      "The place or the meeting link."
+    ],
+    "webSearchNote": "No web search: the event has too few details."
+  }
+}
