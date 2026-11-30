@@ -13,7 +13,9 @@ export function buildClassifyRequest(
   input: ClassifyInput,
   opts: { model: string },
 ): { contents: Array<{ parts: Array<{ text: string }> }>; generationConfig: Record<string, unknown>; systemInstruction: { parts: Array<{ text: string }> } };
-export function parseClassifyResponse(data: unknown): {
+export function parseClassifyResponse(data: unknown, input?: unknown): {
   result: { type: string; confidence: number; reason: string; company: string; person: string; role: string };
   usage: { inputTokens: number; outputTokens: number };
 };
+export function stripInstructions(text: string): string;
+export function companyInEvent(company: string, haystack: string): boolean;

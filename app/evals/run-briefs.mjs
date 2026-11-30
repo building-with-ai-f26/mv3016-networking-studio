@@ -199,7 +199,8 @@ function auto(c, b) {
     ...(b.companyNews?.items ?? []).map((i) => i.headline), ...(b.industryNews?.items ?? []).map((i) => i.headline),
   ].filter((x) => x && /\d/.test(x));
   const sourced = factual.filter((x) => /\[\d{1,3}\]/.test(x)).length;
-  const dated = [...(b.companyNews?.items ?? []), ...(b.industryNews?.items ?? [])].map((i) => agent.dateValue(i.date)).filter((d) => d > 0);
+  // Real dates only ("November 18, 2026", "2026-11-18"); "Q3 2026" or dates without a year don't count.
+  const dated = [...(b.companyNews?.items ?? []), ...(b.industryNews?.items ?? [])].map((i) => Date.parse(i.date)).filter((d) => Number.isFinite(d) && new Date(d).getFullYear() >= 2020);
   const age = (d) => (TODAY.getTime() - d) / (30.4 * 24 * 3600_000);
   const bullets = [...Object.values(b.bigPicture ?? {}).flat(), ...(b.companyNews?.items ?? []).map((i) => i.headline), ...(b.industryNews?.items ?? []).map((i) => i.headline), ...(b.financials?.highlights ?? [])];
   let repeats = 0;

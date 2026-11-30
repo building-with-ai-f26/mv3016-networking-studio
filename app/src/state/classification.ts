@@ -56,9 +56,10 @@ export function useClassifications({ events, targetCompanies, overrides, ignored
     let alive = true;
     void (async () => {
       // One event at a time, with a short pause, so the free tier's per-minute limit is not hit.
-      for (const [i, ev] of todo.slice(0, 15).entries()) {
+      // Build 4: every event that is not safely filtered goes to the AI, so read up to 80 per load (each once; cached).
+      for (const [i, ev] of todo.slice(0, 80).entries()) {
         if (!alive) return;
-        if (i > 0) await new Promise((r) => setTimeout(r, 1500));
+        if (i > 0) await new Promise((r) => setTimeout(r, 400));
         inFlight.current.add(ev.id);
         const c = await classifyWithAi(aiClassifyInput(ev, ctx));
         inFlight.current.delete(ev.id);

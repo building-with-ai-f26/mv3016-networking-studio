@@ -279,7 +279,7 @@ async function handleClassify(req, res) {
       // Pass 429 through so the browser knows to slow down.
       return send(res, r.status === 429 ? 429 : 502, { error: r.status === 429 ? 'AI rate limit reached.' : `AI error (${r.status}).` });
     }
-    const { result, usage } = parseClassifyResponse(data);
+    const { result, usage } = parseClassifyResponse(data, input);
     const costUsd = estimateCostUsd(usage, PRICES);
     await recordSpend(costUsd);
     console.log(`[api] classify ok · ${usage.inputTokens} in / ${usage.outputTokens} out · $${costUsd.toFixed(6)}`);

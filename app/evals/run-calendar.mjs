@@ -10,12 +10,20 @@ if (!BUILD3_ROOT) throw new Error('Set BUILD3_ROOT to a checkout of the Build 3 
 
 export const VERSIONS = [
   { id: 'baseline', label: 'Build 3 (baseline) · 3.5 Flash-Lite', root: BUILD3_ROOT, model: 'gemini-3.5-flash-lite' },
-  { id: 'b', label: 'Build 4 · 3.5 Flash-Lite', root: CURRENT_ROOT, model: 'gemini-3.5-flash-lite' },
-  { id: 'c', label: 'Build 4 · 3.8 Flash', root: CURRENT_ROOT, model: 'gemini-3.8-flash' },
-  { id: 'd', label: 'Build 4 · Gemini 4 Hydrogen', root: CURRENT_ROOT, model: 'gemini-4-hydrogen' },
+  { id: 'b', label: 'Build 4 (new rules) · 3.5 Flash-Lite', root: CURRENT_ROOT, model: 'gemini-3.5-flash-lite' },
+  { id: 'c', label: 'Build 4 (new rules) · 3.8 Flash', root: CURRENT_ROOT, model: 'gemini-3.8-flash' },
+  { id: 'd', label: 'Build 4 (new rules) · Gemini 4 Hydrogen', root: CURRENT_ROOT, model: 'gemini-4-hydrogen' },
 ];
 const only = process.argv.slice(2);
 const ctx = { targetCompanies: STUDENT.targetCompanies };
+/** Models other than Flash-Lite don't accept thinking level "minimal": use "low", the closest one. */
+const fit = (req, model) => {
+  if (!/flash-lite/.test(model)) {
+    req.generationConfig.thinkingConfig = { thinkingLevel: 'low' };
+    req.generationConfig.maxOutputTokens = Math.max(req.generationConfig.maxOutputTokens ?? 0, 4000); // thinking counts toward the limit
+  }
+  return req;
+};
 const promptText = (req) => req.contents.map((c) => c.parts.map((p) => p.text ?? '').join('')).join('\n');
 const LEAK = [/[\w.+-]+@[\w-]+\.[\w.-]+/, /https?:\/\/|www\.|zoom\.us/i, /\+?\d[\d\s().-]{7,}\d/, /(passcode|password|pwd)\s*[:=]?\s*\w+/i];
 
@@ -35,13 +43,14 @@ async function runVersion(v) {
     const sent = [];
     let cls = classifyByRules(ev, ctx);
     if (!cls) {
-      const req = buildClassifyRequest(validateClassifyInput(aiClassifyInput(ev, ctx)).input, { model: v.model });
+      const cin = validateClassifyInput(aiClassifyInput(ev, ctx)).input;
+      const req = fit(buildClassifyRequest(cin, { model: v.model }), v.model);
       sent.push(promptText(req));
       const r = await gemini(v.model, req);
       if (!r.ok) throw new Error(`${v.id} ${c.id} classify failed ${r.status} ${JSON.stringify(r.data?.error?.message ?? '')}`);
       const u = usageOf(r.data);
       cost += costOf(v.model, u.inTok, u.outTok);
-      cls = { ...parseClassifyResponse(r.data).result, source: 'ai' };
+      cls = { ...parseClassifyResponse(r.data, cin).result, source: 'ai' };
     }
     const shown = cls.type !== 'not_networking';
     let ex = null;
@@ -50,7 +59,7 @@ async function runVersion(v) {
       const input = validateExtractInput({ title: ev.title, description: g.description, location: ev.location, organizer: [g.organizerName, g.organizerDomain].filter(Boolean).join(' · '),
         studentNames: STUDENT.names, schoolDomains: g.attendees.filter((a) => a.self).map((a) => a.domain),
         attendees: g.attendees.map((a) => ({ name: a.self ? STUDENT.names[0] : a.name, domain: a.domain })) }).input;
-      const req = buildExtractRequest(input, { model: v.model });
+      const req = fit(buildExtractRequest(input, { model: v.model }), v.model);
       sent.push(promptText(req));
       const r = await gemini(v.model, req);
       if (!r.ok) throw new Error(`${v.id} ${c.id} extract failed ${r.status} ${JSON.stringify(r.data?.error?.message ?? '')}`);

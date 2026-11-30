@@ -2,7 +2,7 @@ import { screen, waitFor, within } from '@testing-library/react';
 import userEvent from '@testing-library/user-event';
 import { afterEach, describe, expect, it, vi } from 'vitest';
 import { buildClassifyRequest, parseClassifyResponse, validateClassifyInput } from '../../server/classify.mjs';
-import { classifyByRules, companiesFromAttendees, companyFromDomain, companyFromText, fallbackForAmbiguous, personFromTitle } from '../lib/classifier';
+import { aiClassifyInput, classifyByRules, companiesFromAttendees, companyFromDomain, companyFromText, fallbackForAmbiguous, keywordGuess, personFromTitle } from '../lib/classifier';
 import type { GoogleAttendee, UserEvent } from '../types';
 import { onboardedAccountState, renderApp, sameWeekBase } from './renderApp';
 
@@ -26,9 +26,31 @@ function gev(title: string, opts: Partial<NonNullable<UserEvent['google']>> = {}
   };
 }
 const ctx = { targetCompanies: ['Spotify', 'Siemens'] };
-const typeOf = (ev: UserEvent) => classifyByRules(ev, ctx)?.type ?? 'ambiguous';
+// The keyword rules are now only the first guess shown while the AI answers (Build 4).
+const typeOf = (ev: UserEvent) => keywordGuess(ev, ctx)?.type ?? 'ambiguous';
 
-describe('Networking classifier: rules', () => {
+describe('Networking classifier: safe filters first, then the AI (Build 4 eval)', () => {
+  it.each(['Coffee chat with Jordan Lee', 'Info sess – JPM AM', 'chat w/ priya - amzn', 'Café con Ana', 'Corporate Finance Recitation', 'Dentist'])('“%s” is not decided by rules: the AI reads it', (title) => {
+    expect(classifyByRules(gev(title), ctx)).toBeNull();
+  });
+  it('hides without AI: recurring series, all-day, declined, out-of-office, focus time, course codes and spam', () => {
+    expect(classifyByRules(gev('Coffee chat with Sam', { recurringEventId: 's1' }), ctx)?.type).toBe('not_networking');
+    expect(classifyByRules(gev('TECH-GB 2160 Building with AI'), ctx)?.type).toBe('not_networking');
+    expect(classifyByRules(gev('🎉 You won! Claim your networking prize'), ctx)?.reason).toMatch(/spam/);
+    expect(classifyByRules(gev('Coffee chat', { allDay: true }), ctx)?.type).toBe('not_networking');
+  });
+  it('tells the AI when every other guest is a classmate', () => {
+    expect(aiClassifyInput(gev('Coffee chat w/ Sam re: Product Club', { attendees: [me, guest('sam@stern.nyu.edu')] }), ctx).schoolOnly).toBe(true);
+    expect(aiClassifyInput(gev('Lunch', { attendees: [me, guest('carlos@bbva.com')] }), ctx).schoolOnly).toBe(false);
+  });
+  it('never takes a company or an interview stage as a person; reads short domains as company names', () => {
+    expect(personFromTitle('Alumni Breakfast with Goldman Sachs', ['Goldman Sachs'])).toBe('');
+    expect(personFromTitle('Netflix Superday – Final Round', ['Netflix'])).toBe('');
+    expect(companyFromDomain('gs.com')).toBe('Goldman Sachs');
+  });
+});
+
+describe('Networking classifier: keyword first guess', () => {
   it.each([
     ['TECH-GB 2160 Lecture', 'not_networking'],
     ['Corporate Finance Recitation', 'not_networking'],
@@ -60,7 +82,7 @@ describe('Networking classifier: rules', () => {
     expect(typeOf(gev('Deep work', { eventType: 'focusTime' }))).toBe('not_networking');
   });
 
-  it('treats recurring meetings as not networking', () => {
+  it('treats recurring meetings as not networking (safe filter)', () => {
     expect(typeOf(gev('Coffee chat with Sam', { recurringEventId: 'series1' }))).toBe('not_networking');
   });
 

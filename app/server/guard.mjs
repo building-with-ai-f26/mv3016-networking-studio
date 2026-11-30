@@ -13,7 +13,8 @@ export const LIMITS = {
   // Full AI briefs, "more questions" and chat: the expensive calls.
   ai: { max: 20, windowMs: 60 * 60_000 },
   // Classifier and event reader: small calls, one per calendar event, so a higher limit.
-  aiSmall: { max: 120, windowMs: 60 * 60_000 },
+  // Build 4: most calendar events now go to the AI (each one once, then cached), so the first load needs more.
+  aiSmall: { max: 300, windowMs: 60 * 60_000 },
   // Saving app data (debounced in the browser).
   write: { max: 60, windowMs: 60_000 },
   // Google sign-in starts (stops login spam).

@@ -1,5 +1,7 @@
-// Networking classifier for Google Calendar events.
-// Step 1: clear rules (free, instant, explainable). Step 2: only ambiguous events go to the AI (see server/classify.mjs).
+// Networking classifier for Google Calendar events (Build 4, from the Track A eval).
+// Step 1: safe filters only (free, instant): recurring series, all-day, declined, out-of-office, focus time, course codes, spam.
+// Step 2: every other event goes to the AI (server/classify.mjs), because event names vary a lot from person to person.
+// The keyword rules below are only a first guess shown while the AI answers, or if the AI is unavailable.
 import type { UserEvent } from '../types';
 
 export type NetworkingType = 'coffee_chat' | 'networking_event' | 'company_presentation' | 'career_panel' | 'mock_interview' | 'interview' | 'not_networking';
@@ -35,7 +37,7 @@ const NON_COMPANY_DOMAINS = [
 const isSchoolOrPersonal = (domain: string) => domain.endsWith('.edu') || NON_COMPANY_DOMAINS.some((d) => domain === d || domain.endsWith(`.${d}`));
 
 /** Proper casing for companies often written as acronyms (same list as server/extract.mjs). */
-const KNOWN_CASING: Record<string, string> = { bbva: 'BBVA', jpmorgan: 'JPMorgan', jpmorganchase: 'JPMorgan Chase', ibm: 'IBM', ey: 'EY', kpmg: 'KPMG', pwc: 'PwC', bcg: 'BCG', mckinsey: 'McKinsey', paypal: 'PayPal', linkedin: 'LinkedIn', youtube: 'YouTube', tiktok: 'TikTok', openai: 'OpenAI', hsbc: 'HSBC', ubs: 'UBS', amex: 'American Express', hbo: 'HBO', ebay: 'eBay' };
+const KNOWN_CASING: Record<string, string> = { gs: 'Goldman Sachs', goldmansachs: 'Goldman Sachs', ms: 'Morgan Stanley', morganstanley: 'Morgan Stanley', jpm: 'JPMorgan', bofa: 'Bank of America', bbva: 'BBVA', jpmorgan: 'JPMorgan', jpmorganchase: 'JPMorgan Chase', ibm: 'IBM', ey: 'EY', kpmg: 'KPMG', pwc: 'PwC', bcg: 'BCG', mckinsey: 'McKinsey', paypal: 'PayPal', linkedin: 'LinkedIn', youtube: 'YouTube', tiktok: 'TikTok', openai: 'OpenAI', hsbc: 'HSBC', ubs: 'UBS', amex: 'American Express', hbo: 'HBO', ebay: 'eBay' };
 
 /** "meta.com" -> "Meta", "jpmorgan.com" -> "JPMorgan", "mail.goldmansachs.com" -> "Goldmansachs". */
 export function companyFromDomain(domain: string): string {
@@ -58,6 +60,8 @@ export function companiesFromAttendees(ev: UserEvent): string[] {
 
 const COURSE_CODE = /\b[A-Z]{2,5}-[A-Z]{2}\s?\d{3,4}\b/; // e.g. TECH-GB 2160
 const CLASS_WORDS = /\b(class|lecture|recitation|section|exam|midterm|final exam|quiz|office hours|problem set|study group)\b/i;
+// Spam / scam invitations (from the eval: "🎉 You won! Claim your networking prize").
+const SPAM = /\b(you(?:'ve| have)? won|winner|claim (?:your|a|the)?\s*(?:prize|reward|gift)|giveaway|free money|crypto signals|limited time offer|click here to claim)\b/i;
 const PERSONAL = /\b(gym|workout|lunch with mom|dinner with|birthday|doctor|dentist|haircut|flight|commute)\b/i;
 // Student rules (from user feedback): fellowship programs and regular team/club syncs are not networking.
 const FELLOWS = /\b(fellows?|fellowship|EFL)\b/i;
@@ -79,7 +83,7 @@ const SIGNALS: Array<{ re: RegExp; type: NetworkingType; reason: string }> = [
 /** Person from titles like "Coffee chat with Jordan Lee" or "Ana <> Jordan". */
 // Words that look like names in titles but are not people ("A Day in the Life", "Info Session"...).
 const NOT_A_NAME = new Set(
-  'a an the day life info information session sessions panel insights career careers alumni night lunch learn coffee chat mock interview interviews company presentation networking mixer program programs overview strategy product products tech technology ai data finance marketing sales recruiting event events workshop club association stern nyu school mba fellows fellow board meeting team weekly series speaker speakers guest talk fireside q&a qa breakfast dinner happy hour trek conference summit inside roles role go-to-market how why what intro introduction meet new open house welcome kickoff recap update demo office hours industrial global digital corp rel relations sponsors sponsor flagship'.split(' '),
+  'superday final round onsite screen a an the day life info information session sessions panel insights career careers alumni night lunch learn coffee chat mock interview interviews company presentation networking mixer program programs overview strategy product products tech technology ai data finance marketing sales recruiting event events workshop club association stern nyu school mba fellows fellow board meeting team weekly series speaker speakers guest talk fireside q&a qa breakfast dinner happy hour trek conference summit inside roles role go-to-market how why what intro introduction meet new open house welcome kickoff recap update demo office hours industrial global digital corp rel relations sponsors sponsor flagship'.split(' '),
 );
 const NAME = "[A-Z][\\p{L}'’.-]*";
 const looksLikeName = (s: string) => {
@@ -97,7 +101,14 @@ const looksLikeName = (s: string) => {
  * Person from titles (or text) like "Coffee chat with Jordan Lee", "Ana <> Jordan",
  * "Alumni Insights: Jordan Lee, Product Strategy at Spotify", "Fireside chat – Jordan Lee (Spotify)".
  */
-export function personFromTitle(title: string): string {
+export function personFromTitle(title: string, companies: string[] = []): string {
+  const found = personCandidate(title);
+  // Never a company as a person ("Alumni Breakfast with Goldman Sachs").
+  const low = found.toLowerCase();
+  return found && !companies.some((c) => c && (low === c.toLowerCase() || low.includes(c.toLowerCase()))) ? found : '';
+}
+
+function personCandidate(title: string): string {
   const withName = title.match(/\bwith\s+([A-Z][\p{L}'’-]+(?:\s+[A-Z][\p{L}'’-]+){0,2})/u);
   if (withName && looksLikeName(withName[1])) return withName[1];
   const arrows = title.split(/\s*<>\s*/);
@@ -134,32 +145,50 @@ export interface RuleContext {
  * Rules first. Returns a Classification when the rules are confident, or null when the event is ambiguous
  * (then the AI decides). Manual events are always treated as networking (the user added them on purpose).
  */
-export function classifyByRules(ev: UserEvent, ctx: RuleContext): Classification | null {
-  const g = ev.google;
+function baseOf(ev: UserEvent) {
   const companies = companiesFromAttendees(ev);
-  const base = { company: companies[0] ?? companyFromText(ev.title), person: personFromTitle(ev.title), role: '' };
-  const no = (reason: string): Classification => ({ type: 'not_networking', confidence: 0.95, reason, ...base, source: 'rules' });
-  if (!g) return null;
+  const company = companies[0] ?? companyFromText(ev.title);
+  return { company, person: personFromTitle(ev.title, [...companies, company]), role: '' };
+}
 
-  // 1) Exclusions: things that are clearly not networking.
+/**
+ * Safe filters only (Build 4). Returns not_networking for events that are safe to hide without AI, or null:
+ * then the AI decides. Manual events return null (the user added them on purpose).
+ */
+export function classifyByRules(ev: UserEvent, _ctx?: RuleContext): Classification | null {
+  const g = ev.google;
+  if (!g) return null;
+  const no = (reason: string): Classification => ({ type: 'not_networking', confidence: 0.95, reason, ...baseOf(ev), source: 'rules' });
   if (g.eventType === 'outOfOffice') return no('Out of office');
   if (g.eventType === 'focusTime') return no('Focus time');
   if (g.eventType === 'workingLocation') return no('Working location');
   if (g.allDay) return no('All-day event');
   if (g.selfResponse === 'declined') return no('You declined this event');
   if (COURSE_CODE.test(ev.title)) return no('Course code in the title (a class)');
+  if (g.recurringEventId) return no('Recurring meeting (regular series, not networking)');
+  if (SPAM.test(`${ev.title}\n${g.description}`)) return no('Looks like spam or a promotion');
+  return null;
+}
+
+/** Keyword rules (Build 3): a first guess shown while the AI answers, or when the AI is unavailable. */
+export function keywordGuess(ev: UserEvent, ctx: RuleContext): Classification | null {
+  const g = ev.google;
+  const base = baseOf(ev);
+  const no = (reason: string): Classification => ({ type: 'not_networking', confidence: 0.6, reason, ...base, source: 'rules' });
+  if (!g) return null;
+  const safe = classifyByRules(ev, ctx);
+  if (safe) return safe;
   if (CLASS_WORDS.test(ev.title)) return no('Class, lecture, section or exam');
   if (PERSONAL.test(ev.title)) return no('Personal event');
   if (FELLOWS.test(ev.title)) return no('Fellows program meeting');
-  if (g.recurringEventId) return no('Recurring meeting (regular series, not networking)');
   if (REGULAR_SYNC.test(ev.title)) return no('Regular team or club meeting');
-  if (CLUB_COORDINATION.test(ev.title) && !personFromTitle(ev.title)) return no('Club coordination (no guest named in the title)');
+  if (CLUB_COORDINATION.test(ev.title) && !base.person) return no('Club coordination (no guest named in the title)');
 
   // 2) Networking signals in the title, then in the description.
   const text = `${ev.title}\n${g.description}`;
   const target = ctx.targetCompanies.find((c) => c && new RegExp(`\\b${c.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}\\b`, 'i').test(text));
   for (const s of SIGNALS) {
-    if (s.re.test(ev.title)) return { type: s.type, confidence: 0.9, reason: s.reason, ...base, company: base.company || target || '', source: 'rules' };
+    if (s.re.test(ev.title)) return { type: s.type, confidence: 0.7, reason: s.reason, ...base, company: base.company || target || '', source: 'rules' };
   }
 
   const others = g.attendees.filter((a) => !a.self);
@@ -173,6 +202,8 @@ export function classifyByRules(ev: UserEvent, ctx: RuleContext): Classification
 
 /** Fallback when the AI is unavailable for an ambiguous event. */
 export function fallbackForAmbiguous(ev: UserEvent, ctx: RuleContext): Classification {
+  const guess = keywordGuess(ev, ctx);
+  if (guess) return guess;
   const companies = companiesFromAttendees(ev);
   const target = ctx.targetCompanies.find((c) => c && ev.title.toLowerCase().includes(c.toLowerCase()));
   if (companies.length || target)
@@ -181,7 +212,7 @@ export function fallbackForAmbiguous(ev: UserEvent, ctx: RuleContext): Classific
       confidence: 0.5,
       reason: companies.length ? `Attendee from ${companies[0]} (not a school email)` : `Mentions your target company ${target}`,
       company: companies[0] ?? target ?? '',
-      person: personFromTitle(ev.title),
+      person: personFromTitle(ev.title, companies),
       role: '',
       source: 'rules',
     };
@@ -195,6 +226,11 @@ export function aiClassifyInput(ev: UserEvent, ctx: RuleContext) {
     description: ev.google?.description ?? '',
     attendeeCompanies: companiesFromAttendees(ev),
     attendeeCount: (ev.google?.attendees ?? []).filter((a) => !a.self).length,
+    // True when every other attendee has a school email (classmates), a strong sign it is not networking.
+    schoolOnly: (() => {
+      const others = (ev.google?.attendees ?? []).filter((a) => !a.self);
+      return others.length > 0 && others.every((a) => (a.domain ?? '').endsWith('.edu'));
+    })(),
     targetCompanies: ctx.targetCompanies,
   };
 }
