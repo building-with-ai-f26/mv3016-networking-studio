@@ -241,7 +241,7 @@ describe('Showcase week for the video (fictional data)', () => {
   it('has fictional people only, a mix of tasks, and real AI briefs with sources and no emails', async () => {
     const { SHOWCASE_BRIEFS, SHOWCASE_CONTACTS, SHOWCASE_EVENTS } = await import('../data/showcase');
     const { followUpTasks } = await import('../lib/followups');
-    expect(SHOWCASE_EVENTS.every((e) => e.start.startsWith('2026-12-'))).toBe(true);
+    expect(SHOWCASE_EVENTS.every((e) => /^2026-1[12]-/.test(e.start))).toBe(true); // Nov 9 – Dec 13, 2026
     expect(SHOWCASE_CONTACTS.every((c) => !c.email || c.email.endsWith('@example.com'))).toBe(true);
     expect(new Set(followUpTasks(SHOWCASE_CONTACTS).map((t) => t.type))).toEqual(new Set(['connect', 'thanks', 'reply', 'followup']));
     for (const run of Object.values(SHOWCASE_BRIEFS)) {

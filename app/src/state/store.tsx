@@ -12,7 +12,7 @@ import { companiesFromAttendees, companyFromDomain, TYPE_LABELS, type Classifica
 import { trackOverride, useClassifications, type ClassifiedEvent } from './classification';
 import { extractionFingerprint, useExtractions } from './extraction';
 import { DEMO_GOOGLE_EVENTS } from '../data/demoCalendar';
-import { SHOWCASE_BRIEFS, SHOWCASE_CONTACTS, SHOWCASE_EVENTS, SHOWCASE_KEY } from '../data/showcase';
+import { SHOWCASE_BRIEFS, SHOWCASE_CONTACTS, SHOWCASE_DISCOVER, SHOWCASE_EVENTS, SHOWCASE_KEY, SHOWCASE_PROFILE, SHOWCASE_SAVED_ARTICLES } from '../data/showcase';
 import { fetchAccount, fetchAccountState, fetchCalendarEvents, postAuth, saveAccountState, SIGNED_OUT, toUserEvent } from '../services/google';
 import type { AiBriefRun, Article, AiEventInput, ChatMessage, ClassCacheEntry, Contact, DiscoverState, EventDetails, EventExtraction, GoogleAccount, LabNodePosition, PersistedState, Profile, QuestionState, UserEvent } from '../types';
 
@@ -167,7 +167,16 @@ export function StoreProvider({ children }: { children: ReactNode }) {
     }
     setDemoMode(true);
     setShowcase(true);
-    setState((s) => ({ ...s, contacts: SHOWCASE_CONTACTS, aiBriefs: { ...s.aiBriefs, ...SHOWCASE_BRIEFS } }));
+    setState((s) => ({
+      ...s,
+      profile: SHOWCASE_PROFILE,
+      contacts: SHOWCASE_CONTACTS,
+      aiBriefs: { ...s.aiBriefs, ...SHOWCASE_BRIEFS },
+      discover: SHOWCASE_DISCOVER,
+      savedArticles: SHOWCASE_SAVED_ARTICLES,
+      savedArticleIds: SHOWCASE_SAVED_ARTICLES.map((a) => a.id),
+      labPositions: {},
+    }));
   }, []);
   const enterDemo = useCallback(() => {
     writeDemoFlag(true);

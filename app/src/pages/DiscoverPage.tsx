@@ -22,7 +22,7 @@ const FILTERS: Array<{ id: string; label: string; test: (e: DiscoverEvent) => bo
 ];
 
 export function DiscoverPage() {
-  const { state, updateDiscover, addUserEvent, googleEvents, google } = useStore();
+  const { state, updateDiscover, addUserEvent, googleEvents, google, showcase } = useStore();
   // No manual refresh: new events are found on their own (web once a day; emails and CampusGroups every 3 hours).
   const { running, error } = useDiscoverRefresh();
   const [filter, setFilter] = useState('all');
@@ -31,7 +31,8 @@ export function DiscoverPage() {
   const calendar = useMemo(() => [...state.userEvents, ...googleEvents], [state.userEvents, googleEvents]);
   const list = useMemo(() => visibleEvents(d, state.profile, calendar).filter((e) => (filter === 'high' ? isHighPriority(e, state.profile) : FILTERS.find((f) => f.id === filter)!.test(e))), [d, state.profile, calendar, filter]);
 
-  if (!google.signedIn) {
+  // Demo: only the showcase week has (fictional) Discover events; otherwise Discover needs an account.
+  if (!google.signedIn && !showcase) {
     return (
       <div className="page">
         <h1>Discover</h1>
@@ -55,8 +56,8 @@ export function DiscoverPage() {
       </div>
       <p className="muted small">
         {d.lastWebAt ? `Web checked ${new Date(d.lastWebAt).toLocaleString('en-US', { dateStyle: 'medium', timeStyle: 'short' })}` : 'Web not checked yet'} ·{' '}
-        {google.gmailConnected ? (d.lastMailAt ? `emails checked ${new Date(d.lastMailAt).toLocaleString('en-US', { dateStyle: 'medium', timeStyle: 'short' })}` : 'emails not checked yet') : <Link to="/settings">connect Gmail to include your newsletters</Link>} ·{' '}
-        {d.icalUrl ? 'CampusGroups connected' : <Link to="/settings">add your CampusGroups calendar</Link>}
+        {google.gmailConnected ? (d.lastMailAt ? `emails checked ${new Date(d.lastMailAt).toLocaleString('en-US', { dateStyle: 'medium', timeStyle: 'short' })}` : 'emails not checked yet') : <Link to="/settings">connect Gmail to include your newsletters</Link>}
+        {d.icalUrl ? ' · CampusGroups connected' : ''}
       </p>
       {google.gmailConnected && d.mailStats && (
         <p className="muted small" role="status">
