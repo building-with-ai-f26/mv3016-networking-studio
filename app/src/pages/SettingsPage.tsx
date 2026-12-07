@@ -16,6 +16,14 @@ export function SettingsPage() {
   const [errors, setErrors] = useState<Record<string, string>>({});
   const [confirmReset, setConfirmReset] = useState(false);
   const [toast, showToast] = useToast();
+  // Release running on the server (shown at the bottom; used to check a rollback).
+  const [version, setVersion] = useState<{ version: string; startedAt: string } | null>(null);
+  useEffect(() => {
+    fetch('/api/health')
+      .then((r) => (r.ok ? r.json() : null))
+      .then((d) => d?.version && setVersion({ version: d.version, startedAt: d.startedAt }))
+      .catch(() => {});
+  }, []);
   const uid = useId();
 
   // If stored profile changes (e.g. demo reset), reload the draft.
@@ -295,6 +303,11 @@ export function SettingsPage() {
           </button>
         </div>
       </form>
+      {version && (
+        <p className="muted small" style={{ textAlign: 'center', marginTop: 18 }} data-testid="app-version">
+          App version {version.version} · running since {new Date(version.startedAt).toLocaleString('en-US', { dateStyle: 'medium', timeStyle: 'short' })}
+        </p>
+      )}
 
       {confirmReset && (
         <ConfirmDialog

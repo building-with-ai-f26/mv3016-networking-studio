@@ -25,6 +25,9 @@ const PORT = Number(process.env.API_PORT || process.env.PORT || 8787); // npm ru
 const HOST = process.env.HOST || '127.0.0.1';
 const PUBLIC_HTTPS = (process.env.PUBLIC_URL ?? '').startsWith('https://');
 const MODEL = process.env.GEMINI_MODEL || 'gemini-3.5-flash-lite';
+// Which release is running (Render sets RENDER_GIT_COMMIT on each deploy): used to check rollbacks.
+const VERSION = (process.env.RENDER_GIT_COMMIT || process.env.APP_VERSION || 'local').slice(0, 7);
+const STARTED_AT = new Date().toISOString();
 const MAX_OUTPUT_TOKENS = Number(process.env.GEMINI_MAX_OUTPUT_TOKENS || 4000);
 // Paid-tier prices per 1M tokens, used to show "cost per run". Update them if you change the model.
 const PRICES = {
@@ -447,7 +450,7 @@ const server = createServer(async (req, res) => {
   if (!process.env.GOOGLE_CLIENT_ID || !process.env.GEMINI_API_KEY) loadEnv(); // picks up keys added while running
   const url = new URL(req.url ?? '/', `http://localhost:${PORT}`);
   if (req.method === 'GET' && url.pathname === '/api/health') {
-    return send(res, 200, { ok: true, aiConfigured: Boolean(process.env.GEMINI_API_KEY), model: MODEL });
+    return send(res, 200, { ok: true, version: VERSION, startedAt: STARTED_AT, aiConfigured: Boolean(process.env.GEMINI_API_KEY), model: MODEL });
   }
   if (!['GET', 'HEAD', 'OPTIONS'].includes(req.method ?? 'GET') && !isAllowedOrigin(req.headers, ALLOWED_ORIGINS)) {
     return send(res, 403, { error: 'Request from another website blocked.' });
