@@ -40,8 +40,8 @@ app/                  The app (all commands run here)
     lib/analytics.ts    PostHog (masked session replay; no names or free text in events)
     state/              App store (per-account data via /api/state; demo in localStorage) + classification hook
     services/           Browser calls to the local server (never to Gemini or Google directly)
-    data/               Sample data: demo week, fictional demo calendar, sample briefs
-    test/               Vitest tests (179), incl. access-control.test.ts (two accounts against the real server)
+    data/               Sample data: demo week, fictional demo calendar, sample briefs; showcase.ts = fictional showcase week for the video (/calendar?showcase=1)
+    test/               Vitest tests (182), incl. access-control.test.ts (two accounts against the real server)
   .data/              Local fallback store when Supabase is not configured (git-ignored)
   .env                Secrets (git-ignored). Template: ../.env.example
 supabase/migrations/  Database schema, tracked in git (run in Supabase → SQL Editor)
@@ -107,7 +107,11 @@ The live app is one Render **Web Service**. The Node server (`app/server/index.m
 
 **Verify the live site (agent):** `curl <URL>/api/health` → `{"ok":true,…}`; open `<URL>` → login screen; "Explore the demo" works on a phone width (390px); Google sign-in returns to `<URL>/calendar`; PostHog Activity shows `$pageview` from the live host.
 
-**Roll back:** Render → the service → **Events** → pick the last good deploy → **Rollback**.
+**Check which release is live:** `curl <URL>/api/health` → `version` (first 7 characters of the commit), also shown at the bottom of Settings. Saving an environment variable in Render can redeploy the *old* release: after a code change always use **Deploy latest commit** and check the version.
+
+**Roll back (tested 2026-12-06: live again in ~15–20 s):** Render → the service → **Deploys** → the row of the last good release → **Rollback** → wait for **Live** → check `version` in `/api/health`. To go forward again, **Rollback** on the newer row (or **Deploy latest commit**).
+
+**Logs:** Render → the service → a deploy row (build log) and **Logs** (runtime log).
 
 ## 7. Ask me first (stop and ask the human)
 - Deleting data or files, running SQL that changes or drops tables, or touching the production database (Supabase) beyond normal app use.

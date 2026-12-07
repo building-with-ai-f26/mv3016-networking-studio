@@ -3,11 +3,17 @@
 > **One-line pitch:** for students who are recruiting. It reads your calendar, prepares you for every networking event with a researched brief, and helps you follow up with the people you meet.
 
 - **Builder:** `mv3016` · NYU Stern "Building with AI" (Fall 2026) · **Lane:** Beginner
-- **Live app (Build 4):** https://networking-studio.onrender.com. Google sign-in is in testing mode, so only invited test users can log in. "Explore the demo" works for anyone.
-- **Product Page & Living PRD:** https://building-with-ai-f26.github.io/mv3016-networking-studio/ (PRD v4 with the Track A evals, and the build log)
+- **Live app (Build 5, launched):** https://networking-studio.onrender.com. Google sign-in is in testing mode, so only invited test users can log in. "Explore the demo" works for anyone.
+- **Product Page & Living PRD:** https://building-with-ai-f26.github.io/mv3016-networking-studio/ (final PRD v5, the Track A evals, the build log and the 2-minute video)
 - **Security audit:** [`SECURITY.md`](./SECURITY.md)
 
-## Current status: Build 4 (due Nov 30): Track A evals
+## Current status: Build 5 (due Dec 7): launched
+
+- **Live and operated:** build and runtime logs on Render, a tested rollback (previous release live in ~15–20 s), the running release in Settings and `/api/health`, keys only in environment variables, the Supabase secret key rotated, prepaid AI credit with no auto-reload plus a $5 monthly app budget. Details in [`SECURITY.md`](./SECURITY.md).
+- **Try it without an account:** https://networking-studio.onrender.com/calendar?showcase=1 (a fictional showcase week with real companies and invented people).
+- **Product polish:** Done on follow-up tasks, a closed-by-default To do with an "N pending" badge, "Stop using Gmail", a cleaner calendar and Settings, a new app icon.
+
+### Build 4 (Nov 30): Track A evals
 
 Every AI output was measured with a rubric on 40 fixed test inputs (20 calendar events, 20 briefs; normal, messy and adversarial), before and after, with a blind AI judge for briefs. Results and method: PRD v4 on the Product Page and [`app/evals/`](./app/evals/).
 - **Finding networking events:** 7.5 → **9.9/10** with the same cheap model (safe filters first, then the AI reads every other event).
@@ -29,7 +35,7 @@ Stack:
 - **Supabase** Postgres, server-only, with Row Level Security.
 - Gemini, and PostHog with masked session replay.
 
-There are 179 automated tests.
+There are 182 automated tests.
 
 ## Repository map
 
@@ -51,7 +57,7 @@ git clone https://github.com/building-with-ai-f26/mv3016-networking-studio.git
 cd mv3016-networking-studio/app
 npm install
 npm run dev        # app at http://localhost:5173 + server on :8787
-npm test           # 179 tests, no API cost
+npm test           # 182 tests, no API cost
 ```
 
 Keys go only in `app/.env` (git-ignored). The template is in `.env.example`. Full setup and deploy steps are in [`AGENTS.md`](./AGENTS.md).

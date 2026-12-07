@@ -193,7 +193,9 @@
     <section id="live-demo">
       <h2>Product Showcase (Prototype / Live App / 2-Min Video)</h2>
       <p>
-        <strong>Current Status:</strong> Build 4 (Track A): every AI output was measured with a rubric on 40 fixed test inputs, before and after. The calendar now finds networking events with 9.9/10 (from 7.5), and briefs are written by Gemini 4 Hydrogen: 17.1/20 with zero invented facts (from 12.8 and 20 serious mistakes). Scorecard and method in <a href="#prd">PRD v4</a>. Industry News now shows real headlines, updated daily.<br />
+        <strong>Current Status:</strong> Build 5: the product is launched on <a href="https://networking-studio.onrender.com">networking-studio.onrender.com</a> with logs, a tested rollback (back in under 20 seconds), keys only in environment variables and spending caps. See <a href="#prd">PRD v5</a>.<br />
+        <strong>Try it (2 minutes, no account needed):</strong> 1) open <a href="https://networking-studio.onrender.com/calendar?showcase=1">the showcase week</a> (first load can take ~50 seconds while the free server wakes up); 2) open the brief of the Mastercard info session and click any source number; 3) go to Contacts → To do and open Daniel Ortiz to see the follow-up history. The showcase week is fictional: real companies, invented people. To use your own calendar, ask me to add your Google account as a test user.<br />
+        Build 4 (Track A): every AI output was measured with a rubric on 40 fixed test inputs, before and after. The calendar now finds networking events with 9.9/10 (from 7.5), and briefs are written by Gemini 4 Hydrogen: 17.1/20 with zero invented facts (from 12.8 and 20 serious mistakes). Scorecard and method in <a href="#prd">PRD v4</a>. Industry News now shows real headlines, updated daily.<br />
         Build 3: the app is <strong>live</strong> at <a href="https://networking-studio.onrender.com">networking-studio.onrender.com</a> (Render + Supabase). Students sign in with Google, see only their networking events, get a <strong>researched AI brief</strong> (Gemini with Google Search, every fact linked to its source), follow up with the people they met (LinkedIn, email drafts they approve) and discover real NYC events that fit their goals. Google sign-in is in testing mode, so only invited test users can log in; anyone can use the demo mode.<br />
         <strong>Security:</strong> see <a href="https://github.com/building-with-ai-f26/mv3016-networking-studio/blob/main/SECURITY.md">SECURITY.md</a>.<br />
         <strong>Demo:</strong> screenshots below (click to enlarge). All screenshots use demo data: the people, clubs and events are fictional.
@@ -202,6 +204,18 @@
         <figure class="shot">
           <a href="screenshots/22-eval-scorecard.png"><img src="screenshots/22-eval-scorecard.png" alt="Build 4 eval scorecard: calendar 7.5 to 9.9 out of 10; briefs 12.8 to 17.1 out of 20 with Gemini 4 Hydrogen and zero serious mistakes" loading="lazy" /></a>
           <figcaption><strong>Build 4 · Eval scorecard</strong> (Track A): same 40 test inputs before and after, briefs graded blind</figcaption>
+        </figure>
+        <figure class="shot">
+          <a href="screenshots/24-render-rollback-to-34c165c.png"><img src="screenshots/24-render-rollback-to-34c165c.png" alt="Render deploy page: rolled back by me via the dashboard to the previous release, live in 15.7 seconds" loading="lazy" /></a>
+          <figcaption><strong>Build 5 · Rollback test:</strong> previous release live in 15.7 s, and back to the current one in 11.2 s</figcaption>
+        </figure>
+        <figure class="shot">
+          <a href="screenshots/23-render-deploys-list.png"><img src="screenshots/23-render-deploys-list.png" alt="Render deploys list: every release with its commit and a Rollback button" loading="lazy" /></a>
+          <figcaption>Every release with its commit and a one-click Rollback</figcaption>
+        </figure>
+        <figure class="shot">
+          <a href="screenshots/27-render-runtime-logs.png"><img src="screenshots/27-render-runtime-logs.png" alt="Render runtime logs: server start and AI calls with tokens and cost" loading="lazy" /></a>
+          <figcaption>Runtime logs: each AI call with its tokens and cost (no personal data)</figcaption>
         </figure>
         <figure class="shot">
           <a href="screenshots/19-brief-v4-key-ideas.png"><img src="screenshots/19-brief-v4-key-ideas.png" alt="Shorter brief for a Mastercard info session: 3 key ideas at the top of Big picture, every fact cited" loading="lazy" /></a>
@@ -285,7 +299,7 @@
         </figure>
       </div>
       <p class="meta">
-        The first four screenshots are from Build 4 (live app, demo data). The next six are from Build 3. The next three are from Build 2 (login, calendar filtering, first AI brief without web search). The rest are from Build 1, with illustrative sample content. The two-minute video comes in Build 5.
+        The scorecard is from Build 4; the next three are Build 5 launch ops (Render). Then four more from Build 4 (live app, demo data). The next six are from Build 3. The next three are from Build 2 (login, calendar filtering, first AI brief without web search). The rest are from Build 1, with illustrative sample content. 
       </p>
     </section>
 
@@ -495,23 +509,44 @@
         <li><strong>Next:</strong> from the outside review, a shorter first view (two top questions first, financials and other details behind a click); tell the writer to tie each section to the student's goals (the “Your angle” effect, without the section); test whether a cheaper research model can work for single-company events; LinkedIn and Otter/Granola integrations; a daily background calendar sync.</li>
       </ul>
 
-      <h3>6. Unit Economics & Analytics Snapshot (Updated Weekly)</h3>
+      <h3>6. PRD v5 (Build 5): Launch, Operations and Final State</h3>
+      <p><strong>Riskiest assumption now:</strong> someone other than me can complete the whole workflow on the live app, alone, and the app can be run safely: no exposed keys, capped spending, and a fast way back if a release breaks.</p>
+      <p><strong>The product at launch:</strong></p>
+      <ol>
+        <li><strong>Calendar:</strong> reads Google Calendar (read-only, the last 4 weeks to the next 2 weeks), hides classes, club syncs, recurring meetings, personal events and spam, and keeps networking events (safe filters, then Gemini 3.5 Flash-Lite).</li>
+        <li><strong>Brief:</strong> a research agent (Gemini 3.8 Flash + Google Search) and a writer (Gemini 4 Hydrogen): 3 key ideas, people, company, latest results, news with why it matters, questions; every fact cited. About $0.09 per brief.</li>
+        <li><strong>Follow-up:</strong> people met at events wait in To do (Connect or Dismiss); contacts track emails, replies, LinkedIn and coffee chats; tasks to thank, reply or follow up can be opened (AI email draft, sent only after a confirm) or marked Done when done outside the app.</li>
+        <li><strong>Discover</strong> (real NYC events) and <strong>Industry News</strong> (real headlines from the last week, updated daily).</li>
+      </ol>
+      <p><strong>Operations (Build 5 checklist):</strong></p>
+      <ul>
+        <li><strong>Hosting:</strong> Render web service (one Node server for the app and the API) + Supabase Postgres. Each release is a git commit deployed from the dashboard; the running release is shown at the bottom of Settings and in <code>/api/health</code>.</li>
+        <li><strong>Logs:</strong> Render keeps the build log of each deploy and the runtime log (server start, each AI call with tokens and cost, errors). Logs never include emails, names or event titles.</li>
+        <li><strong>Rollback test (Dec 6):</strong> rolled back from <code>5cad430</code> to the previous release <code>34c165c</code> with one click: live in 15.7 s (about 20 s end to end, measured by polling <code>/api/health</code>); then back to <code>5cad430</code> in 11.2 s. Goal: under 2 minutes.</li>
+        <li><strong>Keys:</strong> only in <code>app/.env</code> (git-ignored) and Render environment variables. Searched the whole git history and the live site's JavaScript: no keys. The Supabase secret key was rotated before launch. Details in <a href="https://github.com/building-with-ai-f26/mv3016-networking-studio/blob/main/SECURITY.md">SECURITY.md</a>.</li>
+        <li><strong>Spending caps:</strong> Gemini runs on prepaid credit with no auto-reload (when it hit $0 on Nov 30, Google simply stopped answering), plus the app's own $5 monthly AI budget and per-visitor rate limits.</li>
+        <li><strong>Analytics:</strong> PostHog on this page and the live app (page views, clicks, key actions such as brief_generated, contact_added, followup_marked_done) with session replay that masks all text and inputs.</li>
+      </ul>
+      <p><strong>Changes this week:</strong> a cleaner calendar (week centered, no goals line), Contacts with a closed-by-default To do, an “N pending” badge and Done on follow-up tasks, “Stop using Gmail”, simulated reminder settings removed, the Lab tab removed (to come back later), a new app icon, a fix for email drafts of contacts without an event, and a fictional showcase week for the demo and the video.</p>
+      <p><strong>Known limits and next steps:</strong> Google sign-in is in testing mode (test users only, sign in again every 7 days); the free server sleeps after 15 minutes. Next: import LinkedIn connections from LinkedIn's own export (the official API doesn't share contacts), paste notes from Granola or Otter into a contact, a daily background calendar sync, and the news map (Lab) back.</p>
+
+      <h3>7. Unit Economics & Analytics Snapshot (Updated Weekly)</h3>
       <div class="grid-2">
         <div class="stat-box">
           <div class="stat-label">Cumulative Build Spend</div>
-          <div class="stat-value">≈ $20 of Gemini through Nov 30 (the $20 prepaid credit; Build 4 evals were most of it) · Render, Supabase and PostHog on free plans</div>
+          <div class="stat-value">≈ $20.40 of Gemini through Dec 6 (the first $20 prepaid credit ran out during the Build 4 evals; Build 5 ≈ $0.40) · Render, Supabase and PostHog on free plans</div>
         </div>
         <div class="stat-box">
           <div class="stat-label">Est. Cost Per User Run</div>
           <div class="stat-value">≈ $0.09 per researched brief (research ≈ $0.03 with 3.8 Flash + writing ≈ $0.055 with Gemini 4 Hydrogen; ~35 searches, free up to 5,000/month) · calendar ≈ $0.0005 per event, read once · news ≈ $0.004 per day · hard cap $5/month</div>
         </div>
         <div class="stat-box">
-          <div class="stat-label">User Evidence (Analytics from Build 3)</div>
+          <div class="stat-label">User Evidence (Analytics)</div>
           <div class="stat-value">PostHog on this page and the live app (page views, brief_generated, email_sent, contact_dismissed, discover_register_clicked…) with masked replay; my own test sessions plus invited test users</div>
         </div>
         <div class="stat-box">
           <div class="stat-label">Sponsor Call (Week 6)</div>
-          <div class="stat-value">TBD</div>
+          <div class="stat-value">Coming with the Sponsor Memo (Dec 14)</div>
         </div>
       </div>
     </section>
@@ -616,9 +651,18 @@
       <div class="log-entry">
         <h3>Build 5 · Ship.installer: Launch Ops, Rollback Check & 2-Min Video (Due Dec 7)</h3>
         <ul>
-          <li><strong>Launch Ops & Safety:</strong> [Verified no exposed keys, set spend cap, tested 2-minute rollback]</li>
-          <li><strong>2-Minute Video & Final Polish:</strong> [Link/embed above]</li>
-          <li><strong>Cost & time this week:</strong> $[0.00] · [0] hours</li>
+          <li><strong>What shipped:</strong> the launch checklist on the live app: build and runtime logs, a tested rollback (previous release live in 15.7 s, back in 11.2 s), the running release shown in Settings and <code>/api/health</code>, the Supabase secret key rotated, a new secret scan, and the spending caps. Product polish: Done on follow-up tasks, a closed-by-default To do with an “N pending” badge, “Stop using Gmail”, a cleaner calendar and Settings, the Lab tab removed for now, a new app icon, and a fictional showcase week for the demo and the 2-minute video. 182 automated tests pass.</li>
+          <li><strong>What changed in the PRD:</strong> PRD v5 above: the final workflow, how to try it without an account, the operations checklist, and what comes next (LinkedIn export import, Granola/Otter notes, daily sync).</li>
+          <li><strong>Problems and how they were fixed:</strong>
+            <ul>
+              <li><strong>Email drafts failed with “Event title is required”</strong> for contacts without an event (added by hand). Fix: the draft is then about the conversation with that person.</li>
+              <li><strong>Saving an environment variable in Render redeployed the old release.</strong> Fix: always use “Deploy latest commit” and check the version shown in Settings.</li>
+              <li><strong>Tasks done outside the app (a thank-you on LinkedIn) stayed open forever.</strong> Fix: a Done button that closes the task and logs it in the contact's history.</li>
+              <li><strong>The demo used an old sample week.</strong> Fix: a fictional showcase week for this week with real AI briefs, checked so no real person's data appears.</li>
+            </ul>
+          </li>
+          <li><strong>What I learned:</strong> shipping is more than deploying: knowing which release is live, reading logs and being able to go back in seconds is what makes changes safe. Google can only revoke all of an app's access at once, so “Stop using Gmail” has to live inside the app. LinkedIn's official API doesn't share contacts, so the realistic path is LinkedIn's own data export.</li>
+          <li><strong>Cost & time this week:</strong> ≈ $0.40 (Gemini: 3 showcase briefs and app use; Render, Supabase and PostHog free) · 3 hours</li>
         </ul>
       </div>
     </section>
