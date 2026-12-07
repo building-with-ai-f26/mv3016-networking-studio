@@ -9,7 +9,7 @@ import { useStore } from '../state/store';
 import type { Profile } from '../types';
 
 export function SettingsPage() {
-  const { state, updateProfile, resetDemo, persistStatus, google, signOutGoogle, disconnectGoogle, exitDemo } = useStore();
+  const { state, updateProfile, resetDemo, persistStatus, google, signOutGoogle, disconnectGoogle, exitDemo, stopGmail } = useStore();
   const navigate = useNavigate();
   const location = useLocation();
   const [draft, setDraft] = useState<Profile>(state.profile);
@@ -222,14 +222,25 @@ export function SettingsPage() {
                 <strong>Gmail</strong> <span className="chip small">Read + drafts</span>
                 <p className="muted small" style={{ margin: '4px 0 0' }} role="status">
                   {google.gmailConnected
-                    ? 'Connected. On each event: find related emails and write drafts. Nothing is ever sent without your click.'
+                    ? 'Connected. On each event: find related emails and write drafts. Nothing is ever sent without your click. “Stop using Gmail” turns it off in the app; to remove the permission at Google too, use Disconnect above.'
                     : 'Find emails related to an event and write thank-you or follow-up drafts. The app can read and create drafts, never delete, and only sends when you click Send.'}
                 </p>
               </div>
-              {!google.gmailConnected && (
+              {!google.gmailConnected ? (
                 <a className="btn" href="/auth/google/start?step=gmail">
                   Connect Gmail
                 </a>
+              ) : (
+                <button
+                  type="button"
+                  className="btn secondary"
+                  onClick={async () => {
+                    await stopGmail();
+                    showToast('Gmail turned off. The app no longer reads emails or writes drafts.');
+                  }}
+                >
+                  Stop using Gmail
+                </button>
               )}
             </div>
           )}
@@ -241,15 +252,7 @@ export function SettingsPage() {
 
         <section className="card settings-section" aria-labelledby={`${uid}-brief`}>
           <h2 id={`${uid}-brief`}>Brief preferences</h2>
-          <ul className="clean small" style={{ paddingLeft: 20 }}>
-            <li>Preparation brief: 48 hours before each event (simulated in demo mode).</li>
-            <li>Email reminder: 24 hours before each event (never sent in demo mode).</li>
-          </ul>
-          <label style={{ display: 'flex', gap: 10, alignItems: 'center', marginTop: 10, minHeight: 44 }}>
-            <input type="checkbox" checked={draft.showEmailPreview} onChange={(e) => set('showEmailPreview', e.target.checked)} style={{ width: 20, height: 20 }} />
-            Show “Preview reminder email” on event pages (preview only)
-          </label>
-          <label htmlFor={`${uid}-lang`} style={{ display: 'block', marginTop: 14, fontWeight: 600 }}>
+          <label htmlFor={`${uid}-lang`} style={{ display: 'block', marginTop: 4, fontWeight: 600 }}>
             Brief language
           </label>
           <select

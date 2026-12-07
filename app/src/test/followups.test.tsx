@@ -164,8 +164,13 @@ describe('Follow-up flow (in the app)', () => {
   it('people from past networking events are added to Contacts automatically; Connect opens their follow-up', async () => {
     setup();
     const user = userEvent.setup();
+    // To do starts closed and opens with a click (Build 5).
+    const toggle = await screen.findByRole('button', { name: /To do/ });
+    expect(toggle).toHaveAttribute('aria-expanded', 'false');
+    const box = toggle.closest('section')!;
+    expect(box).not.toHaveTextContent('Jordan Lee');
+    await user.click(toggle);
     // One To do list: the person appears once, with Connect / Dismiss right there (no separate "Connect with…" task).
-    const box = (await screen.findByRole('heading', { name: /To do/ })).closest('section')!;
     expect(box).toHaveTextContent('Jordan Lee');
     expect(box).not.toHaveTextContent('Connect with Jordan Lee');
     expect(screen.queryByRole('heading', { name: /New from your events/ })).toBeNull();
@@ -186,7 +191,9 @@ describe('Follow-up flow (in the app)', () => {
   it('Dismiss removes the person and they never come back', async () => {
     setup();
     const user = userEvent.setup();
-    const box = (await screen.findByRole('heading', { name: /To do/ })).closest('section')!;
+    const toggle = await screen.findByRole('button', { name: /To do/ });
+    await user.click(toggle);
+    const box = toggle.closest('section')!;
     await user.click(within(box as HTMLElement).getByRole('button', { name: 'Dismiss Jordan Lee' }));
     expect(screen.queryByRole('heading', { name: /To do/ })).toBeNull();
     await new Promise((ok) => setTimeout(ok, 50));

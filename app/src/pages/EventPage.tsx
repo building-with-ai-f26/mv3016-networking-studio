@@ -1,8 +1,7 @@
-import { ArrowLeft, CalendarDays, Clock, FileDown, FileText, Loader2, Mail, MapPin, PencilLine, RefreshCw, Sparkles, Trash2 } from 'lucide-react';
+import { ArrowLeft, CalendarDays, Clock, FileDown, FileText, Loader2, MapPin, PencilLine, RefreshCw, Sparkles, Trash2 } from 'lucide-react';
 import { useEffect, useState } from 'react';
 import { useLocation, useNavigate, useParams } from 'react-router-dom';
 import { BriefStatusPill } from '../components/BriefStatusPill';
-import { Dialog } from '../components/Dialog';
 import { BriefDocument, IllustrativeTag } from '../components/brief/BriefDocument';
 import { AiBriefDocument } from '../components/brief/AiBriefDocument';
 import { AiChatPanel } from '../components/brief/AiChatPanel';
@@ -18,7 +17,7 @@ import { track } from '../lib/analytics';
 import { TYPE_LABELS } from '../lib/classifier';
 import { SEED_EVENTS } from '../data/seed';
 import { formatDateTime, formatLongDate, formatTimeRange, mondayOf, nyDateKey, tzAbbrev } from '../lib/time';
-import { emailPreview, productionSchedule } from '../services/mockServices';
+import { productionSchedule } from '../services/mockServices';
 import { useStore } from '../state/store';
 import { NotFoundPage } from './NotFoundPage';
 
@@ -43,7 +42,6 @@ function EventView({ eventId }: { eventId: string }) {
   const navigate = useNavigate();
   const location = useLocation();
   const [speakers, setSpeakers] = useState<string[]>([]);
-  const [showEmail, setShowEmail] = useState(false);
   const [toast, showToast] = useToast();
   useEffect(() => track('event_opened', { event_id: eventId }), [eventId]);
 
@@ -59,7 +57,6 @@ function EventView({ eventId }: { eventId: string }) {
   };
 
   const toggleSpeaker = (id: string) => setSpeakers((s) => (s.includes(id) ? s.filter((x) => x !== id) : [...s, id]));
-  const email = emailPreview(event, brief, state.profile);
 
   return (
     <div className="page">
@@ -100,11 +97,6 @@ function EventView({ eventId }: { eventId: string }) {
               before). No emails are sent in this demo.
             </div>
           </div>
-          {state.profile.showEmailPreview && status === 'ready' && (
-            <button type="button" className="btn secondary small" onClick={() => setShowEmail(true)}>
-              <Mail size={15} aria-hidden /> Preview reminder email
-            </button>
-          )}
         </div>
       </div>
 
@@ -145,30 +137,6 @@ function EventView({ eventId }: { eventId: string }) {
         </>
       )}
 
-      {showEmail && (
-        <Dialog
-          title="Reminder email preview"
-          onClose={() => setShowEmail(false)}
-          footer={
-            <button type="button" className="btn" onClick={() => setShowEmail(false)}>
-              Close preview
-            </button>
-          }
-        >
-          <p className="notice info small">Preview only. Nothing is sent and no email is scheduled in demo mode.</p>
-          <div className="email-preview">
-            <dl>
-              <dt>To</dt>
-              <dd>{email.to}</dd>
-              <dt>Would send</dt>
-              <dd>{email.scheduledFor}</dd>
-              <dt>Subject</dt>
-              <dd>{email.subject}</dd>
-            </dl>
-            <div style={{ whiteSpace: 'pre-line' }}>{email.body}</div>
-          </div>
-        </Dialog>
-      )}
       {toast}
     </div>
   );

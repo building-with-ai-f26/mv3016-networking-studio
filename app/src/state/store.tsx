@@ -52,6 +52,8 @@ interface StoreValue {
   googleLoading: boolean;
   reloadGoogleCalendar: () => Promise<void>;
   signOutGoogle: () => Promise<void>;
+  /** "Stop using Gmail" (app-side; Connect Gmail turns it on again). */
+  stopGmail: () => Promise<void>;
   disconnectGoogle: () => Promise<void>;
   /** Finds a manual or Google event by id. */
   findUserEvent: (id: string) => UserEvent | undefined;
@@ -210,6 +212,11 @@ export function StoreProvider({ children }: { children: ReactNode }) {
     setGoogle((g) => ({ ...g, signedIn: false, email: null, name: null, calendarConnected: false }));
     setGoogleEvents([]);
     setState(loadState().state);
+  }, []);
+
+  const stopGmail = useCallback(async () => {
+    const r = await fetch('/api/gmail/stop', { method: 'POST', credentials: 'same-origin' }).catch(() => null);
+    if (r?.ok) setGoogle((g) => ({ ...g, gmailConnected: false }));
   }, []);
 
   const signOutGoogle = useCallback(async () => {
@@ -549,6 +556,7 @@ export function StoreProvider({ children }: { children: ReactNode }) {
     googleLoading,
     reloadGoogleCalendar,
     signOutGoogle,
+    stopGmail,
     disconnectGoogle,
     findUserEvent,
     demoMode,

@@ -65,6 +65,28 @@ describe('Settings', () => {
     vi.unstubAllGlobals();
   });
 
+  it('Gmail: "Stop using Gmail" turns it off in the app and offers Connect Gmail again; no simulated reminder settings', async () => {
+    const me = { configured: true, signedIn: true, email: 'student@example.com', calendarConnected: true, gmailConnected: true };
+    const fetchMock = vi.fn(async (url: string) => {
+      if (url === '/api/state') return new Response(JSON.stringify({ state: onboardedAccountState() }));
+      if (url === '/api/me') return new Response(JSON.stringify(me));
+      if (url === '/api/gmail/stop') return new Response('{"ok":true}');
+      if (url === '/api/calendar/events') return new Response(JSON.stringify({ events: [] }));
+      return new Response('{}', { status: 404 });
+    });
+    vi.stubGlobal('fetch', fetchMock);
+    const user = userEvent.setup();
+    renderApp('/settings');
+    await user.click(await screen.findByRole('button', { name: 'Stop using Gmail' }));
+    expect(fetchMock).toHaveBeenCalledWith('/api/gmail/stop', expect.objectContaining({ method: 'POST' }));
+    expect(await screen.findByRole('link', { name: 'Connect Gmail' })).toHaveAttribute('href', '/auth/google/start?step=gmail');
+    expect(screen.queryByText(/Preview reminder email/)).not.toBeInTheDocument();
+    expect(screen.queryByText(/48 hours before each event/)).not.toBeInTheDocument();
+    expect(screen.queryByRole('heading', { name: 'Removed events' })).not.toBeInTheDocument();
+    expect(screen.queryByText(/CampusGroups calendar/)).not.toBeInTheDocument();
+    vi.unstubAllGlobals();
+  });
+
   it('reset demo data requires confirmation and restores samples', async () => {
     const user = userEvent.setup();
     renderApp('/settings');

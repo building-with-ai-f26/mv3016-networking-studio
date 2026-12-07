@@ -4,7 +4,7 @@ import { createServer } from 'node:http';
 import { createReadStream, existsSync, statSync } from 'node:fs';
 import { extname, join, normalize } from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { GMAIL_COMPOSE_SCOPE, GMAIL_READ_SCOPE, googleAccess, handleCalendarEvents, handleCallback, handleDisconnect, handleMe, handleSignOut, handleStart, sessionEmail } from './google.mjs';
+import { GMAIL_COMPOSE_SCOPE, GMAIL_READ_SCOPE, googleAccess, handleCalendarEvents, handleCallback, handleDisconnect, handleMe, handleSignOut, handleStart, handleStopGmail, sessionEmail } from './google.mjs';
 import { MAX_STATE_BYTES, readUserState, writeUserState } from './userState.mjs';
 import { buildClassifyRequest, parseClassifyResponse, validateClassifyInput } from './classify.mjs';
 import { buildExtractRequest, parseExtractResponse, validateExtractInput } from './extract.mjs';
@@ -188,7 +188,8 @@ async function handleCompose(req, res) {
     briefSummary: str(body.briefSummary, 3000),
     notes: str(body.notes, 2000),
   };
-  if (!input.event.title) return send(res, 400, { error: 'Event title is required.' });
+  // No event (a contact added by hand, or an event without a title): write about "our recent conversation" instead of failing.
+  if (!input.event.title) input.event.title = input.recipientName ? `Recent conversation with ${input.recipientName}` : 'Recent networking conversation';
   try {
     const { ok, status, data } = await gemini(composeRequest(input), 30_000);
     if (!ok) return send(res, status === 429 ? 429 : 502, { error: status === 429 ? 'AI rate limit reached. Wait a minute.' : `The AI service returned an error (${status}).` });
@@ -494,6 +495,11 @@ const server = createServer(async (req, res) => {
       return send(res, status, body);
     }
     if (req.method === 'POST' && url.pathname === '/auth/signout') return send(res, 200, { ok: true }, { 'Set-Cookie': await handleSignOut(req) });
+    if (req.method === 'POST' && url.pathname === '/api/gmail/stop') {
+      if (!(await allowed(req, res, 'write'))) return;
+      const [status, body] = await handleStopGmail(req);
+      return send(res, status, body);
+    }
     if (req.method === 'POST' && url.pathname === '/auth/disconnect') return send(res, 200, { ok: true }, { 'Set-Cookie': await handleDisconnect(req) });
   } catch (e) {
     console.error('[api] error:', e instanceof Error ? e.message : 'unknown');

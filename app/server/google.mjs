@@ -234,8 +234,11 @@ export async function handleCallback(req, res, url) {
     // Everything this Google account has granted the app (calendar included, if granted when the account was created).
     const scope = [...new Set(`${t.scope ?? ''} ${refreshToken ? account?.scope ?? '' : ''}`.split(/\s+/).filter(Boolean))].join(' ');
     const tokenHasCalendar = (t.scope ?? '').includes(CALENDAR_SCOPE);
+    // "Stop using Gmail" is remembered until the user clicks "Connect Gmail" again.
+    const gmailOff = state.startsWith('gmail.') ? false : Boolean(account?.gmailOff);
     const session = {
       createdAt: new Date().toISOString(),
+      gmailOff,
       user: { email, name: u.name ?? u.given_name ?? '' },
       tokens: {
         accessToken: t.access_token,
@@ -247,7 +250,7 @@ export async function handleCallback(req, res, url) {
     };
     cache.set(sid, session);
     await saveSession(sid, session);
-    await saveAccount(email, { name: session.user.name, refreshToken, scope, createdAt: account?.createdAt ?? new Date().toISOString() });
+    await saveAccount(email, { name: session.user.name, refreshToken, scope, gmailOff, createdAt: account?.createdAt ?? new Date().toISOString() });
     // After "Connect Gmail", go back to Settings; otherwise to the calendar.
     if (state.startsWith('gmail.')) {
       const ok = scope.includes(GMAIL_READ_SCOPE) && scope.includes(GMAIL_COMPOSE_SCOPE);
@@ -276,8 +279,24 @@ export async function handleMe(req) {
     email: s?.session.user.email ?? null,
     name: s?.session.user.name ?? null,
     calendarConnected: Boolean(s?.session.tokens.scope.includes(CALENDAR_SCOPE)),
-    gmailConnected: Boolean(s?.session.tokens.scope.includes(GMAIL_READ_SCOPE) && s?.session.tokens.scope.includes(GMAIL_COMPOSE_SCOPE)),
+    gmailConnected: Boolean(s?.session.tokens.scope.includes(GMAIL_READ_SCOPE) && s?.session.tokens.scope.includes(GMAIL_COMPOSE_SCOPE) && !s?.session.gmailOff),
   };
+}
+
+/**
+ * "Stop using Gmail": the app stops reading emails and writing drafts for this account until "Connect Gmail".
+ * Google can only revoke all of the app's access at once (sign-in, calendar and Gmail), so this is app-side;
+ * the general Disconnect revokes everything at Google.
+ */
+export async function handleStopGmail(req) {
+  const s = await getSession(req);
+  if (!s) return [401, { error: 'Not signed in.' }];
+  s.session.gmailOff = true;
+  cache.set(s.sid, s.session);
+  await saveSession(s.sid, s.session);
+  const account = await loadAccount(s.session.user.email);
+  if (account) await saveAccount(s.session.user.email, { ...account, gmailOff: true });
+  return [200, { ok: true }];
 }
 
 /**
@@ -288,6 +307,7 @@ export async function googleAccess(req, scopes) {
   const s = await getSession(req);
   if (!s) return { status: 401, error: 'Not signed in.' };
   if (!scopes.every((x) => s.session.tokens.scope.includes(x))) return { status: 403, error: 'Gmail is not connected. Connect it in Settings.' };
+  if (s.session.gmailOff && scopes.some((x) => x.includes('/gmail.'))) return { status: 403, error: 'Gmail is turned off. Connect it again in Settings.' };
   try {
     return { token: await validAccessToken(s.sid), email: s.session.user.email, name: s.session.user.name };
   } catch {

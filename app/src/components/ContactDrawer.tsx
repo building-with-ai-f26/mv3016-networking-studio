@@ -202,7 +202,8 @@ export function ContactDrawer({ contact, onClose, onToast }: { contact: Contact;
             recipientName={c.name}
             defaultTo={c.email ?? ''}
             defaultKind={stage === 'followup' ? 'followup' : (c.emails ?? []).length ? 'followup' : 'thanks'}
-            event={{ title: event?.title ?? '', company: c.company, datetime: event?.date ?? '' }}
+            // A contact may have no event (added by hand): the draft is then about "our conversation", never an error.
+            event={{ title: event?.title || (c.company ? `Conversation with ${c.name} (${c.company})` : `Conversation with ${c.name}`), company: c.company, datetime: event?.date ?? '' }}
             onSent={(sent) => upsertContact(recordEmail({ ...c, email: c.email || email.trim() }, sent))}
             onToast={onToast}
           />

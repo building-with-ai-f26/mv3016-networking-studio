@@ -130,13 +130,8 @@ describe('Event brief', () => {
     expect(screen.getByText(/A one-hour panel on go-to-market/)).toBeInTheDocument();
   });
 
-  it('email preview never claims to send', async () => {
-    const user = userEvent.setup();
+  it('no simulated reminder email anywhere (the app never sends automatic emails)', () => {
     renderApp('/events/mock-interview');
-    await user.click(screen.getByRole('button', { name: /Preview reminder email/ }));
-    const dialog = screen.getByRole('dialog');
-    expect(within(dialog).getByText(/Nothing is sent/)).toBeInTheDocument();
-    await user.keyboard('{Escape}');
-    expect(screen.queryByRole('dialog')).not.toBeInTheDocument();
+    expect(screen.queryByRole('button', { name: /Preview reminder email/ })).not.toBeInTheDocument();
   });
 });

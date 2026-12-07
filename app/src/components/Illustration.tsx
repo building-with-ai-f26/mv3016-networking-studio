@@ -7,10 +7,21 @@ export function Illustration({ kind, size = 72 }: { kind: Kind; size?: number })
     case 'brand':
       return (
         <svg {...common}>
-          <rect width="72" height="72" rx="20" fill="#6D46B5" />
-          <circle cx="25" cy="29" r="9" fill="#EEE5FF" />
-          <circle cx="47" cy="29" r="9" fill="#C4AFF2" />
-          <rect x="17" y="45" width="38" height="9" rx="4.5" fill="#DDF2E8" />
+          {/* App icon (Build 5): a network of people around you. */}
+          <rect width="72" height="72" rx="16" fill="#6B47AF" />
+          <g stroke="#fff" strokeWidth="2.6" strokeLinecap="round">
+            <line x1="38.6" y1="37.3" x2="55.6" y2="16.1" />
+            <line x1="38.6" y1="37.3" x2="15.3" y2="26.3" />
+            <line x1="38.6" y1="37.3" x2="15" y2="51.1" />
+            <line x1="38.6" y1="37.3" x2="54.7" y2="57.9" />
+          </g>
+          <g fill="#fff">
+            <circle cx="38.6" cy="37.3" r="7.5" />
+            <circle cx="55.6" cy="16.1" r="5.5" />
+            <circle cx="15.3" cy="26.3" r="4.8" />
+            <circle cx="15" cy="51.1" r="5" />
+            <circle cx="54.7" cy="57.9" r="5.5" />
+          </g>
         </svg>
       );
     case 'calm-day':

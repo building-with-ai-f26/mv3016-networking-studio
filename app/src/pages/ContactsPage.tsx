@@ -1,4 +1,4 @@
-import { ArrowDown, ArrowUp, ArrowUpDown, CalendarClock, FileText, Pencil, Plus, Search, SlidersHorizontal, Trash2, Workflow, X } from 'lucide-react';
+import { ArrowDown, ArrowUp, ArrowUpDown, CalendarClock, ChevronDown, FileText, Pencil, Plus, Search, SlidersHorizontal, Trash2, Workflow, X } from 'lucide-react';
 import { useEffect, useId, useMemo, useState, type FormEvent } from 'react';
 import { useSearchParams } from 'react-router-dom';
 import { ContactDrawer, StageBadge } from '../components/ContactDrawer';
@@ -172,6 +172,8 @@ export function ContactsPage() {
   // One list: people to connect with (Connect / Dismiss right there) and the follow-ups. Long lists are folded.
   const connectCount = tasks.filter((t) => t.type === 'connect').length;
   const [showAllTasks, setShowAllTasks] = useState(false);
+  // To do opens with a click and starts closed every time you open Contacts.
+  const [todoOpen, setTodoOpen] = useState(false);
   // Once per visit: ask Gmail whether anyone replied to the emails sent from the app.
   // Opened from a calendar task: /contacts?open=<contact id>
   const [params, setParams] = useSearchParams();
@@ -243,8 +245,13 @@ export function ContactsPage() {
       {tasks.length > 0 && (
         <section className="card followup-box" aria-labelledby={`${uid}-todo`}>
           <h2 id={`${uid}-todo`}>
-            <CalendarClock size={18} aria-hidden /> To do <span className="muted small">({tasks.length})</span>
+            <button type="button" className="todo-toggle" aria-expanded={todoOpen} aria-controls={`${uid}-todo-body`} onClick={() => setTodoOpen((o) => !o)}>
+              <CalendarClock size={18} aria-hidden /> To do <span className="muted small">({tasks.length})</span>
+              <ChevronDown size={18} aria-hidden className={`todo-chevron${todoOpen ? ' open' : ''}`} />
+            </button>
           </h2>
+          {todoOpen && (
+          <div id={`${uid}-todo-body`}>
           {connectCount > 0 && <p className="muted small">People you met at your networking events. Connect on LinkedIn or by email within 3 days to add them to your contacts, or dismiss them.</p>}
           <ul className="sugg-list">
             {(showAllTasks ? tasks : tasks.slice(0, TASKS_SHOWN)).map((t) => {
@@ -304,6 +311,8 @@ export function ContactsPage() {
             <button type="button" className="btn ghost small" onClick={() => setShowAllTasks((v) => !v)}>
               {showAllTasks ? 'Show less' : `Show all ${tasks.length}`}
             </button>
+          )}
+          </div>
           )}
         </section>
       )}
