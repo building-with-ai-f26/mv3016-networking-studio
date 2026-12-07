@@ -2,7 +2,6 @@ import { Bookmark, BookmarkCheck, ExternalLink, PanelRightOpen, Search } from 'l
 import { useId, useMemo, useRef, useState, type KeyboardEvent } from 'react';
 import { Link, useSearchParams } from 'react-router-dom';
 import { ArticleDrawer } from '../components/news/ArticleDrawer';
-import { LabView } from '../components/news/LabView';
 import { useToast } from '../components/Toast';
 import { SEED_ARTICLES } from '../data/seed';
 import { groupByIndustry } from '../lib/labLayout';
@@ -12,11 +11,10 @@ import { upcomingCompanies, useNews } from '../state/news';
 import { useStore } from '../state/store';
 import type { Article } from '../types';
 
-type Tab = 'new' | 'saved' | 'lab';
+type Tab = 'new' | 'saved';
 const TABS: Array<{ id: Tab; label: string }> = [
   { id: 'new', label: 'New' },
   { id: 'saved', label: 'Saved' },
-  { id: 'lab', label: 'Lab' },
 ];
 
 function ArticleCard({ article, onOpen, onToggle, saved }: { article: Article; onOpen: () => void; onToggle: () => void; saved: boolean }) {
@@ -77,7 +75,7 @@ function ArticleCard({ article, onOpen, onToggle, saved }: { article: Article; o
 export function NewsPage() {
   const [params, setParams] = useSearchParams();
   const raw = params.get('tab');
-  const tab: Tab = raw === 'saved' || raw === 'lab' ? raw : 'new';
+  const tab: Tab = raw === 'saved' ? 'saved' : 'new';
   const { state, toggleSaveArticle, googleEvents, classified } = useStore();
   const eventCompanies = useMemo(() => upcomingCompanies(googleEvents, classified), [googleEvents, classified]);
   const news = useNews(state.profile, eventCompanies);
@@ -86,7 +84,7 @@ export function NewsPage() {
   const [open, setOpen] = useState<Article | null>(null);
   const [toast, showToast] = useToast();
   const uid = useId();
-  const tabRefs = useRef<Record<Tab, HTMLButtonElement | null>>({ new: null, saved: null, lab: null });
+  const tabRefs = useRef<Record<Tab, HTMLButtonElement | null>>({ new: null, saved: null });
 
   const setTab = (t: Tab) => setParams(t === 'new' ? {} : { tab: t }, { replace: false });
   const onTabKey = (e: KeyboardEvent, i: number) => {
@@ -122,7 +120,7 @@ export function NewsPage() {
   const toggle = (a: Article) => {
     const wasSaved = savedSet.has(a.id);
     toggleSaveArticle(a.id, a);
-    showToast(wasSaved ? 'Removed from Saved and Lab' : 'Saved — added to your Lab');
+    showToast(wasSaved ? 'Removed from Saved' : 'Saved');
   };
 
   return (
@@ -160,11 +158,6 @@ export function NewsPage() {
       </div>
 
       <div id={`${uid}-panel`} role="tabpanel" aria-labelledby={`${uid}-tab-${tab}`}>
-        {tab === 'lab' ? (
-          <div style={{ marginTop: 16 }}>
-            <LabView onOpen={setOpen} onExplore={() => setTab('new')} />
-          </div>
-        ) : (
           <>
             <div className="news-toolbar">
               <div className="search">
@@ -238,7 +231,6 @@ export function NewsPage() {
               Industry order follows your priorities in <Link to="/settings">Settings</Link>.
             </p>
           </>
-        )}
       </div>
 
       {open && <ArticleDrawer article={open} onClose={() => setOpen(null)} />}

@@ -352,7 +352,7 @@ export function SettingsPage() {
         {!google.signedIn && (
           <section className="card settings-section" aria-labelledby={`${uid}-demo`}>
             <h2 id={`${uid}-demo`}>Demo controls</h2>
-            <p className="muted small">Restore all sample data: profile, brief statuses, questions, chats, contacts, saved articles and Lab layout.</p>
+            <p className="muted small">Restore all sample data: profile, brief statuses, questions, chats, contacts and saved articles.</p>
             <button type="button" className="btn secondary" onClick={() => setConfirmReset(true)}>
               <RotateCcw size={16} aria-hidden /> Reset demo data
             </button>

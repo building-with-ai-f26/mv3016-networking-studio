@@ -76,7 +76,6 @@ export function Layout() {
               </li>
             ))}
           </ul>
-          <p className="sidenav-foot">Lab lives inside Industry News.</p>
         </nav>
         <main id="main" className="main" tabIndex={-1}>
           {persistStatus !== 'ok' && (

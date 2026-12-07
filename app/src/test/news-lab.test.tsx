@@ -54,28 +54,20 @@ describe('Industry News', () => {
     expect(body.industries.length).toBeGreaterThan(0);
   });
 
-  it('saving a real article adds one Saved card and one Lab node; unsaving removes both', async () => {
+  it('saving a real article adds one Saved card; unsaving removes it', async () => {
     mockNews();
     const user = userEvent.setup();
     renderApp('/news');
     await user.click(await screen.findByRole('button', { name: `Save: ${LIVE.title}` }));
     expect(stored().savedArticleIds.filter((id: string) => id === LIVE.id)).toHaveLength(1);
     expect(stored().savedArticles.map((a: { id: string }) => a.id)).toEqual([LIVE.id]);
-    expect(stored().labPositions[LIVE.id]).toBeTruthy();
 
     await user.click(screen.getByRole('tab', { name: /Saved/ }));
     expect(screen.getAllByTestId('article-card')).toHaveLength(7);
     expect(screen.getAllByText(LIVE.title)).toHaveLength(1);
 
-    await user.click(screen.getByRole('tab', { name: /Lab/ }));
-    await user.click(screen.getByRole('button', { name: 'List view' }));
-    const fin = screen.getByRole('region', { name: /Fintech & Payments · 3/ });
-    expect(within(fin).getAllByText(LIVE.title)).toHaveLength(1);
-
-    await user.click(screen.getByRole('tab', { name: /Saved/ }));
     await user.click(screen.getByRole('button', { name: `Unsave: ${LIVE.title}` }));
     expect(screen.queryByText(LIVE.title)).not.toBeInTheDocument();
-    expect(stored().labPositions[LIVE.id]).toBeUndefined();
     expect(stored().savedArticles).toEqual([]);
   });
 
@@ -86,14 +78,15 @@ describe('Industry News', () => {
     expect(screen.queryAllByTestId('article-card')).toHaveLength(0);
   });
 
-  it('keeps the selected tab in the URL and shows the Lab empty state', async () => {
+  it('has only New and Saved tabs (no Lab), keeps the tab in the URL and shows the Saved empty state', async () => {
     mockNews();
     const user = userEvent.setup();
     renderApp('/news?tab=saved');
+    expect(screen.getAllByRole('tab').map((t) => t.textContent?.replace(/\d+/g, '').trim())).toEqual(['New', 'Saved']);
+    expect(screen.queryByText(/Lab lives/)).not.toBeInTheDocument();
     expect(screen.getByRole('tab', { name: /Saved/ })).toHaveAttribute('aria-selected', 'true');
     for (const b of screen.getAllByRole('button', { name: /^Unsave:/ })) await user.click(b);
-    await user.click(screen.getByRole('tab', { name: /Lab/ }));
-    expect(screen.getByText('Your next conversation starts with a good idea')).toBeInTheDocument();
+    expect(screen.getByText(/Nothing saved yet/)).toBeInTheDocument();
     await user.click(screen.getByRole('button', { name: 'Explore news' }));
     expect(screen.getByRole('tab', { name: /New/ })).toHaveAttribute('aria-selected', 'true');
   });
