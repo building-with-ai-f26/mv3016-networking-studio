@@ -243,7 +243,11 @@ describe('Showcase week for the video (fictional data)', () => {
     const { followUpTasks } = await import('../lib/followups');
     expect(SHOWCASE_EVENTS.every((e) => /^2026-1[12]-/.test(e.start))).toBe(true); // Nov 9 – Dec 13, 2026
     expect(SHOWCASE_CONTACTS.every((c) => !c.email || c.email.endsWith('@example.com'))).toBe(true);
-    expect(new Set(followUpTasks(SHOWCASE_CONTACTS).map((t) => t.type))).toEqual(new Set(['connect', 'thanks', 'reply', 'followup']));
+    // The demo's To do shows exactly two tasks: thank Daniel (Tue Dec 8) and connect with Jamie (Wed Dec 9).
+    expect(followUpTasks(SHOWCASE_CONTACTS).map((t) => [t.type, t.name, t.due])).toEqual([
+      ['thanks', 'Daniel Ortiz', '2026-12-08'],
+      ['connect', 'Jamie Chen', '2026-12-09'],
+    ]);
     for (const run of Object.values(SHOWCASE_BRIEFS)) {
       expect(run.model).toBe('gemini-4-hydrogen');
       expect(JSON.stringify(run.brief)).not.toMatch(/[\w.+-]+@[\w-]+\.[\w.]+/);

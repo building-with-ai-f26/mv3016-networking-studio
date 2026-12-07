@@ -59,8 +59,8 @@ const pastNetworking: GoogleCalendarEvent[] = [
   ev('past-media', 'Media & Entertainment Alumni Night', '2026-11-20', '18:00', '20:00', { location: 'Gould Plaza', description: 'Alumni from streaming and music companies.' }),
   ev('past-mixer', 'Payments Product Mixer', '2026-11-24', '18:30', '20:30', { location: 'Union Square', description: 'Product managers from payments companies meet MBA students.' }),
   ev('past-leila', 'Coffee chat: Alex <> Leila', '2026-12-01', '12:00', '12:45', { location: 'Google NYC, 9th Ave', attendees: [me, guest('google.com', 'Leila Haddad')] }),
-  ev('past-daniel', 'Coffee with Daniel (Stripe)', '2026-12-03', '16:00', '16:45', { location: 'Zoom', attendees: [me, guest('stripe.com', 'Daniel Ortiz')] }),
-  ev('past-night', 'Fintech Product Night', '2026-12-04', '18:30', '21:00', { location: 'Brooklyn Navy Yard', description: 'Product teams from Amazon, JPMorgan Chase and local fintechs.' }),
+  ev('past-daniel', 'Coffee with Daniel (Stripe)', '2026-12-07', '16:00', '16:45', { location: 'Zoom', attendees: [me, guest('stripe.com', 'Daniel Ortiz')] }),
+  ev('past-night', 'Fintech Product Night', '2026-12-06', '18:30', '21:00', { location: 'Brooklyn Navy Yard', description: 'Product teams from Amazon, JPMorgan Chase and local fintechs.' }),
 ];
 
 export const SHOWCASE_EVENTS: GoogleCalendarEvent[] = [
@@ -99,14 +99,14 @@ export const SHOWCASE_CONTACTS: Contact[] = [
     ...base, id: 'sc-daniel', name: 'Daniel Ortiz', role: 'VP Product', company: 'Stripe', email: 'daniel.ortiz@example.com', referral: 'yes',
     notes: 'Advised to focus on payments infrastructure. Offered to intro me to the hiring manager after the coffee chat.',
     addedAt: at('2026-11-17', '19:00'), events: [{ eventId: 'sc-ev-fintech-panel', title: 'Fintech Leaders Panel', date: at('2026-11-17', '18:00') }],
-    linkedinAt: at('2026-11-18'), coffeeAt: at('2026-12-03', '16:00'), lastContact: '2026-12-03',
+    linkedinAt: at('2026-11-18'), coffeeAt: at('2026-12-07', '16:45'), lastContact: '2026-12-07',
     emails: [{ threadId: 'sc-t1', sentAt: at('2026-11-19'), kind: 'thanks', subject: 'Great meeting you at the Fintech Leaders Panel', repliedAt: at('2026-11-21', '09:30'), replySnippet: 'Happy to grab a coffee in early December…' }],
     history: [
       { at: at('2026-11-17', '19:00'), type: 'met', text: 'Met at Fintech Leaders Panel' },
       { at: at('2026-11-18'), type: 'linkedin', text: 'LinkedIn invitation sent' },
       { at: at('2026-11-19'), type: 'email', text: 'Thank-you email: “Great meeting you at the Fintech Leaders Panel”' },
       { at: at('2026-11-21', '09:30'), type: 'reply', text: 'Replied: “Happy to grab a coffee in early December…”' },
-      { at: at('2026-12-03', '16:00'), type: 'coffee', text: 'Coffee chat done' },
+      { at: at('2026-12-07', '16:45'), type: 'coffee', text: 'Coffee chat done' },
     ],
   },
   {
@@ -115,9 +115,11 @@ export const SHOWCASE_CONTACTS: Contact[] = [
     addedAt: at('2026-11-23', '20:00'), events: [{ eventId: 'sc-ev-mixer', title: 'Payments Product Mixer', date: at('2026-11-23', '18:30') }],
     lastContact: '2026-11-27',
     emails: [{ threadId: 'sc-t2', sentAt: at('2026-11-27'), kind: 'followup', subject: 'Following up from the Payments Product Mixer' }],
+    doneTasks: [`sc-sofia-fu-sc-t2`],
     history: [
       { at: at('2026-11-23', '20:00'), type: 'met', text: 'Met at Payments Product Mixer' },
       { at: at('2026-11-27'), type: 'email', text: 'Email: “Following up from the Payments Product Mixer”' },
+      { at: at('2026-12-04', '10:00'), type: 'email', text: 'Followed up outside the app (marked done)' },
     ],
   },
   {
@@ -126,11 +128,13 @@ export const SHOWCASE_CONTACTS: Contact[] = [
     addedAt: at('2026-11-20', '20:00'), events: [{ eventId: 'sc-ev-media', title: 'Media & Entertainment Alumni Night', date: at('2026-11-20', '18:00') }],
     linkedinAt: at('2026-11-21'), lastContact: '2026-12-05',
     emails: [{ threadId: 'sc-t3', sentAt: at('2026-11-24'), kind: 'thanks', subject: 'Thank you for the conversation at Alumni Night', repliedAt: at('2026-12-05', '17:20'), replySnippet: 'Thanks Alex! Could you send me your resume?' }],
+    doneTasks: [`sc-ethan-reply-${at('2026-12-05', '17:20')}`],
     history: [
       { at: at('2026-11-20', '20:00'), type: 'met', text: 'Met at Media & Entertainment Alumni Night' },
       { at: at('2026-11-21'), type: 'linkedin', text: 'LinkedIn invitation sent' },
       { at: at('2026-11-24'), type: 'email', text: 'Thank-you email: “Thank you for the conversation at Alumni Night”' },
       { at: at('2026-12-05', '17:20'), type: 'reply', text: 'Replied: “Thanks Alex! Could you send me your resume?”' },
+      { at: at('2026-12-06', '10:00'), type: 'email', text: 'Replied outside the app (marked done)' },
     ],
   },
   {
@@ -142,6 +146,7 @@ export const SHOWCASE_CONTACTS: Contact[] = [
       { threadId: 'sc-t4', sentAt: at('2026-11-12'), kind: 'intro', subject: 'Coffee chat?', repliedAt: at('2026-11-13', '11:00'), replySnippet: '¡Claro! How about next week?' },
       { threadId: 'sc-t5', sentAt: at('2026-11-26'), kind: 'thanks', subject: 'Thank you for the coffee chat', repliedAt: at('2026-11-27', '08:45'), replySnippet: 'It was great! I already sent your profile to the team.' },
     ],
+    doneTasks: [`sc-ana-reply-${at('2026-11-27', '08:45')}`],
     history: [
       { at: at('2026-11-10', '19:00'), type: 'met', text: 'Met at Latam Business Club Mixer' },
       { at: at('2026-11-12'), type: 'email', text: 'Email: “Coffee chat?”' },
@@ -149,6 +154,7 @@ export const SHOWCASE_CONTACTS: Contact[] = [
       { at: at('2026-11-25', '15:00'), type: 'coffee', text: 'Coffee chat done' },
       { at: at('2026-11-26'), type: 'email', text: 'Thank-you email: “Thank you for the coffee chat”' },
       { at: at('2026-11-27', '08:45'), type: 'reply', text: 'Replied: “It was great! I already sent your profile to the team.”' },
+      { at: at('2026-11-27', '12:00'), type: 'email', text: 'Replied outside the app (marked done)' },
     ],
   },
   {
@@ -167,12 +173,14 @@ export const SHOWCASE_CONTACTS: Contact[] = [
     addedAt: at('2026-11-24', '21:00'), events: [{ eventId: 'sc-ev-mixer', title: 'Payments Product Mixer', date: at('2026-11-24', '18:30') }],
     linkedinAt: at('2026-11-25'), coffeeAt: at('2026-12-01', '12:45'), lastContact: '2026-12-02',
     emails: [{ threadId: 'sc-t6', sentAt: at('2026-12-02', '09:00'), kind: 'thanks', subject: 'Thank you for the coffee chat', repliedAt: at('2026-12-02', '18:10'), replySnippet: 'Great to meet you! I sent you the intro to the Google Pay team.' }],
+    doneTasks: [`sc-leila-reply-${at('2026-12-02', '18:10')}`],
     history: [
       { at: at('2026-11-24', '21:00'), type: 'met', text: 'Met at Payments Product Mixer' },
       { at: at('2026-11-25'), type: 'linkedin', text: 'LinkedIn invitation sent' },
       { at: at('2026-12-01', '12:45'), type: 'coffee', text: 'Coffee chat done' },
       { at: at('2026-12-02', '09:00'), type: 'email', text: 'Thank-you email: “Thank you for the coffee chat”' },
       { at: at('2026-12-02', '18:10'), type: 'reply', text: 'Replied: “Great to meet you! I sent you the intro to the Google Pay team.”' },
+      { at: at('2026-12-03', '09:00'), type: 'email', text: 'Replied outside the app (marked done)' },
     ],
   },
   {
@@ -194,13 +202,17 @@ export const SHOWCASE_CONTACTS: Contact[] = [
   // People met at last week's event, waiting in To do (Connect or Dismiss).
   {
     ...base, id: 'sc-jamie', name: 'Jamie Chen', role: 'Product Manager', company: 'Amazon', sourceKey: 'sc-ev-night|Jamie Chen',
-    addedAt: at('2026-12-04', '20:30'), events: [{ eventId: 'sc-ev-night', title: 'Fintech Product Night', date: at('2026-12-04', '18:30') }], lastContact: '',
-    history: [{ at: at('2026-12-04', '20:30'), type: 'met', text: 'Met at Fintech Product Night' }],
+    addedAt: at('2026-12-06', '20:30'), events: [{ eventId: 'sc-ev-night', title: 'Fintech Product Night', date: at('2026-12-06', '18:30') }], lastContact: '',
+    history: [{ at: at('2026-12-06', '20:30'), type: 'met', text: 'Met at Fintech Product Night' }],
   },
   {
     ...base, id: 'sc-robin', name: 'Robin Hale', role: 'VP, Strategy', company: 'JPMorgan Chase', sourceKey: 'sc-ev-night|Robin Hale',
-    addedAt: at('2026-12-04', '20:30'), events: [{ eventId: 'sc-ev-night', title: 'Fintech Product Night', date: at('2026-12-04', '18:30') }], lastContact: '',
-    history: [{ at: at('2026-12-04', '20:30'), type: 'met', text: 'Met at Fintech Product Night' }],
+    addedAt: at('2026-12-06', '20:30'), events: [{ eventId: 'sc-ev-night', title: 'Fintech Product Night', date: at('2026-12-06', '18:30') }],
+    linkedinAt: at('2026-12-06', '21:15'), lastContact: '2026-12-06',
+    history: [
+      { at: at('2026-12-06', '20:30'), type: 'met', text: 'Met at Fintech Product Night' },
+      { at: at('2026-12-06', '21:15'), type: 'linkedin', text: 'LinkedIn invitation sent' },
+    ],
   },
 ];
 
