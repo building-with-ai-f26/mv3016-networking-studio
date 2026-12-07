@@ -236,3 +236,17 @@ describe('Marking a follow-up task done (Build 5)', () => {
     expect(followUpTasks([{ ...done, coffeeAt: '2026-12-10T15:00:00Z' }])).toHaveLength(1);
   });
 });
+
+describe('Showcase week for the video (fictional data)', () => {
+  it('has fictional people only, a mix of tasks, and real AI briefs with sources and no emails', async () => {
+    const { SHOWCASE_BRIEFS, SHOWCASE_CONTACTS, SHOWCASE_EVENTS } = await import('../data/showcase');
+    const { followUpTasks } = await import('../lib/followups');
+    expect(SHOWCASE_EVENTS.every((e) => e.start.startsWith('2026-12-'))).toBe(true);
+    expect(SHOWCASE_CONTACTS.every((c) => !c.email || c.email.endsWith('@example.com'))).toBe(true);
+    expect(new Set(followUpTasks(SHOWCASE_CONTACTS).map((t) => t.type))).toEqual(new Set(['connect', 'thanks', 'reply', 'followup']));
+    for (const run of Object.values(SHOWCASE_BRIEFS)) {
+      expect(run.model).toBe('gemini-4-hydrogen');
+      expect(JSON.stringify(run.brief)).not.toMatch(/[\w.+-]+@[\w-]+\.[\w.]+/);
+    }
+  });
+});

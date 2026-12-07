@@ -12,6 +12,7 @@ import { companiesFromAttendees, companyFromDomain, TYPE_LABELS, type Classifica
 import { trackOverride, useClassifications, type ClassifiedEvent } from './classification';
 import { extractionFingerprint, useExtractions } from './extraction';
 import { DEMO_GOOGLE_EVENTS } from '../data/demoCalendar';
+import { SHOWCASE_BRIEFS, SHOWCASE_CONTACTS, SHOWCASE_EVENTS, SHOWCASE_KEY } from '../data/showcase';
 import { fetchAccount, fetchAccountState, fetchCalendarEvents, postAuth, saveAccountState, SIGNED_OUT, toUserEvent } from '../services/google';
 import type { AiBriefRun, Article, AiEventInput, ChatMessage, ClassCacheEntry, Contact, DiscoverState, EventDetails, EventExtraction, GoogleAccount, LabNodePosition, PersistedState, Profile, QuestionState, UserEvent } from '../types';
 
@@ -59,6 +60,8 @@ interface StoreValue {
   findUserEvent: (id: string) => UserEvent | undefined;
   /** True when the user chose "Explore the demo" on the login screen (no Google account). */
   demoMode: boolean;
+  /** Demo mode with the fictional "showcase week" for the video (/calendar?showcase=1). */
+  showcase: boolean;
   enterDemo: () => void;
   exitDemo: () => void;
   /** Signed in: true once this account's data has been loaded from the server. */
@@ -146,6 +149,26 @@ export function StoreProvider({ children }: { children: ReactNode }) {
   const [googleError, setGoogleError] = useState<string | null>(null);
   const [googleLoading, setGoogleLoading] = useState(false);
   const [demoMode, setDemoMode] = useState(readDemoFlag);
+  const [showcase, setShowcase] = useState(() => {
+    try {
+      return localStorage.getItem(SHOWCASE_KEY) === '1';
+    } catch {
+      return false;
+    }
+  });
+  // /calendar?showcase=1 turns on the fictional showcase week (demo mode only): its events, contacts and briefs.
+  useEffect(() => {
+    if (new URLSearchParams(window.location.search).get('showcase') !== '1') return;
+    try {
+      localStorage.setItem(SHOWCASE_KEY, '1');
+      localStorage.setItem(DEMO_KEY, '1');
+    } catch {
+      /* ignore */
+    }
+    setDemoMode(true);
+    setShowcase(true);
+    setState((s) => ({ ...s, contacts: SHOWCASE_CONTACTS, aiBriefs: { ...s.aiBriefs, ...SHOWCASE_BRIEFS } }));
+  }, []);
   const enterDemo = useCallback(() => {
     writeDemoFlag(true);
     setDemoMode(true);
@@ -155,7 +178,7 @@ export function StoreProvider({ children }: { children: ReactNode }) {
     setDemoMode(false);
   }, []);
   // Calendar events: the real Google Calendar when connected; a fictional calendar in demo mode.
-  const demoEvents = useMemo(() => DEMO_GOOGLE_EVENTS.map(toUserEvent), []);
+  const demoEvents = useMemo(() => (showcase ? SHOWCASE_EVENTS : DEMO_GOOGLE_EVENTS).map(toUserEvent), [showcase]);
   // Until Google answers (or if it fails), show the saved last month.
   const cachedEvents = useMemo(() => (state.calendarCache ?? []).map(toUserEvent), [state.calendarCache]);
   const googleEvents = google.calendarConnected ? (realGoogleEvents.length ? realGoogleEvents : cachedEvents) : demoMode && !google.signedIn ? demoEvents : EMPTY_EVENTS;
@@ -523,6 +546,12 @@ export function StoreProvider({ children }: { children: ReactNode }) {
     timers.current.forEach((t) => clearTimeout(t));
     timers.current.clear();
     clearState();
+    try {
+      localStorage.removeItem(SHOWCASE_KEY);
+    } catch {
+      /* ignore */
+    }
+    setShowcase(false);
     setState(createSeedState());
     setPersistStatus((p) => (p === 'unavailable' ? p : 'ok'));
   }, []);
@@ -560,6 +589,7 @@ export function StoreProvider({ children }: { children: ReactNode }) {
     disconnectGoogle,
     findUserEvent,
     demoMode,
+    showcase,
     enterDemo,
     exitDemo,
     accountReady,

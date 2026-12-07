@@ -9,6 +9,7 @@ import { Link, useLocation, useNavigationType, useSearchParams } from 'react-rou
 import { BriefStatusPill } from '../components/BriefStatusPill';
 import { Illustration } from '../components/Illustration';
 import { DEMO_WEEK_START, SEED_EVENTS } from '../data/seed';
+import { SHOWCASE_WEEK_START } from '../data/showcase';
 import { followUpTasks } from '../lib/followups';
 import { addDays, formatDayHeading, formatTime, formatWeekRange, isValidDateKey, mondayOf, nyDateKey, tzAbbrev, weekDays } from '../lib/time';
 import { useStore } from '../state/store';
@@ -32,7 +33,7 @@ export function CalendarPage() {
   const [params, setParams] = useSearchParams();
   const location = useLocation();
   const navType = useNavigationType();
-  const { state, generateBrief, addUserEvent, aiPending, aiErrors, google, googleEvents, googleError, googleLoading, reloadGoogleCalendar, classified, setClassOverride, removeEvent, addFromCalendar } = useStore();
+  const { state, showcase, generateBrief, addUserEvent, aiPending, aiErrors, google, googleEvents, googleError, googleLoading, reloadGoogleCalendar, classified, setClassOverride, removeEvent, addFromCalendar } = useStore();
   const [adding, setAdding] = useState(false);
   const [toast, showToast] = useToast();
   const { requestGenerate, dialog: confirmDialog } = useGenerateBrief();
@@ -52,7 +53,7 @@ export function CalendarPage() {
   const raw = params.get('week');
   // With Google Calendar connected, the calendar opens on the real current week; otherwise on the demo week.
   const thisWeek = mondayOf(nyDateKey(new Date().toISOString()));
-  const homeWeek = google.calendarConnected ? thisWeek : DEMO_WEEK_START;
+  const homeWeek = google.calendarConnected ? thisWeek : showcase ? SHOWCASE_WEEK_START : DEMO_WEEK_START;
   const week = isValidDateKey(raw) ? mondayOf(raw) : homeWeek;
   const isDemoWeek = week === DEMO_WEEK_START;
   const days = weekDays(week);
