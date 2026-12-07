@@ -156,9 +156,8 @@ export function StoreProvider({ children }: { children: ReactNode }) {
       return false;
     }
   });
-  // /calendar?showcase=1 turns on the fictional showcase week (demo mode only): its events, contacts and briefs.
-  useEffect(() => {
-    if (new URLSearchParams(window.location.search).get('showcase') !== '1') return;
+  // The demo ("Explore the demo") is the fictional showcase: its events, contacts, briefs, Discover and saved news.
+  const activateShowcase = useCallback(() => {
     try {
       localStorage.setItem(SHOWCASE_KEY, '1');
       localStorage.setItem(DEMO_KEY, '1');
@@ -178,10 +177,16 @@ export function StoreProvider({ children }: { children: ReactNode }) {
       labPositions: {},
     }));
   }, []);
+  // Also for old links (/calendar?showcase=1) and for visitors who still had the previous demo saved in this browser.
+  useEffect(() => {
+    const asked = new URLSearchParams(window.location.search).get('showcase') === '1';
+    if (asked || (import.meta.env.MODE !== 'test' && readDemoFlag() && !showcase)) activateShowcase();
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, []);
   const enterDemo = useCallback(() => {
     writeDemoFlag(true);
-    setDemoMode(true);
-  }, []);
+    activateShowcase();
+  }, [activateShowcase]);
   const exitDemo = useCallback(() => {
     writeDemoFlag(false);
     setDemoMode(false);
@@ -555,15 +560,11 @@ export function StoreProvider({ children }: { children: ReactNode }) {
     timers.current.forEach((t) => clearTimeout(t));
     timers.current.clear();
     clearState();
-    try {
-      localStorage.removeItem(SHOWCASE_KEY);
-    } catch {
-      /* ignore */
-    }
-    setShowcase(false);
     setState(createSeedState());
     setPersistStatus((p) => (p === 'unavailable' ? p : 'ok'));
-  }, []);
+    // The showcase demo resets to the showcase (its original contacts, briefs and Discover).
+    if (showcase) activateShowcase();
+  }, [showcase, activateShowcase]);
 
   const value: StoreValue = {
     state,

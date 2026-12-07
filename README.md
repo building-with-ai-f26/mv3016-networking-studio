@@ -10,7 +10,7 @@
 ## Current status: Build 5 (due Dec 7): launched
 
 - **Live and operated:** build and runtime logs on Render, a tested rollback (previous release live in ~15–20 s), the running release in Settings and `/api/health`, keys only in environment variables, the Supabase secret key rotated, prepaid AI credit with no auto-reload plus a $5 monthly app budget. Details in [`SECURITY.md`](./SECURITY.md).
-- **Try it without an account:** https://networking-studio.onrender.com/calendar?showcase=1 (a fictional showcase week with real companies and invented people).
+- **Try it without an account:** https://networking-studio.onrender.com → Explore the demo (a fictional week with real companies and invented people).
 - **Product polish:** Done on follow-up tasks, a closed-by-default To do with an "N pending" badge, "Stop using Gmail", a cleaner calendar and Settings, a new app icon.
 
 ### Build 4 (Nov 30): Track A evals

@@ -14,6 +14,10 @@ describe('Login screen', () => {
     await user.click(screen.getByRole('button', { name: 'Explore the demo without signing in' }));
     expect(await screen.findByText('Your networking week')).toBeInTheDocument();
     expect(router.location?.pathname).toBe('/calendar');
+    // The demo is the showcase week (Build 5): its week, events and contacts, with no extra link.
+    expect(await screen.findByText(/Week of Dec 7.13, 2026/)).toBeInTheDocument();
+    expect(screen.getByText('Mastercard Product Info Session')).toBeInTheDocument();
+    expect(localStorage.getItem('networking-studio:showcase')).toBe('1');
   });
 
   it('Settings has an Account section to leave the demo (or log out)', async () => {
