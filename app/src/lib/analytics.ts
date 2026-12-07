@@ -61,7 +61,8 @@ export type AppEvent =
   | 'discover_dismissed'
   | 'campusgroups_connected'
   | 'contacts_auto_added'
-  | 'contact_dismissed';
+  | 'contact_dismissed'
+  | 'followup_marked_done';
 
 export function track(event: AppEvent, props?: Record<string, string | number | boolean>): void {
   if (enabled) posthog.capture(event, props);

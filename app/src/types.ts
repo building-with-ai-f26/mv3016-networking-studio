@@ -176,6 +176,8 @@ export interface Contact {
   gmailSeen?: string[];
   /** Every email exchanged with this person (Gmail metadata only: date, direction, subject), newest last. */
   mail?: Array<{ id: string; threadId: string; date: ISODateTime; direction: 'sent' | 'received'; subject: string }>;
+  /** Follow-up tasks you marked Done yourself (e.g. a thank-you sent on LinkedIn), by task id. */
+  doneTasks?: string[];
   /** Interaction history, newest last. `link` opens the email in Gmail. */
   history?: Array<{ at: ISODateTime; type: 'met' | 'added' | 'linkedin' | 'email' | 'reply' | 'coffee' | 'note'; text: string; link?: string }>;
 }

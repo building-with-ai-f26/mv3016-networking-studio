@@ -2,7 +2,7 @@ import { ArrowDown, ArrowUp, ArrowUpDown, CalendarClock, ChevronDown, FileText, 
 import { useEffect, useId, useMemo, useState, type FormEvent } from 'react';
 import { useSearchParams } from 'react-router-dom';
 import { ContactDrawer, StageBadge } from '../components/ContactDrawer';
-import { emailCount, followUpTasks, isPending, lastTouch } from '../lib/followups';
+import { emailCount, followUpTasks, isPending, lastTouch, markTaskDone } from '../lib/followups';
 import { track } from '../lib/analytics';
 import { nyDateKey } from '../lib/time';
 import { ConfirmDialog, Dialog } from '../components/Dialog';
@@ -14,15 +14,6 @@ import { useStore } from '../state/store';
 import type { Contact, ReferralStatus } from '../types';
 
 const REFERRALS = Object.keys(REFERRAL_LABEL) as ReferralStatus[];
-
-const initialsOf = (name: string) =>
-  name
-    .replace(/\(.*?\)/g, '')
-    .trim()
-    .split(/\s+/)
-    .map((p) => p[0]?.toUpperCase() ?? '')
-    .join('')
-    .slice(0, 2) || '?';
 
 function RefBadge({ r }: { r: ReferralStatus }) {
   return <span className={`ref ${r}`}>{REFERRAL_LABEL[r]}</span>;
@@ -246,7 +237,7 @@ export function ContactsPage() {
         <section className="card followup-box" aria-labelledby={`${uid}-todo`}>
           <h2 id={`${uid}-todo`}>
             <button type="button" className="todo-toggle" aria-expanded={todoOpen} aria-controls={`${uid}-todo-body`} onClick={() => setTodoOpen((o) => !o)}>
-              <CalendarClock size={18} aria-hidden /> To do <span className="muted small">({tasks.length})</span>
+              <CalendarClock size={18} aria-hidden /> To do <span className="pending-badge">{tasks.length} pending</span>
               <ChevronDown size={18} aria-hidden className={`todo-chevron${todoOpen ? ' open' : ''}`} />
             </button>
           </h2>
@@ -300,9 +291,23 @@ export function ContactsPage() {
                     <strong>{t.label}</strong>
                     {due}
                   </div>
-                  <button type="button" className="btn secondary small" onClick={() => setOpenFor(c)}>
-                    Open
-                  </button>
+                  <div style={{ display: 'flex', gap: 6 }}>
+                    <button type="button" className="btn secondary small" onClick={() => setOpenFor(c)}>
+                      Open
+                    </button>
+                    <button
+                      type="button"
+                      className="btn ghost small"
+                      aria-label={`Mark done: ${t.label}`}
+                      onClick={() => {
+                        upsertContact(markTaskDone(c, t));
+                        track('followup_marked_done', { type: t.type });
+                        showToast('Marked as done');
+                      }}
+                    >
+                      Done
+                    </button>
+                  </div>
                 </li>
               );
             })}
@@ -434,9 +439,6 @@ export function ContactsPage() {
           {results.map((c) => (
             <article className="card contact-card" key={c.id} data-testid="contact">
               <div className="person-cell">
-                <span className={c.isSample ? 'initials' : 'initials alt'} aria-hidden>
-                  {initialsOf(c.name)}
-                </span>
                 <div>
                   <h2 style={{ fontSize: 16 }}>{c.name}</h2>
                   {c.isSample && <span className="muted small">Sample contact</span>}
@@ -492,9 +494,6 @@ export function ContactsPage() {
                 <tr key={c.id} data-testid="contact">
                   <td>
                     <div className="person-cell">
-                      <span className={c.isSample ? 'initials' : 'initials alt'} aria-hidden>
-                        {initialsOf(c.name)}
-                      </span>
                       <div>
                         <div style={{ fontWeight: 600 }}>{c.name}</div>
                         {c.isSample && <div className="muted small">Sample contact</div>}

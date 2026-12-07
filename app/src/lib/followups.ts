@@ -61,7 +61,7 @@ export function followUpTasks(contacts: Contact[], now = Date.now()): FollowUpTa
     if (isPending(c)) tasks.push({ id: `${c.id}-connect`, contactId: c.id, name: c.name, type: 'connect', due: dayAfter(met, DEADLINES.connect), label: `Connect with ${c.name} (LinkedIn or email)` });
     // Thank-you notes only after a coffee chat.
     const thanksDue = Boolean(c.coffeeAt && !sentAfter(c.coffeeAt));
-    if (thanksDue) tasks.push({ id: `${c.id}-thx-coffee`, contactId: c.id, name: c.name, type: 'thanks', due: dayAfter(c.coffeeAt!, DEADLINES.thanks), label: `Thank ${c.name} for the coffee chat` });
+    if (thanksDue) tasks.push({ id: `${c.id}-thx-${c.coffeeAt}`, contactId: c.id, name: c.name, type: 'thanks', due: dayAfter(c.coffeeAt!, DEADLINES.thanks), label: `Thank ${c.name} for the coffee chat` });
     const lastReply = emails.map((e) => e.repliedAt ?? '').filter(Boolean).sort().at(-1);
     const last = emails.at(-1);
     if (lastReply && !sentAfter(lastReply) && !(c.coffeeAt && c.coffeeAt > lastReply)) {
@@ -72,7 +72,21 @@ export function followUpTasks(contacts: Contact[], now = Date.now()): FollowUpTa
       tasks.push({ id: `${c.id}-fu-${last.threadId}`, contactId: c.id, name: c.name, type: 'followup', due: dayAfter(last.sentAt, DEADLINES.followup), label: `Follow up with ${c.name} (no reply yet)` });
     }
   }
-  return tasks.sort((a, b) => a.due.localeCompare(b.due) || a.name.localeCompare(b.name));
+  // Tasks you marked Done yourself (sent on LinkedIn, by phone…) stay closed; a new event creates a new task id.
+  const done = new Map(contacts.map((c) => [c.id, new Set(c.doneTasks ?? [])]));
+  return tasks.filter((t) => !done.get(t.contactId)?.has(t.id)).sort((a, b) => a.due.localeCompare(b.due) || a.name.localeCompare(b.name));
+}
+
+const DONE_TEXT: Record<FollowUpTask['type'], string> = {
+  connect: 'Connected (marked done)',
+  thanks: 'Thank-you sent outside the app (marked done)',
+  reply: 'Replied outside the app (marked done)',
+  followup: 'Followed up outside the app (marked done)',
+};
+
+/** "Done" on a follow-up task: closes it, adds it to the history and sets the last contact to today. */
+export function markTaskDone(c: Contact, t: FollowUpTask, at = nowIso()): Contact {
+  return withHistory({ ...c, doneTasks: [...new Set([...(c.doneTasks ?? []), t.id])].slice(-100), lastContact: at.slice(0, 10) }, t.type === 'connect' ? 'note' : 'email', DONE_TEXT[t.type], at);
 }
 
 export interface ContactSuggestion {

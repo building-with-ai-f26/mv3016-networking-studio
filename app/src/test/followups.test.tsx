@@ -222,3 +222,17 @@ describe('Calendar does not fill up with connect tasks', () => {
     expect(screen.queryByText(/Connect with Ana Demo/)).toBeNull();
   });
 });
+
+describe('Marking a follow-up task done (Build 5)', () => {
+  it('Done closes the task, logs it in the history and sets the last contact; a new coffee chat brings a new task', async () => {
+    const { followUpTasks, markTaskDone } = await import('../lib/followups');
+    const c = { id: 'k1', name: 'Morgan Ellis', role: '', company: 'Northwind', lastContact: '' as const, referral: 'not-asked' as const, notes: '', isSample: false, addedAt: '2026-11-20T15:00:00Z', linkedinAt: '2026-11-21T15:00:00Z', coffeeAt: '2026-12-01T15:00:00Z' };
+    const [task] = followUpTasks([c]);
+    expect(task.type).toBe('thanks');
+    const done = markTaskDone(c, task, '2026-12-02T12:00:00Z');
+    expect(followUpTasks([done])).toHaveLength(0);
+    expect(done.lastContact).toBe('2026-12-02');
+    expect(done.history?.at(-1)?.text).toMatch(/Thank-you sent outside the app/);
+    expect(followUpTasks([{ ...done, coffeeAt: '2026-12-10T15:00:00Z' }])).toHaveLength(1);
+  });
+});

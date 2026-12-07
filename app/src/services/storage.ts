@@ -180,6 +180,7 @@ function parseContacts(v: unknown): Contact[] | null {
               .slice(-100),
           }
         : {}),
+      ...(Array.isArray(c.doneTasks) ? { doneTasks: (c.doneTasks as unknown[]).filter(isStr).map((x) => x.slice(0, 120)).slice(-100) } : {}),
       ...(Array.isArray(c.history)
         ? {
             history: (c.history as unknown[])
