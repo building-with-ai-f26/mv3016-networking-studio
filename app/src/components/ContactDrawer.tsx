@@ -58,7 +58,8 @@ export async function syncGmail(contacts: Contact[], save: (c: Contact) => void)
 }
 
 export function ContactDrawer({ contact, onClose, onToast }: { contact: Contact; onClose: () => void; onToast: (m: string) => void }) {
-  const { state, upsertContact, google } = useStore();
+  const { state, upsertContact, google, demoMode } = useStore();
+  const demoDrafts = demoMode && !google.signedIn;
   const c = state.contacts.find((x) => x.id === contact.id) ?? contact;
   const uid = useId();
   const [email, setEmail] = useState(c.email ?? '');
@@ -196,8 +197,9 @@ export function ContactDrawer({ contact, onClose, onToast }: { contact: Contact;
             {busy === 'replies' ? <Loader2 size={15} className="spin" aria-hidden /> : <RefreshCw size={15} aria-hidden />} Sync with Gmail
           </button>
         )}
-        {google.gmailConnected ? (
+        {google.gmailConnected || demoDrafts ? (
           <EmailComposer
+            demo={!google.gmailConnected}
             key={`${c.id}-${(c.emails ?? []).length}`}
             recipientName={c.name}
             defaultTo={c.email ?? ''}

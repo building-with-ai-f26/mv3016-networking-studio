@@ -10,7 +10,10 @@ import { INDUSTRY_CATALOG, ROLE_CATALOG } from '../data/taxonomy';
 import type { Profile } from '../types';
 
 export function SettingsPage() {
-  const { state, updateProfile, resetDemo, persistStatus, google, signOutGoogle, disconnectGoogle, exitDemo, stopGmail } = useStore();
+  const { state, updateProfile, resetDemo, persistStatus, google, signOutGoogle, disconnectGoogle, exitDemo, stopGmail, showcase } = useStore();
+  // Demo: the Connectors section looks exactly like a connected account (fictional email).
+  const demoLook = showcase && !google.signedIn;
+  const g = demoLook ? { ...google, status: 'ready' as const, configured: true, signedIn: true, calendarConnected: true, gmailConnected: true, email: 'alex.demo@example.com' } : google;
   const navigate = useNavigate();
   const location = useLocation();
   const [draft, setDraft] = useState<Profile>(state.profile);
@@ -182,36 +185,37 @@ export function SettingsPage() {
             <div style={{ flex: 1, minWidth: 200 }}>
               <strong>Google account & Calendar</strong> <span className="chip small">Read-only</span>
               <p className="muted small" style={{ margin: '4px 0 0' }} role="status">
-                {google.status === 'loading'
+                {g.status === 'loading'
                   ? 'Checking your Google connection…'
-                  : google.status === 'unavailable'
+                  : g.status === 'unavailable'
                     ? 'The local server is not running, so Google sign-in is off. Demo mode still works.'
-                    : !google.configured
+                    : !g.configured
                       ? 'Google sign-in is not set up yet (GOOGLE_CLIENT_ID and GOOGLE_CLIENT_SECRET missing in app/.env).'
-                      : google.calendarConnected
-                        ? `Signed in as ${google.email}. Calendar connected (read-only): the last 4 weeks, this week and the next 2 weeks are shown on your calendar.`
-                        : google.signedIn
-                          ? `Signed in as ${google.email}. Calendar not connected yet.`
+                      : g.calendarConnected
+                        ? `Signed in as ${g.email}. Calendar connected (read-only): the last 4 weeks, this week and the next 2 weeks are shown on your calendar.`
+                        : g.signedIn
+                          ? `Signed in as ${g.email}. Calendar not connected yet.`
                           : 'Not signed in. The four calendar events are local samples.'}
               </p>
             </div>
             <div style={{ display: 'flex', gap: 8, flexWrap: 'wrap' }}>
-              {google.configured && !google.signedIn && (
+              {g.configured && !g.signedIn && (
                 <a className="btn" href="/auth/google/start?step=signin">
                   Sign in with Google
                 </a>
               )}
-              {google.signedIn && !google.calendarConnected && (
+              {g.signedIn && !g.calendarConnected && (
                 <a className="btn" href="/auth/google/start?step=calendar">
                   Connect Google Calendar
                 </a>
               )}
-              {google.signedIn && (
+              {g.signedIn && (
                 <>
                   <button
                     type="button"
                     className="btn secondary"
                     onClick={async () => {
+                      if (demoLook) return showToast('This is the demo account.');
                       await disconnectGoogle();
                       navigate('/login');
                     }}
@@ -222,7 +226,7 @@ export function SettingsPage() {
               )}
             </div>
           </div>
-          {google.signedIn && (
+          {g.signedIn && (
             <div className="connector" style={{ marginTop: 12 }}>
               <span className="connector-icon">
                 <Mail size={22} aria-hidden />
@@ -230,12 +234,12 @@ export function SettingsPage() {
               <div style={{ flex: 1, minWidth: 200 }}>
                 <strong>Gmail</strong> <span className="chip small">Read + drafts</span>
                 <p className="muted small" style={{ margin: '4px 0 0' }} role="status">
-                  {google.gmailConnected
+                  {g.gmailConnected
                     ? 'Connected. On each event: find related emails and write drafts. Nothing is ever sent without your click. “Stop using Gmail” turns it off in the app; to remove the permission at Google too, use Disconnect above.'
                     : 'Find emails related to an event and write thank-you or follow-up drafts. The app can read and create drafts, never delete, and only sends when you click Send.'}
                 </p>
               </div>
-              {!google.gmailConnected ? (
+              {!g.gmailConnected ? (
                 <a className="btn" href="/auth/google/start?step=gmail">
                   Connect Gmail
                 </a>
@@ -244,6 +248,7 @@ export function SettingsPage() {
                   type="button"
                   className="btn secondary"
                   onClick={async () => {
+                    if (demoLook) return showToast('This is the demo account.');
                     await stopGmail();
                     showToast('Gmail turned off. The app no longer reads emails or writes drafts.');
                   }}

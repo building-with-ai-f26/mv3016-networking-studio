@@ -47,18 +47,21 @@ function briefSummary(run?: AiBriefRun): string {
 
 
 export function EmailPanel({ event, run }: { event: UserEvent; run?: AiBriefRun }) {
-  const { google, state, setEventDetails, upsertContact } = useStore();
+  const { google, state, setEventDetails, upsertContact, demoMode } = useStore();
   const [toast, showToast] = useToast();
   const [found, setFound] = useState<FoundEmail[] | null>(null);
   const [searching, setSearching] = useState(false);
   const [to, setTo] = useState('');
   const [error, setError] = useState<string | null>(null);
 
-  if (!google.signedIn) return null;
   const company = event.company || state.eventDetails[event.id]?.company || '';
   const person = event.person || state.eventDetails[event.id]?.person || '';
 
-  if (!google.gmailConnected) {
+  // Demo account: the same panel as with Gmail connected (no real Gmail behind it).
+  const demo = !google.signedIn && demoMode;
+  if (!google.signedIn && !demo) return null;
+
+  if (!google.gmailConnected && !demo) {
     return (
       <section className="card email-panel no-print" aria-labelledby={`mail-${event.id}`}>
         <h2 id={`mail-${event.id}`}>
@@ -76,7 +79,7 @@ export function EmailPanel({ event, run }: { event: UserEvent; run?: AiBriefRun 
     setSearching(true);
     setError(null);
     try {
-      const d = await post<{ emails: FoundEmail[] }>('/api/gmail/related', { person, company, title: event.title });
+      const d = demo ? { emails: [] as FoundEmail[] } : await post<{ emails: FoundEmail[] }>('/api/gmail/related', { person, company, title: event.title });
       setFound(d.emails);
       track('gmail_searched', { event_id: event.id, results: d.emails.length });
     } catch (e) {
@@ -145,6 +148,7 @@ export function EmailPanel({ event, run }: { event: UserEvent; run?: AiBriefRun 
 
       <h3 style={{ marginTop: 18 }}>Write an email</h3>
       <EmailComposer
+        demo={demo}
         recipientName={person}
         defaultTo={to}
         key={to}

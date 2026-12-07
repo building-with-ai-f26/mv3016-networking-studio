@@ -36,7 +36,10 @@ export function EmailComposer({
   briefSummary = '',
   onSent,
   onToast,
+  demo = false,
 }: {
+  /** Demo account (no real Gmail): same screen; saving/sending only happens in the demo. */
+  demo?: boolean;
   recipientName: string;
   defaultTo?: string;
   defaultKind?: string;
@@ -86,7 +89,7 @@ export function EmailComposer({
     setBusy('draft');
     setError(null);
     try {
-      const d = await postJson<{ draftId: string }>('/api/gmail/drafts', { to, subject, body });
+      const d = demo ? { draftId: `demo-${Date.now()}` } : await postJson<{ draftId: string }>('/api/gmail/drafts', { to, subject, body });
       setDraftId(d.draftId);
       track('email_draft_saved', { kind });
       onToast('Saved as a draft in your Gmail.');
@@ -105,7 +108,7 @@ export function EmailComposer({
     if (!id) return;
     setBusy('send');
     try {
-      const r = await postJson<{ threadId: string }>('/api/gmail/send', { draftId: id });
+      const r = demo ? { threadId: `demo-${Date.now()}` } : await postJson<{ threadId: string }>('/api/gmail/send', { draftId: id });
       track('email_sent', { kind });
       onSent?.({ threadId: r.threadId, sentAt: new Date().toISOString(), kind, subject, to });
       onToast(`Email sent to ${to}.`);
