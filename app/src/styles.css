@@ -253,9 +253,13 @@ button.chip[aria-pressed='true'] { background: var(--primary); color: #fff; }
 @media (max-width: 760px) { .toast { bottom: 84px; } }
 
 /* ---------- Calendar ---------- */
-.week-bar { display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; margin-bottom: 8px; }
-.week-label { font-weight: 650; font-size: 17px; }
-.week-controls { display: flex; gap: 8px; flex-wrap: wrap; }
+.week-bar { display: flex; flex-direction: column; align-items: center; gap: 6px; margin-bottom: 12px; }
+.week-nav { display: flex; align-items: center; justify-content: center; gap: 14px; }
+.week-label { font-weight: 650; font-size: 19px; text-align: center; }
+.week-arrow { display: inline-flex; align-items: center; justify-content: center; width: 40px; height: 40px; flex: none; border: 1px solid var(--border); border-radius: 10px; background: var(--card, #fff); color: inherit; cursor: pointer; }
+.week-arrow:hover { background: var(--hover, #f5f3ff); }
+.week-arrow:focus-visible { outline: 2px solid var(--primary, #5b3fd6); outline-offset: 2px; }
+.week-sub { display: flex; align-items: center; justify-content: center; gap: 8px; flex-wrap: wrap; }
 .goal-context { margin: 0 0 22px; font-size: 14px; color: var(--muted); }
 .goal-context strong { color: var(--text); font-weight: 600; }
 .day { display: grid; grid-template-columns: 112px 1fr; gap: 16px; padding: 18px 0; border-top: 1px solid var(--border); }

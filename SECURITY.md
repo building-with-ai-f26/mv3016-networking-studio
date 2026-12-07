@@ -35,6 +35,7 @@ An **app with sign-in** (Google OAuth). It **saves data** (Supabase Postgres), *
 
 ### 2. Secret keys stay on the server
 - Searched **all git history** (`git log --all -p`) and every tracked file for `sb_secret_`, `service_role`, `sk-or-`, `sk-ant-`, `sk-proj-`, `sk_live_`, Google API keys (`AIza…`), Google client secrets (`GOCSPX-…`) and OAuth tokens (`ya29.`, `1//…`). **Result: no real keys** (re-run 2026-11-22 and 2026-11-30). The only matches are placeholders in `.env.example` and pattern names in these docs.
+- **Key rotation (2026-12-06):** the Supabase secret key was rotated before launch: a new key went into `app/.env` (typed through a hidden prompt, so it never appears on screen or in shell history) and into Render, the live app was checked with it, and the old key was deleted in Supabase.
 - `app/.env` and `app/.data/` have never been committed. `git check-ignore` confirms both are ignored, and it is checked before every push.
 - Downloaded the **live site's HTML and JavaScript** and searched them for the same patterns (re-run 2026-11-30). **Result: none.** Only the PostHog `phc_` key appears, and it is public by design.
 - Gemini, Google APIs (Calendar, Gmail) and Supabase are called only from `app/server`.

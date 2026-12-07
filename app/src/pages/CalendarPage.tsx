@@ -114,8 +114,6 @@ export function CalendarPage() {
 
   const goWeek = (w: string) => setParams(w === homeWeek ? {} : { week: w });
   const tz = tzAbbrev(`${week}T12:00:00-05:00`);
-  const roles = state.profile.roles.slice(0, 2);
-  const inds = state.profile.industries.slice(0, 2);
 
   return (
     <div className="page">
@@ -130,19 +128,19 @@ export function CalendarPage() {
       </div>
 
       <div className="week-bar">
-        <div>
+        <div className="week-nav">
+          <button type="button" className="week-arrow" aria-label="Previous week" onClick={() => goWeek(addDays(week, -7))}>
+            <ChevronLeft size={18} aria-hidden />
+          </button>
           <div className="week-label" aria-live="polite">
             {isDemoWeek && !google.signedIn ? `Sample week · ${formatWeekRange(week)}` : `Week of ${formatWeekRange(week)}`}
           </div>
-          <div className="muted small">Times shown in New York time ({tz})</div>
+          <button type="button" className="week-arrow" aria-label="Next week" onClick={() => goWeek(addDays(week, 7))}>
+            <ChevronRight size={18} aria-hidden />
+          </button>
         </div>
-        <div className="week-controls">
-          <button type="button" className="btn secondary small" onClick={() => goWeek(addDays(week, -7))}>
-            <ChevronLeft size={16} aria-hidden /> Previous week
-          </button>
-          <button type="button" className="btn secondary small" onClick={() => goWeek(addDays(week, 7))}>
-            Next week <ChevronRight size={16} aria-hidden />
-          </button>
+        <div className="week-sub">
+          <span className="muted small">Times shown in New York time ({tz})</span>
           {google.calendarConnected && (
             <button type="button" className="btn ghost small" onClick={() => goWeek(thisWeek)} disabled={week === thisWeek}>
               <CalendarDays size={15} aria-hidden /> This week
@@ -174,16 +172,6 @@ export function CalendarPage() {
           </button>
         </div>
       )}
-      <p className="goal-context">
-        Preparing for <strong>{roles.join(' · ') || 'your target roles'}</strong>
-        {inds.length > 0 && (
-          <>
-            {' '}
-            in <strong>{inds.join(' · ')}</strong>
-          </>
-        )}
-        . <Link to="/settings">Edit goals</Link>
-      </p>
 
       <div className="card" style={{ padding: '6px 22px' }}>
         {days.map((day) => {
@@ -389,7 +377,7 @@ export function CalendarPage() {
           <p>
             <strong>{removing.title}</strong> repeats in your calendar. Remove only this date, or every date of this series (including future ones)?
           </p>
-          <p className="muted small">You can bring removed events back from Settings → Removed events, or with Add event → From my calendar.</p>
+          <p className="muted small">You can bring an upcoming removed event back with Add event → From my calendar.</p>
         </Dialog>
       )}
       {undo && (

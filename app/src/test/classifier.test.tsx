@@ -195,12 +195,9 @@ describe('Calendar: classification badges and overrides', () => {
     await user.click(screen.getByRole('button', { name: 'Undo' }));
     expect(await screen.findByRole('link', { name: 'Coffee chat with Sam' })).toBeInTheDocument();
 
-    // Remove again; it is saved on the server and listed in Settings → Removed events, where Restore brings it back with its type.
+    // Remove again; it is saved on the server (it comes back with Add event → From my calendar, tested below).
     await user.click(screen.getByRole('button', { name: 'Remove Coffee chat with Sam' }));
     await waitFor(() => expect(saved.classOverrides).toEqual({ 'g-b': 'not_networking' }));
-    await user.click(screen.getByRole('link', { name: 'Settings' }));
-    await user.click(await screen.findByRole('button', { name: 'Restore Coffee chat with Sam' }));
-    await waitFor(() => expect(saved.classOverrides).toEqual({ 'g-b': 'career_panel' }));
   });
 
   it('a repeating event asks "only this" or "the whole series"; Add event → From my calendar brings a hidden event back', async () => {
