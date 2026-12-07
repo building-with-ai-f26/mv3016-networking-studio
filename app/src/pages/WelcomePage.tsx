@@ -5,6 +5,7 @@ import { useEffect, useId, useState } from 'react';
 import { Navigate, useNavigate } from 'react-router-dom';
 import { Illustration } from '../components/Illustration';
 import { CompanyChips, OrderedMultiSelect } from '../components/ProfileFields';
+import { INDUSTRY_CATALOG, ROLE_CATALOG } from '../data/taxonomy';
 import { ALL_INDUSTRIES, ALL_ROLES } from '../data/seed';
 import { track } from '../lib/analytics';
 import { useStore } from '../state/store';
@@ -113,8 +114,8 @@ export function WelcomePage() {
                   onChange={(e) => set('careerGoal', e.target.value)}
                 />
               </div>
-              <OrderedMultiSelect label="Target roles" options={ALL_ROLES} value={draft.roles} onChange={(v) => set('roles', v)} />
-              <OrderedMultiSelect label="Industries" options={ALL_INDUSTRIES} value={draft.industries} onChange={(v) => set('industries', v)} />
+              <OrderedMultiSelect label="Target roles" options={ALL_ROLES} catalog={ROLE_CATALOG} value={draft.roles} onChange={(v) => set('roles', v)} />
+              <OrderedMultiSelect label="Industries" options={ALL_INDUSTRIES} catalog={INDUSTRY_CATALOG} value={draft.industries} onChange={(v) => set('industries', v)} />
             </>
           )}
 

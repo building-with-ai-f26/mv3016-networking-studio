@@ -109,3 +109,25 @@ describe('Storage fallback', () => {
     expect(screen.getAllByTestId(/^event-/)).toHaveLength(4);
   });
 });
+
+describe('Industries and roles: type to search, similar suggestions, add your own (Build 5)', () => {
+  it('“Finte” suggests Fintech & Payments plus similar industries; “consultant” finds Management Consulting; anything else can be added', async () => {
+    const { searchCatalog, similarTo, INDUSTRY_CATALOG, ROLE_CATALOG } = await import('../data/taxonomy');
+    const fin = searchCatalog(INDUSTRY_CATALOG, 'Finte');
+    expect(fin[0].name).toBe('Fintech & Payments');
+    expect(similarTo(INDUSTRY_CATALOG, fin)).toContain('Banking & Financial Services');
+    expect(searchCatalog(ROLE_CATALOG, 'consultant')[0].name).toBe('Management Consulting');
+    expect(searchCatalog(ROLE_CATALOG, 'investment banker')[0].name).toBe('Investment Banking');
+    expect(searchCatalog(ROLE_CATALOG, 'partner')[0].name).toBe('Partnerships');
+
+    const user = userEvent.setup();
+    renderApp('/settings');
+    const box = screen.getByLabelText(/Add roles: type to search/);
+    await user.type(box, 'Space robotics');
+    await user.click(screen.getByRole('button', { name: 'Add “Space robotics”' }));
+    expect(screen.getByRole('button', { name: 'Remove Space robotics' })).toBeInTheDocument();
+    await user.type(screen.getByLabelText(/Add industries: type to search/), 'Finte');
+    await user.click(screen.getByRole('button', { name: 'Add Banking & Financial Services' }));
+    expect(screen.getByRole('button', { name: 'Remove Banking & Financial Services' })).toBeInTheDocument();
+  });
+});

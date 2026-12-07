@@ -6,6 +6,7 @@ import { CompanyChips, OrderedMultiSelect } from '../components/ProfileFields';
 import { useToast } from '../components/Toast';
 import { ALL_INDUSTRIES, ALL_ROLES } from '../data/seed';
 import { useStore } from '../state/store';
+import { INDUSTRY_CATALOG, ROLE_CATALOG } from '../data/taxonomy';
 import type { Profile } from '../types';
 
 export function SettingsPage() {
@@ -156,14 +157,14 @@ export function SettingsPage() {
         <section className="card settings-section" aria-labelledby={`${uid}-ind`}>
           <h2 id={`${uid}-ind`}>Industries</h2>
           <p className="muted small">Priority order sets the order of industry groups in Industry News.</p>
-          <OrderedMultiSelect label="Industries" options={ALL_INDUSTRIES} value={draft.industries} onChange={(v) => set('industries', v)} />
+          <OrderedMultiSelect label="Industries" options={ALL_INDUSTRIES} catalog={INDUSTRY_CATALOG} value={draft.industries} onChange={(v) => set('industries', v)} />
           {errors.industries && <p className="field-error">{errors.industries}</p>}
         </section>
 
         <section className="card settings-section" aria-labelledby={`${uid}-roles`}>
           <h2 id={`${uid}-roles`}>Target roles</h2>
           <p className="muted small">Shown as your goal context and used to order curated question variants.</p>
-          <OrderedMultiSelect label="Roles" options={ALL_ROLES} value={draft.roles} onChange={(v) => set('roles', v)} />
+          <OrderedMultiSelect label="Roles" options={ALL_ROLES} catalog={ROLE_CATALOG} value={draft.roles} onChange={(v) => set('roles', v)} />
           {errors.roles && <p className="field-error">{errors.roles}</p>}
         </section>
 

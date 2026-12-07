@@ -35,7 +35,7 @@ Stack:
 - **Supabase** Postgres, server-only, with Row Level Security.
 - Gemini, and PostHog with masked session replay.
 
-There are 182 automated tests.
+There are 186 automated tests.
 
 ## Repository map
 
@@ -57,7 +57,7 @@ git clone https://github.com/building-with-ai-f26/mv3016-networking-studio.git
 cd mv3016-networking-studio/app
 npm install
 npm run dev        # app at http://localhost:5173 + server on :8787
-npm test           # 182 tests, no API cost
+npm test           # 186 tests, no API cost
 ```
 
 Keys go only in `app/.env` (git-ignored). The template is in `.env.example`. Full setup and deploy steps are in [`AGENTS.md`](./AGENTS.md).

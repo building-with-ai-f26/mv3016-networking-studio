@@ -49,6 +49,14 @@ describe('Google server helpers', () => {
     expect(d).toContain('Sam (email at meta.com)'); // the name and the domain stay
   });
 
+  it('Create account asks once for the calendar (read-only) and Gmail (read + drafts); Log in only asks identity', () => {
+    const signup = new URL(buildAuthUrl({ clientId: 'cid', step: 'signup', state: 's3' })).searchParams.get('scope') ?? '';
+    expect(signup).toContain('calendar.readonly');
+    expect(signup).toContain('gmail.readonly');
+    expect(signup).toContain('gmail.compose');
+    expect(new URL(buildAuthUrl({ clientId: 'cid', step: 'login', state: 's4' })).searchParams.get('scope')).toBe('openid email profile');
+  });
+
   it('removes Zoom passcodes, passwords and meeting ids before anything reaches the AI (Build 4 eval finding)', () => {
     const d = cleanDescription('Meeting ID: 845 1234 5678\nPasscode: 482913\npwd=Xk29aQ\nA key point for the chat.');
     expect(d).not.toMatch(/482913|Xk29aQ|845 1234/);

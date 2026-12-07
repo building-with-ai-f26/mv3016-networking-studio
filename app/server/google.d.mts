@@ -12,3 +12,4 @@ export function cleanDescription(text?: string): string;
 export function nameFromEmail(email?: string): string;
 export function calendarWindow(now?: Date): { timeMin: string; timeMax: string };
 export function handleStopGmail(req: unknown): Promise<[number, Record<string, unknown>]>;
+export function handleCallback(req: unknown, res: unknown, url: URL): Promise<void>;

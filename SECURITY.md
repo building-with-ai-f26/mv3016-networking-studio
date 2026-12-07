@@ -73,7 +73,7 @@ No storage buckets are used. A PDF the user attaches to a brief goes once to Gem
 ### 6. Dependencies
 - `npm audit` (2026-11-23 and 2026-11-30): **0 vulnerabilities.** On 2026-12-06 it found 1 high in `dompurify` 3.4 (a dependency of PostHog; the app doesn't use the affected option). Fixed with `npm audit fix` (→ 3.5.1): **0 vulnerabilities.**
 - Earlier in Build 3 it found 8 (2 critical, 4 high, 2 moderate) in React Router, Vite/esbuild and Vitest. Fixed by upgrading `react-router-dom` 6 → 7, `vite` 5 → 8, `vitest` 2 → 5 and `@vitejs/plugin-react` 4 → 6.
-- **182 automated tests pass** (Build 5) and the production build works.
+- **186 automated tests pass** (Build 5) and the production build works.
 
 ### 7. Agent security review (tried to break the app)
 | # | Attack / weakness found | Risk | Fix |
@@ -99,6 +99,7 @@ No storage buckets are used. A PDF the user attaches to a brief goes once to Gem
 | 19 | **Meeting passcodes reached the AI** (Build 4 eval: "Passcode: 482913") | Privacy | Passcodes, passwords, PINs and meeting ids are stripped with the links and phone numbers before any AI call (unit test). |
 | 20 | **Real news fetching** (`/api/news`, new in Build 4) | SSRF, injection, cost | The server only fetches Google News RSS through `safeFetch`; only `https://news.google.com/` article links are kept; the AI picks from the fetched list and can't add headlines or links. A target company written as an instruction ("ignore the rules…") is dropped. Answers are cached per day, and a failed AI answer is not cached. |
 | 21 | **Gmail access the user no longer wants** | Privacy | Settings → **Stop using Gmail** turns Gmail off for the account on the server (all Gmail routes answer 403, and it stays off after signing in again) until "Connect Gmail". Google can only revoke all of the app's access at once, so the full revoke stays in **Disconnect**. |
+| 22 | **Log in without an account** (Build 5) | Unwanted accounts, confusing access | “Log in” creates a session only for a Google account that already used “Create account”; otherwise it returns to the login page (`?google=no-account`) with no session cookie. Unit-tested with a fake Google response. |
 
 ## Remaining issues and next steps
 - **Google OAuth is in "Testing" mode:** only listed test users can sign in, Google shows an "unverified app" screen, and refresh tokens expire after 7 days. Gmail scopes would need Google's verification (and a security assessment for restricted scopes) before a public launch.

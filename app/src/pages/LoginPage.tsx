@@ -1,5 +1,5 @@
 // First screen. Two paths:
-// - Create account: Google asks once for your name, email and read-only calendar access.
+// - Create account: Google asks once for your name, email, read-only calendar access and Gmail (read + drafts).
 // - Log in: just pick your Google account; you land directly in your session (calendar already granted).
 // Demo mode stays available without an account.
 import { useEffect, useId, useState, type FormEvent } from 'react';
@@ -10,6 +10,7 @@ import { useStore } from '../state/store';
 const MESSAGES: Record<string, string> = {
   cancelled: 'Google sign-in was cancelled. You can try again.',
   error: 'Google sign-in failed. If your school account blocks test apps, try a personal Gmail (added as a test user).',
+  'no-account': "There's no Networking Studio account for that Google email yet. Choose Create account first (or explore the demo).",
   'not-configured': 'Google sign-in is not set up yet: add GOOGLE_CLIENT_ID and GOOGLE_CLIENT_SECRET to app/.env.',
 };
 
@@ -30,7 +31,8 @@ export function LoginPage() {
   const uid = useId();
   const navigate = useNavigate();
   const { google, enterDemo } = useStore();
-  const [mode, setMode] = useState<Mode>('login');
+  // After a log in with no account, open the Create account tab.
+  const [mode, setMode] = useState<Mode>(() => (new URLSearchParams(window.location.search).get('google') === 'no-account' ? 'signup' : 'login'));
   const [email, setEmail] = useState('');
   const [error, setError] = useState<string | null>(null);
   const flag = new URLSearchParams(window.location.search).get('google');
@@ -112,7 +114,7 @@ export function LoginPage() {
         <p className="muted small" style={{ marginTop: 10 }}>
           {mode === 'login'
             ? 'Already have an account? Pick your Google account and you go straight to your calendar.'
-            : 'Google will ask once for your name, email and read-only access to your calendar. Networking Studio never changes your calendar.'}
+            : 'Google will ask once for your name, email, read-only access to your calendar and Gmail (to find related emails and write drafts you approve). Networking Studio never changes your calendar and never sends an email without your click.'}
         </p>
 
         <div className="login-divider" role="separator">

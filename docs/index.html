@@ -539,7 +539,7 @@
         <li><strong>Industry News:</strong> interesting.</li>
       </ul>
       <p>Next from this test: sharper questions (the eval and the Build 4 reviewer said the same: strong, but not yet great), and fewer, better-ranked Discover suggestions (for example the top 5 per week).</p>
-      <p><strong>Changes this week:</strong> a cleaner calendar (week centered, no goals line), Contacts with a closed-by-default To do, an “N pending” badge and Done on follow-up tasks, “Stop using Gmail”, simulated reminder settings removed, the Lab tab removed (to come back later), a new app icon, a fix for email drafts of contacts without an event, and a fictional showcase week for the demo and the video.</p>
+      <p><strong>Changes this week:</strong> a cleaner calendar (week centered, no goals line), Contacts with a closed-by-default To do, an “N pending” badge and Done on follow-up tasks, “Stop using Gmail”, simulated reminder settings removed, the Lab tab removed (to come back later), a new app icon, a fix for email drafts of contacts without an event, a fictional showcase week for the demo and the video, industries and roles you can type with suggestions and similar options (about 30 of each, or your own), and accounts: “Log in” now only works after “Create account”, which asks for the calendar and Gmail at once.</p>
       <p><strong>Known limits and next steps:</strong> Google sign-in is in testing mode (test users only, sign in again every 7 days); the free server sleeps after 15 minutes. Next: import LinkedIn connections from LinkedIn's own export (the official API doesn't share contacts), paste notes from Granola or Otter into a contact, a daily background calendar sync, and the news map (Lab) back.</p>
 
       <h3>7. Unit Economics & Analytics Snapshot (Updated Weekly)</h3>
@@ -663,13 +663,15 @@
       <div class="log-entry">
         <h3>Build 5 · Ship.installer: Launch Ops, Rollback Check & 2-Min Video (Due Dec 7)</h3>
         <ul>
-          <li><strong>What shipped:</strong> the launch checklist on the live app: build and runtime logs, a tested rollback (previous release live in 15.7 s, back in 11.2 s), the running release shown in Settings and <code>/api/health</code>, the Supabase secret key rotated, a new secret scan, and the spending caps. Product polish: Done on follow-up tasks, a closed-by-default To do with an “N pending” badge, “Stop using Gmail”, a cleaner calendar and Settings, the Lab tab removed for now, a new app icon, and a fictional showcase week for the demo and the 2-minute video. 182 automated tests pass.</li>
+          <li><strong>What shipped:</strong> the launch checklist on the live app: build and runtime logs, a tested rollback (previous release live in 15.7 s, back in 11.2 s), the running release shown in Settings and <code>/api/health</code>, the Supabase secret key rotated, a new secret scan, and the spending caps. Product polish: industries and roles with type-to-search and similar suggestions, “Log in” only for created accounts (Create account asks for calendar and Gmail), Done on follow-up tasks, a closed-by-default To do with an “N pending” badge, “Stop using Gmail”, a cleaner calendar and Settings, the Lab tab removed for now, a new app icon, and a fictional showcase week for the demo and the 2-minute video. 186 automated tests pass.</li>
           <li><strong>What changed in the PRD:</strong> PRD v5 above: the final workflow, how to try it without an account, the operations checklist, and what comes next (LinkedIn export import, Granola/Otter notes, daily sync).</li>
           <li><strong>Problems and how they were fixed:</strong>
             <ul>
               <li><strong>Email drafts failed with “Event title is required”</strong> for contacts without an event (added by hand). Fix: the draft is then about the conversation with that person.</li>
               <li><strong>Saving an environment variable in Render redeployed the old release.</strong> Fix: always use “Deploy latest commit” and check the version shown in Settings.</li>
               <li><strong>Tasks done outside the app (a thank-you on LinkedIn) stayed open forever.</strong> Fix: a Done button that closes the task and logs it in the contact's history.</li>
+              <li><strong>Anyone could “Log in” without creating an account first.</strong> Fix: Log in only works for an account created with “Create account”; otherwise the app explains and opens Create account.</li>
+              <li><strong>Profiles only allowed 7 preset industries and roles</strong> (no consultant, investment banker, partnerships…). Fix: type to search about 30 of each, with similar suggestions, or add your own.</li>
               <li><strong>The demo used an old sample week.</strong> Fix: a fictional showcase week for this week with real AI briefs, checked so no real person's data appears.</li>
             </ul>
           </li>

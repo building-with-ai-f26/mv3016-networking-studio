@@ -1,9 +1,30 @@
 // Profile pickers shared by Settings and the "Almost set!" welcome screen.
 import { ArrowDown, ArrowUp, Plus, X } from 'lucide-react';
-import { useId, useState, type FormEvent } from 'react';
+import { useId, useMemo, useState, type FormEvent } from 'react';
+import { searchCatalog, similarTo, type TaxonomyItem } from '../data/taxonomy';
 
-export function OrderedMultiSelect({ label, options, value, onChange }: { label: string; options: string[]; value: string[]; onChange: (v: string[]) => void }) {
+/**
+ * Ordered picker (priority). Type to get suggestions from the catalog (names, abbreviations, keywords) plus similar
+ * items, or add anything that isn't listed. With an empty box, the popular options show as quick chips.
+ */
+export function OrderedMultiSelect({ label, options, catalog = [], value, onChange }: { label: string; options: string[]; catalog?: TaxonomyItem[]; value: string[]; onChange: (v: string[]) => void }) {
   const id = useId();
+  const [query, setQuery] = useState('');
+  const has = (x: string) => value.some((v) => v.toLowerCase() === x.toLowerCase());
+  const add = (x: string) => {
+    const v = x.trim();
+    if (!v || has(v)) return;
+    onChange([...value, v]);
+    setQuery('');
+  };
+  // Matches over the whole catalog (so "Finte" still proposes similar industries when Fintech is already chosen).
+  const matches = useMemo(() => searchCatalog(catalog, query), [catalog, query]);
+  const found = matches.filter((m) => !has(m.name));
+  const similar = useMemo(() => similarTo(catalog, matches, value), [catalog, matches, value]);
+  const typed = query.trim();
+  const already = matches.filter((m) => has(m.name)).slice(0, 2);
+  // "Add “text”" only when the catalog has nothing that matches (or the text is not on the list yet).
+  const canAddTyped = Boolean(typed) && matches.length === 0 && !has(typed);
   const move = (i: number, d: -1 | 1) => {
     const next = [...value];
     [next[i], next[i + d]] = [next[i + d], next[i]];
@@ -41,19 +62,68 @@ export function OrderedMultiSelect({ label, options, value, onChange }: { label:
           ))}
         </ol>
       )}
-      {unselected.length > 0 && (
-        <>
-          <p className="small muted" style={{ margin: '4px 0 6px' }} id={`${id}-add`}>
-            Add {label.toLowerCase()}:
-          </p>
-          <div className="chip-row" role="group" aria-labelledby={`${id}-add`}>
+      <label htmlFor={`${id}-q`} className="small muted" style={{ display: 'block', margin: '6px 0 6px' }}>
+        Add {label.toLowerCase()}: type to search, or pick one below
+      </label>
+      <input
+        id={`${id}-q`}
+        className="input"
+        style={{ maxWidth: 440 }}
+        placeholder={`e.g. ${catalog[0]?.keywords[0] ?? 'type here'}…`}
+        value={query}
+        autoComplete="off"
+        onChange={(e) => setQuery(e.target.value)}
+        onKeyDown={(e) => {
+          if (e.key === 'Enter') {
+            e.preventDefault();
+            add(found[0]?.name ?? typed);
+          }
+        }}
+      />
+      {typed ? (
+        <div style={{ marginTop: 8 }}>
+          <div className="chip-row" role="group" aria-label={`Suggestions for ${typed}`}>
+            {found.map((f) => (
+              <button key={f.name} type="button" className="chip outline" onClick={() => add(f.name)} aria-label={`Add ${f.name}`}>
+                <Plus size={13} aria-hidden /> {f.name}
+              </button>
+            ))}
+            {canAddTyped && (
+              <button type="button" className="chip outline" onClick={() => add(typed)} aria-label={`Add “${typed}”`}>
+                <Plus size={13} aria-hidden /> Add “{typed}”
+              </button>
+            )}
+          </div>
+          {already.length > 0 && (
+            <p className="small muted" style={{ margin: '6px 0 0' }}>
+              {already.map((m) => m.name).join(', ')} ✓ already on your list
+            </p>
+          )}
+          {similar.length > 0 && (
+            <>
+              <p className="small muted" style={{ margin: '8px 0 6px' }} id={`${id}-sim`}>
+                Similar:
+              </p>
+              <div className="chip-row" role="group" aria-labelledby={`${id}-sim`}>
+                {similar.map((o) => (
+                  <button key={o} type="button" className="chip outline" onClick={() => add(o)} aria-label={`Add ${o}`}>
+                    <Plus size={13} aria-hidden /> {o}
+                  </button>
+                ))}
+              </div>
+            </>
+          )}
+        </div>
+      ) : (
+        unselected.length > 0 && (
+          <div className="chip-row" role="group" aria-label={`Popular ${label.toLowerCase()}`} style={{ marginTop: 8 }}>
             {unselected.map((o) => (
-              <button key={o} type="button" className="chip outline" onClick={() => onChange([...value, o])} aria-label={`Add ${o}`}>
+              <button key={o} type="button" className="chip outline" onClick={() => add(o)} aria-label={`Add ${o}`}>
                 <Plus size={13} aria-hidden /> {o}
               </button>
             ))}
           </div>
-        </>
+        )
       )}
     </div>
   );

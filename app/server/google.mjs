@@ -13,13 +13,14 @@ export const REDIRECT_URI = PUBLIC_URL ? `${PUBLIC_URL}/auth/google/callback` : 
 export const APP_URL = PUBLIC_URL || 'http://localhost:5173';
 const IDENTITY = ['openid', 'email', 'profile'];
 const CALENDAR_SCOPE = 'https://www.googleapis.com/auth/calendar.readonly';
-// Gmail, asked only when the user clicks "Connect Gmail": read emails + create drafts and send them (never delete).
+// Gmail: read emails + create drafts and send them (never delete). Asked when the account is created (Build 5) or with "Connect Gmail".
 export const GMAIL_READ_SCOPE = 'https://www.googleapis.com/auth/gmail.readonly';
 export const GMAIL_COMPOSE_SCOPE = 'https://www.googleapis.com/auth/gmail.compose';
 export const SCOPES = {
   login: IDENTITY,
   signin: IDENTITY, // older name for login
-  signup: [...IDENTITY, CALENDAR_SCOPE],
+  // Create account asks everything once: calendar (read-only) and Gmail (read + drafts).
+  signup: [...IDENTITY, CALENDAR_SCOPE, GMAIL_READ_SCOPE, GMAIL_COMPOSE_SCOPE],
   calendar: [...IDENTITY, CALENDAR_SCOPE],
   gmail: [...IDENTITY, GMAIL_READ_SCOPE, GMAIL_COMPOSE_SCOPE],
 };
@@ -223,6 +224,8 @@ export async function handleCallback(req, res, url) {
     if (!email || u.email_verified === false) throw new Error('no verified email');
     const same = existing && existing.session.user.email === email;
     const account = await loadAccount(email);
+    // "Log in" only works for an account that was created first ("Create account"); otherwise no session is made.
+    if (state.startsWith('login.') && !account) return redirect(res, `${APP_URL}/login?google=no-account`, { 'Set-Cookie': clear });
     // A fresh session id on every sign-in (the old one is deleted), so a cookie captured earlier stops working.
     const sid = randomBytes(24).toString('hex');
     if (existing) {
