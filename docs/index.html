@@ -218,6 +218,10 @@
           <figcaption>Runtime logs: each AI call with its tokens and cost (no personal data)</figcaption>
         </figure>
         <figure class="shot">
+          <a href="screenshots/28-posthog-unassisted-session.png"><img src="screenshots/28-posthog-unassisted-session.png" alt="PostHog session replay: a classmate's 12-minute unassisted session on the live app, with all text masked" loading="lazy" /></a>
+          <figcaption><strong>Build 5 · Unassisted test:</strong> a classmate's 12-minute session on the live app in PostHog (text masked)</figcaption>
+        </figure>
+        <figure class="shot">
           <a href="screenshots/19-brief-v4-key-ideas.png"><img src="screenshots/19-brief-v4-key-ideas.png" alt="Shorter brief for a Mastercard info session: 3 key ideas at the top of Big picture, every fact cited" loading="lazy" /></a>
           <figcaption><strong>Build 4 · Shorter brief</strong> (Gemini 4 Hydrogen): 3 key ideas first, every fact cited</figcaption>
         </figure>
@@ -299,7 +303,7 @@
         </figure>
       </div>
       <p class="meta">
-        The scorecard is from Build 4; the next three are Build 5 launch ops (Render). Then four more from Build 4 (live app, demo data). The next six are from Build 3. The next three are from Build 2 (login, calendar filtering, first AI brief without web search). The rest are from Build 1, with illustrative sample content. 
+        The scorecard is from Build 4; the next four are Build 5 launch ops (Render) and the unassisted test (PostHog). Then four more from Build 4 (live app, demo data). The next six are from Build 3. The next three are from Build 2 (login, calendar filtering, first AI brief without web search). The rest are from Build 1, with illustrative sample content. 
       </p>
     </section>
 
@@ -527,6 +531,14 @@
         <li><strong>Spending caps:</strong> Gemini runs on prepaid credit with no auto-reload (when it hit $0 on Nov 30, Google simply stopped answering), plus the app's own $5 monthly AI budget and per-visitor rate limits.</li>
         <li><strong>Analytics:</strong> PostHog on this page and the live app (page views, clicks, key actions such as brief_generated, contact_added, followup_marked_done) with session replay that masks all text and inputs.</li>
       </ul>
+      <p><strong>Unassisted test (Dec 6):</strong> an MBA classmate used the live app on their own laptop, with no help, for about 12 minutes (62 clicks), recorded in PostHog session replay with all text masked: calendar, briefs, Contacts and the follow-up history, Discover and Industry News. What they said:</p>
+      <ul>
+        <li><strong>Briefs:</strong> “super good”, with relevant information. The suggested questions could still improve.</li>
+        <li><strong>UX:</strong> simple and intuitive. They liked Contacts and the follow-up history linked to their email.</li>
+        <li><strong>Discover:</strong> interesting, but it suggested too many events; they would prefer fewer.</li>
+        <li><strong>Industry News:</strong> interesting.</li>
+      </ul>
+      <p>Next from this test: sharper questions (the eval and the Build 4 reviewer said the same: strong, but not yet great), and fewer, better-ranked Discover suggestions (for example the top 5 per week).</p>
       <p><strong>Changes this week:</strong> a cleaner calendar (week centered, no goals line), Contacts with a closed-by-default To do, an “N pending” badge and Done on follow-up tasks, “Stop using Gmail”, simulated reminder settings removed, the Lab tab removed (to come back later), a new app icon, a fix for email drafts of contacts without an event, and a fictional showcase week for the demo and the video.</p>
       <p><strong>Known limits and next steps:</strong> Google sign-in is in testing mode (test users only, sign in again every 7 days); the free server sleeps after 15 minutes. Next: import LinkedIn connections from LinkedIn's own export (the official API doesn't share contacts), paste notes from Granola or Otter into a contact, a daily background calendar sync, and the news map (Lab) back.</p>
 
@@ -542,7 +554,7 @@
         </div>
         <div class="stat-box">
           <div class="stat-label">User Evidence (Analytics)</div>
-          <div class="stat-value">PostHog on this page and the live app (page views, brief_generated, email_sent, contact_dismissed, discover_register_clicked…) with masked replay; my own test sessions plus invited test users</div>
+          <div class="stat-value">PostHog on this page and the live app (page views, brief_generated, contact_added, followup_marked_done, discover_register_clicked…) with masked replay · Build 4: an MBA classmate reviewed two briefs · Build 5: a classmate's 12-minute unassisted session on the live app (briefs “super good”, UX intuitive; questions and Discover volume to improve)</div>
         </div>
         <div class="stat-box">
           <div class="stat-label">Sponsor Call (Week 6)</div>
@@ -661,7 +673,7 @@
               <li><strong>The demo used an old sample week.</strong> Fix: a fictional showcase week for this week with real AI briefs, checked so no real person's data appears.</li>
             </ul>
           </li>
-          <li><strong>What I learned:</strong> shipping is more than deploying: knowing which release is live, reading logs and being able to go back in seconds is what makes changes safe. Google can only revoke all of an app's access at once, so “Stop using Gmail” has to live inside the app. LinkedIn's official API doesn't share contacts, so the realistic path is LinkedIn's own data export.</li>
+          <li><strong>What I learned:</strong> shipping is more than deploying: knowing which release is live, reading logs and being able to go back in seconds is what makes changes safe. Google can only revoke all of an app's access at once, so “Stop using Gmail” has to live inside the app. LinkedIn's official API doesn't share contacts, so the realistic path is LinkedIn's own data export. Watching a real person use the app alone shows things I don't notice myself: for them, more Discover events felt like noise, not value.</li>
           <li><strong>Cost & time this week:</strong> ≈ $0.40 (Gemini: 3 showcase briefs and app use; Render, Supabase and PostHog free) · 3 hours</li>
         </ul>
       </div>
